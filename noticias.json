@@ -201,7 +201,7 @@
           "u": "https://www.monroecounty-fl.gov/100/Card-Sound-Toll-Authority"
         }
       ],
-      "ultima": 3
+      "ultima": 4
     },
     {
       "id": "mia-aeropuerto-como-llegar-south-beach-brickell-portmiami",
@@ -298,7 +298,7 @@
           "u": "https://www.miamidade.gov/global/transportation/metrorail.page"
         }
       ],
-      "ultima": 6,
+      "ultima": 7,
       "actualizada": "2026-11-28T11:40:00-05:00"
     },
     {
@@ -402,7 +402,7 @@
           "u": "https://cityofkeywest-fl.gov/810/City-Parking-Lots-Rates"
         }
       ],
-      "ultima": 5,
+      "ultima": 6,
       "actualizada": "2026-11-28T11:40:00-05:00"
     },
     {
@@ -987,6 +987,99 @@
       }
     },
     {
+      "id": "semana-del-arte-moverse-sin-auto-metromover-trolleys",
+      "scope": "miami",
+      "tema": "calle",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-11-28",
+      "publicada": "2026-11-28T12:05:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "vence": "2026-12-06",
+      "foto": "mm-metromover-estacion.jpg",
+      "foto_alt": "Un vagón del Metromover llega a una estación elevada entre torres del downtown de Miami",
+      "foto_pie": "El Metromover, en el downtown de Miami.",
+      "foto_pie_en": "The Metromover, in downtown Miami.",
+      "desarrollo": false,
+      "serie": "artweek",
+      "es": {
+        "etiqueta": "SEMANA DEL ARTE",
+        "titulo": "Semana del Arte sin auto: qué es gratis y a qué hora cierra",
+        "bajada": "Un Metromover que ahora termina a las 10:00 p.m., un trolley que no pasa el domingo por Wynwood y un pasaje que sigue en $2.25.",
+        "toca": [
+          "Metromover: gratis, todos los días de 5:30 a.m. a 10:00 p.m., con paradas en Museum Park y en el Adrienne Arsht Center.",
+          "Trolley de Miami: gratis. El de Wynwood no circula los domingos; los de Brickell, Little Havana y Biscayne sí, de 8:00 a.m. a 8:00 p.m.",
+          "Metrorail y Metrobus: $2.25 por viaje, con un tope de $5.65 al día si pagas acercando la misma tarjeta sin contacto.",
+          "Martes 1 y miércoles 2 de diciembre: los trolleys de Brickell y Coconut Grove se desvían y no pasan por Miami City Hall."
+        ],
+        "cuerpo": [
+          "La Semana del Arte, del lunes 30 de noviembre al domingo 6 de diciembre, es la semana del año en que más conviene dejar el auto. El downtown, Brickell, Wynwood y la playa se pueden recorrer en tren y en trolley sin pagar, o pagando muy poco, siempre que se sepa a qué hora deja de pasar cada uno.",
+          "## El Metromover cierra antes",
+          "El trencito elevado del centro sigue siendo gratis y une Downtown, Brickell y Omni con 21 estaciones. Dos sirven para el arte: Museum Park, a la puerta del Pérez Art Museum Miami y del museo de ciencias Frost, y Adrienne Arsht Center. El cambio que sorprende a quien no lo usa hace tiempo es el horario: funciona todos los días de 5:30 a.m. a 10:00 p.m., ya no hasta la medianoche, según la [página del condado](https://www.miamidade.gov/global/transportation/metromover.page). El sistema está en obras de modernización y el condado cierra estaciones de forma temporal, como hizo desde el 24 de octubre con Financial District, por lo que conviene mirar esa página antes de salir.",
+          "## Donde no llega el tren, el trolley",
+          "La Ciudad de Miami opera trolleys gratis por Brickell, Wynwood, Little Havana, Coconut Grove y otros barrios, con un vehículo cada 15 a 45 minutos. De lunes a sábado la mayoría circula de 6:30 a.m. a 11:00 p.m., y el de Biscayne hasta la medianoche. El domingo la red se encoge: Brickell, Little Havana, Biscayne, Coral Way, Allapattah y Little Haiti pasan de 8:00 a.m. a 8:00 p.m., mientras que Wynwood, Coconut Grove, Stadium, Flagami, Health District, Liberty City y Overtown se quedan sin servicio, de acuerdo con el [horario oficial](https://www.miami.gov/Trolley). Para ver los murales el domingo 6, por tanto, hay que llegar de otra forma.",
+          "La misma página anuncia un desvío el martes 1 y el miércoles 2 de diciembre por el encendido del árbol de Navidad: las rutas de Brickell y Coconut Grove siguen por South Bayshore Drive y no hay servicio por Pan American Drive ni en Miami City Hall.",
+          "## El pasaje, todavía a $2.25",
+          "Para trayectos más largos, el Metrorail y el Metrobus cuestan $2.25 por viaje hasta el 1 de enero, cuando [el pasaje sube a $2.75](https://miamimagicapp.com/noticias/pasaje-metrorail-metrobus-2027). Quien paga acercando una tarjeta sin contacto o el teléfono no gasta más de $5.65 al día: a partir del tercer viaje el sistema deja de cobrar, [explica el condado](https://www.miamidade.gov/global/transportation/contactless-payment-faqs.page), siempre que se use la misma tarjeta. Quien llega en Brightline baja en MiamiCentral, conectada con el Metromover y el Metrorail; el estacionamiento de esa estación cuesta $12 al día si se compra por adelantado y $20 en la puerta, [indica la empresa](https://www.gobrightline.com/train-stations/fl/miami).",
+          "## Del lado de la playa",
+          "En Mid Beach y parte de North Beach circula Freebee, un servicio eléctrico a demanda y gratis: de lunes a viernes de 6:30 a.m. a 10:00 p.m., el sábado de 8:00 a.m. a 10:00 p.m. y el domingo de 8:00 a.m. a 8:00 p.m., según la [ciudad de Miami Beach](https://www.miamibeachfl.gov/freebee/). Se pide en la app Ride Freebee o se para en la calle. Para tramos cortos y planos, [Citi Bike Miami](https://citibikemiami.com) tiene más de 160 estaciones abiertas las 24 horas.",
+          "El taxi acuático gratis, los shuttles y los garajes de Miami Beach están en [esta otra guía](https://miamimagicapp.com/noticias/semana-del-arte-como-moverse-taxi-acuatico-shuttles). Los horarios y tarifas de todo el año, en la guía de transporte de la [app de Miami Magic](https://www.miamimagicapp.com/?item=tr0)."
+        ]
+      },
+      "en": {
+        "etiqueta": "ART WEEK",
+        "titulo": "Art Week without a car: what is free and when it stops",
+        "bajada": "A Metromover that now ends at 10 p.m., a trolley that skips Wynwood on Sunday and a fare still at $2.25.",
+        "toca": [
+          "Metromover: free, daily from 5:30 a.m. to 10 p.m., with stops at Museum Park and the Adrienne Arsht Center.",
+          "Miami trolley: free. The Wynwood route does not run on Sundays; Brickell, Little Havana and Biscayne do, from 8 a.m. to 8 p.m.",
+          "Metrorail and Metrobus: $2.25 a ride, capped at $5.65 a day if you pay by tapping the same contactless card.",
+          "Tuesday, Dec. 1, and Wednesday, Dec. 2: the Brickell and Coconut Grove trolleys are detoured and do not serve Miami City Hall."
+        ],
+        "cuerpo": [
+          "Art Week, from Monday, Nov. 30, to Sunday, Dec. 6, is the week of the year when leaving the car behind pays off most. Downtown, Brickell, Wynwood and the beach can be covered by train and trolley for free, or for very little, as long as you know when each one stops running.",
+          "## The Metromover closes earlier",
+          "The elevated downtown train is still free and links Downtown, Brickell and Omni with 21 stations. Two are useful for art: Museum Park, at the door of the Pérez Art Museum Miami and the Frost science museum, and Adrienne Arsht Center. The change that surprises anyone who has not used it in a while is the schedule: it runs daily from 5:30 a.m. to 10 p.m., no longer until midnight, according to the [county's page](https://www.miamidade.gov/global/transportation/metromover.page). The system is being modernized and the county closes stations temporarily, as it did with Financial District starting Oct. 24, so it is worth checking that page before heading out.",
+          "## Where the train does not go, the trolley",
+          "The City of Miami runs free trolleys through Brickell, Wynwood, Little Havana, Coconut Grove and other neighborhoods, with a vehicle every 15 to 45 minutes. Monday through Saturday most run from 6:30 a.m. to 11 p.m., and the Biscayne route until midnight. On Sunday the network shrinks: Brickell, Little Havana, Biscayne, Coral Way, Allapattah and Little Haiti run from 8 a.m. to 8 p.m., while Wynwood, Coconut Grove, Stadium, Flagami, Health District, Liberty City and Overtown have no service, according to the [official schedule](https://www.miami.gov/Trolley). To see the murals on Sunday the 6th, then, you need another way in.",
+          "The same page announces a detour on Tuesday, Dec. 1, and Wednesday, Dec. 2, for the Christmas tree lighting: the Brickell and Coconut Grove routes continue on South Bayshore Drive and there is no service along Pan American Drive or at Miami City Hall.",
+          "## The fare, still $2.25",
+          "For longer trips, Metrorail and Metrobus cost $2.25 a ride until Jan. 1, when [the fare rises to $2.75](https://miamimagicapp.com/news/pasaje-metrorail-metrobus-2027). Anyone paying by tapping a contactless card or a phone spends no more than $5.65 a day: from the third ride on, the system stops charging, [the county explains](https://www.miamidade.gov/global/transportation/contactless-payment-faqs.page), as long as the same card is used. Those arriving on Brightline get off at MiamiCentral, connected to the Metromover and Metrorail; parking at that station costs $12 a day when bought in advance and $20 at the gate, [the company says](https://www.gobrightline.com/train-stations/fl/miami).",
+          "## On the beach side",
+          "In Mid Beach and part of North Beach there is Freebee, a free, electric on-demand service: Monday to Friday from 6:30 a.m. to 10 p.m., Saturday from 8 a.m. to 10 p.m. and Sunday from 8 a.m. to 8 p.m., according to the [City of Miami Beach](https://www.miamibeachfl.gov/freebee/). You request it on the Ride Freebee app or hail it on the street. For short, flat stretches, [Citi Bike Miami](https://citibikemiami.com) has more than 160 stations open 24 hours.",
+          "The free water taxi, the shuttles and the Miami Beach garages are in [this other guide](https://miamimagicapp.com/news/semana-del-arte-como-moverse-taxi-acuatico-shuttles). Year-round schedules and fares are in the transportation guide of the [Miami Magic app](https://www.miamimagicapp.com/?item=tr0)."
+        ]
+      },
+      "fuentes": [
+        {
+          "n": "Condado de Miami-Dade · Metromover",
+          "u": "https://www.miamidade.gov/global/transportation/metromover.page"
+        },
+        {
+          "n": "Ciudad de Miami · Horarios y desvíos del trolley",
+          "u": "https://www.miami.gov/Trolley"
+        },
+        {
+          "n": "Condado de Miami-Dade · Pago sin contacto y tope diario",
+          "u": "https://www.miamidade.gov/global/transportation/contactless-payment-faqs.page"
+        },
+        {
+          "n": "Ciudad de Miami Beach · Freebee",
+          "u": "https://www.miamibeachfl.gov/freebee/"
+        },
+        {
+          "n": "Brightline · Estación MiamiCentral",
+          "u": "https://www.gobrightline.com/train-stations/fl/miami"
+        },
+        {
+          "n": "Citi Bike Miami",
+          "u": "https://citibikemiami.com"
+        }
+      ],
+      "ultima": 3
+    },
+    {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
       "scope": "miami",
       "tema": "calle",
@@ -1039,7 +1132,8 @@
           "El trolley gratis de Miami Beach refuerza su frecuencia del miércoles 2 al sábado 5 de diciembre, de 8:00 a.m. a medianoche; se puede seguir en tiempo real con la aplicación Transit, que es la que [indica la ciudad](https://www.miamibeachfl.gov/city-hall/transportation/trolley/trolleytrackerapps/). Para taxis, Uber y Lyft, la ciudad señala dos zonas junto al centro de convenciones: Convention Center Drive, en dirección norte, entre las calles 18 y 19; y Washington Avenue, en dirección sur, entre las calles 18 y 19 y entre la 20 y la 21.",
           "## El tráfico",
           "La ciudad avisa que las tardes entre semana son las más pesadas y que el tráfico crece hacia el fin de semana. Las obras del FDOT cerca de la salida de Biscayne Boulevard, en el downtown, afectarán a quien salga de la playa hacia el oeste por la MacArthur Causeway. En el Venetian, el puente levadizo del este no abrirá a embarcaciones de 3:00 a 9:00 p.m. del 30 de noviembre al 6 de diciembre, salvo emergencias.",
-          "Para recibir alertas de tráfico por mensaje de texto, la ciudad indica enviar MBAlert al 888777."
+          "Para recibir alertas de tráfico por mensaje de texto, la ciudad indica enviar MBAlert al 888777.",
+          "Para el resto de la ciudad, sin auto: [qué es gratis y a qué hora cierra](https://miamimagicapp.com/noticias/semana-del-arte-moverse-sin-auto-metromover-trolleys)."
         ]
       },
       "en": {
@@ -1068,9 +1162,11 @@
           "The free Miami Beach trolley runs more often from Wednesday, Dec. 2, through Saturday, Dec. 5, from 8 a.m. to midnight; it can be tracked in real time with the Transit app, the one [the city points to](https://www.miamibeachfl.gov/city-hall/transportation/trolley/trolleytrackerapps/). For taxis, Uber and Lyft, the city lists two zones by the convention center: northbound Convention Center Drive between 18th and 19th streets; and southbound Washington Avenue between 18th and 19th streets and between 20th and 21st.",
           "## Traffic",
           "The city warns that weekday afternoons are the heaviest and that traffic builds toward the weekend. FDOT construction near the Biscayne Boulevard exit, downtown, will affect westbound traffic leaving the beach on the MacArthur Causeway. On the Venetian, the east drawbridge will not open to vessels from 3 to 9 p.m. from Nov. 30 to Dec. 6, except for emergencies.",
-          "To get traffic alerts by text, the city says to send MBAlert to 888777."
+          "To get traffic alerts by text, the city says to send MBAlert to 888777.",
+          "For the rest of the city, without a car: [what is free and when it stops](https://miamimagicapp.com/news/semana-del-arte-moverse-sin-auto-metromover-trolleys)."
         ]
-      }
+      },
+      "actualizada": "2026-11-28T12:05:00-05:00"
     },
     {
       "id": "panthers-heat-inter-miami-viernes-27-noviembre",
@@ -1144,7 +1240,7 @@
           "Inter Miami lost 1-0 to the Columbus Crew in Ohio. Santiago Rodríguez scored the only goal at 90+2 minutes, according to the official match data, and closed the Round One series 2-0. There will be no Game 3 at Nu Stadium. The full series is in [this story](https://miamimagicapp.com/news/inter-miami-playoffs-nu-stadium)."
         ]
       },
-      "ultima": 4,
+      "ultima": 5,
       "actualizada": "2026-11-27T22:30:00-05:00"
     },
     {
@@ -1369,7 +1465,7 @@
         }
       ],
       "desarrollo": false,
-      "ultima": 7,
+      "ultima": 8,
       "es": {
         "etiqueta": "EL TIEMPO",
         "titulo": "Termina una temporada de huracanes con un solo huracán",
@@ -5132,7 +5228,7 @@
       "actualizada": "2026-11-27T10:58:58-05:00",
       "desarrollo": false,
       "arriba": 3,
-      "ultima": 8
+      "ultima": 9
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -10257,7 +10353,7 @@
       "actualizada": "2026-11-16T22:00:00-05:00"
     }
   ],
-  "updated_at": "2026-11-28T11:40:00-05:00",
+  "updated_at": "2026-11-28T12:05:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
