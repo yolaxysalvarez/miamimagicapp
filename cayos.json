@@ -1,5 +1,5 @@
 {
- "_v": "2026-11-20b",
+ "_v": "2026-11-28a",
  "hero": {
   "photo": "fotos/mm-keys-muelle-garzas.jpg",
   "video": "videos/mm-keys-video-reefhouse-letrero.mp4",
@@ -98,7 +98,7 @@
    "miami_en": "Day trips from Miami",
    "miami_es": "Excursiones desde Miami",
    "note_en": "Feeding wild Key deer is illegal, and cars are their biggest threat: respect the lower speed limits on Big Pine Key, especially at dawn and dusk.",
-   "note_es": "Alimentar al venado de los Cayos es ilegal, y los carros son su mayor amenaza: respeta los límites de velocidad más bajos en Big Pine Key, sobre todo al amanecer y al anochecer."
+   "note_es": "Alimentar al venado de los Cayos es ilegal, y los autos son su mayor amenaza: respeta los límites de velocidad más bajos en Big Pine Key, sobre todo al amanecer y al anochecer."
   },
   {
    "id": "historia",
@@ -154,17 +154,17 @@
   },
   {
    "id": "llegar",
-   "en": "Getting There",
-   "es": "Cómo llegar",
-   "sub_en": "By road, by air, by tour",
-   "sub_es": "Por carretera, en avión, en tour",
+   "en": "Getting There & Around",
+   "es": "Cómo llegar y moverse",
+   "sub_en": "By road, by bus, by air, and once you are there",
+   "sub_es": "Por carretera, en autobús, en avión, y ya en las islas",
    "cover": "fotos/mm-keys-largo-carretera-agua.jpg",
    "video": "videos/mm-keys-video-north-key-largo.mp4",
    "miami": "sec-transport",
    "miami_en": "Getting around Miami",
    "miami_es": "Cómo moverte en Miami",
-   "note_en": "There is no ferry between Miami and the Keys: the trip is by road, by air into Key West, or on an organized tour.",
-   "note_es": "No hay ferry entre Miami y los Cayos: el viaje es por carretera, en avión hasta Key West o en un tour organizado."
+   "note_en": "There is no ferry between Miami and the Keys: the trip is by road, by bus, by air into Key West, or on an organized tour.",
+   "note_es": "No hay ferry entre Miami y los Cayos: el viaje es por carretera, en autobús, en avión hasta Key West o en un tour organizado."
   }
  ],
  "items": [
@@ -299,7 +299,8 @@
    ]
   },
   {
-   "id": "ky-klfisheries", "added": "2026-11-24",
+   "id": "ky-klfisheries",
+   "added": "2026-11-24",
    "cat": "comer",
    "also": [
     "agua"
@@ -509,7 +510,7 @@
    "rating": 4.7,
    "rev": 187,
    "tip_en": "The parking lot is small, about 35 cars: go early. If you don't want to walk back, ask on Pigeon Key about the one-way tram, if there is space.",
-   "tip_es": "El parqueo es chico, unos 35 carros: ve temprano. Si no quieres caminar de vuelta, pregunta en Pigeon Key por el tranvía de un solo sentido, si hay espacio.",
+   "tip_es": "El parqueo es chico, unos 35 autos: ve temprano. Si no quieres caminar de vuelta, pregunta en Pigeon Key por el tranvía de un solo sentido, si hay espacio.",
    "perks": [
     "photo",
     "sunset"
@@ -814,15 +815,36 @@
    "info": true,
    "car": true,
    "name": "By car on the Overseas Highway",
-   "name_es": "En carro por la Overseas Highway",
+   "name_es": "En auto por la Overseas Highway",
    "type_en": "The drive is the trip",
    "type_es": "El viaje es la carretera",
-   "desc_en": "From Miami, US-1 crosses into the Keys at Key Largo, about an hour south, and keeps going over the water through 42 bridges to Key West. Without stops, the full drive takes about three and a half to four hours.",
-   "desc_es": "Desde Miami, la US-1 entra a los Cayos por Key Largo, a una hora al sur, y sigue sobre el agua por 42 puentes hasta Key West. Sin paradas, el recorrido completo toma unas tres horas y media a cuatro.",
+   "desc_en": "From Miami, US-1 crosses into the Keys at Key Largo, about an hour south, and keeps going over the water through 42 bridges to Key West. Without stops, the full drive takes about three and a half to four hours. The Overseas Highway charges no toll; the alternate way in, Card Sound Road, does: $2.18 with SunPass and $3.28 by plate, with no cash accepted.",
+   "desc_es": "Desde Miami, la US-1 entra a los Cayos por Key Largo, a una hora al sur, y sigue sobre el agua por 42 puentes hasta Key West. Sin paradas, el recorrido completo toma unas tres horas y media a cuatro. La Overseas Highway no cobra peaje; la entrada alterna, Card Sound Road, sí: $2.18 con SunPass y $3.28 por placa, sin efectivo.",
    "tip_en": "Don't do Key West and back in one day if you can avoid it: sleep over and the drive becomes the best part.",
    "tip_es": "Si puedes, no hagas Key West ida y vuelta en un día: duerme allá y la carretera se vuelve lo mejor del viaje.",
    "photo": "fotos/mm-keys-carretera-entre-aguas-aereo.jpg",
-   "video": "videos/mm-keys-video-north-key-largo.mp4"
+   "video": "videos/mm-keys-video-north-key-largo.mp4",
+   "pnote": "<a href=\"https://www.miamimagicapp.com/news/miami-key-west-en-auto-paradas-peajes\" onclick=\"if(window.mmNewsOpen){mmNewsOpen('miami-key-west-en-auto-paradas-peajes');return false}\" style=\"font-weight:700;text-decoration:underline\">The guide to the drive, with stops and tolls, on Miami Magic News →</a>",
+   "pnote_es": "<a href=\"https://www.miamimagicapp.com/noticias/miami-key-west-en-auto-paradas-peajes\" onclick=\"if(window.mmNewsOpen){mmNewsOpen('miami-key-west-en-auto-paradas-peajes');return false}\" style=\"font-weight:700;text-decoration:underline\">La guía del viaje, con paradas y peajes, en Miami Magic News →</a>"
+  },
+  {
+   "id": "ky-llegar-bus",
+   "cat": "llegar",
+   "tramo": "all",
+   "town": "Florida City → Key West",
+   "info": true,
+   "added": "2026-11-28",
+   "name": "By bus down the Keys",
+   "name_es": "En autobús por los Cayos",
+   "type_en": "Two public buses, one transfer",
+   "type_es": "Dos autobuses públicos, un transbordo",
+   "desc_en": "You can ride the whole island chain on public buses. Miami-Dade's route 301, the Dade-Monroe Express, leaves the SW 344 Street Park & Ride in Florida City and stops in Key Largo, Tavernier, Islamorada and Marathon, seven days a week. In Marathon, Key West Transit's Lower Keys Shuttle takes over to Key West.",
+   "desc_es": "Toda la cadena de islas se puede recorrer en autobús público. La ruta 301 de Miami-Dade, el Dade-Monroe Express, sale del Park & Ride de la SW 344 Street, en Florida City, y para en Key Largo, Tavernier, Islamorada y Marathon los siete días. En Marathon toma el relevo el Lower Keys Shuttle de Key West Transit, hasta Key West.",
+   "price": "$2.65 + $4",
+   "tip_en": "Route 301 costs $2.65 and the Lower Keys Shuttle $4 each way. Check both timetables before you go: there are few departures and the full trip takes most of a day.",
+   "tip_es": "La ruta 301 cuesta $2.65 y el Lower Keys Shuttle $4 por trayecto. Revisa los dos horarios antes de salir: hay pocas salidas y el viaje completo toma buena parte del día.",
+   "web": "https://www.miamidade.gov/transportation-publicworks/routes_detail.asp?route=301",
+   "photo": "fotos/mm-keys-costa-marina-aereo.jpg"
   },
   {
    "id": "ky-llegar-avion",
@@ -836,9 +858,9 @@
    "type_en": "Key West International (EYW)",
    "type_es": "Aeropuerto Internacional de Key West (EYW)",
    "desc_en": "Key West International Airport receives commercial flights, a short ride from Old Town. Many travelers fly into Miami (MIA) or Fort Lauderdale (FLL), where there are more flights, and drive down.",
-   "desc_es": "El Aeropuerto Internacional de Key West recibe vuelos comerciales, a pocos minutos de Old Town. Muchos viajeros vuelan a Miami (MIA) o Fort Lauderdale (FLL), donde hay más vuelos, y bajan en carro.",
+   "desc_es": "El Aeropuerto Internacional de Key West recibe vuelos comerciales, a pocos minutos de Old Town. Muchos viajeros vuelan a Miami (MIA) o Fort Lauderdale (FLL), donde hay más vuelos, y bajan en auto.",
    "tip_en": "A good plan: fly into Key West and drive back up, stopping along the way. Old Town is compact: many people get around by bike or scooter.",
-   "tip_es": "Un buen plan: volar a Key West y regresar en carro hacia el norte, parando en el camino. Old Town es compacto: mucha gente se mueve en bici o en scooter.",
+   "tip_es": "Un buen plan: volar a Key West y regresar en auto hacia el norte, parando en el camino. Old Town es compacto: mucha gente se mueve en bici o en scooter.",
    "photo": "fotos/mm-keys-kw-scooter.jpg",
    "photos": [
     "fotos/mm-keys-kw-scooter.jpg"
@@ -860,6 +882,47 @@
    "tip_en": "It's a long day on the road: worth it if you only have one day.",
    "tip_es": "Es un día largo en carretera: vale la pena si solo tienes un día.",
    "photo": "fotos/mm-keys-kw-old-town-aereo.jpg"
+  },
+  {
+   "id": "ky-mover-keywest",
+   "cat": "llegar",
+   "tramo": "lower",
+   "mm": "0",
+   "town": "Key West",
+   "info": true,
+   "added": "2026-11-28",
+   "name": "Key West: parking and getting around",
+   "name_es": "Key West: estacionar y moverse",
+   "type_en": "Park once, then walk or ride",
+   "type_es": "Estaciona una vez y sigue a pie o en autobús",
+   "desc_en": "Old Town is compact and parking is the expensive part. The city's Old Town Garage, at 301 Grinnell Street, has 300 spaces at $6 an hour or $48 a day, plus tax; the Mallory Square lot charges $7 an hour. From there, most of Old Town is walkable, and city buses cost $2 a ride.",
+   "desc_es": "Old Town es compacto y lo caro es estacionar. El garaje de la ciudad, Old Town Garage, en el 301 de Grinnell Street, tiene 300 espacios a $6 la hora o $48 al día, más impuesto; el lote de Mallory Square cobra $7 la hora. Desde ahí casi todo Old Town se camina, y el autobús de la ciudad cuesta $2 el viaje.",
+   "addr": "301 Grinnell St, Key West, FL 33040",
+   "price": "$6/h · $48/day",
+   "tip_en": "The Island Hopper, the city's loop bus, circles the island in both directions from 6 a.m.; its last runs pass shortly after 7:30 p.m.",
+   "tip_es": "El Island Hopper, el autobús circular de la ciudad, da la vuelta a la isla en los dos sentidos desde las 6:00 a.m.; las últimas vueltas pasan poco después de las 7:30 p.m.",
+   "web": "https://cityofkeywest-fl.gov/810/City-Parking-Lots-Rates",
+   "pnote": "<a href=\"https://www.miamimagicapp.com/news/key-west-island-hopper-autobus\" onclick=\"if(window.mmNewsOpen){mmNewsOpen('key-west-island-hopper-autobus');return false}\" style=\"font-weight:700;text-decoration:underline\">The Island Hopper, explained on Miami Magic News →</a>",
+   "pnote_es": "<a href=\"https://www.miamimagicapp.com/noticias/key-west-island-hopper-autobus\" onclick=\"if(window.mmNewsOpen){mmNewsOpen('key-west-island-hopper-autobus');return false}\" style=\"font-weight:700;text-decoration:underline\">El Island Hopper, explicado en Miami Magic News →</a>",
+   "photo": "fotos/mm-keys-kw-marina-atardecer.jpg"
+  },
+  {
+   "id": "ky-mover-islamorada",
+   "cat": "llegar",
+   "tramo": "upper",
+   "town": "Islamorada",
+   "info": true,
+   "added": "2026-11-28",
+   "name": "Islamorada by Freebee",
+   "name_es": "Islamorada en Freebee",
+   "type_en": "On-demand electric rides",
+   "type_es": "Viajes eléctricos a demanda",
+   "desc_en": "Inside Islamorada you can leave the car at the hotel: Freebee picks you up door to door in electric vehicles anywhere in the village, every day from 7 a.m. to midnight. You request it on the Ride Freebee app.",
+   "desc_es": "Dentro de Islamorada se puede dejar el auto en el hotel: Freebee recoge de puerta a puerta, en vehículos eléctricos, en cualquier punto de la villa, todos los días de 7:00 a.m. a medianoche. Se pide en la app Ride Freebee.",
+   "tip_en": "Request it at least 15 minutes before closing time, and check in the app whether your ride carries a fare.",
+   "tip_es": "Pídelo al menos 15 minutos antes del cierre y revisa en la app si tu viaje tiene tarifa.",
+   "web": "https://ridefreebee.com/service-areas/islamorada",
+   "photo": "fotos/mm-keys-islamorada-turquesa.jpg"
   }
  ]
 }
