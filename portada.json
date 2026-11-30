@@ -1,6 +1,6 @@
 {
   "_como_usar": "Extras de la portada de Miami Magic News. fechas: lo que vence (d = fecha AAAA-MM-DD, d2 = fin si es un rango, id = la nota que lo explica). videos: yid = el código del video de YouTube. mesa: restaurantes; patrocinado:true los pone primero con la etiqueta PATROCINADO. historia: Miami de antes (a = año), cada entrada enlazada a la nota donde se cuenta. hoteles: hoteles de la app con foto propia; rotan cada día. app: fichas de la app por categoría (rotan cada día); cada una lleva foto propia y un texto corto antes del enlace. rota_desde: día desde el que se cuenta la rotación; ese día cada sección abre con el primero de su lista, así que el orden de cada lista es el orden de prioridad.",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "canal": "https://www.youtube.com/@MiamiMagicApp",
   "fechas": [
     {
@@ -757,6 +757,12 @@
     }
   ],
   "historia": [
+    {
+      "a": "1962",
+      "es": "El gobierno federal abre en la Freedom Tower el centro para los refugiados cubanos. Ellos la llamaron El Refugio.",
+      "en": "The federal government opens the Cuban refugee center in the Freedom Tower. Cubans called it El Refugio.",
+      "id": "freedom-tower-el-refugio-historia"
+    },
     {
       "a": "1825",
       "es": "Se enciende el faro de Cape Florida, en Key Biscayne. En 1836 lo atacaron, y su ayudante sobrevivió haciendo estallar la pólvora en lo alto de la torre.",

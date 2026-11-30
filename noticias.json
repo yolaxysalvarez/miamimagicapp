@@ -122,7 +122,8 @@
           "How many people walked through that door depends on who is counting. Miami Dade College [puts it at about 400,000](https://mdc.edu/freedomtower/news/Opening-Announcement.pdf). The [state historical marker](https://markers.flheritage.com/home/details/1293) records nearly 495,000 people registered in the refugee program between 1961 and 1981 and notes that many passed through the tower. The National Park Service estimates that 650,000 Cubans entered the country between 1959 and 1974.",
           "The center closed in 1974 and the tower was left alone again. It changed hands several times and vandalism took much of its detail, until it was donated to Miami Dade College in 2005. Three years later it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history."
         ]
-      }
+      },
+      "ultima": 1
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -271,7 +272,7 @@
           "u": "https://www.monroecounty-fl.gov/100/Card-Sound-Toll-Authority"
         }
       ],
-      "ultima": 6
+      "ultima": 10
     },
     {
       "id": "mia-aeropuerto-como-llegar-south-beach-brickell-portmiami",
@@ -368,8 +369,8 @@
           "u": "https://www.miamidade.gov/global/transportation/metrorail.page"
         }
       ],
-      "ultima": 8,
-      "actualizada": "2026-11-28T11:40:00-05:00"
+      "actualizada": "2026-11-28T11:40:00-05:00",
+      "ultima": 11
     },
     {
       "id": "miami-key-west-en-autobus-ruta-301-lower-keys-shuttle",
@@ -445,7 +446,7 @@
           "u": "https://ridefreebee.com/service-areas/islamorada"
         }
       ],
-      "ultima": 2
+      "ultima": 9
     },
     {
       "id": "miami-key-west-en-auto-paradas-peajes",
@@ -550,7 +551,6 @@
           "u": "https://cityofkeywest-fl.gov/810/City-Parking-Lots-Rates"
         }
       ],
-      "ultima": 7,
       "actualizada": "2026-11-28T15:10:00-05:00"
     },
     {
@@ -806,7 +806,8 @@
           "- Puppets on Lincoln Road: Marcel Dzama's installation at 434 Lincoln Road, with puppets and a chess room, opens Dec. 3 and 4, free with advance RSVP, according to the same guide.",
           "More art with no ticket, in [what to see for free](https://miamimagicapp.com/news/art-basel-arte-gratis-playa); and the routes, in [how to get around](https://miamimagicapp.com/news/semana-del-arte-como-moverse-taxi-acuatico-shuttles)."
         ]
-      }
+      },
+      "arriba": 2
     },
     {
       "id": "semana-del-arte-fuera-de-la-playa-museos-wynwood",
@@ -1237,7 +1238,7 @@
           "u": "https://citibikemiami.com"
         }
       ],
-      "ultima": 3
+      "ultima": 4
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -1400,7 +1401,6 @@
           "Inter Miami lost 1-0 to the Columbus Crew in Ohio. Santiago Rodríguez scored the only goal at 90+2 minutes, according to the official match data, and closed the Round One series 2-0. There will be no Game 3 at Nu Stadium. The full series is in [this story](https://miamimagicapp.com/news/inter-miami-playoffs-nu-stadium)."
         ]
       },
-      "ultima": 4,
       "actualizada": "2026-11-29T18:45:00-05:00"
     },
     {
@@ -1621,7 +1621,6 @@
         }
       ],
       "desarrollo": false,
-      "ultima": 9,
       "es": {
         "etiqueta": "EL TIEMPO",
         "titulo": "Termina una temporada de huracanes con un solo huracán",
@@ -1657,7 +1656,8 @@
           "The agency attributes it to a very strong El Niño, which held the Atlantic down and fueled the eastern Pacific. That basin saw 20 named storms, 10 hurricanes and eight major hurricanes, and its season [was exceptionally active](https://www.nesdis.noaa.gov/news/2026-hurricane-season-wrap), in the words of NOAA's satellite service.",
           "Ken Graham, director of the National Weather Service, noted in the wrap-up that it only takes one storm to make it a bad season."
         ]
-      }
+      },
+      "ultima": 2
     },
     {
       "id": "hurricanes-boston-college-hard-rock-28-noviembre-previa",
@@ -1714,8 +1714,8 @@
           "With the result, Miami finishes 11-1 and unbeaten in the ACC. It came into the game seventh in the [College Football Playoff ranking](https://www.si.com/college/miami/football/where-miami-ranks-in-the-cfp-rankings-ahead-of-regular-season-finale-playoff-outlook) and with its place secured in the conference championship game: Saturday, Dec. 5, at 12:00 p.m., in Charlotte, against Wake Forest, which it beat 33-20 on Sept. 18. The only loss of the year was 31-24 at Notre Dame on Nov. 7. Boston College, which needed a win to become bowl eligible, finished 5-7."
         ]
       },
-      "ultima": 5,
-      "actualizada": "2026-11-28T15:50:00-05:00"
+      "actualizada": "2026-11-28T15:50:00-05:00",
+      "ultima": 7
     },
     {
       "id": "dolphins-jets-hard-rock-29-noviembre-previa",
@@ -1776,8 +1776,8 @@
           "It is the fifth straight loss, after those to the Patriots, Lions, Colts and Bills, and the fifth in five home games: Miami had already lost at home to the Chiefs, Bengals, Patriots and Lions. The team remains at the bottom of the AFC East. The previous loss, 26-9 in Buffalo, is in [this story](https://miamimagicapp.com/news/dolphins-bills-26-9-buffalo)."
         ]
       },
-      "ultima": 1,
-      "actualizada": "2026-11-29T18:45:00-05:00"
+      "actualizada": "2026-11-29T18:45:00-05:00",
+      "ultima": 6
     },
     {
       "id": "black-friday-horarios-malls-tiendas-miami-27-noviembre",
@@ -1905,8 +1905,7 @@
           "The Panthers fared better, beating Ottawa 5-3 at home. Brad Marchand had three assists; Sam Bennett scored the winner on the power play, and Anton Lundell and Niko Mikkola each had a goal and an assist. Aleksander Barkov closed the scoring with an empty-net goal. Florida visits Washington on Friday the 27th and hosts Tampa Bay on Saturday the 28th, 6:00 PM.",
           "Inter Miami also plays on Friday night, the 27th. It lost the first game 3-0 to Columbus and needs a win to force a third. The details are in [our game story](https://miamimagicapp.com/news/inter-miami-playoffs-nu-stadium)."
         ]
-      },
-      "ultima": 19
+      }
     },
     {
       "id": "fedex-md-11-se-sale-pista-26r-mia-25-noviembre",
@@ -1981,7 +1980,6 @@
           "The official posts do not detail the cause. The [FAA](https://www.faa.gov/newsroom/faa-daily-air-traffic-report) daily report on Wednesday had already warned of storms that could cause delays in Miami and Fort Lauderdale."
         ]
       },
-      "arriba": 2,
       "actualizada": "2026-11-26T14:02:34-05:00"
     },
     {
@@ -2075,7 +2073,6 @@
       "foto_alt": "Gráfico de Miami Magic sobre una vista aérea de Brickell Key y la bahía: 15 estrellas Michelin en Miami-Dade, 1 en Broward y primera vez de Los Cayos en la guía",
       "foto_pie": "Gráfico de Miami Magic.",
       "foto_pie_en": "Graphic by Miami Magic.",
-      "ultima": 16,
       "foto_mm": false
     },
     {
@@ -2423,7 +2420,6 @@
       ],
       "desarrollo": false,
       "actualizada": "2026-11-23T12:55:00-05:00",
-      "ultima": 17,
       "arriba": 4,
       "es": {
         "etiqueta": "HISTORIA",
@@ -2480,7 +2476,6 @@
       "foto_pie": "Kaseya Center, a la izquierda, al caer la noche sobre el downtown. Foto: Adobe Stock.",
       "foto_pie_en": "Kaseya Center, left, as night falls over downtown. Photo: Adobe Stock.",
       "foto_mm": false,
-      "ultima": 17,
       "es": {
         "etiqueta": "DEPORTES",
         "titulo": "El HEAT venció 123-113 al Thunder y llegó a siete victorias seguidas",
@@ -2571,9 +2566,7 @@
       "foto_mm": false,
       "foto_alt": "Techo del Hard Rock Stadium, casa de los Miami Dolphins",
       "foto_pie": "Hard Rock Stadium, Miami Gardens. Foto: Adobe Stock (uso editorial)",
-      "foto_pie_en": "Hard Rock Stadium, Miami Gardens. Photo: Adobe Stock (editorial use)",
-      "ultima": 18,
-      "arriba": 6
+      "foto_pie_en": "Hard Rock Stadium, Miami Gardens. Photo: Adobe Stock (editorial use)"
     },
     {
       "id": "venado-de-los-cayos-key-deer-big-pine-key-como-verlo",
@@ -2688,7 +2681,6 @@
       },
       "foto_mm": false,
       "actualizada": "2026-11-20T21:45:00-05:00",
-      "ultima": 20,
       "arriba": 5
     },
     {
@@ -2781,7 +2773,6 @@
           "The Falls describes it in [its directory](https://www.simon.com/mall/the-falls/stores/mr-bean) as the neighborhood coffee shop."
         ]
       },
-      "ultima": 22,
       "arriba": 10
     },
     {
@@ -2879,7 +2870,6 @@
         ]
       },
       "actualizada": "2026-11-20T21:40:00-05:00",
-      "ultima": 21,
       "arriba": 9
     },
     {
@@ -2955,8 +2945,7 @@
           "The county estimates the port contributes $61 billion a year to the local economy and supports more than 340,000 jobs."
         ]
       },
-      "actualizada": "2026-11-20T21:40:00-05:00",
-      "ultima": 19
+      "actualizada": "2026-11-20T21:40:00-05:00"
     },
     {
       "id": "biltmore-coral-gables-100-anos-historia",
@@ -3050,7 +3039,6 @@
           "The Biltmore was designated a National Historic Landmark in 1996. The tower still rises above the trees of Coral Gables, and from the air you can still read what Merrick meant it to be: a center for a city that did not yet exist."
         ]
       },
-      "ultima": 18,
       "arriba": 6
     },
     {
@@ -3124,8 +3112,7 @@
           "That limit does not take effect until the new moorings are installed. According to the county, a change approved in April 2026 lowered the number needed to trigger it from 100 to 60, and the Florida Fish and Wildlife Conservation Commission (FWC) placed the buoys marking the anchoring areas in September.",
           "It is a separate rule from the state permit for boats anchored 14 days, which is already in effect: [here is how it works](https://miamimagicapp.com/news/anclaje-prolongado-permiso-fwc)."
         ]
-      },
-      "ultima": 23
+      }
     },
     {
       "id": "calamillor-coral-gables-mallorca-en-miami",
@@ -3182,8 +3169,7 @@
       },
       "publicada": "2026-11-20T07:55:00-05:00",
       "video": "UH-Rg0I2wjo",
-      "arriba": 12,
-      "ultima": 24
+      "arriba": 12
     },
     {
       "id": "stiltsville-historia-27-casas-quedan-6",
@@ -3292,8 +3278,7 @@
           "es": "Una de las casas de Stiltsville, vista desde el bote.",
           "en": "One of the Stiltsville houses, seen from the boat."
         }
-      ],
-      "ultima": 29
+      ]
     },
     {
       "id": "big-pine-key-america-250-golden-knights-drones-20-noviembre",
@@ -3436,7 +3421,6 @@
           }
         }
       ],
-      "ultima": 40,
       "vence": "2026-11-21"
     },
     {
@@ -3748,8 +3732,7 @@
           "Statewide, there's no speed limit near pedestrians: the bill that set it at 10 mph passed the Legislature, but the governor [vetoed it](https://jorgensenlawoffice.com/florida-e-bike-laws/) on June 25."
         ]
       },
-      "actualizada": "2026-11-18T07:20:00-05:00",
-      "ultima": 30
+      "actualizada": "2026-11-18T07:20:00-05:00"
     },
     {
       "id": "us1-cerrada-duck-key-camion-gasolina-17-noviembre",
@@ -3835,8 +3818,7 @@
           "The truck driver died of his injuries, Sheriff Rick Ramsay said in a radio interview, according to [Keys Weekly](https://keysweekly.com/42/driver-passes-away-after-tanker-rollover-vehicle-fire-close-overseas-highway/). His name has not been released. On Tuesday, a [Monroe County spokesperson](https://www.local10.com/traffic/2026/11/17/overseas-highway-shut-down-in-florida-keys-after-gasoline-tanker-overturns-leaks-fuel/) had said he was being airlifted by Trauma Star in critical condition."
         ]
       },
-      "actualizada": "2026-11-20T17:15:00-05:00",
-      "ultima": 33
+      "actualizada": "2026-11-20T17:15:00-05:00"
     },
     {
       "id": "rentas-miami-efficiencies-sin-medir",
@@ -3916,8 +3898,7 @@
           "Where the word efficiency does appear is Miami-Dade's voucher program. On [its portal](https://mdvoucher.com/es-ES/Home/Index), the payment cap for an efficiency runs from $1,704 to $1,824 a month, depending on the group of areas. It is not the market price but the most the program will recognize to help with rent, yet today it is the closest public reference to what an efficiency costs in the county."
         ]
       },
-      "actualizada": "2026-11-17T08:12:00-05:00",
-      "ultima": 32
+      "actualizada": "2026-11-17T08:12:00-05:00"
     },
     {
       "id": "vigilancia-inundaciones-miami-dade-broward-17-19-noviembre",
@@ -4159,7 +4140,6 @@
           }
         }
       ],
-      "ultima": 41,
       "vence": "2026-11-20"
     },
     {
@@ -4262,8 +4242,7 @@
           "Up there, the same wind blows as on that night in 1836."
         ]
       },
-      "actualizada": "2026-11-16T21:15:00-05:00",
-      "ultima": 38
+      "actualizada": "2026-11-16T21:15:00-05:00"
     },
     {
       "id": "hamaca-semana-16-22-noviembre",
@@ -4341,8 +4320,7 @@
           "And the Keys mark their America 250 with a single date: the county canceled Wednesday’s event in Islamorada because of the weather and is keeping Friday’s in [Big Pine Key](https://www.miamimagicapp.com/news/big-pine-key-america-250-golden-knights-drones-20-noviembre), with the Golden Knights parachute team at 5:30 p.m. and a drone show at 7 p.m. On Saturday morning, the Tunnel to Towers 5K runs there."
         ]
       },
-      "actualizada": "2026-11-20T17:40:00-05:00",
-      "ultima": 27
+      "actualizada": "2026-11-20T17:40:00-05:00"
     },
     {
       "id": "cayos-viento-mar-picado-semana-17-19-noviembre",
@@ -4413,7 +4391,6 @@
         ]
       },
       "actualizada": "2026-11-20T16:55:00-05:00",
-      "ultima": 35,
       "vence": "2026-11-22"
     },
     {
@@ -4496,8 +4473,7 @@
           "If it reaches the ballot, it will need 60% of the vote to enter the Constitution."
         ]
       },
-      "actualizada": "2026-11-20T17:40:00-05:00",
-      "ultima": 37
+      "actualizada": "2026-11-20T17:40:00-05:00"
     },
     {
       "id": "heat-rockets-16-noviembre-previa",
@@ -4569,8 +4545,7 @@
           "It was the first of three straight home games, per the [official schedule](https://www.nba.com/heat/schedule). Wednesday's game against the Bucks was scheduled as Vice City night, with a themed court for the GTA VI launch."
         ]
       },
-      "actualizada": "2026-11-26T07:46:06-05:00",
-      "ultima": 34
+      "actualizada": "2026-11-26T07:46:06-05:00"
     },
     {
       "id": "gta-vi-vice-city-miami-jueves-19",
@@ -4823,8 +4798,7 @@
           "## The commercial side",
           "Office vacancy is at a six-year low, 13.9%, according to [Cushman & Wakefield](https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/miami-marketbeats/office). Savills puts average asking rent at $68.50 per square foot a year, up 8.4% from a year ago, per [Commercial Observer](https://commercialobserver.com/2026/10/miami-dade-office-q3/). Retail space is nearly full, with vacancy around 3%, and industrial vacancy held at 7.7% in the third quarter as more than 1.4 million square feet of new warehouses delivered, according to [Colliers](https://www.colliers.com/en/research/miami/3q26-miami-dade-county-industrial)."
         ]
-      },
-      "ultima": 31
+      }
     },
     {
       "id": "pinecrest-puente-peatonal-canal-c2",
@@ -4906,8 +4880,7 @@
           "Farther east, the Red Road bridge over Snapper Creek is under repair: the county is rehabilitating it from [November 2026 to April 2027](https://www.pinecrest-fl.gov/Government/Communications-Division/News/Miami-Dade-County-Red-Rd.Snapper-Creek-Bridge-Project-Update), and the Village warned that pedestrian routes may be adjusted for safety."
         ]
       },
-      "foto_pos": "center 70%",
-      "ultima": 36
+      "foto_pos": "center 70%"
     },
     {
       "id": "celia-cruz-salon-fama-rock-and-roll",
@@ -4988,8 +4961,7 @@
           "She died in 2003, and Miami said goodbye by the thousands. The city hasn't forgotten: on Oct. 21, what would have been her 101st birthday, it unveiled Plaza Azúcar, a park with a statue of her at 650 Beacom Boulevard in Little Havana. Construction starts in January 2027, Commissioner Ralph Rosado, who is behind the project, told [Diario Las Américas](https://www.diariolasamericas.com/cultura/miami-anuncia-un-parque-dedicado-celia-cruz-la-pequena-habana-n5404049).",
           "Ten days earlier, the county had paid its own tribute: Mayor Daniella Levine Cava and the Miami-Dade Commission proclaimed Sunday, Oct. 11, 2026, as Celia Cruz Day, according to the document shared by [Celia Cruz's official account](https://www.instagram.com/celiacruz/). The proclamation calls on the community to honor \"this cultural and music icon\" for her legacy."
         ]
-      },
-      "ultima": 39
+      }
     },
     {
       "id": "enmienda-3-condado-presupuesto",
@@ -5385,7 +5357,7 @@
       "actualizada": "2026-11-27T10:58:58-05:00",
       "desarrollo": false,
       "arriba": 3,
-      "ultima": 10
+      "ultima": 12
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -6138,7 +6110,8 @@
           "n": "ObamaCare Facts · Fechas y plazos de la inscripción de 2027",
           "u": "https://obamacarefacts.com/open-enrollment-2027-dates-and-deadlines/"
         }
-      ]
+      ],
+      "ultima": 8
     },
     {
       "id": "fpl-cargo-huracan-2027",
@@ -6264,7 +6237,6 @@
       "actualizada": "2026-11-27T08:38:22-05:00",
       "tambien": 2,
       "ambos": true,
-      "ultima": 20,
       "desarrollo": false
     },
     {
@@ -6345,8 +6317,7 @@
         }
       ],
       "actualizada": "2026-11-27T22:30:00-05:00",
-      "versiones": [],
-      "arriba": 7
+      "versiones": []
     },
     {
       "id": "heat-vice-city-bucks",
@@ -7346,7 +7317,8 @@
         }
       ],
       "actualizada": "2026-11-28T15:25:00-05:00",
-      "ultima": 15
+      "ultima": 5,
+      "arriba": 1
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -8094,8 +8066,7 @@
       "foto_pie_en": "A Keys canal, where high tide shows up first.",
       "foto_mm": false,
       "desarrollo": false,
-      "actualizada": "2026-11-28T10:55:00-05:00",
-      "arriba": 3
+      "actualizada": "2026-11-28T10:55:00-05:00"
     },
     {
       "id": "dry-tortugas-escapada-ferry",
@@ -8948,7 +8919,8 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 12
+      "ultima": 3,
+      "arriba": 1
     },
     {
       "id": "manaties-noviembre-botes-despacio",
@@ -9190,7 +9162,8 @@
           "n": "Key West Chamber of Commerce · Key West Holiday Fest, comunicado del 4 de noviembre de 2026",
           "u": "https://www.keywestchamber.org/latest-community-news/key-west-holiday-fest-brings-a-month-of-seasonal-magic-and-tropical-che"
         }
-      ]
+      ],
+      "arriba": 2
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -10459,8 +10432,7 @@
         }
       ],
       "vence": "2026-11-22",
-      "actualizada": "2026-11-20T17:40:00-05:00",
-      "ultima": 28
+      "actualizada": "2026-11-20T17:40:00-05:00"
     },
     {
       "id": "key-west-artisan-market-higgs-15-noviembre",
