@@ -5690,6 +5690,226 @@
     "Family"
    ],
    "link": "https://vizcaya.org/holiday"
+  },
+  {
+   "id": "arsht-coe26",
+   "scope": "local",
+   "d": "2026-12-08",
+   "name": "Chamber Orchestra of Europe",
+   "name_es": "Chamber Orchestra of Europe",
+   "venue": "Adrienne Arsht Center · 1300 Biscayne Blvd",
+   "venue_es": "Adrienne Arsht Center · 1300 Biscayne Blvd",
+   "time": "Tue · 7:30 PM",
+   "time_es": "Mar · 7:30 PM",
+   "price": "$$",
+   "price_es": "$$",
+   "type": "Classical music",
+   "type_es": "Música clásica",
+   "desc": "The Chamber Orchestra of Europe plays the Arsht Center.",
+   "desc_es": "La Chamber Orchestra of Europe toca en el Arsht Center.",
+   "tags": [
+    "Music"
+   ],
+   "link": "https://www.arshtcenter.org"
+  },
+  {
+   "id": "arsht-blacknativity26",
+   "scope": "local",
+   "d": "2026-12-11",
+   "d2": "2026-12-13",
+   "name": "Black Nativity",
+   "name_es": "Black Nativity",
+   "venue": "Adrienne Arsht Center · 1300 Biscayne Blvd",
+   "venue_es": "Adrienne Arsht Center · 1300 Biscayne Blvd",
+   "time": "Dec 11–13 · showtimes on the official site",
+   "time_es": "11 al 13 de dic · funciones en el sitio oficial",
+   "price": "$$",
+   "price_es": "$$",
+   "type": "Theater · Holidays",
+   "type_es": "Teatro · Navidad",
+   "desc": "The Christmas story told with gospel music and dance.",
+   "desc_es": "La historia de la Navidad contada con música gospel y danza.",
+   "tags": [
+    "Holidays"
+   ],
+   "link": "https://www.arshtcenter.org"
+  },
+  {
+   "id": "arsht-soundsxmas26",
+   "scope": "local",
+   "d": "2026-12-12",
+   "name": "Sounds of Christmas: A South Florida Gospel Celebration",
+   "name_es": "Sounds of Christmas: celebración gospel del sur de Florida",
+   "venue": "Knight Concert Hall · Adrienne Arsht Center",
+   "venue_es": "Knight Concert Hall · Adrienne Arsht Center",
+   "time": "Sat · 7:00 PM",
+   "time_es": "Sáb · 7:00 PM",
+   "price": "Free with RSVP · pay what you can",
+   "price_es": "Gratis con reserva · paga lo que puedas",
+   "free": true,
+   "type": "Gospel · Holidays",
+   "type_es": "Gospel · Navidad",
+   "desc": "Pastor Marc Cooper and Friends with South Florida gospel voices. Free tickets with RSVP; donations welcome, according to the Arsht Center.",
+   "desc_es": "Pastor Marc Cooper and Friends con voces gospel del sur de Florida. Entradas gratis con reserva; se aceptan donaciones, según el Arsht Center.",
+   "tags": [
+    "Holidays",
+    "Music"
+   ],
+   "link": "https://www.arshtcenter.org/tickets/2026-2027/arsht-for-miami/sounds-of-christmas-a-south-florida-gospel-celebration/"
+  },
+  {
+   "id": "arsht-wildfire26",
+   "scope": "local",
+   "d": "2026-12-18",
+   "d2": "2026-12-19",
+   "name": "Peter London Global Dance Company: MIAMI WILD FIRE",
+   "name_es": "Peter London Global Dance Company: MIAMI WILD FIRE",
+   "venue": "Adrienne Arsht Center · 1300 Biscayne Blvd",
+   "venue_es": "Adrienne Arsht Center · 1300 Biscayne Blvd",
+   "time": "Dec 18–19 · showtimes on the official site",
+   "time_es": "18 y 19 de dic · funciones en el sitio oficial",
+   "price": "$$",
+   "price_es": "$$",
+   "type": "Dance",
+   "type_es": "Danza",
+   "desc": "The Miami company in its Arsht Center program.",
+   "desc_es": "La compañía de Miami en su programa del Arsht Center.",
+   "tags": [
+    "Dance"
+   ],
+   "link": "https://www.arshtcenter.org"
+  },
+  {
+   "id": "nws-wallcast-1212",
+   "scope": "local",
+   "d": "2026-12-12",
+   "name": "WALLCAST concert · Brahms 3",
+   "name_es": "Concierto WALLCAST · Brahms 3",
+   "venue": "SoundScape Park · 400 17th St, Miami Beach",
+   "venue_es": "SoundScape Park · 400 17th St, Miami Beach",
+   "time": "Sat · 7:30 PM",
+   "time_es": "Sáb · 7:30 PM",
+   "price": "Free",
+   "price_es": "Gratis",
+   "free": true,
+   "type": "Classical · Outdoors",
+   "type_es": "Clásica · Al aire libre",
+   "desc": "The New World Symphony concert projected live on the wall of the New World Center. Free, no ticket needed; bring a blanket or a chair.",
+   "desc_es": "El concierto de la New World Symphony proyectado en vivo en la pared del New World Center. Gratis y sin boleto; lleva manta o silla.",
+   "tags": [
+    "Music"
+   ],
+   "link": "https://www.nws.edu"
+  },
+  {
+   "id": "nws-wallcast-1219",
+   "scope": "local",
+   "d": "2026-12-19",
+   "name": "WALLCAST concert · Sounds of the Season",
+   "name_es": "Concierto WALLCAST · Sounds of the Season",
+   "venue": "SoundScape Park · 400 17th St, Miami Beach",
+   "venue_es": "SoundScape Park · 400 17th St, Miami Beach",
+   "time": "Sat · 7:30 PM",
+   "time_es": "Sáb · 7:30 PM",
+   "price": "Free",
+   "price_es": "Gratis",
+   "free": true,
+   "type": "Holidays · Outdoors",
+   "type_es": "Navidad · Al aire libre",
+   "desc": "The New World Symphony holiday concert, projected live outdoors. Free, no ticket needed.",
+   "desc_es": "El concierto de Navidad de la New World Symphony, proyectado en vivo al aire libre. Gratis y sin boleto.",
+   "tags": [
+    "Holidays",
+    "Music"
+   ],
+   "link": "https://www.nws.edu"
+  },
+  {
+   "id": "pinecrest-nol26",
+   "scope": "local",
+   "d": "2026-12-04",
+   "d2": "2026-12-23",
+   "name": "Nights of Lights · Pinecrest Gardens",
+   "name_es": "Nights of Lights · Pinecrest Gardens",
+   "venue": "Pinecrest Gardens · 11000 Red Road",
+   "venue_es": "Pinecrest Gardens · 11000 Red Road",
+   "time": "Select nights · 6:30–10 PM",
+   "time_es": "Noches seleccionadas · 6:30–10 PM",
+   "price": "$$",
+   "price_es": "$$",
+   "type": "Holidays · Lights",
+   "type_es": "Navidad · Luces",
+   "desc": "Light displays through the gardens, with Santa and Grinch appearances on select nights. Free parking, according to Pinecrest Gardens.",
+   "desc_es": "Luces por todo el jardín, con Santa y el Grinch en noches seleccionadas. Estacionamiento gratis, según Pinecrest Gardens.",
+   "tags": [
+    "Holidays",
+    "Family"
+   ],
+   "link": "https://www.pinecrestgardens.org/Arts-Events/Festivals-Special-Events/Night-of-Lights"
+  },
+  {
+   "id": "hrl-havasi26",
+   "scope": "local",
+   "d": "2026-12-12",
+   "name": "HAVASI · Journey of Wonders",
+   "name_es": "HAVASI · Journey of Wonders",
+   "venue": "Hard Rock Live · Seminole Hard Rock, Hollywood",
+   "venue_es": "Hard Rock Live · Seminole Hard Rock, Hollywood",
+   "time": "Sat · 8:00 PM",
+   "time_es": "Sáb · 8:00 PM",
+   "price": "$$",
+   "price_es": "$$",
+   "type": "Concert",
+   "type_es": "Concierto",
+   "desc": "The pianist and composer brings his show to Hard Rock Live.",
+   "desc_es": "El pianista y compositor trae su espectáculo al Hard Rock Live.",
+   "tags": [
+    "Music"
+   ],
+   "link": "https://casino.hardrock.com/hollywood/entertainment"
+  },
+  {
+   "id": "hrl-maroon5-26",
+   "scope": "local",
+   "d": "2026-12-28",
+   "name": "Maroon 5",
+   "name_es": "Maroon 5",
+   "venue": "Hard Rock Live · Seminole Hard Rock, Hollywood",
+   "venue_es": "Hard Rock Live · Seminole Hard Rock, Hollywood",
+   "time": "Mon · 8:00 PM",
+   "time_es": "Lun · 8:00 PM",
+   "price": "$$",
+   "price_es": "$$",
+   "type": "Concert · Pop",
+   "type_es": "Concierto · Pop",
+   "desc": "Maroon 5 at Hard Rock Live.",
+   "desc_es": "Maroon 5 en el Hard Rock Live.",
+   "tags": [
+    "Music"
+   ],
+   "link": "https://casino.hardrock.com/hollywood/entertainment"
+  },
+  {
+   "id": "mb-nye-fireworks26",
+   "scope": "local",
+   "d": "2026-12-31",
+   "name": "New Year's Eve Fireworks on Ocean Drive",
+   "name_es": "Fuegos de Fin de Año en Ocean Drive",
+   "venue": "Lummus Park · Ocean Drive, Miami Beach",
+   "venue_es": "Lummus Park · Ocean Drive, Miami Beach",
+   "time": "Thu · 11:59 PM",
+   "time_es": "Jue · 11:59 PM",
+   "price": "Free",
+   "price_es": "Gratis",
+   "free": true,
+   "type": "New Year's Eve",
+   "type_es": "Fin de Año",
+   "desc": "Fireworks launched from the Lummus Park beachfront, presented by the city and the Ocean Drive Association.",
+   "desc_es": "Fuegos artificiales lanzados desde la playa de Lummus Park, presentados por la ciudad y la Ocean Drive Association.",
+   "tags": [
+    "Holidays"
+   ],
+   "link": "https://events.miamibeachfl.gov/event/new-years-eve-fireworks-on-ocean-drive"
   }
  ],
  "mes": [
