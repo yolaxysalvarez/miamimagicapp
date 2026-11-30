@@ -1969,6 +1969,7 @@ document.getElementById('nlF').addEventListener('submit',function(e){
   e.preventDefault();var em=document.getElementById('nlE').value.trim(),b=document.getElementById('nlB'),ok=document.getElementById('nlOk');
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){ok.style.display='block';ok.textContent=t('nlBad');return}
   b.disabled=true;b.textContent=t('enviando');
+  (function(e){try{var c='mmMC'+Date.now(),s=document.createElement('script');window[c]=function(){try{delete window[c];s.parentNode.removeChild(s)}catch(x){}};s.src='https://miamimagicapp.us16.list-manage.com/subscribe/post-json?u=35722145695c22260265e530a&id=5a088df2ae&f_id=006f1de1f0&EMAIL='+encodeURIComponent(e)+'&c='+c;s.onerror=function(){try{delete window[c];s.parentNode.removeChild(s)}catch(x){}};document.body.appendChild(s)}catch(x){}})(em);
   fetch(SB+'mm_news_subs',{method:'POST',headers:{'Content-Type':'application/json',apikey:SBK,Authorization:'Bearer '+SBK,Prefer:'return=minimal'},body:JSON.stringify({email:em.toLowerCase().slice(0,160),lang:L})})
    .then(function(r){if(!r.ok&&r.status!==409)throw 0;ok.style.display='block';ok.textContent=t('nlOk');document.getElementById('nlE').value='';b.style.display='none'})
    .catch(function(){ok.style.display='block';ok.textContent=t('nlErr');b.disabled=false;b.textContent=t('suscribir')});

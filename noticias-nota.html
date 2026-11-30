@@ -340,7 +340,8 @@ function render(){
      .catch(function(){ok.style.display='block';ok.textContent=t('opErr');b.disabled=false})}}
   document.getElementById('nlF').onsubmit=function(e){e.preventDefault();var em=document.getElementById('nlE').value.trim(),ok=document.getElementById('nlOk');ok.style.display='block';
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){ok.textContent=t('nlBad');return}
-    fetch(SB+'mm_news_subs',{method:'POST',headers:Object.assign({'Content-Type':'application/json',Prefer:'return=minimal'},H),body:JSON.stringify({email:em.toLowerCase().slice(0,160),lang:L,origen:ID})})
+    (function(e){try{var c='mmMC'+Date.now(),s=document.createElement('script');window[c]=function(){try{delete window[c];s.parentNode.removeChild(s)}catch(x){}};s.src='https://miamimagicapp.us16.list-manage.com/subscribe/post-json?u=35722145695c22260265e530a&id=5a088df2ae&f_id=006f1de1f0&EMAIL='+encodeURIComponent(e)+'&c='+c;s.onerror=function(){try{delete window[c];s.parentNode.removeChild(s)}catch(x){}};document.body.appendChild(s)}catch(x){}})(em);
+  fetch(SB+'mm_news_subs',{method:'POST',headers:Object.assign({'Content-Type':'application/json',Prefer:'return=minimal'},H),body:JSON.stringify({email:em.toLowerCase().slice(0,160),lang:L,origen:ID})})
      .then(function(r){if(!r.ok&&r.status!==409)throw 0;ok.textContent=t('nlOk');document.getElementById('nlF').style.display='none'}).catch(function(){ok.textContent=t('opErr')})};
 }
 // Lecturas y reacciones: contadores anónimos (sin nombre, correo ni cookies). Si la base no responde, no se muestra nada.
