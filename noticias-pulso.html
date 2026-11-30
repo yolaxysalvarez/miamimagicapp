@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Pulso · Miami Magic News</title>
+<style>
+:root{--ink:#0E1B30;--coral:#C93A25;--gold:#C9963C;--line:#E8DFD0;--bg:#FFFCF6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.w{max-width:860px;margin:0 auto;padding:28px 18px 60px}
+h1{font:700 30px/1.15 Georgia,"Times New Roman",serif;margin:6px 0 4px}.eb{font-weight:800;letter-spacing:.14em;font-size:13px;color:var(--coral)}
+p.s{margin:0 0 18px;opacity:.75}
+.tot{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 22px}.tot{display:grid;grid-template-columns:repeat(2,1fr)}.tot div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}.tot b{display:block;font-size:28px;color:var(--coral);font-variant-numeric:tabular-nums}.tot span{font-size:14px;opacity:.75}
+.tabs{display:flex;gap:8px;margin:0 0 12px}.tabs button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font:inherit;font-weight:700;color:var(--ink);cursor:pointer}.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+a.r{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:13px 4px;border-top:1px solid var(--line);color:inherit;text-decoration:none}
+a.r i{font-style:normal;font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}a.r b{font-weight:650}a.r small{display:block;font-size:14px;opacity:.65;font-weight:400}
+a.r em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;font-size:15px;white-space:nowrap}a.r em u{text-decoration:none;color:var(--coral);font-weight:800;font-size:19px}
+.msg{padding:26px 0;opacity:.8}
+</style></head><body><div class="w">
+<div class="eb">MIAMI MAGIC NEWS · PRIVADO</div><h1>Pulso de las notas</h1><p class="s" id="sub">Lo que se lee y lo que gusta. Solo tú ves esta página.</p>
+<div class="tot" id="tot"></div>
+<div class="tabs"><button data-o="vistas" class="on">Más leídas</button><button data-o="rx">Más gustaron</button></div>
+<div id="list"><p class="msg">Cargando…</p></div>
+</div>
+<script>
+var SB='https://rlhawyyhqhjhwdeghkon.supabase.co/rest/v1/',SBK='sb_publishable_lZ80XlA7N30lx2JEzRX2kg_QFuipRAF',H={apikey:SBK,Authorization:'Bearer '+SBK,'Content-Type':'application/json'};
+var K=new URLSearchParams(location.search).get('k')||'',ROWS=[],TIT={},ORD='vistas';
+function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fmt(n){return (+n||0).toLocaleString('es-US')}
+function pinta(){
+  var a=ROWS.slice().sort(function(x,y){return ORD==='vistas'?(y.vistas-x.vistas):((y.gusta+y.encanta)-(x.gusta+x.encanta))||(y.vistas-x.vistas)});
+  if(ORD==='rx')a=a.filter(function(x){return x.gusta+x.encanta>0});
+  var l=document.getElementById('list');
+  if(!a.length){l.innerHTML='<p class="msg">'+(ORD==='rx'?'Todavía no hay reacciones.':'Todavía no hay lecturas registradas.')+'</p>';return}
+  l.innerHTML=a.slice(0,60).map(function(x,i){var t=TIT[x.nota]||{};return '<a class="r" href="/noticias/'+encodeURIComponent(x.nota)+'" target="_blank" rel="noopener"><i>'+(i+1)+'</i><span><b>'+esc(t.t||x.nota)+'</b><small>'+esc(t.f||'')+'</small></span><em><u>'+fmt(ORD==='vistas'?x.vistas:x.gusta+x.encanta)+'</u> '+(ORD==='vistas'?'lecturas':'reacciones')+'<br><small>'+(ORD==='vistas'?fmt(x.gusta)+' me gusta · '+fmt(x.encanta)+' me encanta':fmt(x.vistas)+' lecturas')+'</small></em></a>'}).join('');
+}
+document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){ORD=b.dataset.o;document.querySelectorAll('.tabs button').forEach(function(x){x.classList.toggle('on',x===b)});pinta()}});
+if(!K){document.getElementById('list').innerHTML='<p class="msg">Falta la clave en el enlace.</p>'}
+else Promise.all([
+  fetch(SB+'rpc/mm_nota_resumen',{method:'POST',headers:H,body:JSON.stringify({p_clave:K})}).then(function(r){if(!r.ok)throw 0;return r.json()}),
+  fetch('/noticias.json').then(function(r){return r.json()}).catch(function(){return{notas:[]}})
+]).then(function(v){
+  ROWS=(v[0]||[]).map(function(x){return{nota:x.nota,vistas:+x.vistas||0,gusta:+x.gusta||0,encanta:+x.encanta||0}});
+  (v[1].notas||[]).forEach(function(n){TIT[n.id]={t:n.es&&n.es.titulo,f:n.fecha}});
+  var s=function(k){return ROWS.reduce(function(a,x){return a+x[k]},0)};
+  document.getElementById('tot').innerHTML='<div><b>'+fmt(s('vistas'))+'</b><span>lecturas</span></div><div><b>'+fmt(s('gusta'))+'</b><span>me gusta</span></div><div><b>'+fmt(s('encanta'))+'</b><span>me encanta</span></div><div><b>'+fmt(ROWS.length)+'</b><span>notas con lecturas</span></div>';
+  pinta();
+}).catch(function(){document.getElementById('list').innerHTML='<p class="msg">No se pudo cargar. Revisa que el enlace tenga la clave correcta.</p>'});
+</script></body></html>
