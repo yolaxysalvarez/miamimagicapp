@@ -55,6 +55,76 @@
   "videos": [],
   "notas": [
     {
+      "id": "freedom-tower-el-refugio-historia",
+      "scope": "miami",
+      "tema": "historia",
+      "hamaca": false,
+      "destacada": false,
+      "fecha": "2026-11-30",
+      "publicada": "2026-11-30T15:25:00-05:00",
+      "actualizada": "2026-11-30T15:25:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-freedom-tower-desde-pamm.jpg",
+      "foto_alt": "La Freedom Tower, de color crema, entre los edificios del downtown de Miami",
+      "foto_pie": "La Freedom Tower entre los edificios del downtown, vista desde el Pérez Art Museum.",
+      "foto_pie_en": "The Freedom Tower among the downtown buildings, seen from the Pérez Art Museum.",
+      "desarrollo": false,
+      "fuentes": [
+        {
+          "n": "Servicio de Parques Nacionales · Freedom Tower",
+          "u": "https://www.nps.gov/places/freedom-tower.htm"
+        },
+        {
+          "n": "Bibliotecas de la Universidad de Miami · Cuban Heritage Collection",
+          "u": "https://scholar.library.miami.edu/digital/exhibits/show/freedom/arrival"
+        },
+        {
+          "n": "Miami Dade College · Anuncio de la reapertura",
+          "u": "https://mdc.edu/freedomtower/news/Opening-Announcement.pdf"
+        },
+        {
+          "n": "Florida Historical Marker · Freedom Tower",
+          "u": "https://markers.flheritage.com/home/details/1293"
+        },
+        {
+          "n": "WLRN · Reapertura del 16 de septiembre de 2025",
+          "u": "https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening"
+        }
+      ],
+      "es": {
+        "etiqueta": "HISTORIA",
+        "titulo": "La torre que los cubanos llamaron El Refugio",
+        "bajada": "La Freedom Tower fue periódico, centro de refugiados y edificio vacío antes de cumplir 100 años.",
+        "toca": [
+          "Está en 600 Biscayne Boulevard, en el downtown de Miami.",
+          "Hoy es museo de Miami Dade College. Horarios y entradas, en [mdc.edu/freedomtower](https://mdc.edu/freedomtower/)."
+        ],
+        "cuerpo": [
+          "Para miles de familias cubanas, Miami empezó en una fila. [Se alargaba por la acera](https://scholar.library.miami.edu/digital/exhibits/show/freedom/arrival) de Biscayne Boulevard y terminaba dentro de una torre color crema que los recién llegados bautizaron por su cuenta: El Refugio.",
+          "La torre no había nacido para eso. La mandó a construir James M. Cox, dueño del Miami Daily News and Metropolis, como sede e imprenta del periódico, y abrió el 26 de julio de 1925 con una silueta tomada de la Giralda de Sevilla, la misma que meses después inspiraría [la torre del Biltmore](https://www.miamimagicapp.com/noticias/biltmore-coral-gables-100-anos-historia). El diario trabajó allí hasta 1957. Cuando se mudó, el edificio pasó cinco años casi sin uso, [según el Servicio de Parques Nacionales](https://www.nps.gov/places/freedom-tower.htm).",
+          "El 1 de julio de 1962, el gobierno federal alquiló los cuatro primeros pisos para el Centro de Asistencia a los Cubanos. Allí se registraba a quien llegaba y se le daba una tarjeta de identificación, atención médica y dental, comida, ayuda económica y, si hacía falta, apoyo para empezar en otra ciudad del país. Unas letras doradas pusieron en la fachada el nombre que le quedó: The Freedom Tower.",
+          "Cuántos cruzaron esa puerta depende de quién lleve la cuenta. Miami Dade College [habla de unos 400,000](https://mdc.edu/freedomtower/news/Opening-Announcement.pdf). La [placa histórica del estado](https://markers.flheritage.com/home/details/1293) registra casi 495,000 inscritos en el programa de refugiados entre 1961 y 1981 y precisa que muchos pasaron por la torre. El Servicio de Parques Nacionales calcula en 650,000 los cubanos que entraron al país entre 1959 y 1974.",
+          "El centro cerró en 1974 y la torre volvió a quedarse sola. Cambió de dueño varias veces y el vandalismo se llevó buena parte de sus detalles, hasta que en 2005 fue donada a Miami Dade College. Tres años después fue declarada Monumento Histórico Nacional. [Reabrió el 16 de septiembre de 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restaurada, como museo de su propia historia."
+        ]
+      },
+      "en": {
+        "etiqueta": "HISTORY",
+        "titulo": "The tower Cubans called El Refugio",
+        "bajada": "The Freedom Tower was a newspaper, a refugee center and an empty building before it turned 100.",
+        "toca": [
+          "It stands at 600 Biscayne Boulevard, in downtown Miami.",
+          "Today it is a Miami Dade College museum. Hours and tickets at [mdc.edu/freedomtower](https://mdc.edu/freedomtower/)."
+        ],
+        "cuerpo": [
+          "For thousands of Cuban families, Miami began in a line. [It stretched along the sidewalk](https://scholar.library.miami.edu/digital/exhibits/show/freedom/arrival) on Biscayne Boulevard and ended inside a cream-colored tower that the newcomers named on their own: El Refugio, the refuge.",
+          "The tower was not built for that. James M. Cox, owner of the Miami Daily News and Metropolis, commissioned it as the paper’s headquarters and printing plant, and it opened on July 26, 1925, with a silhouette borrowed from Seville’s Giralda, the same one that months later would inspire [the Biltmore’s tower](https://www.miamimagicapp.com/news/biltmore-coral-gables-100-anos-historia). The paper worked there until 1957. After it moved out, the building sat nearly unused for five years, [according to the National Park Service](https://www.nps.gov/places/freedom-tower.htm).",
+          "On July 1, 1962, the federal government leased the first four floors for the Cuban Assistance Center. New arrivals were registered there and given an identification card, medical and dental care, food, financial aid and, when needed, help starting over in another U.S. city. Gold letters on the facade gave the building the name that stuck: The Freedom Tower.",
+          "How many people walked through that door depends on who is counting. Miami Dade College [puts it at about 400,000](https://mdc.edu/freedomtower/news/Opening-Announcement.pdf). The [state historical marker](https://markers.flheritage.com/home/details/1293) records nearly 495,000 people registered in the refugee program between 1961 and 1981 and notes that many passed through the tower. The National Park Service estimates that 650,000 Cubans entered the country between 1959 and 1974.",
+          "The center closed in 1974 and the tower was left alone again. It changed hands several times and vandalism took much of its detail, until it was donated to Miami Dade College in 2005. Three years later it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history."
+        ]
+      }
+    },
+    {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
       "scope": "miami",
       "tema": "calle",
