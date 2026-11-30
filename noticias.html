@@ -1497,7 +1497,8 @@ function list(){
   if(ST.muelle)return a.filter(function(n){return n.muelle});
   if(ST.casa)return a.filter(function(n){return isCC(n)||n.cc});
   if(ST.ky)return a.filter(function(n){return n.scope==='cayos'||n.ambos});
-  if(ST.hi)return a.filter(isHi);
+  /* Historia: la más reciente abre la sección, sin importar el orden de la portada */
+  if(ST.hi)return a.filter(isHi).sort(function(x,y){return FK(y).localeCompare(FK(x))});
   if(ST.op)return a.filter(isOp);
   if(ST.dp)return a.filter(isDp);
   a=a.filter(function(n){var sc=n.scope||'miami';return !n.hamaca&&!n.muelle&&(!isCC(n)||n.general)&&(ST.scope==='cayos'?(sc==='cayos'||n.ambos):sc!=='cayos')});
