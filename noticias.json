@@ -22,17 +22,19 @@
       "k": "hipoteca",
       "es": "Hipoteca a 30 años",
       "en": "30-year mortgage",
-      "v": "",
+      "v": "7.21%",
       "fuente": "Freddie Mac",
-      "fecha": ""
+      "fecha": "2026-11-25",
+      "u": "https://www.freddiemac.com/pmms"
     },
     {
       "k": "casa",
-      "es": "Casa, precio medio",
-      "en": "Median home price",
-      "v": "",
+      "es": "Casa unifamiliar, mediana",
+      "en": "Single-family home, median",
+      "v": "$706K",
       "fuente": "Miami Realtors",
-      "fecha": ""
+      "fecha": "2026-10",
+      "u": "https://www.webull.com/news/15935533282619392"
     },
     {
       "k": "renta",
@@ -7762,57 +7764,66 @@
       "es": {
         "etiqueta": "EL MERCADO",
         "titulo": "En Miami-Dade, quien vende una casa pone las condiciones; quien compra un condominio, también",
-        "bajada": "El mismo condado, dos mercados: 5.1 meses de casas en venta contra 12.3 de condominios. Y arriba del todo, un récord de mansiones de más de $30 millones.",
+        "bajada": "El mismo condado, dos mercados: 5.4 meses de casas en venta contra 12.7 de condominios, según las cifras de octubre.",
         "toca": [
-          "Con 12.3 meses de inventario, quien compra un condominio tiene de dónde elegir y margen para negociar.",
+          "Con 12.7 meses de inventario, quien compra un condominio tiene de dónde elegir y margen para negociar.",
           "Son medianas de todo el condado. Cada barrio y cada edificio tienen su propio número.",
-          "Las cifras son de septiembre. El próximo informe mensual traerá las de octubre."
+          "Las cifras son de octubre; las de noviembre salen a mediados de diciembre."
         ],
         "cuerpo": [
           "Dos carteles de «Se vende» en la misma avenida de Miami-Dade pueden contar historias opuestas. El de la casa con patio no dura: hay pocas y el dueño escoge entre ofertas. El del apartamento del piso 14 lleva meses ahí, y el que llega a verlo se da el lujo de regatear.",
-          "Así sale retratado el condado en las [cifras de septiembre de MIAMI REALTORS®](https://www.miamirealtors.com/2026/10/16/miami-dade-breaks-annual-record-for-30-million-plus-home-sales-in-just-nine-months/), las más recientes que ha publicado la asociación.",
+          "Así sale retratado el condado en las [cifras de octubre de MIAMI REALTORS® + RWorld](https://www.webull.com/news/15935533282619392), publicadas el 16 de noviembre.",
           "## La casa: poca oferta, precio arriba",
-          "La mediana de venta de una casa unifamiliar llegó a $692,000, un 4.06% más que un año antes. Quedan 5.1 meses de inventario, es decir, lo que tardaría en venderse todo lo que hay en el mercado si no entrara una casa más. Se cerraron 824 ventas, un 4.7% menos.",
+          "La mediana de venta de una casa unifamiliar llegó a $706,000, un 3.52% más que un año antes. Quedan 5.4 meses de inventario, es decir, lo que tardaría en venderse todo lo que hay en el mercado si no entrara una casa más. Se cerraron 782 ventas, un 11.8% menos.",
           "## El condominio: de sobra para escoger",
-          "Aquí la cuenta se da vuelta: 12.3 meses de inventario, más del doble que en las casas, y una mediana de $417,090, un 0.69% por debajo de la de hace un año. Aun así se vendió un poco más: 909 unidades, un 1% de aumento.",
+          "Aquí la cuenta se da vuelta: 12.7 meses de inventario, más del doble que en las casas, y una mediana de $397,500, un 0.63% por debajo de la de hace un año. Se vendieron 907 unidades, un 9.6% menos.",
           "La vara de la asociación es sencilla: entre seis y nueve meses de oferta el mercado está equilibrado; por debajo manda quien vende y por encima, quien compra.",
-          "## Allá arriba, otra liga",
-          "Mientras tanto, el lujo va por su carril. En nueve meses el condado rompió su récord anual de ventas de más de $30 millones: 24 hasta septiembre, contra las 21 de todo 2025.",
+          "## Un octubre más flojo, un año más fuerte",
+          "En total cambiaron de dueño 1,689 viviendas en octubre, un 10.6% menos que un año antes. Pero el año sigue por delante: en diez meses se cerraron 18,494 ventas, un 4% más que en el mismo tramo de 2025. Al terminar el mes quedaban 16,728 propiedades en venta, un 7.8% menos.",
           "## Con qué se paga",
-          "El 38.3% de las ventas de septiembre se cerró al contado, sin hipoteca. En los condominios fue casi la mitad: el 49.4%. Para quien sí necesita préstamo, la asociación sitúa las tasas en 7.46% al 13 de octubre, casi 0.6 puntos más que al comenzar septiembre.",
-          "En total cambiaron de dueño 1,733 viviendas, un 2% menos que en septiembre de 2025."
+          "El 37.9% de las ventas de octubre se cerró al contado, sin hipoteca. En los condominios fue casi la mitad: el 48.4%. Para quien sí necesita préstamo, la tasa media a 30 años estaba en 7.21% al 25 de noviembre, [según Freddie Mac](https://www.freddiemac.com/pmms).",
+          "Arriba del todo, el lujo va por su carril: hasta septiembre el condado ya había roto su récord anual de ventas de más de $30 millones, con 24 contra las 21 de todo 2025, [según la asociación](https://www.miamirealtors.com/2026/10/16/miami-dade-breaks-annual-record-for-30-million-plus-home-sales-in-just-nine-months/)."
         ]
       },
       "en": {
         "etiqueta": "THE MARKET",
         "titulo": "In Miami-Dade, the house seller sets the terms. So does the condo buyer",
-        "bajada": "One county, two markets: 5.1 months of houses for sale against 12.3 of condos. And at the very top, a record for mansions above $30 million.",
+        "bajada": "One county, two markets: 5.4 months of houses for sale against 12.7 of condos, according to October figures.",
         "toca": [
-          "With 12.3 months of inventory, condo buyers have plenty to choose from and room to negotiate.",
-          "These are countywide medians. Every neighborhood and every building has its own number.",
-          "The figures are for September. The next monthly report will bring October's."
+          "With 12.7 months of inventory, condo buyers have options and room to negotiate.",
+          "These are countywide medians. Every neighborhood and building has its own number.",
+          "Figures are for October; November's come out in mid-December."
         ],
         "cuerpo": [
           "Two \"For Sale\" signs on the same Miami-Dade avenue can tell opposite stories. The one in front of the house with a yard doesn't last: there are few of them, and the owner picks among offers. The one for the 14th-floor apartment has been up for months, and whoever comes to see it can afford to haggle.",
-          "That's the county's portrait in [MIAMI REALTORS® figures for September](https://www.miamirealtors.com/2026/10/16/miami-dade-breaks-annual-record-for-30-million-plus-home-sales-in-just-nine-months/), the most recent the association has published.",
-          "## The house: short supply, higher price",
-          "The median sale price of a single-family home reached $692,000, up 4.06% from a year earlier. There are 5.1 months of inventory left, meaning how long it would take to sell everything on the market if not one more house were listed. Closed sales totaled 824, down 4.7%.",
-          "## The condo: plenty to choose from",
-          "Here the math flips: 12.3 months of inventory, more than double that of houses, and a median of $417,090, 0.69% below a year ago. Even so, a few more sold: 909 units, a 1% increase.",
-          "The association's yardstick is simple: six to nine months of supply is a balanced market; below that the seller is in charge, and above it, the buyer.",
-          "## Up top, another league",
-          "Meanwhile, luxury runs in its own lane. In nine months the county broke its annual record for sales above $30 million: 24 through September, against 21 in all of 2025.",
-          "## How it gets paid",
-          "Cash, with no mortgage, closed 38.3% of September's sales. Among condos it was nearly half: 49.4%. For those who do need a loan, the association puts mortgage rates at 7.46% as of Oct. 13, almost 0.6 percentage points higher than at the start of September.",
-          "In all, 1,733 homes changed hands, 2% fewer than in September 2025."
+          "That is how the county looks in [MIAMI REALTORS® + RWorld's October figures](https://www.webull.com/news/15935533282619392), released Nov. 16.",
+          "## Houses: little supply, prices up",
+          "The median single-family sale price reached $706,000, up 3.52% from a year earlier. There are 5.4 months of inventory, meaning how long it would take to sell everything on the market if no new house were listed. Sales totaled 782, down 11.8%.",
+          "## Condos: plenty to choose from",
+          "Here the math flips: 12.7 months of inventory, more than double that of houses, and a median of $397,500, 0.63% below a year ago. Sales totaled 907 units, down 9.6%.",
+          "The association's yardstick is simple: six to nine months of supply is a balanced market; below that sellers rule, above it buyers do.",
+          "## A softer October, a stronger year",
+          "In all, 1,689 homes changed hands in October, 10.6% fewer than a year earlier. But the year is still ahead: 18,494 sales closed in ten months, up 4% from the same stretch of 2025. At month's end there were 16,728 properties for sale, down 7.8%.",
+          "## How buyers pay",
+          "37.9% of October sales closed in cash, with no mortgage. For condos it was almost half: 48.4%. For those who need a loan, the 30-year average stood at 7.21% as of Nov. 25, [according to Freddie Mac](https://www.freddiemac.com/pmms).",
+          "At the very top, luxury runs on its own track: through September the county had already broken its annual record for $30 million-plus sales, with 24 against 21 in all of 2025, [the association reported](https://www.miamirealtors.com/2026/10/16/miami-dade-breaks-annual-record-for-30-million-plus-home-sales-in-just-nine-months/)."
         ]
       },
       "fuentes": [
         {
+          "n": "MIAMI REALTORS® + RWorld · Comunicado del 16 de noviembre de 2026 (cifras de octubre)",
+          "u": "https://www.webull.com/news/15935533282619392"
+        },
+        {
+          "n": "Freddie Mac · Primary Mortgage Market Survey, 25 de noviembre de 2026",
+          "u": "https://www.freddiemac.com/pmms"
+        },
+        {
           "n": "MIAMI REALTORS® · Informe del 16 de octubre de 2026 (cifras de septiembre)",
           "u": "https://www.miamirealtors.com/2026/10/16/miami-dade-breaks-annual-record-for-30-million-plus-home-sales-in-just-nine-months/"
         }
-      ]
+      ],
+      "actualizada": "2026-12-01T16:20:00-05:00"
     },
     {
       "id": "recertificacion-edificios-condos-2026",
@@ -8778,15 +8789,15 @@
       "foto_pie_en": "A Keys neighborhood from the air.",
       "es": {
         "titulo": "Vivir donde trabajas: el plan de los Cayos para sus trabajadores, en 5 claves",
-        "bajada": "El estado objetó el reparto de 657 permisos de construcción, y el condado lo ajusta antes de la votación final.",
+        "bajada": "Monroe ya aprobó cómo reparte 657 permisos de construcción: la mayoría, para casas de quienes trabajan en los Cayos.",
         "toca": [
-          "La Comisión de Monroe tiene previsto adoptar el plan en su reunión del 17 de noviembre.",
+          "La Comisión de Monroe adoptó el plan el 17 de noviembre.",
           "El próximo período para solicitar permisos se espera que abra el 13 de julio de 2027.",
           "Cómo funciona el sistema, en [monroecounty-fl.gov/rogo](https://www.monroecounty-fl.gov/rogo)."
         ],
         "cuerpo": [
-          "Detrás de cada cóctel al atardecer, cada tour de snorkel y cada plato de pescado fresco hay alguien que trabaja en los Cayos. El plan de vivienda del condado de Monroe busca que también pueda quedarse a vivir allí, y el estado acaba de ponerle reparos.",
-          "El Departamento de Comercio de Florida objetó que el reparto de los nuevos permisos de construcción no reservaba ninguno para vivienda asequible. El personal del condado propuso corregirlo y llevar la adopción a la reunión del 17 de noviembre, según un [memorando del condado](https://monroecountyfl.primegov.com/viewer/preview?id=0&type=8&uid=c80b26bf-0a62-4ead-a281-8bfea8f3fe37). Esto es lo que está en juego.",
+          "Detrás de cada cóctel al atardecer, cada tour de snorkel y cada plato de pescado fresco hay alguien que trabaja en los Cayos. El plan de vivienda del condado de Monroe busca que también pueda quedarse a vivir allí, y ya está aprobado.",
+          "La Comisión del condado adoptó el 17 de noviembre la nueva categoría de permisos para vivienda de mercado de trabajadores, [informó el Key West Citizen](https://www.keysnews.com/news/government/monroe-county-eyes-bed-tax-hike-broader-uses-to-plug-revenue-gap/article_cc597fdf-7606-4c1d-b9bb-eb0917cb9db1.html). De los 657 permisos nuevos, el 77% va para esa categoría, el 18% para vivienda a precio de mercado y el 5% para vivienda asequible. Antes, el estado había objetado el primer reparto, según un [memorando del condado](https://monroecountyfl.primegov.com/viewer/preview?id=0&type=8&uid=c80b26bf-0a62-4ead-a281-8bfea8f3fe37). Así queda.",
           "## 1. ¿Qué son estos permisos?",
           "En los Cayos no se construye libremente. El estado limita cuántas viviendas nuevas pueden levantarse para que la evacuación ante un huracán siga siendo posible a tiempo. El sistema que reparte esos permisos por puntos se llama ROGO.",
           "## 2. ¿Cuántos hay?",
@@ -8796,21 +8807,21 @@
           "El condado ya tenía otra categoría para trabajadores, con 300 permisos y una condición: quien viva en esas unidades debe evacuar en la primera fase, 48 horas antes de un huracán mayor.",
           "## 4. El reparo del estado",
           "Según el memorando, el plan original no asignaba ninguno de los 657 permisos a vivienda asequible, y la ley exige darle prioridad. El estado pidió, además, reglas más claras para garantizar que esas casas las ocupen de verdad trabajadores locales.",
-          "## 5. El ajuste",
-          "El personal del condado propone que el 5% de los permisos, 33 en total, sea solo para vivienda asequible con restricción en la escritura. Se suman a otros 214 permisos para vivienda asequible de trabajadores que ya estaban previstos. Con eso, calcula el condado, de las 871 unidades disponibles en diez años el 28% sería asequible."
+          "## 5. El ajuste aprobado",
+          "El condado reservó el 5% de los permisos, 33 en total, solo para vivienda asequible con restricción en la escritura. Se suman a otros 214 permisos para vivienda asequible de trabajadores que ya estaban previstos. Con eso, calcula el condado, de las 871 unidades disponibles en diez años el 28% sería asequible."
         ]
       },
       "en": {
         "titulo": "Living where you work: the Keys' plan for its workers, in 5 points",
-        "bajada": "The state objected to how 657 building permits would be handed out, and the county is adjusting before the final vote.",
+        "bajada": "Monroe has approved how it will hand out 657 building permits: most go to homes for people who work in the Keys.",
         "toca": [
-          "The Monroe County Commission is set to adopt the plan at its Nov. 17 meeting.",
+          "The Monroe County Commission adopted the plan on Nov. 17.",
           "The next period to apply for permits is expected to open July 13, 2027.",
           "How the system works, at [monroecounty-fl.gov/rogo](https://www.monroecounty-fl.gov/rogo)."
         ],
         "cuerpo": [
-          "Behind every sunset cocktail, every snorkel tour and every plate of fresh fish, there is someone who works in the Keys. Monroe County's housing plan aims to let that person live there too, and the state has just raised objections to it.",
-          "The Florida Department of Commerce objected that the allocation of the new building permits set none aside for affordable housing. County staff proposed fixing that and moving adoption to the Nov. 17 meeting, according to a [county memo](https://monroecountyfl.primegov.com/viewer/preview?id=0&type=8&uid=c80b26bf-0a62-4ead-a281-8bfea8f3fe37). Here is what's at stake.",
+          "Behind every sunset cocktail, snorkel tour and plate of fresh fish there is someone who works in the Keys. Monroe County's housing plan aims to let them live there too, and it is now approved.",
+          "The County Commission adopted the new permit category for market-rate workforce housing on Nov. 17, [the Key West Citizen reported](https://www.keysnews.com/news/government/monroe-county-eyes-bed-tax-hike-broader-uses-to-plug-revenue-gap/article_cc597fdf-7606-4c1d-b9bb-eb0917cb9db1.html). Of the 657 new permits, 77% go to that category, 18% to market-rate housing and 5% to affordable housing. The state had objected to the first split, according to a [county memo](https://monroecountyfl.primegov.com/viewer/preview?id=0&type=8&uid=c80b26bf-0a62-4ead-a281-8bfea8f3fe37). Here is how it stands.",
           "## 1. What are these permits?",
           "In the Keys, you can't build freely. The state limits how many new homes can go up so that a hurricane evacuation remains possible in time. The points-based system that hands out those permits is called ROGO.",
           "## 2. How many are there?",
@@ -8820,11 +8831,15 @@
           "The county already had another category for workers, with 300 permits and one condition: whoever lives in those units must evacuate in the first phase, 48 hours ahead of a major hurricane.",
           "## 4. The state's objection",
           "According to the memo, the original plan assigned none of the 657 permits to affordable housing, and the law requires prioritizing it. The state also asked for clearer rules to ensure those homes are truly occupied by local workers.",
-          "## 5. The fix",
-          "County staff propose that 5% of the permits, 33 in all, be used only for deed-restricted affordable housing. They join 214 other permits for affordable workforce housing already planned. With that, the county calculates, 28% of the 871 units available over 10 years would be affordable."
+          "## 5. The approved fix",
+          "The county set aside 5% of the permits, 33 in all, only for deed-restricted affordable housing. They join 214 other permits for affordable workforce housing already planned. With that, the county calculates, 28% of the 871 units available over 10 years would be affordable."
         ]
       },
       "fuentes": [
+        {
+          "n": "Key West Citizen · Monroe County eyes bed tax hike, broader uses to plug revenue gap (adopción del 17 de noviembre)",
+          "u": "https://www.keysnews.com/news/government/monroe-county-eyes-bed-tax-hike-broader-uses-to-plug-revenue-gap/article_cc597fdf-7606-4c1d-b9bb-eb0917cb9db1.html"
+        },
         {
           "n": "Condado de Monroe · Memorando de respuesta a las objeciones de FloridaCommerce, 2 de octubre de 2026",
           "u": "https://monroecountyfl.primegov.com/viewer/preview?id=0&type=8&uid=c80b26bf-0a62-4ead-a281-8bfea8f3fe37"
@@ -8841,7 +8856,8 @@
           "n": "Código de Monroe · Sección 138-24, asignaciones ROGO",
           "u": "https://library.municode.com/fl/monroe_county/codes/land_development_code?nodeId=CH138RAGRRERONR_ARTIIRERAGRLIRO_S138-24REROAL"
         }
-      ]
+      ],
+      "actualizada": "2026-12-01T16:20:00-05:00"
     },
     {
       "id": "cayos-alquiler-corto-reglas",
