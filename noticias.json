@@ -115,7 +115,9 @@
           "## The newcomer",
           "Miller, a longtime resident involved in village affairs since its founding, arrived with her own agenda: a special meeting to set the year's priorities, a finance committee for closer spending oversight, and she pulled six consent items totaling more than $4 million for public discussion. She said the eight candidates this year agreed on the essentials: the environment, spending and transparency."
         ]
-      }
+      },
+      "ultima": 9,
+      "arriba": 3
     },
     {
       "hamaca": false,
@@ -176,7 +178,9 @@
           "Canal 157, on the ocean side near Iroquois Drive, was not connected. The pipe was to run under the Overseas Highway near mile marker 74, but crews hit unexpected environmental problems and an easement with the Florida Sea Base expired. \"Time ran out and it is disappointing,\" Frezza said. The village will look for another spot under U.S. 1.",
           "Fully paid for by state and federal grants, the project is Islamorada's tenth major water-quality improvement, with more on the way."
         ]
-      }
+      },
+      "ultima": 6,
+      "arriba": 2
     },
     {
       "hamaca": false,
@@ -235,7 +239,9 @@
           "Today, every night in a Keys hotel or vacation rental carries 4% for TDC marketing and projects and another 1% to buy land and build affordable housing. The new point would bring it to 6%, the maximum Florida allows.",
           "None of it is immediate. The increase needs residents' votes, and the county plans to put it on the ballot in fall 2028. It will also ask state lawmakers to let the money pay for upkeep of boat ramps, mooring fields, parks, pools and reefs, plus tourism-related public safety and emergency costs."
         ]
-      }
+      },
+      "ultima": 1,
+      "arriba": 1
     },
     {
       "hamaca": false,
@@ -444,7 +450,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 1
+      "ultima": 2
     },
     {
       "hamaca": false,
@@ -581,8 +587,7 @@
           "## The Golden Key awards",
           "The night's top honors went to David Cross and Edward Burns, for career achievement, and to costume designer Amy Roth, for her work on \"Paper Tiger.\""
         ]
-      },
-      "arriba": 1
+      }
     },
     {
       "hamaca": false,
@@ -818,8 +823,7 @@
           "Since Washington, the meeting has traveled to cities such as Seoul, Buenos Aires, Osaka, Rome and Rio de Janeiro. The 2020 summit was virtual because of the pandemic, and the 2025 summit, in Johannesburg, was the first in Africa and the first without the United States, which chose not to attend, [NPR reported](https://www.npr.org/2025/11/23/nx-s1-5616430/g20-summit-ends-south-africa-trump-ramaphosa).",
           "This year, the 21st summit will be in Miami: Dec. 14 and 15, in Doral, [according to the city](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20)."
         ]
-      },
-      "arriba": 1
+      }
     },
     {
       "id": "g20-doral-lo-que-cambia-en-la-ciudad",
@@ -922,7 +926,7 @@
       "actualizada": "2026-12-01T10:40:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 2
+      "ultima": 3
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -1024,7 +1028,7 @@
         ]
       },
       "foto_mm": false,
-      "arriba": 2
+      "arriba": 1
     },
     {
       "id": "g20-doral-puerta-de-carga-de-las-americas",
@@ -1032,7 +1036,7 @@
       "tema": "bolsillo",
       "hamaca": false,
       "muelle": false,
-      "destacada": false,
+      "destacada": true,
       "fecha": "2026-12-01",
       "publicada": "2026-12-01T09:35:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -1177,8 +1181,7 @@
         ]
       },
       "foto_pos": "50% 60%",
-      "actualizada": "2026-12-01T10:45:00-05:00",
-      "ultima": 3
+      "actualizada": "2026-12-01T10:45:00-05:00"
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -1251,7 +1254,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 4
+      "ultima": 7
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -1346,7 +1349,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 5
+      "ultima": 12
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -1495,7 +1498,7 @@
           "u": "https://www.monroecounty-fl.gov/100/Card-Sound-Toll-Authority"
         }
       ],
-      "ultima": 14
+      "ultima": 16
     },
     {
       "id": "mia-aeropuerto-como-llegar-south-beach-brickell-portmiami",
@@ -1593,7 +1596,7 @@
         }
       ],
       "actualizada": "2026-11-28T11:40:00-05:00",
-      "ultima": 15
+      "ultima": 17
     },
     {
       "id": "miami-key-west-en-autobus-ruta-301-lower-keys-shuttle",
@@ -1669,7 +1672,7 @@
           "u": "https://ridefreebee.com/service-areas/islamorada"
         }
       ],
-      "ultima": 13
+      "ultima": 15
     },
     {
       "id": "miami-key-west-en-auto-paradas-peajes",
@@ -2030,7 +2033,7 @@
           "More art with no ticket, in [what to see for free](https://miamimagicapp.com/news/art-basel-arte-gratis-playa); and the routes, in [how to get around](https://miamimagicapp.com/news/semana-del-arte-como-moverse-taxi-acuatico-shuttles)."
         ]
       },
-      "arriba": 4
+      "arriba": 3
     },
     {
       "id": "semana-del-arte-fuera-de-la-playa-museos-wynwood",
@@ -2461,7 +2464,7 @@
           "u": "https://citibikemiami.com"
         }
       ],
-      "ultima": 8
+      "ultima": 5
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -2883,7 +2886,7 @@
         ]
       },
       "actualizada": "2026-12-01T06:05:00-05:00",
-      "ultima": 6
+      "ultima": 13
     },
     {
       "id": "hurricanes-boston-college-hard-rock-28-noviembre-previa",
@@ -2940,8 +2943,7 @@
           "With the result, Miami finishes 11-1 and unbeaten in the ACC. It came into the game seventh in the [College Football Playoff ranking](https://www.si.com/college/miami/football/where-miami-ranks-in-the-cfp-rankings-ahead-of-regular-season-finale-playoff-outlook) and with its place secured in the conference championship game: Saturday, Dec. 5, at 12:00 p.m., in Charlotte, against Wake Forest, which it beat 33-20 on Sept. 18. The only loss of the year was 31-24 at Notre Dame on Nov. 7. Boston College, which needed a win to become bowl eligible, finished 5-7."
         ]
       },
-      "actualizada": "2026-11-28T15:50:00-05:00",
-      "ultima": 11
+      "actualizada": "2026-11-28T15:50:00-05:00"
     },
     {
       "id": "dolphins-jets-hard-rock-29-noviembre-previa",
@@ -3002,8 +3004,7 @@
           "It is the fifth straight loss, after those to the Patriots, Lions, Colts and Bills, and the fifth in five home games: Miami had already lost at home to the Chiefs, Bengals, Patriots and Lions. The team remains at the bottom of the AFC East. The previous loss, 26-9 in Buffalo, is in [this story](https://miamimagicapp.com/news/dolphins-bills-26-9-buffalo)."
         ]
       },
-      "actualizada": "2026-11-29T18:45:00-05:00",
-      "ultima": 10
+      "actualizada": "2026-11-29T18:45:00-05:00"
     },
     {
       "id": "black-friday-horarios-malls-tiendas-miami-27-noviembre",
@@ -6582,7 +6583,7 @@
       ],
       "actualizada": "2026-11-27T10:58:58-05:00",
       "desarrollo": false,
-      "ultima": 16
+      "ultima": 18
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -7337,7 +7338,7 @@
           "u": "https://obamacarefacts.com/open-enrollment-2027-dates-and-deadlines/"
         }
       ],
-      "ultima": 12
+      "ultima": 14
     },
     {
       "id": "fpl-cargo-huracan-2027",
@@ -7618,7 +7619,7 @@
       "scope": "miami",
       "tema": "cultura",
       "hamaca": false,
-      "destacada": true,
+      "destacada": false,
       "fecha": "2026-11-13",
       "publicada": "2026-11-13T00:00:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -7741,7 +7742,8 @@
         }
       ],
       "actualizada": "2026-11-29T00:55:00-05:00",
-      "serie": "artweek"
+      "serie": "artweek",
+      "ultima": 4
     },
     {
       "id": "mercado-miami-dade-dos-velocidades",
@@ -8553,8 +8555,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "arriba": 2,
-      "ultima": 9
+      "ultima": 11
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -10155,8 +10156,8 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "arriba": 3,
-      "ultima": 7
+      "arriba": 2,
+      "ultima": 8
     },
     {
       "id": "manaties-noviembre-botes-despacio",
@@ -10415,8 +10416,8 @@
           "u": "https://www.kcbca.org/general-clean"
         }
       ],
-      "arriba": 3,
-      "actualizada": "2026-12-01T13:05:00-05:00"
+      "actualizada": "2026-12-01T13:05:00-05:00",
+      "ultima": 10
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
