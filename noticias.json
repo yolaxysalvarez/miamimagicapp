@@ -64,10 +64,10 @@
       "fecha": "2026-12-01",
       "publicada": "2026-12-01T10:10:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "foto": "mm-trafico-atardecer-sur.jpg",
-      "foto_alt": "Tráfico y postes eléctricos al atardecer en Miami-Dade",
-      "foto_pie": "Tráfico al atardecer en Miami-Dade.",
-      "foto_pie_en": "Traffic at sunset in Miami-Dade.",
+      "foto": "mm-doral-dolphin-avion.jpg",
+      "foto_alt": "Un avión se acerca al Aeropuerto Internacional de Miami sobre la Dolphin Expressway, junto a Doral",
+      "foto_pie": "Un avión en aproximación al Aeropuerto Internacional de Miami, sobre la Dolphin Expressway, junto a Doral.",
+      "foto_pie_en": "A plane on approach to Miami International Airport, over the Dolphin Expressway next to Doral.",
       "fuentes": [
         {
           "n": "Ciudad de Doral · Cumbre del G20 (avisos, escuelas, negocios)",
@@ -149,7 +149,9 @@
         ]
       },
       "ultima": 2,
-      "actualizada": "2026-12-01T10:30:00-05:00"
+      "actualizada": "2026-12-01T10:40:00-05:00",
+      "foto_pos": "50% 0%",
+      "foto_mm": true
     },
     {
       "id": "g20-doral-quien-viene-agenda",
