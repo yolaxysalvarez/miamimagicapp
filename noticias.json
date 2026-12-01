@@ -878,7 +878,7 @@
         ],
         "cuerpo": [
           "Buena parte de la semana del arte está pensada para coleccionistas, pero hay planes que funcionan con niños y no cuestan nada.",
-          "- Ping-pong en Collins Park (2100 Collins Ave.): seis mesas diseñadas por artistas, con paletas y pelotas que se prestan gratis, del 29 de noviembre al 6 de diciembre, de 10:00 a.m. a 5:00 p.m. El lunes 30, de 4:00 a 6:00 p.m., hay torneo abierto.",
+          "- Ping-pong en Collins Park (2100 Collins Ave.): seis mesas diseñadas por artistas, con paletas y pelotas que se prestan gratis, del 29 de noviembre al 6 de diciembre, de 10:00 a.m. a 5:00 p.m. El lunes 30 hubo torneo abierto.",
           "- Castillos de arena: artistas compiten construyendo esculturas en la orilla, el martes 1 de diciembre de 2:30 a 4:30 p.m., frente a The Miami Beach EDITION (2901 Collins Ave.), según Artsy.",
           "- La esfera de espejos de Faena Beach (3201 Collins Ave.): 27 pies de alto, medio enterrada en la arena, del 1 al 6 de diciembre, de 12:00 a 9:00 p.m.",
           "- Un museo para dibujar: en The Bass, la obra de Amalia Pica llena una sala de pizarras donde el visitante puede escribir y dibujar, cuenta Artsy. El domingo 6 de diciembre es su día comunitario, con entrada gratis y actividades para todas las edades, [anuncia el museo](https://thebass.org/art-week/).",
@@ -897,7 +897,7 @@
         ],
         "cuerpo": [
           "Much of art week is aimed at collectors, but there are plans that work with children and cost nothing.",
-          "- Ping-pong in Collins Park (2100 Collins Ave.): six artist-designed tables, with paddles and balls lent for free, from Nov. 29 to Dec. 6, 10 a.m. to 5 p.m. On Monday the 30th, from 4 to 6 p.m., there is an open tournament.",
+          "- Ping-pong in Collins Park (2100 Collins Ave.): six artist-designed tables, with paddles and balls lent for free, from Nov. 29 to Dec. 6, 10 a.m. to 5 p.m. On Monday the 30th there was an open tournament.",
           "- Sandcastles: artists compete building sculptures on the shore, on Tuesday, Dec. 1, from 2:30 to 4:30 p.m., in front of The Miami Beach EDITION (2901 Collins Ave.), according to Artsy.",
           "- The mirrored sphere on Faena Beach (3201 Collins Ave.): 27 feet tall, half buried in the sand, Dec. 1 to 6, noon to 9 p.m.",
           "- A museum for drawing: at The Bass, Amalia Pica's work fills a room with chalkboards where visitors can write and draw, Artsy reports. Sunday, Dec. 6, is its community day, with free admission and activities for all ages, [the museum says](https://thebass.org/art-week/).",
@@ -1721,41 +1721,44 @@
       "desarrollo": false,
       "es": {
         "etiqueta": "EL TIEMPO",
-        "titulo": "Termina una temporada de huracanes con un solo huracán",
-        "bajada": "El Atlántico cerró por debajo de lo normal, según NOAA. La temporada acaba el 30 de noviembre.",
+        "titulo": "Terminó una temporada de huracanes con un solo huracán",
+        "bajada": "El Atlántico cerró por debajo de lo normal, según NOAA. La temporada acabó el 30 de noviembre.",
         "toca": [
-          "La temporada del Atlántico termina oficialmente el 30 de noviembre.",
+          "La temporada del Atlántico terminó oficialmente el 30 de noviembre.",
           "Hubo 10 tormentas con nombre y un huracán; el promedio es de 14 y siete, según NOAA.",
           "El único huracán, Isaias, tocó tierra el 9 de octubre cerca de Destin, en el noroeste de Florida."
         ],
         "cuerpo": [
-          "La temporada de huracanes del Atlántico de 2026 termina el 30 de noviembre con 10 tormentas con nombre y un solo huracán. Una temporada promedio trae 14 tormentas, siete huracanes y tres huracanes mayores, de acuerdo con el [balance que NOAA publicó](https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic) el 24 de noviembre.",
+          "La temporada de huracanes del Atlántico de 2026 terminó el 30 de noviembre con 10 tormentas con nombre y un solo huracán. Una temporada promedio trae 14 tormentas, siete huracanes y tres huracanes mayores, de acuerdo con el [balance que NOAA publicó](https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic) el 24 de noviembre.",
           "Ese único huracán fue Isaias. Tocó tierra el 9 de octubre como categoría 2 cerca de Destin, en el noroeste de Florida, y fue el primero en llegar a la costa continental de Estados Unidos desde Milton, en octubre de 2024. Según datos preliminares de la agencia, el primer huracán de una temporada no se formaba tan tarde desde que empezó la era de los satélites, en 1966.",
           "Para Miami y los Cayos, eso se tradujo en una temporada sin huracán en tierra: el único del año entró por el Panhandle.",
           "## Por qué fue tan tranquila",
           "La agencia lo atribuye a un El Niño muy fuerte, que frenó el Atlántico y disparó el Pacífico oriental. Allí hubo 20 tormentas con nombre, 10 huracanes y ocho huracanes mayores, y la temporada del Pacífico [fue excepcionalmente activa](https://www.nesdis.noaa.gov/news/2026-hurricane-season-wrap), en palabras del servicio de satélites de NOAA.",
-          "Ken Graham, director del Servicio Nacional de Meteorología, recordó en el balance que basta una sola tormenta para que una temporada sea mala."
+          "Ken Graham, director del Servicio Nacional de Meteorología, recordó en el balance que basta una sola tormenta para que una temporada sea mala.",
+          "En Key West, la despedida fue con fuego: la isla [quemó la bandera del huracán](https://miamimagicapp.com/noticias/key-west-quema-bandera-huracan), como cada 30 de noviembre."
         ]
       },
       "en": {
         "etiqueta": "THE WEATHER",
-        "titulo": "A hurricane season with a single hurricane comes to an end",
-        "bajada": "The Atlantic finished below normal, according to NOAA. The season ends Nov. 30.",
+        "titulo": "A hurricane season with a single hurricane has ended",
+        "bajada": "The Atlantic finished below normal, according to NOAA. The season ended Nov. 30.",
         "toca": [
-          "The Atlantic season officially ends on Nov. 30.",
+          "The Atlantic season officially ended on Nov. 30.",
           "There were 10 named storms and one hurricane; the average is 14 and seven, according to NOAA.",
           "The only hurricane, Isaias, made landfall on Oct. 9 near Destin, in northwest Florida."
         ],
         "cuerpo": [
-          "The 2026 Atlantic hurricane season ends on Nov. 30 with 10 named storms and a single hurricane. An average season brings 14 named storms, seven hurricanes and three major hurricanes, according to the [wrap-up NOAA published](https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic) on Nov. 24.",
+          "The 2026 Atlantic hurricane season ended on Nov. 30 with 10 named storms and a single hurricane. An average season brings 14 named storms, seven hurricanes and three major hurricanes, according to the [wrap-up NOAA published](https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic) on Nov. 24.",
           "That lone hurricane was Isaias. It made landfall on Oct. 9 as a Category 2 near Destin, in northwest Florida, and was the first to reach the U.S. mainland since Milton, in October 2024. According to the agency's preliminary data, a season's first hurricane had not formed this late since the satellite era began in 1966.",
           "For Miami and the Keys, that meant a season with no hurricane landfall: the year's only one came ashore in the Panhandle.",
           "## Why it was so quiet",
           "The agency attributes it to a very strong El Niño, which held the Atlantic down and fueled the eastern Pacific. That basin saw 20 named storms, 10 hurricanes and eight major hurricanes, and its season [was exceptionally active](https://www.nesdis.noaa.gov/news/2026-hurricane-season-wrap), in the words of NOAA's satellite service.",
-          "Ken Graham, director of the National Weather Service, noted in the wrap-up that it only takes one storm to make it a bad season."
+          "Ken Graham, director of the National Weather Service, noted in the wrap-up that it only takes one storm to make it a bad season.",
+          "In Key West, the farewell came with fire: the island [burned the hurricane flag](https://miamimagicapp.com/news/key-west-quema-bandera-huracan), as it does every Nov. 30."
         ]
       },
-      "ultima": 3
+      "ultima": 3,
+      "actualizada": "2026-12-01T06:05:00-05:00"
     },
     {
       "id": "hurricanes-boston-college-hard-rock-28-noviembre-previa",
@@ -5571,36 +5574,36 @@
       "foto_pie_en": "The garden of a Miami home.",
       "es": {
         "etiqueta": "IMPUESTOS",
-        "titulo": "El 4% que se va con noviembre: el descuento del impuesto de la casa baja un punto cada mes",
-        "bajada": "Pagar antes del lunes 30 rebaja la factura un 4%. En diciembre el descuento es del 3%, en enero del 2% y en febrero del 1%.",
+        "titulo": "El 3% de diciembre: el descuento del impuesto de la casa baja un punto cada mes",
+        "bajada": "Pagar hasta el 31 de diciembre rebaja la factura un 3%. En enero el descuento es del 2% y en febrero del 1%.",
         "toca": [
-          "Hasta el 30 de noviembre: 4% de descuento. Diciembre, 3%. Enero, 2%. Febrero, 1%. En marzo se paga completo.",
+          "Hasta el 31 de diciembre: 3% de descuento. Enero, 2%. Febrero, 1%. En marzo se paga completo.",
           "Por correo cuenta la fecha del matasellos; en línea, por teléfono o en persona, el día en que se hace el pago.",
           "El plazo no se alarga si la factura no te llegó: se puede consultar y pagar en la página del recaudador."
         ],
         "cuerpo": [
-          "Noviembre es el mes más barato para pagar el impuesto de la casa, y se acaba el lunes 30. Quien pague hasta ese día se ahorra el 4% de la factura; en una cuenta de $5,000, son $200.",
-          "El descuento está en la ley de Florida y baja un punto cada mes: 3% en diciembre, 2% en enero y 1% en febrero. En marzo ya se paga el monto completo, y el impuesto tiene que estar saldado antes del 1 de abril, [indica la oficina del recaudador de Miami-Dade](https://www.mdctaxcollector.gov/discounts-for-early-payment).",
+          "En diciembre, quien pague el impuesto de la casa se ahorra el 3% de la factura; en una cuenta de $5,000, son $150. El 4% de noviembre terminó el lunes 30.",
+          "El descuento está en la ley de Florida y baja un punto cada mes: después del 3% de diciembre vienen el 2% de enero y el 1% de febrero. En marzo ya se paga el monto completo, y el impuesto tiene que estar saldado antes del 1 de abril, [indica la oficina del recaudador de Miami-Dade](https://www.mdctaxcollector.gov/discounts-for-early-payment).",
           "## Cualquier forma de pago vale",
           "El descuento es el mismo con cheque, tarjeta o transferencia. Lo que cambia es el costo de cada método: la tarjeta en línea lleva un cargo del 2.50% que se come buena parte del ahorro, y el cheque electrónico es gratis.",
-          "Desde este mes también se puede pagar con Bitcoin, aunque al condado le llegan dólares. Cómo funciona y qué implica está en [esta otra nota](https://www.miamimagicapp.com/noticias/impuestos-propiedad-bitcoin-miami-dade)."
+          "Desde noviembre también se puede pagar con Bitcoin, aunque al condado le llegan dólares. Cómo funciona y qué implica está en [esta otra nota](https://www.miamimagicapp.com/noticias/impuestos-propiedad-bitcoin-miami-dade)."
         ]
       },
       "en": {
         "etiqueta": "TAXES",
-        "titulo": "The 4% that leaves with November: the property tax discount drops a point every month",
-        "bajada": "Paying by Monday the 30th cuts the bill by 4%. In December the discount is 3%, in January 2% and in February 1%.",
+        "titulo": "December's 3%: the property tax discount drops a point every month",
+        "bajada": "Paying by Dec. 31 cuts the bill by 3%. In January the discount is 2% and in February 1%.",
         "toca": [
-          "Through Nov. 30: 4% discount. December, 3%. January, 2%. February, 1%. In March you pay in full.",
+          "Through Dec. 31: 3% discount. January, 2%. February, 1%. In March you pay in full.",
           "By mail, the postmark date counts; online, by phone or in person, the day the payment is made.",
           "The deadline isn't extended if the bill never reached you: you can look it up and pay on the tax collector's site."
         ],
         "cuerpo": [
-          "November is the cheapest month to pay your property tax, and it ends on Monday the 30th. Anyone who pays by that day saves 4% of the bill; on a $5,000 bill, that's $200.",
-          "The discount is written into Florida law and drops a point each month: 3% in December, 2% in January and 1% in February. In March the full amount is due, and the tax must be paid before April 1, [the Miami-Dade Tax Collector's office says](https://www.mdctaxcollector.gov/discounts-for-early-payment).",
+          "In December, anyone who pays their property tax saves 3% of the bill; on a $5,000 bill, that's $150. November's 4% ended on Monday the 30th.",
+          "The discount is written into Florida law and drops a point each month: after December's 3% come January's 2% and February's 1%. In March the full amount is due, and the tax must be paid before April 1, [the Miami-Dade Tax Collector's office says](https://www.mdctaxcollector.gov/discounts-for-early-payment).",
           "## Any payment method works",
           "The discount is the same by check, card or transfer. What changes is the cost of each method: paying by card online carries a 2.50% charge that eats much of the savings, and eChecks are free.",
-          "Since this month you can also pay with Bitcoin, though the county receives dollars. How it works and what it involves is in [this other story](https://www.miamimagicapp.com/noticias/impuestos-propiedad-bitcoin-miami-dade)."
+          "Since November you can also pay with Bitcoin, though the county receives dollars. How it works and what it involves is in [this other story](https://www.miamimagicapp.com/noticias/impuestos-propiedad-bitcoin-miami-dade)."
         ]
       },
       "fuentes": [
@@ -5613,7 +5616,8 @@
           "u": "https://www.flsenate.gov/Laws/Statutes/2026/0197.162"
         }
       ],
-      "tambien": 1
+      "tambien": 1,
+      "actualizada": "2026-12-01T06:05:00-05:00"
     },
     {
       "id": "frente-frio-miami-noviembre",
@@ -6536,7 +6540,7 @@
           "## Luz, poesía y baile",
           "A unos pasos, dentro de la Faena Cathedral, Marinella Senatore enciende An Expanded Baroque Crown, una instalación de luz que se recorre por dentro, con lecturas, poesía y baile organizados junto a O, Miami.",
           "## Arte que se juega",
-          "Más al sur, en Collins Park, Public Art Fund y The Bass ponen seis mesas de ping-pong diseñadas por artistas. Between Tides no se mira, se juega: [las paletas y las pelotas se prestan gratis](https://www.artrabbit.com/events/between-tides) en el lugar, y el lunes 30 de noviembre, de 4:00 a 6:00 PM, hay torneo abierto.",
+          "Más al sur, en Collins Park, Public Art Fund y The Bass ponen seis mesas de ping-pong diseñadas por artistas. Between Tides no se mira, se juega: [las paletas y las pelotas se prestan gratis](https://www.artrabbit.com/events/between-tides) en el lugar, y el lunes 30 de noviembre hubo un torneo abierto.",
           "## Y la feria",
           "Art Basel reúne [272 expositores de más de 40 países](https://www.artsy.net/article/artsy-editorial-art-basel-miami-beach-announces-272-exhibitors-2026-edition) y abre al público del 4 al 6 en el centro de convenciones. También anunció una obra de James Turrell al aire libre y sin costo.",
           "## Lo que la arena ya ha visto",
@@ -6569,7 +6573,7 @@
           "## Light, poetry and dance",
           "A few steps away, inside the Faena Cathedral, Marinella Senatore lights An Expanded Baroque Crown, a walk-in light installation with readings, poetry and dance organized with O, Miami.",
           "## Art you can play",
-          "Farther south, in Collins Park, Public Art Fund and The Bass set up six artist-designed ping-pong tables. Between Tides isn't for looking, it's for playing: [paddles and balls are lent free](https://www.artrabbit.com/events/between-tides) on site, and on Monday, Nov. 30, from 4 to 6 p.m., there's an open tournament.",
+          "Farther south, in Collins Park, Public Art Fund and The Bass set up six artist-designed ping-pong tables. Between Tides isn't for looking, it's for playing: [paddles and balls are lent free](https://www.artrabbit.com/events/between-tides) on site, and on Monday, Nov. 30, there was an open tournament.",
           "## And the fair",
           "Art Basel brings together [272 exhibitors from more than 40 countries](https://www.artsy.net/article/artsy-editorial-art-basel-miami-beach-announces-272-exhibitors-2026-edition) and opens to the public Dec. 4-6 at the convention center. It has also announced an outdoor work by James Turrell, free to the public.",
           "## What the sand has already seen",
@@ -7364,7 +7368,6 @@
         "titulo": "Key West ya está encendido: lo que viene en su Navidad",
         "bajada": "Un árbol de boyas, otro de trampas de langosta y un mes de desfiles, botes iluminados y recorridos nocturnos.",
         "toca": [
-          "Lunes 30 de noviembre: encendido del árbol de la ciudad, en Bayview Park.",
           "Sábado 5 de diciembre, 7:00 p.m.: desfile navideño, de Bayview Park por Truman Avenue y Duval Street.",
           "Domingo 6 de diciembre, 5:00 p.m.: encendido de la menorá en Bayview Park.",
           "Sábado 12 de diciembre, 8:00 p.m.: desfile de botes iluminados en el Historic Seaport.",
@@ -7373,7 +7376,7 @@
         "cuerpo": [
           "El puerto histórico de Key West ya tiene puestas sus luces. La ceremonia de encendido, que el mal tiempo pasó del miércoles 25 al viernes 27 de noviembre según explicó el organizador, Tom Stroh, al [Key West Citizen](https://www.keysnews.com/news/local/holiday-celebration-on-key-west-harbor-moved-to-friday/article_f00360da-e880-4898-9c3c-e4448de246ae.html), tenía tres árboles en el programa: uno gigante hecho de boyas de pesca en la plaza de Greene y Elizabeth, el náutico en Williams Street y el de trampas de langosta en Margaret Street, de acuerdo con el [Historic Seaport](https://keywesthistoricseaport.com/blog/2026-bight-before-christmas-festivities-at-key-west-historic-seaport-are-just-around-the-corner/).",
           "Con ellos se prendió el Harbor Walk of Lights, que este año cumple 21 ediciones según la Cámara de Comercio: palmas, barcos, tiendas y bares iluminados a lo largo del puerto, desde Lazy Way Lane hasta la terminal del ferry en Grinnell Street. Queda encendido hasta la noche de Año Nuevo.",
-          "El [calendario del mes, publicado por la Cámara de Comercio de Key West](https://www.keywestchamber.org/latest-community-news/key-west-holiday-fest-brings-a-month-of-seasonal-magic-and-tropical-che), es largo. Lo que falta cabe en cuatro noches: el encendido del árbol de la ciudad el lunes 30 de noviembre en Bayview Park, el desfile del sábado 5 de diciembre por Truman y Duval, el encendido de la menorá el domingo 6 y el desfile de botes iluminados del sábado 12 en el puerto.",
+          "El [calendario del mes, publicado por la Cámara de Comercio de Key West](https://www.keywestchamber.org/latest-community-news/key-west-holiday-fest-brings-a-month-of-seasonal-magic-and-tropical-che), es largo. Tras el encendido del árbol de la ciudad, programado para el lunes 30 de noviembre en Bayview Park, lo que falta cabe en tres noches: el desfile del sábado 5 de diciembre por Truman y Duval, el encendido de la menorá el domingo 6 y el desfile de botes iluminados del sábado 12 en el puerto.",
           "Entre una fecha y otra hay mercados de artesanos, conciertos y una versión local de El Cascanueces, del 3 al 7 de diciembre en el Tennessee Williams Theatre, con unos 200 vecinos en escena. Del 7 al 27 de diciembre, el Conch Tour Train y el Old Town Trolley hacen recorridos nocturnos para ver las casas iluminadas.",
           "Varios eventos son gratuitos. Otros piden un juguete o una donación para organizaciones de la isla."
         ]
@@ -7382,7 +7385,6 @@
         "titulo": "Key West is lit: what comes next in its Christmas",
         "bajada": "A tree of buoys, another of lobster traps and a month of parades, lighted boats and nighttime tours.",
         "toca": [
-          "Monday, Nov. 30: the city tree lighting, at Bayview Park.",
           "Saturday, Dec. 5, 7 p.m.: holiday parade, from Bayview Park along Truman Avenue and Duval Street.",
           "Sunday, Dec. 6, 5 p.m.: menorah lighting at Bayview Park.",
           "Saturday, Dec. 12, 8 p.m.: lighted boat parade at the Historic Seaport.",
@@ -7391,7 +7393,7 @@
         "cuerpo": [
           "Key West's historic seaport already has its lights on. The lighting ceremony, which bad weather moved from Wednesday the 25th to Friday, Nov. 27, as organizer Tom Stroh explained to the [Key West Citizen](https://www.keysnews.com/news/local/holiday-celebration-on-key-west-harbor-moved-to-friday/article_f00360da-e880-4898-9c3c-e4448de246ae.html), had three trees on the program: a giant one made of fishing buoys at the Greene and Elizabeth plaza, the nautical tree on Williams Street and the lobster trap tree on Margaret Street, according to the [Historic Seaport](https://keywesthistoricseaport.com/blog/2026-bight-before-christmas-festivities-at-key-west-historic-seaport-are-just-around-the-corner/).",
           "With them came the Harbor Walk of Lights, in its 21st year according to the Chamber of Commerce: palms, ships, shops and bars lit up along the seaport, from Lazy Way Lane to the ferry terminal at Grinnell Street. It stays on through New Year's Eve.",
-          "The [month's calendar, published by the Key West Chamber of Commerce](https://www.keywestchamber.org/latest-community-news/key-west-holiday-fest-brings-a-month-of-seasonal-magic-and-tropical-che), is long. What is left fits in four nights: the city tree lighting on Monday, Nov. 30, at Bayview Park; the parade on Saturday, Dec. 5, along Truman and Duval; the menorah lighting on Sunday, Dec. 6; and the lighted boat parade on Saturday, Dec. 12, at the seaport.",
+          "The [month's calendar, published by the Key West Chamber of Commerce](https://www.keywestchamber.org/latest-community-news/key-west-holiday-fest-brings-a-month-of-seasonal-magic-and-tropical-che), is long. After the city tree lighting, scheduled for Monday, Nov. 30, at Bayview Park, what is left fits in three nights: the parade on Saturday, Dec. 5, along Truman and Duval; the menorah lighting on Sunday, Dec. 6; and the lighted boat parade on Saturday, Dec. 12, at the seaport.",
           "In between there are artisan markets, concerts and a local version of The Nutcracker, Dec. 3-7 at the Tennessee Williams Theatre, with some 200 residents on stage. From Dec. 7 to 27, the Conch Tour Train and the Old Town Trolley run nighttime tours of the decorated houses.",
           "Several events are free. Others ask for a toy or a donation for island organizations."
         ]
@@ -7414,7 +7416,7 @@
           "u": "https://keywesthistoricseaport.com/blog/2026-bight-before-christmas-festivities-at-key-west-historic-seaport-are-just-around-the-corner/"
         }
       ],
-      "actualizada": "2026-11-28T15:25:00-05:00",
+      "actualizada": "2026-12-01T06:05:00-05:00",
       "ultima": 6,
       "arriba": 2
     },
