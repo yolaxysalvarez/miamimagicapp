@@ -498,6 +498,10 @@
         {
           "n": "Keys Choral Arts · Eaton Street Christmas Stroll",
           "u": "https://keyschoralarts.org"
+        },
+        {
+          "n": "National Weather Service · Pronóstico para Miami y Key West (1 dic, 3:15 p.m.)",
+          "u": "https://forecast.weather.gov/zipcity.php?inputstring=KEYW"
         }
       ],
       "es": {
@@ -515,7 +519,9 @@
           "Mientras Art Basel cobra entrada en el Convention Center, a unas cuadras dos museos abren gratis. The Wolfsonian–FIU no cobra hasta el domingo 6, y ese mismo domingo The Bass celebra un día gratis para la comunidad, según el [programa de la ciudad](https://www.miamibeachfl.gov/miami-beach-once-again-becomes-center-of-global-art-world/).",
           "## En Key West, Navidad en la calle",
           "El sábado 5, el Hometown Holiday Parade sale a las 6:30 p.m. de Truman Avenue y White Street, junto a Bayview Park, y baja por Duval Street; es gratis, [anuncian los organizadores](https://keywestchristmas.org). Al día siguiente, el Eaton Street Christmas Stroll lleva villancicos por las calles de Old Town, desde la Old Stone Church.",
-          "Y para quien quiera Navidad con ferry, Lignumvitae Key abre el sábado en Islamorada: los detalles están en [esta nota](https://miamimagicapp.com/noticias/lignumvitae-navidad-ferry-islamorada)."
+          "Y para quien quiera Navidad con ferry, Lignumvitae Key abre el sábado en Islamorada: los detalles están en [esta nota](https://miamimagicapp.com/noticias/lignumvitae-navidad-ferry-islamorada).",
+          "## El tiempo acompaña",
+          "El fin de semana pinta seco y cálido. En Miami, el [Servicio Nacional de Meteorología](https://forecast.weather.gov/MapClick.php?lat=25.7889689&lon=-80.22643929999998) prevé sol casi todo el tiempo, máximas de 83 a 84 °F y apenas un 20% de probabilidad de lluvia el viernes, con brisa del este. En Key West, [su pronóstico](https://forecast.weather.gov/zipcity.php?inputstring=KEYW) también da sol, alrededor de 83 °F de día y noches de 77 °F: una buena noche de sábado para ver el desfile."
         ]
       },
       "en": {
@@ -533,10 +539,13 @@
           "While Art Basel charges admission at the Convention Center, two museums a few blocks away open for free. The Wolfsonian–FIU is free through Sunday the 6th, and that same Sunday The Bass holds a free community day, according to the [city's program](https://www.miamibeachfl.gov/miami-beach-once-again-becomes-center-of-global-art-world/).",
           "## In Key West, Christmas in the street",
           "On Saturday the 5th, the Hometown Holiday Parade leaves at 6:30 p.m. from Truman Avenue and White Street, next to Bayview Park, and heads down Duval Street; it's free, [organizers announce](https://keywestchristmas.org). The next day, the Eaton Street Christmas Stroll brings carols through Old Town, starting at the Old Stone Church.",
-          "And for Christmas by ferry, Lignumvitae Key opens Saturday in Islamorada: details in [this story](https://miamimagicapp.com/news/lignumvitae-navidad-ferry-islamorada)."
+          "And for Christmas by ferry, Lignumvitae Key opens Saturday in Islamorada: details in [this story](https://miamimagicapp.com/news/lignumvitae-navidad-ferry-islamorada).",
+          "## The weather cooperates",
+          "The weekend looks dry and warm. In Miami, the [National Weather Service](https://forecast.weather.gov/MapClick.php?lat=25.7889689&lon=-80.22643929999998) expects sun most of the time, highs of 83 to 84°F and just a 20% chance of rain on Friday, with an east breeze. In Key West, [its forecast](https://forecast.weather.gov/zipcity.php?inputstring=KEYW) is also sunny, around 83°F by day with 77°F nights: a good Saturday night to watch the parade."
         ]
       },
-      "editor": true
+      "editor": true,
+      "actualizada": "2026-12-01T15:30:00-05:00"
     },
     {
       "id": "g20-historia-como-nacio",
