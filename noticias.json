@@ -55,6 +55,68 @@
   "videos": [],
   "notas": [
     {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-01",
+      "publicada": "2026-12-01T14:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "spike-tortuga-acuario-key-west-gafas",
+      "scope": "cayos",
+      "tema": "mar",
+      "foto": "mm-keys-tortuga-01.jpg",
+      "foto_pos": "50% 45%",
+      "foto_alt": "Una tortuga marina nada en un tanque de agua clara en los Cayos",
+      "foto_pie": "Una tortuga marina en los Cayos. Foto de archivo: no es Spike.",
+      "foto_pie_en": "A sea turtle in the Keys. File photo: this is not Spike.",
+      "fuentes": [
+        {
+          "n": "Key West Aquarium · Spike, la tortuga caguama",
+          "u": "https://www.keywestaquarium.com/"
+        },
+        {
+          "n": "Key West Aquarium · Sea Turtle Conservation Tour",
+          "u": "https://www.keywestaquarium.com/florida-keys-sea-turtles"
+        },
+        {
+          "n": "Key West Citizen · Aquarium turtle dies after ingesting plastic",
+          "u": "https://www.keysnews.com/news/local/aquarium-turtle-dies-after-ingesting-plastic/article_854f1762-9792-4c68-adae-b51c15e72efd.html"
+        }
+      ],
+      "es": {
+        "titulo": "Unas gafas de sol mataron a Spike, la tortuga del Acuario de Key West",
+        "bajada": "Vivió 25 años en Mallory Square después de sobrevivir a un depredador. La venció un pedazo de plástico.",
+        "toca": [
+          "Spike era una tortuga caguama (loggerhead), rescatada en 1999 en una marina de Key Largo.",
+          "Vivía en el Acuario de Key West desde 2001; no podía volver al mar por sus lesiones.",
+          "Murió a mediados de noviembre por plástico de unas gafas de sol que, según el acuario, probablemente dejó caer un visitante.",
+          "En el agua o cerca de ella: gafas, gorras y envoltorios bien sujetos. Lo que cae al mar, alguien se lo come."
+        ],
+        "cuerpo": [
+          "Spike había sobrevivido a casi todo. La encontraron varada en una marina de Key Largo en 1999, cuando medía unas 4.5 pulgadas, con tres aletas mordidas por un depredador y el pico partido, según [la historia que cuenta el Acuario de Key West](https://www.keywestaquarium.com/florida-keys-sea-turtles). Se recuperó, pero el daño era permanente: nunca habría podido valerse sola en el mar.",
+          "Desde 2001 vivía en el acuario de Mallory Square, donde durante 25 años fue la cara de las charlas sobre conservación. A mediados de noviembre murió. Se tragó pedazos de plástico de unas gafas de sol que, se cree, se le cayeron a un visitante, [informó el Key West Citizen](https://www.keysnews.com/news/local/aquarium-turtle-dies-after-ingesting-plastic/article_854f1762-9792-4c68-adae-b51c15e72efd.html).",
+          "El veterinario Doug Mader explicó a ese diario que las piezas filosas le perforaron el intestino y que las complicaciones terminaron con su vida. El acuario se despidió de ella el 18 de noviembre con un mensaje que hoy abre su [página principal](https://www.keywestaquarium.com/).",
+          "Lo de Spike pasó dentro de un tanque, pero en mar abierto ocurre a diario: las tortugas confunden el plástico con comida, y en las aguas de Florida nadan cinco de las siete especies del mundo. Unas gafas que se resbalan desde un bote, un muelle o una baranda pueden terminar igual."
+        ]
+      },
+      "en": {
+        "titulo": "A pair of sunglasses killed Spike, the Key West Aquarium's turtle",
+        "bajada": "She lived 25 years at Mallory Square after surviving a predator. A piece of plastic did what it couldn't.",
+        "toca": [
+          "Spike was a loggerhead sea turtle rescued in 1999 from a Key Largo marina.",
+          "She lived at the Key West Aquarium from 2001; her injuries kept her from returning to the sea.",
+          "She died in mid-November from sunglasses plastic believed to have been dropped by a visitor.",
+          "On or near the water: keep sunglasses, hats and wrappers secured. Whatever falls into the sea, something eats."
+        ],
+        "cuerpo": [
+          "Spike had survived almost everything. She was found stranded in a Key Largo marina in 1999, about 4.5 inches long, with three flippers bitten by a predator and a broken beak, according to [the story the Key West Aquarium tells](https://www.keywestaquarium.com/florida-keys-sea-turtles). She recovered, but the damage was permanent: she could never have survived on her own in the sea.",
+          "From 2001 she lived at the Mallory Square aquarium, where for 25 years she was the face of its conservation talks. In mid-November she died. She swallowed sharp pieces of plastic from a pair of sunglasses believed to have been dropped by a visitor, [the Key West Citizen reported](https://www.keysnews.com/news/local/aquarium-turtle-dies-after-ingesting-plastic/article_854f1762-9792-4c68-adae-b51c15e72efd.html).",
+          "Veterinarian Doug Mader told the paper the sharp pieces perforated her intestines and the complications proved fatal. The aquarium said goodbye on Nov. 18 with a message that now leads its [home page](https://www.keywestaquarium.com/).",
+          "Spike's death happened inside a tank, but at sea it happens every day: turtles mistake plastic for food, and five of the world's seven species swim in Florida waters. Sunglasses that slip off a boat, a dock or a railing can end the same way."
+        ]
+      }
+    },
+    {
       "id": "opinion-balseros-velero-key-largo",
       "scope": "miami",
       "ambos": true,
