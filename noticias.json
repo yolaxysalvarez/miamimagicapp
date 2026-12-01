@@ -204,8 +204,7 @@
           "## Dolphins: to Denver",
           "The Dolphins, 1-10 after losing 23-12 to the Jets, visit the Broncos on Sunday the 6th at 4:05 p.m., according to their [schedule](https://www.miamidolphins.com/schedule/). On the 13th they return to Hard Rock Stadium against Chicago."
         ]
-      },
-      "ultima": 7
+      }
     },
     {
       "hamaca": false,
@@ -270,7 +269,7 @@
           "The night's top honors went to David Cross and Edward Burns, for career achievement, and to costume designer Amy Roth, for her work on \"Paper Tiger.\""
         ]
       },
-      "ultima": 8
+      "arriba": 1
     },
     {
       "hamaca": false,
@@ -337,7 +336,7 @@
           "You can also get there by water on your own: some people rent a boat, a personal watercraft or a kayak at Robbie's or other nearby businesses, [according to Keys Weekly](https://keysweekly.com/?p=90796). The island is surrounded by seagrass and shallows: go slow and don't anchor on the bottom."
         ]
       },
-      "ultima": 9
+      "muelle_portada": true
     },
     {
       "hamaca": true,
@@ -407,7 +406,7 @@
           "And for Christmas by ferry, Lignumvitae Key opens Saturday in Islamorada: details in [this story](https://miamimagicapp.com/news/lignumvitae-navidad-ferry-islamorada)."
         ]
       },
-      "ultima": 10
+      "editor": true
     },
     {
       "id": "g20-historia-como-nacio",
@@ -498,7 +497,7 @@
           "This year, the 21st summit will be in Miami: Dec. 14 and 15, in Doral, [according to the city](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20)."
         ]
       },
-      "ultima": 2
+      "arriba": 1
     },
     {
       "id": "g20-doral-lo-que-cambia-en-la-ciudad",
@@ -601,7 +600,7 @@
       "actualizada": "2026-12-01T10:40:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 3
+      "ultima": 2
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -703,7 +702,7 @@
         ]
       },
       "foto_mm": false,
-      "ultima": 5
+      "arriba": 2
     },
     {
       "id": "g20-doral-puerta-de-carga-de-las-americas",
@@ -855,10 +854,9 @@
           "For two days, the world will be watching Doral. The cargo, meanwhile, will keep moving."
         ]
       },
-      "arriba": 1,
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-01T10:45:00-05:00",
-      "ultima": 4
+      "ultima": 3
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -931,8 +929,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "arriba": 1,
-      "ultima": 6
+      "ultima": 4
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -1027,7 +1024,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 11
+      "ultima": 5
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -1176,7 +1173,7 @@
           "u": "https://www.monroecounty-fl.gov/100/Card-Sound-Toll-Authority"
         }
       ],
-      "ultima": 20
+      "ultima": 14
     },
     {
       "id": "mia-aeropuerto-como-llegar-south-beach-brickell-portmiami",
@@ -1274,7 +1271,7 @@
         }
       ],
       "actualizada": "2026-11-28T11:40:00-05:00",
-      "ultima": 21
+      "ultima": 15
     },
     {
       "id": "miami-key-west-en-autobus-ruta-301-lower-keys-shuttle",
@@ -1350,7 +1347,7 @@
           "u": "https://ridefreebee.com/service-areas/islamorada"
         }
       ],
-      "ultima": 19
+      "ultima": 13
     },
     {
       "id": "miami-key-west-en-auto-paradas-peajes",
@@ -1711,7 +1708,7 @@
           "More art with no ticket, in [what to see for free](https://miamimagicapp.com/news/art-basel-arte-gratis-playa); and the routes, in [how to get around](https://miamimagicapp.com/news/semana-del-arte-como-moverse-taxi-acuatico-shuttles)."
         ]
       },
-      "arriba": 3
+      "arriba": 4
     },
     {
       "id": "semana-del-arte-fuera-de-la-playa-museos-wynwood",
@@ -2142,7 +2139,7 @@
           "u": "https://citibikemiami.com"
         }
       ],
-      "ultima": 14
+      "ultima": 8
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -2564,7 +2561,7 @@
         ]
       },
       "actualizada": "2026-12-01T06:05:00-05:00",
-      "ultima": 12
+      "ultima": 6
     },
     {
       "id": "hurricanes-boston-college-hard-rock-28-noviembre-previa",
@@ -2622,7 +2619,7 @@
         ]
       },
       "actualizada": "2026-11-28T15:50:00-05:00",
-      "ultima": 17
+      "ultima": 11
     },
     {
       "id": "dolphins-jets-hard-rock-29-noviembre-previa",
@@ -2684,7 +2681,7 @@
         ]
       },
       "actualizada": "2026-11-29T18:45:00-05:00",
-      "ultima": 16
+      "ultima": 10
     },
     {
       "id": "black-friday-horarios-malls-tiendas-miami-27-noviembre",
@@ -3328,7 +3325,7 @@
       ],
       "desarrollo": false,
       "actualizada": "2026-11-23T12:55:00-05:00",
-      "arriba": 5,
+      "arriba": 4,
       "es": {
         "etiqueta": "HISTORIA",
         "titulo": "Un tren cruzó el mar hasta Key West en 1912; sus puentes terminaron siendo la carretera de los Cayos",
@@ -6264,8 +6261,7 @@
       ],
       "actualizada": "2026-11-27T10:58:58-05:00",
       "desarrollo": false,
-      "arriba": 4,
-      "ultima": 22
+      "ultima": 16
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -7020,7 +7016,7 @@
           "u": "https://obamacarefacts.com/open-enrollment-2027-dates-and-deadlines/"
         }
       ],
-      "ultima": 18
+      "ultima": 12
     },
     {
       "id": "fpl-cargo-huracan-2027",
@@ -8225,7 +8221,7 @@
       ],
       "actualizada": "2026-12-01T06:05:00-05:00",
       "arriba": 2,
-      "ultima": 15
+      "ultima": 9
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -9826,8 +9822,8 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "arriba": 2,
-      "ultima": 13
+      "arriba": 3,
+      "ultima": 7
     },
     {
       "id": "manaties-noviembre-botes-despacio",
@@ -10288,8 +10284,7 @@
         }
       ],
       "foto_alt": "Pescadores con sus cañas en la escollera de Haulover, junto a la playa",
-      "actualizada": "2026-11-20T19:05:00-05:00",
-      "muelle_portada": true
+      "actualizada": "2026-11-20T19:05:00-05:00"
     },
     {
       "id": "carnet-bote-boater-freedom-act",
