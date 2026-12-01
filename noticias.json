@@ -2781,7 +2781,7 @@
       "es": {
         "etiqueta": "DEPORTES",
         "titulo": "El HEAT cae 111-104 en Filadelfia y se le corta la racha; los Panthers ganan 5-3",
-        "bajada": "Giannis Antetokounmpo anotó 32 puntos con 14 rebotes, pero Miami perdió el segundo cuarto 33-21 y no se recuperó. El viernes 27 juegan el HEAT, los Panthers e Inter Miami.",
+        "bajada": "Giannis Antetokounmpo anotó 32 puntos con 14 rebotes, pero Miami perdió el segundo cuarto 33-21 y no se recuperó.",
         "toca": [
           "Lo que pasó después, el viernes 27 y el fin de semana, está en [esta nota](https://miamimagicapp.com/noticias/panthers-heat-inter-miami-viernes-27-noviembre).",
           "El HEAT quedó 10-7 tras el partido."
@@ -2796,7 +2796,7 @@
       "en": {
         "etiqueta": "SPORTS",
         "titulo": "Heat fall 111-104 in Philadelphia, ending the streak; Panthers win 5-3",
-        "bajada": "Giannis Antetokounmpo scored 32 points with 14 rebounds, but Miami lost the second quarter 33-21 and never recovered. On Friday the 27th the Heat, the Panthers and Inter Miami all play.",
+        "bajada": "Giannis Antetokounmpo scored 32 points with 14 rebounds, but Miami lost the second quarter 33-21 and never recovered.",
         "toca": [
           "What happened next, on Friday the 27th and over the weekend, is in [this story](https://miamimagicapp.com/news/panthers-heat-inter-miami-viernes-27-noviembre).",
           "The Heat were 10-7 after the game."
@@ -3325,7 +3325,6 @@
       ],
       "desarrollo": false,
       "actualizada": "2026-11-23T12:55:00-05:00",
-      "arriba": 4,
       "es": {
         "etiqueta": "HISTORIA",
         "titulo": "Un tren cruzó el mar hasta Key West en 1912; sus puentes terminaron siendo la carretera de los Cayos",
@@ -8030,8 +8029,7 @@
         "bajada": "Rueda desde el lunes 30 de noviembre, pasa cada 40 minutos en los dos sentidos y llega hasta Stock Island. Después de la semana gratis, el viaje cuesta $2.",
         "toca": [
           "Gratis hasta el 6 de diciembre. Después, $2 el viaje y $25 el pase de 31 días; los mayores de 60 que viven en Key West viajan gratis con identificación.",
-          "Key West Rides y el Workforce Express terminaron el 29 de noviembre.",
-          "Hay taller público el 19 de noviembre, de 5 a 6:30 p.m., en Bernstein Park, Stock Island."
+          "Key West Rides y el Workforce Express terminaron el 29 de noviembre."
         ],
         "cuerpo": [
           "Key West se recorre a pie, en bicicleta, en carrito de golf y, desde el lunes 30 de noviembre, también en un autobús que le da la vuelta completa a la isla. Se llama [Island Hopper](https://www.cityofkeywest-fl.gov/1291/Coming-Soon-Island-Hopper) y sale de dos en dos: un autobús gira a favor de las manecillas del reloj y el otro en contra, para que nadie tenga que dar la vuelta entera si va a la esquina.",
@@ -8050,8 +8048,7 @@
         "bajada": "Running since Monday, Nov. 30, it comes by every 40 minutes in both directions and reaches Stock Island. After the free week, a ride costs $2.",
         "toca": [
           "Free through Dec. 6. After that, $2 a ride and $25 for a 31-day pass; Key West residents 60 and older ride free with ID.",
-          "Key West Rides and the Workforce Express ended Nov. 29.",
-          "A public workshop is set for Nov. 19, 5 to 6:30 p.m., at Bernstein Park, Stock Island."
+          "Key West Rides and the Workforce Express ended Nov. 29."
         ],
         "cuerpo": [
           "You can get around Key West on foot, by bike, by golf cart and, since Monday, Nov. 30, on a bus that circles the entire island. It's called the [Island Hopper](https://www.cityofkeywest-fl.gov/1291/Coming-Soon-Island-Hopper) and it leaves in pairs: one bus runs clockwise and the other counterclockwise, so nobody has to ride the whole loop to get around the corner.",
@@ -8078,7 +8075,9 @@
       "foto_pos": "50% 40%",
       "foto_alt": "Calles y techos de Old Town, en Key West, vistos desde el aire",
       "foto_pie": "Las calles de Old Town, en Key West, desde el aire.",
-      "foto_pie_en": "The streets of Old Town, Key West, from the air."
+      "foto_pie_en": "The streets of Old Town, Key West, from the air.",
+      "actualizada": "2026-12-01T12:45:00-05:00",
+      "arriba": 4
     },
     {
       "id": "cayos-santuario-anclaje-2027",
@@ -8171,16 +8170,18 @@
         "titulo": "Key West ya está encendido: lo que viene en su Navidad",
         "bajada": "Un árbol de boyas, otro de trampas de langosta y un mes de desfiles, botes iluminados y recorridos nocturnos.",
         "toca": [
-          "Sábado 5 de diciembre, 7:00 p.m.: desfile navideño, de Bayview Park por Truman Avenue y Duval Street.",
+          "Sábado 5 de diciembre, 6:30 p.m.: desfile navideño, desde Truman Avenue y White Street, por Duval Street.",
           "Domingo 6 de diciembre, 5:00 p.m.: encendido de la menorá en Bayview Park.",
           "Sábado 12 de diciembre, 8:00 p.m.: desfile de botes iluminados en el Historic Seaport.",
-          "El Harbor Walk of Lights, en el puerto histórico, queda encendido cada noche hasta Año Nuevo."
+          "El Harbor Walk of Lights, en el puerto histórico, queda encendido cada noche hasta Año Nuevo.",
+          "Jueves 31 de diciembre, medianoche: zapato rojo (724 Duval St.), caracol de Sloppy Joe's (201 Duval St.) y pirata del Schooner Wharf Bar (202 William St.)."
         ],
         "cuerpo": [
           "El puerto histórico de Key West ya tiene puestas sus luces. La ceremonia de encendido, que el mal tiempo pasó del miércoles 25 al viernes 27 de noviembre según explicó el organizador, Tom Stroh, al [Key West Citizen](https://www.keysnews.com/news/local/holiday-celebration-on-key-west-harbor-moved-to-friday/article_f00360da-e880-4898-9c3c-e4448de246ae.html), tenía tres árboles en el programa: uno gigante hecho de boyas de pesca en la plaza de Greene y Elizabeth, el náutico en Williams Street y el de trampas de langosta en Margaret Street, de acuerdo con el [Historic Seaport](https://keywesthistoricseaport.com/blog/2026-bight-before-christmas-festivities-at-key-west-historic-seaport-are-just-around-the-corner/).",
           "Con ellos se prendió el Harbor Walk of Lights, que este año cumple 21 ediciones según la Cámara de Comercio: palmas, barcos, tiendas y bares iluminados a lo largo del puerto, desde Lazy Way Lane hasta la terminal del ferry en Grinnell Street. Queda encendido hasta la noche de Año Nuevo.",
           "El [calendario del mes, publicado por la Cámara de Comercio de Key West](https://www.keywestchamber.org/latest-community-news/key-west-holiday-fest-brings-a-month-of-seasonal-magic-and-tropical-che), es largo. Tras el encendido del árbol de la ciudad, programado para el lunes 30 de noviembre en Bayview Park, lo que falta cabe en tres noches: el desfile del sábado 5 de diciembre por Truman y Duval, el encendido de la menorá el domingo 6 y el desfile de botes iluminados del sábado 12 en el puerto.",
           "Entre una fecha y otra hay mercados de artesanos, conciertos y una versión local de El Cascanueces, del 3 al 7 de diciembre en el Tennessee Williams Theatre, con unos 200 vecinos en escena. Del 7 al 27 de diciembre, el Conch Tour Train y el Old Town Trolley hacen recorridos nocturnos para ver las casas iluminadas.",
+          "La noche del 31, el año se despide con tres descensos a la medianoche, a pocas cuadras uno del otro en Duval Street y el puerto: un zapato rojo gigante en el Bourbon St. Pub, el caracol iluminado de [Sloppy Joe's](https://sloppyjoes.com/events/new-years-eve/), que este año cumple su edición 33, y la «pirata» que bajan del mástil de un velero en el Schooner Wharf Bar, entre cañonazos, [según el calendario de Keys Weekly](https://events.keysweekly.com/annual/key-west-new-years-eve).",
           "Varios eventos son gratuitos. Otros piden un juguete o una donación para organizaciones de la isla."
         ]
       },
@@ -8188,16 +8189,18 @@
         "titulo": "Key West is lit: what comes next in its Christmas",
         "bajada": "A tree of buoys, another of lobster traps and a month of parades, lighted boats and nighttime tours.",
         "toca": [
-          "Saturday, Dec. 5, 7 p.m.: holiday parade, from Bayview Park along Truman Avenue and Duval Street.",
+          "Saturday, Dec. 5, 6:30 p.m.: holiday parade, from Truman Avenue and White Street down Duval Street.",
           "Sunday, Dec. 6, 5 p.m.: menorah lighting at Bayview Park.",
           "Saturday, Dec. 12, 8 p.m.: lighted boat parade at the Historic Seaport.",
-          "The Harbor Walk of Lights, at the historic seaport, stays on every night through New Year's Eve."
+          "The Harbor Walk of Lights, at the historic seaport, stays on every night through New Year's Eve.",
+          "Thursday, Dec. 31, midnight: red shoe (724 Duval St.), Sloppy Joe's conch (201 Duval St.) and the Schooner Wharf Bar pirate wench (202 William St.)."
         ],
         "cuerpo": [
           "Key West's historic seaport already has its lights on. The lighting ceremony, which bad weather moved from Wednesday the 25th to Friday, Nov. 27, as organizer Tom Stroh explained to the [Key West Citizen](https://www.keysnews.com/news/local/holiday-celebration-on-key-west-harbor-moved-to-friday/article_f00360da-e880-4898-9c3c-e4448de246ae.html), had three trees on the program: a giant one made of fishing buoys at the Greene and Elizabeth plaza, the nautical tree on Williams Street and the lobster trap tree on Margaret Street, according to the [Historic Seaport](https://keywesthistoricseaport.com/blog/2026-bight-before-christmas-festivities-at-key-west-historic-seaport-are-just-around-the-corner/).",
           "With them came the Harbor Walk of Lights, in its 21st year according to the Chamber of Commerce: palms, ships, shops and bars lit up along the seaport, from Lazy Way Lane to the ferry terminal at Grinnell Street. It stays on through New Year's Eve.",
           "The [month's calendar, published by the Key West Chamber of Commerce](https://www.keywestchamber.org/latest-community-news/key-west-holiday-fest-brings-a-month-of-seasonal-magic-and-tropical-che), is long. After the city tree lighting, scheduled for Monday, Nov. 30, at Bayview Park, what is left fits in three nights: the parade on Saturday, Dec. 5, along Truman and Duval; the menorah lighting on Sunday, Dec. 6; and the lighted boat parade on Saturday, Dec. 12, at the seaport.",
           "In between there are artisan markets, concerts and a local version of The Nutcracker, Dec. 3-7 at the Tennessee Williams Theatre, with some 200 residents on stage. From Dec. 7 to 27, the Conch Tour Train and the Old Town Trolley run nighttime tours of the decorated houses.",
+          "On the night of the 31st, the year goes out with three midnight drops a few blocks apart on Duval Street and the harbor: a giant red shoe at Bourbon St. Pub, the lighted conch shell at [Sloppy Joe's](https://sloppyjoes.com/events/new-years-eve/), now in its 33rd year, and the \"pirate wench\" lowered from a tall ship's mast at Schooner Wharf Bar, to cannon fire, [according to the Keys Weekly calendar](https://events.keysweekly.com/annual/key-west-new-years-eve).",
           "Several events are free. Others ask for a toy or a donation for island organizations."
         ]
       },
@@ -8217,9 +8220,17 @@
         {
           "n": "Key West Historic Seaport · Bight Before Christmas 2026",
           "u": "https://keywesthistoricseaport.com/blog/2026-bight-before-christmas-festivities-at-key-west-historic-seaport-are-just-around-the-corner/"
+        },
+        {
+          "n": "Sloppy Joe's · 33rd Annual New Year's Eve Conch Shell Drop",
+          "u": "https://sloppyjoes.com/events/new-years-eve/"
+        },
+        {
+          "n": "Keys Weekly · Key West New Year's Eve",
+          "u": "https://events.keysweekly.com/annual/key-west-new-years-eve"
         }
       ],
-      "actualizada": "2026-12-01T06:05:00-05:00",
+      "actualizada": "2026-12-01T12:45:00-05:00",
       "arriba": 2,
       "ultima": 9
     },
@@ -10000,22 +10011,25 @@
       "foto_pie_en": "A lighted boat at night off Key Largo.",
       "es": {
         "etiqueta": "EVENTOS",
-        "titulo": "Cuatro desfiles de botes iluminados en dos noches: la Navidad de los Cayos se navega",
-        "bajada": "Duck Key abre el viernes 11 de diciembre. El sábado 12 coinciden Key Largo, Marathon y Key West, con unas 100 millas de carretera entre el primero y el último: hay que escoger cayo.",
+        "titulo": "Desfiles de botes iluminados: la Navidad de los Cayos se navega",
+        "bajada": "Del viernes 11 al domingo 13 de diciembre, de Key Largo a Stock Island. Algunos coinciden la misma noche: hay que escoger cayo.",
         "toca": [
           "Viernes 11 de diciembre, Duck Key: desfile al anochecer y fiesta de 5:00 a 9:00 p.m. en Hawks Cay Marina, abierta al público.",
           "Sábado 12, Key Largo: los botes se alinean a las 6:30 p.m. La inscripción es la víspera, de 4:00 a 7:00 p.m., en Florida Bay Outfitters.",
           "Sábado 12, Marathon: desfile de Boot Key Harbor, de 5:00 a 9:00 p.m.",
           "Sábado 12, Key West: desfile a las 8:00 p.m. en el Historic Seaport.",
+          "Domingo 13, Stock Island: fiesta de 3:00 a 8:00 p.m. y desfile a las 6:00 p.m. en The Perry Marina.",
           "Para verlo desde tu bote: no ancles sobre pastos marinos, fondo duro ni coral, y navega despacio."
         ],
         "cuerpo": [
-          "Un velero convertido en trineo, un pesquero con palmeras de luces en la popa y, al timón, un Santa en bermudas. En los Cayos la Navidad no pasa por la calle: pasa por el agua. A partir del viernes 11 de diciembre hay cuatro desfiles de botes iluminados en dos noches, de Key Largo a Key West, y tres caen el mismo sábado.",
+          "Un velero convertido en trineo, un pesquero con palmeras de luces en la popa y, al timón, un Santa en bermudas. En los Cayos la Navidad no pasa por la calle: pasa por el agua. A partir del viernes 11 de diciembre hay cinco desfiles de botes iluminados en tres noches, de Key Largo a Stock Island, y tres caen el mismo sábado.",
           "## Viernes: Duck Key, el más íntimo",
           "Los botes recorren los canales del cayo y se ven de cerca desde la marina de [Hawks Cay](https://www.hawkscay.com/christmas/), donde hay música en vivo. Es el que deja estar más pegado al agua, y conviene llegar temprano para encontrar sitio en el paseo.",
           "## Sábado: tres a la vez",
           "No se pueden ver los tres. Key Largo queda en la milla 100 de la Overseas Highway, Marathon hacia la 50 y Key West en la 0, así que la noche se decide antes de salir de casa.",
           "En Key Largo los botes desfilan en fila frente a la bahía. Marathon tiene la veteranía: el desfile de Boot Key Harbor [llega a su edición número 30](https://floridakeysmarathon.com/event/30th-annual-boot-key-harbor-christmas-boat-parade/). Y Key West le suma el paseo, porque antes de que pasen los botes se camina el Harbor Walk of Lights, con el viejo puerto entero encendido.",
+          "## Domingo: Stock Island, el de la marina",
+          "El fin de semana cierra a las puertas de Key West. [The Perry Hotel & Marina](https://www.perrykeywest.com/blog/key-west-christmas/) recibe el domingo 13 el desfile de Stock Island: la fiesta va de 3:00 a 8:00 p.m. y los botes salen a las 6:00 p.m. alrededor de la marina, entre pesqueros y veleros de la zona.",
           "## Si lo vas a ver desde tu bote",
           "El espectáculo tiene fondo, y es delicado. Los [organizadores de Key Largo](https://www.keylargoboatparade.com/important-information/) advierten que dañar pastos marinos, fondo duro o coral, o lastimar a una especie protegida, puede costar hasta $25,000 de multa civil, además de sanciones penales. De noche, tortugas, manatíes y delfines no se ven hasta que están encima.",
           "Un choque con una tortuga o un manatí se reporta de inmediato a la línea de la FWC: 888-404-3922."
@@ -10023,22 +10037,25 @@
       },
       "en": {
         "etiqueta": "EVENTS",
-        "titulo": "Four lighted boat parades in two nights: Christmas in the Keys is something you sail",
-        "bajada": "Duck Key goes first on Friday, Dec. 11. On Saturday, Dec. 12, Key Largo, Marathon and Key West overlap, with about 100 miles of road between the first and the last: you have to pick a key.",
+        "titulo": "Lighted boat parades: Christmas in the Keys is something you sail",
+        "bajada": "From Friday, Dec. 11 to Sunday, Dec. 13, from Key Largo to Stock Island. Some fall on the same night, so you have to pick a key.",
         "toca": [
           "Friday, Dec. 11, Duck Key: parade at dusk and party from 5 to 9 p.m. at Hawks Cay Marina, open to the public.",
           "Saturday, Dec. 12, Key Largo: boats line up at 6:30 p.m. Registration is the night before, 4 to 7 p.m., at Florida Bay Outfitters.",
           "Saturday, Dec. 12, Marathon: Boot Key Harbor parade, 5 to 9 p.m.",
           "Saturday, Dec. 12, Key West: parade at 8 p.m. at the Historic Seaport.",
+          "Sunday, Dec. 13, Stock Island: party 3 to 8 p.m., parade at 6 p.m. at The Perry Marina.",
           "Watching from your own boat: don't anchor on seagrass, hardbottom or coral, and go slow."
         ],
         "cuerpo": [
-          "A sailboat turned into a sleigh, a fishing boat with palm trees of light on the stern and, at the helm, a Santa in shorts. In the Keys, Christmas doesn't come down the street: it comes across the water. Starting Friday, Dec. 11, there are four lighted boat parades in two nights, from Key Largo to Key West, and three fall on the same Saturday.",
+          "A sailboat turned into a sleigh, a fishing boat with palm trees of light on the stern and, at the helm, a Santa in shorts. In the Keys, Christmas doesn't come down the street: it comes across the water. Starting Friday, Dec. 11, there are five lighted boat parades in three nights, from Key Largo to Stock Island, and three fall on the same Saturday.",
           "## Friday: Duck Key, the most intimate",
           "The boats wind through the key's canals and you watch up close from the marina at [Hawks Cay](https://www.hawkscay.com/christmas/), where there's live music. It's the one that lets you stand closest to the water, and it pays to come early to get a spot on the promenade.",
           "## Saturday: three at once",
           "You can't see all three. Key Largo sits at mile marker 100 of the Overseas Highway, Marathon around 50 and Key West at 0, so the night gets decided before you leave the house.",
           "In Key Largo the boats parade in a line along the bay. Marathon has the seniority: the Boot Key Harbor parade [reaches its 30th edition](https://floridakeysmarathon.com/event/30th-annual-boot-key-harbor-christmas-boat-parade/). And Key West adds the stroll, because before the boats pass you walk the Harbor Walk of Lights, with the whole old seaport lit up.",
+          "## Sunday: Stock Island, the marina one",
+          "The weekend wraps up at Key West's doorstep. [The Perry Hotel & Marina](https://www.perrykeywest.com/blog/key-west-christmas/) hosts the Stock Island parade on Sunday, Dec. 13: the party runs 3 to 8 p.m. and the boats head out at 6 p.m. around the marina, among the area's fishing boats and sailboats.",
           "## If you're watching from your own boat",
           "The show has a seafloor, and it's fragile. [Key Largo organizers](https://www.keylargoboatparade.com/important-information/) warn that damaging seagrass, hardbottom or coral, or harming a protected species, can bring a civil fine of up to $25,000, plus criminal penalties. At night, sea turtles, manatees and dolphins can't be seen until you're on top of them.",
           "A collision with a sea turtle or manatee must be reported immediately to the FWC hotline: 888-404-3922."
@@ -10064,9 +10081,14 @@
         {
           "n": "Key West Chamber of Commerce · Key West Holiday Fest, comunicado del 4 de noviembre de 2026",
           "u": "https://www.keywestchamber.org/latest-community-news/key-west-holiday-fest-brings-a-month-of-seasonal-magic-and-tropical-che"
+        },
+        {
+          "n": "The Perry Hotel & Marina · Christmas in Key West 2026",
+          "u": "https://www.perrykeywest.com/blog/key-west-christmas/"
         }
       ],
-      "arriba": 3
+      "arriba": 3,
+      "actualizada": "2026-12-01T12:45:00-05:00"
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
