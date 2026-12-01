@@ -59,6 +59,189 @@
       "muelle": false,
       "destacada": false,
       "fecha": "2026-12-01",
+      "autor": "Yolaxys Alvarez",
+      "scope": "cayos",
+      "id": "islamorada-alcaldesa-anna-richards",
+      "tema": "ciudad",
+      "publicada": "2026-12-01T16:00:00-05:00",
+      "foto": "mm-keys-cheeca-amanecer-palma.jpg",
+      "foto_pos": "50% 60%",
+      "foto_mm": false,
+      "foto_alt": "Una palma recortada contra un cielo de nubes al amanecer sobre la bahía en Islamorada",
+      "foto_pie": "Amanecer en Islamorada.",
+      "foto_pie_en": "Sunrise in Islamorada.",
+      "fuentes": [
+        {
+          "n": "Keys Weekly · Islamorada council has a new makeup and mayor",
+          "u": "https://keysweekly.com/42/islamorada-council-has-a-new-makeup-and-mayor/"
+        },
+        {
+          "n": "Keys Weekly · Islamorada council selects Anna Richards for vacant seat",
+          "u": "https://keysweekly.com/42/islamorada-council-selects-anna-richards-for-vacant-seat-after-greg-dully-drops-out"
+        },
+        {
+          "n": "Islamorada · Village Council",
+          "u": "https://islamorada.fl.us/27/Village-Council"
+        }
+      ],
+      "es": {
+        "titulo": "Islamorada estrena alcaldesa y una concejal nueva",
+        "bajada": "Anna Richards preside el concejo; Sue Miller llega con la idea de vigilar más el gasto.",
+        "toca": [
+          "Alcaldesa: Anna Richards. Vicealcaldesa: Sharon Mahoney, por segundo año.",
+          "Concejo: Richards, Mahoney, Don Horton, Steve Friedman y Sue Miller.",
+          "En Islamorada el alcalde lo eligen los propios concejales, por un año, y su papel es sobre todo ceremonial."
+        ],
+        "cuerpo": [
+          "Islamorada tiene alcaldesa. El concejo eligió a Anna Richards por 4 votos a 1, con la recién llegada Sue Miller como único voto en contra, después de jurar sus cargos el 17 de noviembre, [contó Keys Weekly](https://keysweekly.com/42/islamorada-council-has-a-new-makeup-and-mayor/). Sharon Mahoney repite como vicealcaldesa, esta vez por unanimidad.",
+          "Fue Don Horton, el alcalde del último año, quien propuso a Richards. Ella había llegado al concejo en febrero de 2025, escogida por sus colegas para cubrir el puesto que dejó Buddy Pinder; es copropietaria de una empresa de agrimensura y gestora certificada de zonas inundables, y en noviembre ganó la reelección.",
+          "En Islamorada el alcalde no gobierna el día a día, que está en manos del administrador de la villa: preside las sesiones y representa al municipio durante un año, [explica la villa](https://islamorada.fl.us/27/Village-Council).",
+          "## La recién llegada",
+          "Miller, vecina de toda la vida e involucrada en los asuntos de la villa desde su fundación, llegó con tareas propias: pidió una sesión especial para fijar las prioridades del año, un comité de finanzas para vigilar más el gasto, y separó para debate público seis puntos de la agenda que sumaban más de $4 millones. Según ella, los ocho candidatos de esta elección coincidían en lo esencial: el medioambiente, el gasto y la transparencia."
+        ]
+      },
+      "en": {
+        "titulo": "Islamorada has a new mayor and a new council member",
+        "bajada": "Anna Richards now leads the council; Sue Miller arrives promising closer watch on spending.",
+        "toca": [
+          "Mayor: Anna Richards. Vice mayor: Sharon Mahoney, for a second year.",
+          "Council: Richards, Mahoney, Don Horton, Steve Friedman and Sue Miller.",
+          "In Islamorada the council picks the mayor for one year, and the role is mostly ceremonial."
+        ],
+        "cuerpo": [
+          "Islamorada has a new mayor. The council chose Anna Richards by a 4-1 vote, with newcomer Sue Miller casting the lone no, after members were sworn in on Nov. 17, [Keys Weekly reported](https://keysweekly.com/42/islamorada-council-has-a-new-makeup-and-mayor/). Sharon Mahoney returns as vice mayor, this time unanimously.",
+          "Don Horton, mayor for the past year, nominated Richards. She joined the council in February 2025, chosen by her colleagues to fill the seat left by Buddy Pinder; she co-owns a surveying firm, is a licensed floodplain manager and won re-election in November.",
+          "In Islamorada the mayor does not run day-to-day affairs, which belong to the village manager: the mayor presides over meetings and represents the village for one year, [the village explains](https://islamorada.fl.us/27/Village-Council).",
+          "## The newcomer",
+          "Miller, a longtime resident involved in village affairs since its founding, arrived with her own agenda: a special meeting to set the year's priorities, a finance committee for closer spending oversight, and she pulled six consent items totaling more than $4 million for public discussion. She said the eight candidates this year agreed on the essentials: the environment, spending and transparency."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-01",
+      "autor": "Yolaxys Alvarez",
+      "scope": "cayos",
+      "id": "islamorada-canales-lower-matecumbe-restauracion",
+      "tema": "mar",
+      "publicada": "2026-12-01T15:55:00-05:00",
+      "foto": "mm-keys-cheeca-amanecer-sol.jpg",
+      "foto_pos": "50% 55%",
+      "foto_mm": false,
+      "foto_alt": "Amanecer sobre el agua en Islamorada, con un muelle largo en el horizonte",
+      "foto_pie": "Amanecer en Islamorada, a pocas millas de Lower Matecumbe Key.",
+      "foto_pie_en": "Sunrise in Islamorada, a few miles from Lower Matecumbe Key.",
+      "fuentes": [
+        {
+          "n": "Keys Weekly · Canals restoration project mostly complete in Islamorada",
+          "u": "https://keysweekly.com/42/canals-restoration-project-mostly-complete-in-islamorada/"
+        },
+        {
+          "n": "Islamorada · Canal Restoration",
+          "u": "https://islamorada.fl.us/234/Canal-Restoration"
+        }
+      ],
+      "es": {
+        "titulo": "Islamorada pone a correr el agua de sus canales",
+        "bajada": "Una obra de $8.9 millones conectó cuatro canales sin salida en Lower Matecumbe. El agua ya corre.",
+        "toca": [
+          "Canales 150, 151, 152 y 155: conectados y con agua en movimiento.",
+          "Canal 157, del lado del océano: quedó pendiente; la villa busca otra ruta bajo la U.S. 1.",
+          "La obra la pagaron por completo subvenciones estatales y federales."
+        ],
+        "cuerpo": [
+          "Durante años, el agua de cuatro canales de Lower Matecumbe Key no tenía a dónde ir. Eran canales sin salida, orientados de tal forma que la marea no los recorría, y el agua se estancaba. Ahora corre: la mayor parte de un proyecto de $8.9 millones está terminada, [según Keys Weekly](https://keysweekly.com/42/canals-restoration-project-mostly-complete-in-islamorada/).",
+          "Los canales 150, 151, 152 y 155 quedaron unidos por alcantarillas de concreto que pasan bajo Sandy Cove Avenue, tramos de Gulfview y Lake View y White Marlin Boulevard, del lado de la bahía de Florida. Las alcantarillas llevan barras de acero para que no se metan manatíes ni delfines.",
+          "Peter Frezza, el encargado de recursos ambientales de la villa, la llamó la obra más importante de sus 27 años de carrera, y contó que los canales restaurados se vuelven «una zona de vida» en un par de meses. Islamorada medirá la calidad del agua, las plantas del fondo y los peces para comparar el antes y el después.",
+          "## Lo que faltó",
+          "El canal 157, del lado del océano, cerca de Iroquois Drive, se quedó sin conectar. La tubería iba a cruzar bajo la Overseas Highway, cerca de la milla 74, pero los obreros encontraron problemas ambientales inesperados y venció el permiso de paso con la Florida Sea Base. «Se acabó el tiempo y es decepcionante», dijo Frezza. La villa buscará otro punto bajo la U.S. 1.",
+          "La obra, que la pagaron completa subvenciones estatales y federales, es la décima gran mejora de calidad del agua de Islamorada, y hay más en camino."
+        ]
+      },
+      "en": {
+        "titulo": "Islamorada gets its canals flowing again",
+        "bajada": "An $8.9 million project connected four dead-end canals on Lower Matecumbe. The water is moving.",
+        "toca": [
+          "Canals 150, 151, 152 and 155: connected, with water flowing.",
+          "Canal 157, on the ocean side: still pending; the village is looking for another route under U.S. 1.",
+          "State and federal grants paid for the whole project."
+        ],
+        "cuerpo": [
+          "For years, the water in four canals on Lower Matecumbe Key had nowhere to go. They were dead-end canals, oriented so the tide never ran through them, and the water went stagnant. Now it flows: most of an $8.9 million project is complete, [according to Keys Weekly](https://keysweekly.com/42/canals-restoration-project-mostly-complete-in-islamorada/).",
+          "Canals 150, 151, 152 and 155 are now linked by concrete culverts under Sandy Cove Avenue, parts of Gulfview and Lake View drives and White Marlin Boulevard, on the Florida Bay side. The culverts have steel bars to keep manatees and dolphins out.",
+          "Peter Frezza, the village's environmental resources manager, called it the most significant project of his 27-year career and said restored canals become \"a zone of life\" within a couple of months. Islamorada will track water quality, bottom plants and fish to compare before and after.",
+          "## What was left undone",
+          "Canal 157, on the ocean side near Iroquois Drive, was not connected. The pipe was to run under the Overseas Highway near mile marker 74, but crews hit unexpected environmental problems and an easement with the Florida Sea Base expired. \"Time ran out and it is disappointing,\" Frezza said. The village will look for another spot under U.S. 1.",
+          "Fully paid for by state and federal grants, the project is Islamorada's tenth major water-quality improvement, with more on the way."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-01",
+      "autor": "Yolaxys Alvarez",
+      "scope": "cayos",
+      "id": "monroe-impuesto-hospedaje-enmienda-3",
+      "tema": "bolsillo",
+      "publicada": "2026-12-01T15:50:00-05:00",
+      "foto": "mm-keys-cheeca-playa.jpg",
+      "foto_pos": "50% 70%",
+      "foto_mm": false,
+      "foto_alt": "Un hotel frente al mar en Islamorada, con palmeras, un tiki y un muelle largo al fondo",
+      "foto_pie": "Un hotel en Islamorada. Quien duerme en los Cayos ya paga un 5% extra por noche al condado.",
+      "foto_pie_en": "A hotel in Islamorada. Overnight visitors to the Keys already pay the county an extra 5% a night.",
+      "fuentes": [
+        {
+          "n": "Key West Citizen · Monroe County eyes bed tax hike, broader uses to plug revenue gap",
+          "u": "https://www.keysnews.com/news/government/monroe-county-eyes-bed-tax-hike-broader-uses-to-plug-revenue-gap/article_cc597fdf-7606-4c1d-b9bb-eb0917cb9db1.html"
+        }
+      ],
+      "es": {
+        "titulo": "Dormir en los Cayos podría costar un 1% más",
+        "bajada": "Monroe busca en el impuesto de hospedaje el dinero que le quitará la Enmienda 3.",
+        "toca": [
+          "Hoy: 4% para promoción turística y 1% para compra de tierras y vivienda asequible.",
+          "La propuesta: 1% más, hasta el 6% que permite la ley estatal.",
+          "Antes de cobrarlo, tiene que aprobarlo el votante; el condado piensa preguntarlo en el otoño de 2028.",
+          "¿Qué cambia la Enmienda 3? Te lo explicamos en [esta nota](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
+        ],
+        "cuerpo": [
+          "La Comisión de Monroe ya tiene un plan para el hueco que dejará la Enmienda 3: que lo pague, en parte, el turista. Los comisionados ordenaron a su personal prepararse para cobrar un 1% adicional en el impuesto de hospedaje y buscar usos más amplios para ese dinero, [informó el Key West Citizen](https://www.keysnews.com/news/government/monroe-county-eyes-bed-tax-hike-broader-uses-to-plug-revenue-gap/article_cc597fdf-7606-4c1d-b9bb-eb0917cb9db1.html).",
+          "La cuenta del condado es de unos $9 millones al año sin tocar lo que hoy financia la publicidad de los Cayos, y el plan sumaría parte de los sobrantes anuales del Consejo de Desarrollo Turístico (TDC).",
+          "El hueco viene de la enmienda que los votantes aprobaron el 3 de noviembre: la exención de las viviendas principales sube de $50,000 a $150,000 en 2027 y a $250,000 en 2028. Para el dueño de casa es un alivio; para el condado, menos dinero de impuestos a la propiedad.",
+          "## Lo que paga quien se hospeda",
+          "Hoy, cada noche en un hotel o un alquiler vacacional de los Cayos lleva un 4% que paga la promoción turística y las obras del TDC, y otro 1% para comprar tierras y construir vivienda asequible. Con el nuevo punto se llegaría al 6%, el máximo que permite Florida.",
+          "Nada de eso es inmediato. El aumento necesita el voto de los residentes, y el condado planea llevarlo a las urnas en el otoño de 2028. Además, pedirá a los legisladores estatales que ese dinero pueda pagar el mantenimiento de rampas de botes, muelles de amarre, parques, piscinas y arrecifes, y también gastos de seguridad pública y emergencias ligados al turismo."
+        ]
+      },
+      "en": {
+        "titulo": "A night in the Keys could cost 1% more",
+        "bajada": "Monroe is looking to the lodging tax for the money Amendment 3 will take away.",
+        "toca": [
+          "Today: 4% for tourism marketing and 1% for land purchases and affordable housing.",
+          "The proposal: 1% more, up to the 6% state law allows.",
+          "Voters must approve it first; the county plans to ask in fall 2028.",
+          "What does Amendment 3 change? We explain it in [this story](https://miamimagicapp.com/news/enmienda-3-condado-presupuesto)."
+        ],
+        "cuerpo": [
+          "The Monroe County Commission already has a plan for the gap Amendment 3 will leave: have visitors cover part of it. Commissioners directed staff to prepare to collect an additional 1% in lodging tax and to seek broader uses for the money, [the Key West Citizen reported](https://www.keysnews.com/news/government/monroe-county-eyes-bed-tax-hike-broader-uses-to-plug-revenue-gap/article_cc597fdf-7606-4c1d-b9bb-eb0917cb9db1.html).",
+          "The county estimates about $9 million a year without touching what now funds Keys advertising, and the plan would add part of the Tourist Development Council's (TDC) annual surpluses.",
+          "The gap comes from the amendment voters approved on Nov. 3: the homestead exemption rises from $50,000 to $150,000 in 2027 and to $250,000 in 2028. For homeowners it is relief; for the county, less property tax revenue.",
+          "## What overnight guests pay",
+          "Today, every night in a Keys hotel or vacation rental carries 4% for TDC marketing and projects and another 1% to buy land and build affordable housing. The new point would bring it to 6%, the maximum Florida allows.",
+          "None of it is immediate. The increase needs residents' votes, and the county plans to put it on the ballot in fall 2028. It will also ask state lawmakers to let the money pay for upkeep of boat ramps, mooring fields, parks, pools and reefs, plus tourism-related public safety and emergency costs."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-01",
       "publicada": "2026-12-01T14:35:00-05:00",
       "autor": "Yolaxys Alvarez",
       "id": "all-star-nba-2028-miami-kaseya",
