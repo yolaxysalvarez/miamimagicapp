@@ -57,6 +57,85 @@
   "videos": [],
   "notas": [
     {
+      "id": "pigeon-key-cayo-obreros-ferrocarril",
+      "scope": "cayos",
+      "tema": "historia",
+      "hamaca": false,
+      "destacada": false,
+      "fecha": "2026-12-02",
+      "publicada": "2026-12-02T12:40:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "fk-pigeon-key-aerea-1982.jpg",
+      "foto_alt": "Vista aérea de Pigeon Key bajo el puente viejo de Seven Mile, rodeado de agua turquesa",
+      "foto_pie": "Pigeon Key bajo el puente viejo, en 1982. Foto: State Archives of Florida, Florida Memory.",
+      "foto_pie_en": "Pigeon Key beneath the old bridge, 1982. Photo: State Archives of Florida, Florida Memory.",
+      "foto_mm": false,
+      "fuentes": [
+        {
+          "n": "Pigeon Key Foundation · Visítanos",
+          "u": "https://pigeonkey.net/about/visit-us"
+        },
+        {
+          "n": "Keys Weekly · Keys History: A Pigeon Key story (Brad Bertelli)",
+          "u": "https://keysweekly.com/42/keys-history-a-pigeon-key-story/"
+        },
+        {
+          "n": "Fotos: State Archives of Florida, Florida Memory",
+          "u": "https://www.floridamemory.com/items/show/147430"
+        }
+      ],
+      "es": {
+        "etiqueta": "HISTORIA",
+        "titulo": "Pigeon Key, el cayo donde vivían los que hicieron el tren",
+        "bajada": "Un islote de cinco acres bajo el puente viejo de Marathon guarda el campamento del ferrocarril de Flagler, y se visita.",
+        "toca": [
+          "Abre los 7 días, de 9:00 a.m. a 4:00 p.m., si el tiempo lo permite, según la [Pigeon Key Foundation](https://pigeonkey.net/about/visit-us).",
+          "Los tours salen del centro de visitantes y tienda, en el 1090 Overseas Highway, Marathon.",
+          "Estacionamiento en Knight's Key: al final del puente (MM 48) o en el centro de visitantes (MM 47), del lado del océano.",
+          "También se llega a pie o en bicicleta por el puente viejo: son unas dos millas desde Marathon."
+        ],
+        "cuerpo": [
+          "Desde el Seven Mile Bridge nuevo se ve abajo, a la derecha si vas hacia Key West: un islote verde con casitas de madera pegado al puente viejo. Es Pigeon Key, y allí vivieron los hombres que tendieron el ferrocarril de Henry Flagler sobre el mar.",
+          "El islote se midió en 1908 y enseguida se levantó un campamento para los obreros, con dormitorios, comedor y un almacén de cemento, según cuenta el historiador Brad Bertelli en [Keys Weekly](https://keysweekly.com/42/keys-history-a-pigeon-key-story/). Desde ahí se trabajó en el tramo más largo de la obra, el puente de siete millas, hasta que el tren llegó a Key West en 1912.",
+          "::img fk-pigeon-key-campamento.jpg|El campamento de construcción en Pigeon Key. Foto: State Archives of Florida, Florida Memory.",
+          "La vida en el cayo no era fácil. El huracán de octubre de 1909 pasó por encima del campamento, y las fotos de esos días muestran las barracas deshechas entre escombros.",
+          "::img fk-pigeon-key-huracan-1909.jpg|Pigeon Key después del huracán del 10 de octubre de 1909. Foto: State Archives of Florida, Florida Memory.",
+          "Terminada la obra, Pigeon Key siguió siendo de la vía: allí se quedaron los que cuidaban el puente, en el comedor y las casas que todavía están en pie. Cuando el tren dejó de pasar, el puente se convirtió en carretera, y el islote siguió debajo, mirando pasar los autos.",
+          "::img fk-pigeon-key-comedor.jpg|El comedor que Flagler construyó para sus cuadrillas. Foto: State Archives of Florida, Florida Memory.",
+          "::img fk-pigeon-key-tren-1926.jpg|La vía llegando a Pigeon Key, en 1926. Foto: State Archives of Florida, Florida Memory.",
+          "::img fk-pigeon-key-aerea-1954.jpg|Pigeon Key desde el aire, en 1954. Foto: State Archives of Florida, Florida Memory.",
+          "## Cómo verlo hoy",
+          "La Pigeon Key Foundation cuida el islote y organiza las visitas, con recorrido por los edificios y un pequeño museo del ferrocarril. Los tours salen del centro de visitantes en el 1090 Overseas Highway, en Marathon, y el islote abre todos los días de 9:00 a.m. a 4:00 p.m., si el tiempo lo permite, según su [página de visita](https://pigeonkey.net/about/visit-us). Quien prefiera llegar por su cuenta puede caminar o pedalear las dos millas del puente viejo, con el agua a los dos lados.",
+          "::img fk-pigeon-key-trencito-puente-viejo.jpg|El tren de visitantes sobre el puente viejo. Foto: State Archives of Florida, Florida Memory."
+        ]
+      },
+      "en": {
+        "etiqueta": "HISTORY",
+        "titulo": "Pigeon Key, the island where the railroad builders lived",
+        "bajada": "A five-acre islet beneath Marathon's old bridge still holds Flagler's railroad camp, and you can visit it.",
+        "toca": [
+          "Open 7 days a week, 9:00 a.m. to 4:00 p.m., weather permitting, according to the [Pigeon Key Foundation](https://pigeonkey.net/about/visit-us).",
+          "Tours leave from the visitors center and gift shop at 1090 Overseas Highway, Marathon.",
+          "Parking on Knight's Key: at the end of the bridge (MM 48) or at the visitors center (MM 47), on the ocean side.",
+          "You can also walk or bike the old bridge: about two miles from Marathon."
+        ],
+        "cuerpo": [
+          "From the new Seven Mile Bridge you can see it below, on the right as you head to Key West: a green islet with little wooden houses tucked against the old bridge. That is Pigeon Key, where the men who laid Henry Flagler's railroad across the sea lived.",
+          "The island was surveyed in 1908 and a camp for the workers went up right away, with dormitories, a mess hall and a cement warehouse, as historian Brad Bertelli tells it in [Keys Weekly](https://keysweekly.com/42/keys-history-a-pigeon-key-story/). From there crews worked on the longest stretch of the job, the seven-mile bridge, until the train reached Key West in 1912.",
+          "::img fk-pigeon-key-campamento.jpg|The construction camp on Pigeon Key. Photo: State Archives of Florida, Florida Memory.",
+          "Life on the island was not easy. The October 1909 hurricane swept over the camp, and photos from those days show the barracks torn apart among the debris.",
+          "::img fk-pigeon-key-huracan-1909.jpg|Pigeon Key after the hurricane of October 10, 1909. Photo: State Archives of Florida, Florida Memory.",
+          "Once the work was done, Pigeon Key stayed with the line: the men who tended the bridge lived there, in the dining hall and houses that still stand. When the trains stopped, the bridge became a highway, and the islet stayed below, watching the cars go by.",
+          "::img fk-pigeon-key-comedor.jpg|The dining hall Flagler built for his crews. Photo: State Archives of Florida, Florida Memory.",
+          "::img fk-pigeon-key-tren-1926.jpg|The track approaching Pigeon Key, 1926. Photo: State Archives of Florida, Florida Memory.",
+          "::img fk-pigeon-key-aerea-1954.jpg|Pigeon Key from the air, 1954. Photo: State Archives of Florida, Florida Memory.",
+          "## How to see it today",
+          "The Pigeon Key Foundation looks after the island and runs the visits, with a walk through the buildings and a small railroad museum. Tours leave from the visitors center at 1090 Overseas Highway in Marathon, and the island is open daily from 9:00 a.m. to 4:00 p.m., weather permitting, per its [visit page](https://pigeonkey.net/about/visit-us). If you would rather get there on your own, you can walk or bike the two miles of the old bridge, with water on both sides.",
+          "::img fk-pigeon-key-trencito-puente-viejo.jpg|The visitor train on the old bridge. Photo: State Archives of Florida, Florida Memory."
+        ]
+      }
+    },
+    {
       "id": "vizcaya-villa-que-miami-heredo",
       "scope": "miami",
       "tema": "cultura",
