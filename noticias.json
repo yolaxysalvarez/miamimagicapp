@@ -57,6 +57,71 @@
   "videos": [],
   "notas": [
     {
+      "id": "vizcaya-villa-que-miami-heredo",
+      "scope": "miami",
+      "tema": "cultura",
+      "hamaca": true,
+      "destacada": false,
+      "fecha": "2026-12-02",
+      "publicada": "2026-12-02T07:55:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-vizcaya-1.jpg",
+      "foto_alt": "Vista aérea de la villa de Vizcaya junto a la Bahía Biscayne, con Brickell al fondo",
+      "foto_pie": "Vizcaya frente a la bahía, con Brickell al fondo.",
+      "foto_pie_en": "Vizcaya on the bay, with Brickell behind it.",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "Vizcaya Museum and Gardens · Horarios y entradas",
+          "u": "https://vizcaya.org/welcome/"
+        },
+        {
+          "n": "Vizcaya Museum and Gardens · Planifica tu visita",
+          "u": "https://vizcaya.org/visit-2/planning-your-visit/"
+        },
+        {
+          "n": "Vizcaya Museum and Gardens",
+          "u": "https://vizcaya.org/"
+        }
+      ],
+      "es": {
+        "etiqueta": "PLAN",
+        "titulo": "Vizcaya, la villa que Miami heredó",
+        "bajada": "Una casa de invierno de 1916 frente a la bahía, hoy museo y jardines abiertos casi todos los días.",
+        "toca": [
+          "Abre todos los días menos los martes, de 9:30 a.m. a 4:30 p.m.; cierra también en Thanksgiving y Navidad, según [vizcaya.org](https://vizcaya.org/welcome/).",
+          "Las entradas se compran en línea: no se venden en la puerta, y valen para cualquier hora del día que elijas.",
+          "Estacionamiento gratis en el lugar, en 3251 S. Miami Ave., y la estación Vizcaya del Metrorail queda al lado.",
+          "Los domingos a las 11:00 a.m. hay recorrido por Vizcaya Village, al cruzar la calle; las visitas guiadas por la casa principal están en pausa."
+        ],
+        "cuerpo": [
+          "Cuando James Deering terminó su casa de invierno en 1916, Miami era apenas un pueblo. El heredero de International Harvester quiso una villa a la italiana frente a la Bahía Biscayne, y para eso juntó al arquitecto F. Burrall Hoffman, al diseñador Paul Chalfin y al paisajista Diego Suarez. El resultado fue una casa llena de antigüedades europeas rodeada de jardines formales que bajan hasta el agua.",
+          "Deering la disfrutó menos de diez años. Tras su muerte en 1925 y el huracán de 1926, la propiedad pasó por años difíciles hasta que el condado de Miami-Dade la compró en 1952 y la abrió como museo. Desde entonces es uno de los lugares donde Miami se reconoce: ha servido de escenario para películas, recibió una visita papal y es la foto obligada de quinceañeras y novias.",
+          "## Cómo verla hoy",
+          "La visita es libre, a tu ritmo: se recorre la casa principal y después los jardines, con la barcaza de piedra frente a la bahía y el mirador del jardín como paradas que nadie se salta. Según el museo, las esculturas de pavos reales de Gaston Lachaise [volvieron al Jardín Marino](https://vizcaya.org/) por primera vez en más de 30 años.",
+          "Hay que comprar la entrada antes de llegar, porque [en la puerta no se venden](https://vizcaya.org/yours-truly-tag/purchase/). La entrada general vale para cualquier momento del día elegido, sin turno fijo, y el museo abre de miércoles a lunes, de 9:30 a.m. a 4:30 p.m., de acuerdo con su [página de visita](https://vizcaya.org/welcome/). Para llegar sin preocuparse por el auto, el Metrorail para justo al lado, en la estación Vizcaya."
+        ]
+      },
+      "en": {
+        "etiqueta": "PLAN",
+        "titulo": "Vizcaya, the villa Miami inherited",
+        "bajada": "A 1916 winter home on the bay, now a museum and gardens open almost every day.",
+        "toca": [
+          "Open every day except Tuesdays, 9:30 a.m. to 4:30 p.m.; also closed on Thanksgiving and Christmas, according to [vizcaya.org](https://vizcaya.org/welcome/).",
+          "Tickets are sold online only, not at the door, and are good for any time on the day you pick.",
+          "Free on-site parking at 3251 S. Miami Ave., and Metrorail's Vizcaya station is right next door.",
+          "On Sundays at 11:00 a.m. there is a walking tour of Vizcaya Village, across the street; guided tours of the main house are on hold."
+        ],
+        "cuerpo": [
+          "When James Deering finished his winter home in 1916, Miami was barely a town. The International Harvester heir wanted an Italian-style villa on Biscayne Bay, and brought together architect F. Burrall Hoffman, designer Paul Chalfin and landscape architect Diego Suarez. The result was a house full of European antiques, surrounded by formal gardens that step down to the water.",
+          "Deering enjoyed it for less than ten years. After his death in 1925 and the 1926 hurricane, the estate went through hard years until Miami-Dade County bought it in 1952 and opened it as a museum. Since then it has become one of the places where Miami sees itself: a film set, the site of a papal visit, and the must-have backdrop for quinceañeras and brides.",
+          "## How to see it today",
+          "The visit is self-guided, at your own pace: the main house first, then the gardens, with the stone barge facing the bay and the garden mound as the stops nobody skips. According to the museum, Gaston Lachaise's peacock sculptures have [returned to the Marine Garden](https://vizcaya.org/) for the first time in more than 30 years.",
+          "Buy your ticket before you go, because [they are not sold at the door](https://vizcaya.org/yours-truly-tag/purchase/). General admission is good any time on the chosen day, with no set entry slot, and the museum is open Wednesday through Monday, 9:30 a.m. to 4:30 p.m., per its [visit page](https://vizcaya.org/welcome/). To skip the car altogether, Metrorail stops right next door at Vizcaya station."
+        ]
+      }
+    },
+    {
       "hamaca": false,
       "muelle": false,
       "destacada": false,

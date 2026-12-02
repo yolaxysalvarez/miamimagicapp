@@ -1,6 +1,6 @@
 {
  "_como_usar": "Este archivo cambia los lugares de la guía sin pasar por Apple. Funciona por id: si el id YA EXISTE, corrige solo los campos que pongas y el resto se queda igual; si el id es NUEVO y lleva \"name\", AÑADE el lugar a su sección; \"active\": false lo quita de la guía sin borrarlo de aquí. Sube el archivo a GitHub y lo ven iPhone, Android y web la próxima vez que se abra la app. Cambia 'updated' cada vez.",
- "updated": "2026-11-27",
+ "updated": "2026-12-02",
  "_campos": "Los más usados: photo_url (el video de YouTube de la ficha), hrs y hrs_es (horario), addr (dirección), price ($ a $$$$), link (sitio web), desc y desc_es (la descripción), pnote y pnote_es (el aviso en amarillo). Solo para lugares nuevos: zone (little-havana, brickell, south-beach…), photo (fotos/….jpg para la tarjeta) y top (true = sale primero).",
  "_secciones": "restaurantes, hoteles, noche, playas, museos, lugares, teatros, parques, compras, cafes, ninos, galerias, excursiones, conciertos, estadios, botes, lujo, cruceros, cines, aeropuertos",
  "_app": {
@@ -1200,6 +1200,10 @@
   },
   "pl10": {
    "link": ""
+  },
+  "pl4": {
+   "pnote": "Vizcaya has stood in for period Europe on screen for decades and hosted a papal visit and a summit of the Americas. The stone barge and the garden mound are the two shots everyone comes for. <a href=\"https://www.miamimagicapp.com/news/vizcaya-villa-que-miami-heredo\" onclick=\"if(window.mmNewsOpen){mmNewsOpen('vizcaya-villa-que-miami-heredo');return false}\" style=\"font-weight:700;text-decoration:underline\">Read the story in Miami Magic News →</a>",
+   "pnote_es": "Vizcaya ha hecho de Europa de época en pantalla durante décadas, y recibió una visita papal y una cumbre de las Américas. La barcaza de piedra y el mirador del jardín son las dos fotos que todos buscan. <a href=\"https://www.miamimagicapp.com/noticias/vizcaya-villa-que-miami-heredo\" onclick=\"if(window.mmNewsOpen){mmNewsOpen('vizcaya-villa-que-miami-heredo');return false}\" style=\"font-weight:700;text-decoration:underline\">Lee la historia en Miami Magic News →</a>"
   }
  },
  "teatros": {
