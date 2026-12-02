@@ -57,6 +57,79 @@
   "videos": [],
   "notas": [
     {
+      "id": "hemingway-casa-key-west-gatos",
+      "scope": "cayos",
+      "tema": "historia",
+      "hamaca": true,
+      "destacada": false,
+      "fecha": "2026-12-02",
+      "publicada": "2026-12-02T17:24:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "fk-hemingway-casa-desde-faro.jpg",
+      "foto_alt": "La casa de Hemingway entre árboles, vista desde lo alto del faro de Key West, con un trencito de turistas en la calle Whitehead",
+      "foto_pie": "La casa de Hemingway vista desde el faro de Key West. Foto: State Archives of Florida, Florida Memory.",
+      "foto_pie_en": "Hemingway's house seen from the Key West Lighthouse. Photo: State Archives of Florida, Florida Memory.",
+      "foto_mm": false,
+      "fuentes": [
+        {
+          "n": "Ernest Hemingway Home & Museum",
+          "u": "https://hemingwayhome.com/"
+        },
+        {
+          "n": "Florida Keys & Key West · Hemingway en Key West",
+          "u": "https://fla-keys.com/keysvoices/?p=17711"
+        },
+        {
+          "n": "Fotos: State Archives of Florida, Florida Memory",
+          "u": "https://www.floridamemory.com/"
+        }
+      ],
+      "es": {
+        "etiqueta": "HISTORIA",
+        "titulo": "La casa de Hemingway en Key West",
+        "bajada": "Vivió y escribió allí casi toda la década de 1930. Hoy es museo, con gatos de seis dedos y la primera piscina de la isla.",
+        "toca": [
+          "Abre todos los días de 9:00 a.m. a 5:00 p.m., según [su sitio](https://hemingwayhome.com/); algunos días cierra antes por eventos privados, así que conviene revisarlo antes de ir.",
+          "Está en el 907 de Whitehead Street, frente al faro de Key West, en Old Town.",
+          "Los gatos viven en la casa y en el jardín: se ven durante toda la visita."
+        ],
+        "cuerpo": [
+          "Frente al faro de Key West, en el 907 de Whitehead Street, sigue en pie la casa de piedra donde Ernest Hemingway vivió y escribió de 1931 a 1939. Había llegado a la isla en 1928, en el ferry desde La Habana, con su segunda esposa, Pauline Pfeiffer, y tras unos años en casas alquiladas se mudaron a esta villa de estilo colonial levantada en 1851.",
+          "Las mañanas eran para escribir, en el estudio del segundo piso junto a la casa. Ahí trabajó buena parte de su obra de esos años, incluida *To Have and Have Not*, la novela que transcurre en Key West. Las tardes eran para el mar y para el bar de su amigo Joe Russell, Sloppy Joe's, que entonces quedaba en el 428 de Greene Street, donde hoy está Captain Tony's, como recuerda la [oficina de turismo de los Cayos](https://fla-keys.com/keysvoices/?p=17711).",
+          "::img fk-hemingway-marlin-sloppy-joe.jpg|Hemingway, a la izquierda, y Joe Russell, Sloppy Joe, con una pesca de marlines en Key West, en los años 30. Foto: State Archives of Florida, Florida Memory.",
+          "En el jardín está la piscina, la primera que tuvo la isla, cavada en la roca coralina a finales de esa década. Costó unos 20,000 dólares de la época, una fortuna, y su historia todavía se cuenta en cada recorrido.",
+          "::img fk-hemingway-gatos-piscina.jpg|Gatos junto a la piscina de la casa. Foto: State Archives of Florida, Florida Memory.",
+          "Los otros dueños de la casa son los gatos. Según el museo, un capitán de barco le regaló a Hemingway una gata blanca de seis dedos, Snow White, y algunos de los gatos que viven hoy en la propiedad descienden de ella.",
+          "::img fk-hemingway-casa-postal.jpg|La fachada y la fuente del jardín, en una postal antigua. Foto: State Archives of Florida, Florida Memory.",
+          "Hemingway dejó Key West a finales de 1939, pero la casa siguió siendo suya hasta su muerte, en 1961. Abrió como museo en 1964 y desde 1968 es Monumento Histórico Nacional.",
+          "::img fk-hemingway-casa-jardin.jpg|La casa entre los árboles del jardín. Foto: State Archives of Florida, Florida Memory."
+        ]
+      },
+      "en": {
+        "etiqueta": "HISTORY",
+        "titulo": "Hemingway's house in Key West",
+        "bajada": "He lived and wrote there for most of the 1930s. Today it is a museum, with six-toed cats and the island's first swimming pool.",
+        "toca": [
+          "Open daily from 9:00 a.m. to 5:00 p.m., according to [its website](https://hemingwayhome.com/); it sometimes closes early for private events, so check before you go.",
+          "It is at 907 Whitehead Street, across from the Key West Lighthouse, in Old Town.",
+          "The cats live in the house and garden: you will see them throughout the visit."
+        ],
+        "cuerpo": [
+          "Across from the Key West Lighthouse, at 907 Whitehead Street, stands the stone house where Ernest Hemingway lived and wrote from 1931 to 1939. He had arrived on the island in 1928, on the ferry from Havana, with his second wife, Pauline Pfeiffer, and after a few years in rented homes they moved into this colonial-style villa built in 1851.",
+          "Mornings were for writing, in the second-floor studio beside the house. He worked there on much of his writing from those years, including *To Have and Have Not*, the novel set in Key West. Afternoons were for the sea and for his friend Joe Russell's bar, Sloppy Joe's, which then stood at 428 Greene Street, where Captain Tony's is today, as the [Florida Keys tourism office](https://fla-keys.com/keysvoices/?p=17711) recalls.",
+          "::img fk-hemingway-marlin-sloppy-joe.jpg|Hemingway, left, and Joe Russell, Sloppy Joe, with a catch of marlin in Key West, in the 1930s. Photo: State Archives of Florida, Florida Memory.",
+          "In the garden is the pool, the first the island ever had, dug into the coral rock at the end of that decade. It cost about $20,000 at the time, a fortune, and its story is still told on every tour.",
+          "::img fk-hemingway-gatos-piscina.jpg|Cats by the house's pool. Photo: State Archives of Florida, Florida Memory.",
+          "The house's other owners are the cats. According to the museum, a ship's captain gave Hemingway a white six-toed cat, Snow White, and some of the cats living on the property today descend from her.",
+          "::img fk-hemingway-casa-postal.jpg|The facade and the garden fountain, on an old postcard. Photo: State Archives of Florida, Florida Memory.",
+          "Hemingway left Key West at the end of 1939, but the house stayed his until his death in 1961. It opened as a museum in 1964 and has been a National Historic Landmark since 1968.",
+          "::img fk-hemingway-casa-jardin.jpg|The house among the garden trees. Photo: State Archives of Florida, Florida Memory."
+        ]
+      },
+      "ultima": 2,
+      "arriba": 1
+    },
+    {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
       "scope": "cayos",
       "tema": "historia",
@@ -162,8 +235,8 @@
           "::img fk-pigeon-key-trencito-puente-viejo.jpg|The visitor train on the old bridge, 2006. Photo: State Archives of Florida, Florida Memory."
         ]
       },
-      "arriba": 1,
-      "ultima": 2,
+      "arriba": 2,
+      "ultima": 3,
       "actualizada": "2026-12-02T13:25:00-05:00"
     },
     {
@@ -374,8 +447,8 @@
           "Miller, a longtime resident involved in village affairs since its founding, arrived with her own agenda: a special meeting to set the year's priorities, a finance committee for closer spending oversight, and she pulled six consent items totaling more than $4 million for public discussion. She said the eight candidates this year agreed on the essentials: the environment, spending and transparency."
         ]
       },
-      "ultima": 10,
-      "arriba": 4
+      "ultima": 11,
+      "arriba": 5
     },
     {
       "hamaca": false,
@@ -437,8 +510,8 @@
           "Fully paid for by state and federal grants, the project is Islamorada's tenth major water-quality improvement, with more on the way."
         ]
       },
-      "ultima": 7,
-      "arriba": 3
+      "ultima": 8,
+      "arriba": 4
     },
     {
       "hamaca": false,
@@ -498,8 +571,8 @@
           "None of it is immediate. The increase needs residents' votes, and the county plans to put it on the ballot in fall 2028. It will also ask state lawmakers to let the money pay for upkeep of boat ramps, mooring fields, parks, pools and reefs, plus tourism-related public safety and emergency costs."
         ]
       },
-      "ultima": 3,
-      "arriba": 2
+      "ultima": 4,
+      "arriba": 3
     },
     {
       "hamaca": false,
@@ -708,7 +781,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 4
+      "ultima": 5
     },
     {
       "hamaca": false,
@@ -1539,7 +1612,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 8
+      "ultima": 9
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -1634,7 +1707,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 13
+      "ultima": 14
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -1783,7 +1856,7 @@
           "u": "https://www.monroecounty-fl.gov/100/Card-Sound-Toll-Authority"
         }
       ],
-      "ultima": 16
+      "ultima": 17
     },
     {
       "id": "mia-aeropuerto-como-llegar-south-beach-brickell-portmiami",
@@ -1881,7 +1954,7 @@
         }
       ],
       "actualizada": "2026-11-28T11:40:00-05:00",
-      "ultima": 17
+      "ultima": 18
     },
     {
       "id": "miami-key-west-en-autobus-ruta-301-lower-keys-shuttle",
@@ -1957,7 +2030,7 @@
           "u": "https://ridefreebee.com/service-areas/islamorada"
         }
       ],
-      "ultima": 15
+      "ultima": 16
     },
     {
       "id": "miami-key-west-en-auto-paradas-peajes",
@@ -2749,7 +2822,7 @@
           "u": "https://citibikemiami.com"
         }
       ],
-      "ultima": 6
+      "ultima": 7
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -4192,7 +4265,7 @@
       },
       "foto_mm": false,
       "actualizada": "2026-11-20T21:45:00-05:00",
-      "arriba": 7
+      "arriba": 8
     },
     {
       "id": "mr-bean-coffee-shop-the-falls-cafe-para-quedarse",
@@ -4583,7 +4656,7 @@
         }
       ],
       "desarrollo": false,
-      "arriba": 9,
+      "arriba": 10,
       "es": {
         "etiqueta": "LAS REGLAS",
         "titulo": "Key West tendrá 100 boyas de amarre nuevas, y con ellas llega el límite de 90 días para anclar",
@@ -7621,7 +7694,7 @@
           "u": "https://obamacarefacts.com/open-enrollment-2027-dates-and-deadlines/"
         }
       ],
-      "ultima": 14
+      "ultima": 15
     },
     {
       "id": "fpl-cargo-huracan-2027",
@@ -8026,7 +8099,7 @@
       ],
       "actualizada": "2026-11-29T00:55:00-05:00",
       "serie": "artweek",
-      "ultima": 5
+      "ultima": 6
     },
     {
       "id": "mercado-miami-dade-dos-velocidades",
@@ -8693,7 +8766,7 @@
       "foto_pie": "Las calles de Old Town, en Key West, desde el aire.",
       "foto_pie_en": "The streets of Old Town, Key West, from the air.",
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "arriba": 5
+      "arriba": 6
     },
     {
       "id": "cayos-santuario-anclaje-2027",
@@ -8847,7 +8920,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 12
+      "ultima": 13
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -9693,7 +9766,7 @@
       "foto_mm": false,
       "actualizada": "2026-11-20T15:55:00-05:00",
       "tambien": 3,
-      "arriba": 10
+      "arriba": 11
     },
     {
       "id": "larry-penny-thompson-park",
@@ -10459,7 +10532,7 @@
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
       "arriba": 2,
-      "ultima": 9
+      "ultima": 10
     },
     {
       "id": "manaties-noviembre-botes-despacio",
@@ -10719,7 +10792,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 11
+      "ultima": 12
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
