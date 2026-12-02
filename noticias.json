@@ -133,7 +133,9 @@
           "The Pigeon Key Foundation looks after the island and runs the visits, with a walk through the buildings and a small railroad museum. Tours leave from the visitors center at 1090 Overseas Highway in Marathon, and the island is open daily from 9:00 a.m. to 4:00 p.m., weather permitting, per its [visit page](https://pigeonkey.net/about/visit-us). If you would rather get there on your own, you can walk or bike the two miles of the old bridge, with water on both sides.",
           "::img fk-pigeon-key-trencito-puente-viejo.jpg|The visitor train on the old bridge. Photo: State Archives of Florida, Florida Memory."
         ]
-      }
+      },
+      "arriba": 1,
+      "ultima": 1
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -343,8 +345,8 @@
           "Miller, a longtime resident involved in village affairs since its founding, arrived with her own agenda: a special meeting to set the year's priorities, a finance committee for closer spending oversight, and she pulled six consent items totaling more than $4 million for public discussion. She said the eight candidates this year agreed on the essentials: the environment, spending and transparency."
         ]
       },
-      "ultima": 9,
-      "arriba": 3
+      "ultima": 10,
+      "arriba": 4
     },
     {
       "hamaca": false,
@@ -406,8 +408,8 @@
           "Fully paid for by state and federal grants, the project is Islamorada's tenth major water-quality improvement, with more on the way."
         ]
       },
-      "ultima": 6,
-      "arriba": 2
+      "ultima": 7,
+      "arriba": 3
     },
     {
       "hamaca": false,
@@ -467,8 +469,8 @@
           "None of it is immediate. The increase needs residents' votes, and the county plans to put it on the ballot in fall 2028. It will also ask state lawmakers to let the money pay for upkeep of boat ramps, mooring fields, parks, pools and reefs, plus tourism-related public safety and emergency costs."
         ]
       },
-      "ultima": 1,
-      "arriba": 1
+      "ultima": 2,
+      "arriba": 2
     },
     {
       "hamaca": false,
@@ -677,7 +679,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 2
+      "ultima": 3
     },
     {
       "hamaca": false,
@@ -1158,7 +1160,7 @@
       "actualizada": "2026-12-02T12:45:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 3
+      "ultima": 4
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -1490,7 +1492,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 7
+      "ultima": 8
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -1585,7 +1587,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 12
+      "ultima": 13
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -1734,7 +1736,7 @@
           "u": "https://www.monroecounty-fl.gov/100/Card-Sound-Toll-Authority"
         }
       ],
-      "ultima": 16
+      "ultima": 17
     },
     {
       "id": "mia-aeropuerto-como-llegar-south-beach-brickell-portmiami",
@@ -1832,7 +1834,7 @@
         }
       ],
       "actualizada": "2026-11-28T11:40:00-05:00",
-      "ultima": 17
+      "ultima": 18
     },
     {
       "id": "miami-key-west-en-autobus-ruta-301-lower-keys-shuttle",
@@ -1908,7 +1910,7 @@
           "u": "https://ridefreebee.com/service-areas/islamorada"
         }
       ],
-      "ultima": 15
+      "ultima": 16
     },
     {
       "id": "miami-key-west-en-auto-paradas-peajes",
@@ -2700,7 +2702,7 @@
           "u": "https://citibikemiami.com"
         }
       ],
-      "ultima": 5
+      "ultima": 6
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -3122,7 +3124,7 @@
         ]
       },
       "actualizada": "2026-12-01T06:05:00-05:00",
-      "ultima": 13
+      "ultima": 14
     },
     {
       "id": "hurricanes-boston-college-hard-rock-28-noviembre-previa",
@@ -4144,7 +4146,7 @@
       },
       "foto_mm": false,
       "actualizada": "2026-11-20T21:45:00-05:00",
-      "arriba": 6
+      "arriba": 7
     },
     {
       "id": "mr-bean-coffee-shop-the-falls-cafe-para-quedarse",
@@ -4535,7 +4537,7 @@
         }
       ],
       "desarrollo": false,
-      "arriba": 8,
+      "arriba": 9,
       "es": {
         "etiqueta": "LAS REGLAS",
         "titulo": "Key West tendrá 100 boyas de amarre nuevas, y con ellas llega el límite de 90 días para anclar",
@@ -6819,7 +6821,7 @@
       ],
       "actualizada": "2026-11-27T10:58:58-05:00",
       "desarrollo": false,
-      "ultima": 18
+      "ultima": 19
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -7574,7 +7576,7 @@
           "u": "https://obamacarefacts.com/open-enrollment-2027-dates-and-deadlines/"
         }
       ],
-      "ultima": 14
+      "ultima": 15
     },
     {
       "id": "fpl-cargo-huracan-2027",
@@ -7979,7 +7981,7 @@
       ],
       "actualizada": "2026-11-29T00:55:00-05:00",
       "serie": "artweek",
-      "ultima": 4
+      "ultima": 5
     },
     {
       "id": "mercado-miami-dade-dos-velocidades",
@@ -8646,7 +8648,7 @@
       "foto_pie": "Las calles de Old Town, en Key West, desde el aire.",
       "foto_pie_en": "The streets of Old Town, Key West, from the air.",
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "arriba": 4
+      "arriba": 5
     },
     {
       "id": "cayos-santuario-anclaje-2027",
@@ -8800,7 +8802,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 11
+      "ultima": 12
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -9646,7 +9648,7 @@
       "foto_mm": false,
       "actualizada": "2026-11-20T15:55:00-05:00",
       "tambien": 3,
-      "arriba": 9
+      "arriba": 10
     },
     {
       "id": "larry-penny-thompson-park",
@@ -10412,7 +10414,7 @@
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
       "arriba": 2,
-      "ultima": 8
+      "ultima": 9
     },
     {
       "id": "manaties-noviembre-botes-despacio",
@@ -10672,7 +10674,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 10
+      "ultima": 11
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
