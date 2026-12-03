@@ -3900,6 +3900,7 @@ body{padding-bottom:0;}
       <!-- Su nota (sep 2026): el chip del clima del home ya no hacía falta —
      el dato del mar y la lluvia viven en las bandas. En su lugar, la
      puerta de entrada a la cuenta, con el mismo vidrio transparente. -->
+<div id="navLang" role="group" aria-label="Idioma / Language"><button type="button" data-l="es" onclick="mmNavLang('es')" aria-label="Español">ES</button><button type="button" data-l="en" onclick="mmNavLang('en')" aria-label="English">EN</button></div>
 <button id="navSignin" onclick="try{ if(localStorage.getItem('mm_subscribed')){openAccount();}else{openSignin();} }catch(e){ openSignin(); }">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.2" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
   <span data-en="Sign in" data-es="Entrar">Sign in</span>
@@ -15328,7 +15329,11 @@ function itinApplyLang(){
       : 'E.g.: 3 days in Miami, couple, love beaches, good food and some nightlife. Mid budget.';
   }catch(e){}
 }
-function heroApplyLang(){var ES=(typeof lang!=='undefined'&&lang==='es');try{var mmFab=document.querySelector('#aiPlanFab span[data-en]');if(mmFab){mmFab.textContent=ES?mmFab.getAttribute('data-es'):mmFab.getAttribute('data-en');mmFab.parentNode.setAttribute('aria-label',mmFab.textContent);}}catch(e){}try{document.querySelectorAll('.mmtour-row [data-en]').forEach(function(el){var v=ES?el.getAttribute('data-es'):el.getAttribute('data-en');if(v!=null)el.innerHTML=v;});}catch(e){}try{if(window.mmHpRebuild)window.mmHpRebuild();}catch(e){}try{itinApplyLang();}catch(e){}document.querySelectorAll('#navSignin [data-en], .hero-body [data-en], #navLinks [data-en], #hmDrawer [data-en], #sec-livecams [data-en], #fAffDisc, #bottomNav [data-en], #amigoChips [data-en], #amigoHead [data-en], #sec-subscribe [data-en], #sec-map [data-en], #itinLoadTx').forEach(function(el){var v=ES?el.getAttribute('data-es'):el.getAttribute('data-en');if(v!=null)el.innerHTML=v;});var hs=document.getElementById('heroSearchInp');if(hs)hs.placeholder=ES?'Busca playas, comida':'Search beaches, food';try{mmFsApplyLang();}catch(e){}try{mmNowRender();}catch(e){}try{setTimeout(mmcamMedia,60);}catch(e){}try{if(window.MM_CAMS)mmCamsRender();}catch(e){}try{setTimeout(function(){if(window.mmTickerBuild)window.mmTickerBuild();},650);}catch(e){}}
+/* Selector de idioma del Home (dic 2026): mismo motor que el menú, a un toque. */
+function mmNavLangPaint(){var w=document.getElementById('navLang');if(!w)return;var cur=(typeof lang!=='undefined'&&lang==='es')?'es':'en';[].forEach.call(w.querySelectorAll('button'),function(b){var on=b.getAttribute('data-l')===cur;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});}
+function mmNavLang(l){try{if(typeof lang!=='undefined'&&lang!==l){toggleLang();}}catch(e){}mmNavLangPaint();}
+document.addEventListener('DOMContentLoaded',function(){setTimeout(mmNavLangPaint,0);setTimeout(mmNavLangPaint,1500);});
+function heroApplyLang(){var ES=(typeof lang!=='undefined'&&lang==='es');try{mmNavLangPaint();}catch(e){}try{var mmFab=document.querySelector('#aiPlanFab span[data-en]');if(mmFab){mmFab.textContent=ES?mmFab.getAttribute('data-es'):mmFab.getAttribute('data-en');mmFab.parentNode.setAttribute('aria-label',mmFab.textContent);}}catch(e){}try{document.querySelectorAll('.mmtour-row [data-en]').forEach(function(el){var v=ES?el.getAttribute('data-es'):el.getAttribute('data-en');if(v!=null)el.innerHTML=v;});}catch(e){}try{if(window.mmHpRebuild)window.mmHpRebuild();}catch(e){}try{itinApplyLang();}catch(e){}document.querySelectorAll('#navSignin [data-en], .hero-body [data-en], #navLinks [data-en], #hmDrawer [data-en], #sec-livecams [data-en], #fAffDisc, #bottomNav [data-en], #amigoChips [data-en], #amigoHead [data-en], #sec-subscribe [data-en], #sec-map [data-en], #itinLoadTx').forEach(function(el){var v=ES?el.getAttribute('data-es'):el.getAttribute('data-en');if(v!=null)el.innerHTML=v;});var hs=document.getElementById('heroSearchInp');if(hs)hs.placeholder=ES?'Busca playas, comida':'Search beaches, food';try{mmFsApplyLang();}catch(e){}try{mmNowRender();}catch(e){}try{setTimeout(mmcamMedia,60);}catch(e){}try{if(window.MM_CAMS)mmCamsRender();}catch(e){}try{setTimeout(function(){if(window.mmTickerBuild)window.mmTickerBuild();},650);}catch(e){}}
 function socApplyLang(){
   var ES=(typeof lang!=='undefined'&&lang==='es');
   document.querySelectorAll('#sec-social [data-en], #socPubOv [data-en]').forEach(function(el){
@@ -22786,6 +22791,14 @@ function kyRenderSimilar(obj){
 .mm-exp-swipe{color:rgba(8,23,46,.56)}
 .mm-exp-ct{color:rgba(255,255,255,.76)}
 .mmsub-note{color:rgba(255,255,255,.62)}
+/* Selector de idioma ES | EN en la cabecera */
+#navLang{display:inline-flex;align-items:center;gap:2px;order:3;margin-left:auto;margin-right:10px;padding:2px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.38);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#navSignin{order:3}
+#navLang button{border:0;background:none;cursor:pointer;border-radius:999px;min-width:38px;height:31px;padding:0 9px;color:#fff;font:800 .74rem 'DM Sans',sans-serif;letter-spacing:.06em;line-height:1}
+#navLang button.on{background:linear-gradient(135deg,#D9442D,#C93A25);box-shadow:0 3px 8px -4px rgba(201,58,37,.7)}
+/* Teléfono: va junto al menú, para no tocar la palma centrada del hero */
+@media(max-width:899px){#navLang{order:2;margin-left:10px;margin-right:auto}}
+@media(max-width:350px){#navLang{margin-left:6px}#navLang button{min-width:32px;padding:0 6px}}
 /* Escritorio: el contenido deja libre la columna del menú flotante (el menú no se toca) */
 @media(min-width:900px){:root{--mm-gutter:clamp(28px,calc(112px - max(0px,(100vw - 1380px)/2)),112px)}.sec,.mmsub{padding-left:var(--mm-gutter)}#sec-map>div{padding-left:max(40px,var(--mm-gutter))!important}body>footer{padding-left:112px!important}}
 @media(min-width:900px) and (max-width:1000px){#mmDoor{margin-left:112px;margin-right:auto}}
