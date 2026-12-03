@@ -1,6 +1,6 @@
 {
  "_como_usar": "Este archivo cambia los lugares de la guía sin pasar por Apple. Funciona por id: si el id YA EXISTE, corrige solo los campos que pongas y el resto se queda igual; si el id es NUEVO y lleva \"name\", AÑADE el lugar a su sección; \"active\": false lo quita de la guía sin borrarlo de aquí. Sube el archivo a GitHub y lo ven iPhone, Android y web la próxima vez que se abra la app. Cambia 'updated' cada vez.",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "_campos": "Los más usados: photo_url (el video de YouTube de la ficha), hrs y hrs_es (horario), addr (dirección), price ($ a $$$$), link (sitio web), desc y desc_es (la descripción), pnote y pnote_es (el aviso en amarillo). Solo para lugares nuevos: zone (little-havana, brickell, south-beach…), photo (fotos/….jpg para la tarjeta) y top (true = sale primero).",
  "_secciones": "restaurantes, hoteles, noche, playas, museos, lugares, teatros, parques, compras, cafes, ninos, galerias, excursiones, conciertos, estadios, botes, lujo, cruceros, cines, aeropuertos",
  "_app": {
@@ -267,7 +267,11 @@
     "fotos/mm-delilah-mesa.jpg",
     "fotos/mm-delilah-salmon.jpg",
     "fotos/mm-delilah-postre.jpg"
-   ]
+   ],
+   "hrs": "Tue–Sat · Golden Hour 5–7 PM · Dinner from 6 PM · Sun 3–9 PM · Closed Mon",
+   "hrs_es": "Mar–Sáb · Golden Hour 5–7 PM · Cena desde las 6 PM · Dom 3–9 PM · Cierra Lun",
+   "pnote": "Golden Hour (Tue–Sat 5–7 PM) is half off the signature cocktails, beer and wine by the glass. Sundays run 3–9 PM as “Sunday on the Water”; closed Monday. It is a scene — dress up and don't expect a quiet conversation.",
+   "pnote_es": "El Golden Hour (Mar–Sáb 5–7 PM) es mitad de precio en cócteles de la casa, cerveza y vino por copa. Los domingos abre de 3 a 9 PM con “Sunday on the Water”; cierra el lunes. Es ambiente de fiesta — vístete para la ocasión y no esperes una conversación tranquila."
   },
   "r24": {
    "photo": "https://i.ytimg.com/vi/bw7zbEqBprc/maxres2.jpg",
