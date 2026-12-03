@@ -15174,11 +15174,14 @@ function mmSubscribe(){
     return;
   }
   try{ localStorage.setItem('mm_sub_email', v); }catch(e){}
-  var subj=encodeURIComponent('Miami Magic — Nueva suscripción / New subscriber');
-  var body=encodeURIComponent((es?'Quiero suscribirme a Miami Magic.':'I want to subscribe to Miami Magic.')+'\n\nEmail: '+v);
-  window.location.href='mailto:contacto@miamimagicapp.com?subject='+subj+'&body='+body;
+  /* dic 2026 · antes abría el correo del lector (mailto) y nunca llegaba a Mailchimp. Ahora va directo a la lista del boletín. */
+  var cb='mcSub_'+Date.now();
+  var sc=document.createElement('script');
+  window[cb]=function(){ try{delete window[cb];}catch(e){} if(sc.parentNode) sc.parentNode.removeChild(sc); };
+  sc.src='https://miamimagicapp.us16.list-manage.com/subscribe/post-json?u=35722145695c22260265e530a&id=5a088df2ae&f_id=006f1de1f0&EMAIL='+encodeURIComponent(v)+'&c='+cb;
+  document.body.appendChild(sc);
   var f=document.getElementById('mmsubForm');
-  if(f) f.innerHTML='<div class="mmsub-done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" style="width:17px;height:17px"><path d="M20 6 9 17l-5-5"/></svg>'+(es?'¡Listo! Revisa tu app de correo para confirmar.':'Done! Check your mail app to confirm.')+'</div>';
+  if(f) f.innerHTML='<div class="mmsub-done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" style="width:17px;height:17px"><path d="M20 6 9 17l-5-5"/></svg>'+(es?'¡Listo! Ya estás en la lista.':'Done! You are on the list.')+'</div>';
 }
 
 /* ══ MIAMI SOCIAL ══ */
