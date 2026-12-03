@@ -15328,7 +15328,7 @@ function itinApplyLang(){
       : 'E.g.: 3 days in Miami, couple, love beaches, good food and some nightlife. Mid budget.';
   }catch(e){}
 }
-function heroApplyLang(){var ES=(typeof lang!=='undefined'&&lang==='es');try{document.querySelectorAll('.mmtour-row [data-en]').forEach(function(el){var v=ES?el.getAttribute('data-es'):el.getAttribute('data-en');if(v!=null)el.innerHTML=v;});}catch(e){}try{if(window.mmHpRebuild)window.mmHpRebuild();}catch(e){}try{itinApplyLang();}catch(e){}document.querySelectorAll('#navSignin [data-en], .hero-body [data-en], #navLinks [data-en], #hmDrawer [data-en], #sec-livecams [data-en], #fAffDisc, #bottomNav [data-en], #amigoChips [data-en], #amigoHead [data-en], #sec-subscribe [data-en], #sec-map [data-en], #itinLoadTx').forEach(function(el){var v=ES?el.getAttribute('data-es'):el.getAttribute('data-en');if(v!=null)el.innerHTML=v;});var hs=document.getElementById('heroSearchInp');if(hs)hs.placeholder=ES?'Busca playas, comida':'Search beaches, food';try{mmFsApplyLang();}catch(e){}try{mmNowRender();}catch(e){}try{setTimeout(mmcamMedia,60);}catch(e){}try{if(window.MM_CAMS)mmCamsRender();}catch(e){}try{setTimeout(function(){if(window.mmTickerBuild)window.mmTickerBuild();},650);}catch(e){}}
+function heroApplyLang(){var ES=(typeof lang!=='undefined'&&lang==='es');try{var mmFab=document.querySelector('#aiPlanFab span[data-en]');if(mmFab){mmFab.textContent=ES?mmFab.getAttribute('data-es'):mmFab.getAttribute('data-en');mmFab.parentNode.setAttribute('aria-label',mmFab.textContent);}}catch(e){}try{document.querySelectorAll('.mmtour-row [data-en]').forEach(function(el){var v=ES?el.getAttribute('data-es'):el.getAttribute('data-en');if(v!=null)el.innerHTML=v;});}catch(e){}try{if(window.mmHpRebuild)window.mmHpRebuild();}catch(e){}try{itinApplyLang();}catch(e){}document.querySelectorAll('#navSignin [data-en], .hero-body [data-en], #navLinks [data-en], #hmDrawer [data-en], #sec-livecams [data-en], #fAffDisc, #bottomNav [data-en], #amigoChips [data-en], #amigoHead [data-en], #sec-subscribe [data-en], #sec-map [data-en], #itinLoadTx').forEach(function(el){var v=ES?el.getAttribute('data-es'):el.getAttribute('data-en');if(v!=null)el.innerHTML=v;});var hs=document.getElementById('heroSearchInp');if(hs)hs.placeholder=ES?'Busca playas, comida':'Search beaches, food';try{mmFsApplyLang();}catch(e){}try{mmNowRender();}catch(e){}try{setTimeout(mmcamMedia,60);}catch(e){}try{if(window.MM_CAMS)mmCamsRender();}catch(e){}try{setTimeout(function(){if(window.mmTickerBuild)window.mmTickerBuild();},650);}catch(e){}}
 function socApplyLang(){
   var ES=(typeof lang!=='undefined'&&lang==='es');
   document.querySelectorAll('#sec-social [data-en], #socPubOv [data-en]').forEach(function(el){
@@ -17890,7 +17890,7 @@ function askFriend(){
 <button id="aiPlanFab" onclick="openAIPanel()" aria-label="Plan with AI">
   <span class="fab-pulse"></span>
   <span class="fab-spark">✦</span>
-  <span>Plan with AI</span>
+  <span data-en="Plan with AI" data-es="Planea con IA">Plan with AI</span>
 </button>
 
 <!-- AI PANEL -->
@@ -22777,5 +22777,19 @@ function kyRenderSimilar(obj){
   document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#heroSearchClear,#mmFloatSearch .fs-clear');if(b&&b.__mmJust&&Date.now()-b.__mmJust<800){e.preventDefault();e.stopPropagation()}},true);
 })();
 </script>
+<style id="mmPremiumDic26">
+/* Pase premium dic 2026 — tipografía de marca y letra chica legible. No toca el menú flotante. */
+.see-all,#tripShareBtn{font-family:'DM Sans',sans-serif}
+.mm-area-cap{font-size:.68rem;letter-spacing:.1em}
+.mmsub-eye{font-size:.68rem;letter-spacing:.18em}
+.ky-plate i,.twx-keys-plate i{font-size:.68rem}
+.mm-exp-swipe{color:rgba(8,23,46,.56)}
+.mm-exp-ct{color:rgba(255,255,255,.76)}
+.mmsub-note{color:rgba(255,255,255,.62)}
+/* Escritorio: el contenido deja libre la columna del menú flotante (el menú no se toca) */
+@media(min-width:900px){:root{--mm-gutter:clamp(28px,calc(112px - max(0px,(100vw - 1380px)/2)),112px)}.sec,.mmsub{padding-left:var(--mm-gutter)}#sec-map>div{padding-left:max(40px,var(--mm-gutter))!important}body>footer{padding-left:112px!important}}
+@media(min-width:900px) and (max-width:1000px){#mmDoor{margin-left:112px;margin-right:auto}}
+@media(min-width:900px){.ap-opt-badge,.wtr-badge,.ev-stat-chip,.mm-exp-swipe,.mm-exp-ct,.mi-promo-eyebrow,.mmtour-row-tt,.mmsub-note{font-size:11.5px!important}}
+</style>
 </body>
 </html>

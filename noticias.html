@@ -1821,7 +1821,7 @@ function renderPt(){
   var hs=(PT.hoteles||[]).filter(function(x){return x&&x.id&&x.name&&x.foto&&x.es&&x.activo!==false});
   if(hs.length&&hm){var h0=doy()%hs.length,hv=hs.slice(h0).concat(hs.slice(0,h0)).slice(0,3);
     ho.style.display='';
-    ho.innerHTML='<div class="sh"><h3>'+(en?'WHERE TO STAY':'DÓNDE QUEDARSE')+'</h3><a href="/?go=hotels">'+(en?'All hotels in the app →':'Todos los hoteles en la app →')+'</a></div><div class="ht-g">'+hv.map(function(x){return '<article class="ht-c"><div class="hd"><span class="ph"><img src="'+esc(ptF(x.foto))+'" alt="" loading="lazy"></span><span><b>'+esc(x.name)+'</b><span class="ad">'+esc(x.addr||'')+'</span></span></div><p>'+esc(en?(x.en||x.es):x.es)+'</p>'+appL('/?item='+encodeURIComponent(x.id)+'&type=hotel',en?'ITS CARD IN THE APP':'SU FICHA EN LA APP')+'</article>'}).join('')+'</div>';
+    ho.innerHTML='<div class="sh"><h3>'+(en?'WHERE TO STAY':'DÓNDE QUEDARSE')+'</h3><a class="lkl" href="/?go=hotels">'+(en?'All hotels in the app →':'Todos los hoteles en la app →')+'</a></div><div class="ht-g">'+hv.map(function(x){return '<article class="ht-c"><div class="hd"><span class="ph"><img src="'+esc(ptF(x.foto))+'" alt="" loading="lazy"></span><span><b>'+esc(x.name)+'</b><span class="ad">'+esc(x.addr||'')+'</span></span></div><p>'+esc(en?(x.en||x.es):x.es)+'</p>'+appL('/?item='+encodeURIComponent(x.id)+'&type=hotel',en?'ITS CARD IN THE APP':'SU FICHA EN LA APP')+'</article>'}).join('')+'</div>';
   } else ho.style.display='none';
   /* desde la app: una ficha por sección, con foto y reseña */
   var cs=(PT.app||[]).filter(function(c){return c&&c.items&&c.items.length}),dy=doy();
@@ -1987,5 +1987,16 @@ loadWx();
 setInterval(function(){if(!document.hidden){try{loadWx()}catch(e){}}},18e5); /* el cintillo se refresca cada 30 minutos con la página abierta */
 })();
 </script>
+<style id="mmPremiumDic26">
+/* Pase premium dic 2026 */
+/* Cabecera en teléfono: lupa e idioma caben en la misma línea del nombre */
+@media(max-width:400px){html:not(.in-app) .hdr-in{column-gap:5px}html:not(.in-app) .navr{gap:6px}}
+@media(max-width:380px){html:not(.in-app) .hdr-in{padding-left:12px;padding-right:12px}html:not(.in-app) .mast .mname{font-size:23px}html:not(.in-app) .mast .lema{font-size:13px}}
+@media(max-width:365px){html:not(.in-app) .navr{gap:4px}html:not(.in-app) .mast .lema{font-size:12.5px}}
+/* "Todos los hoteles" con el mismo estilo que el resto de enlaces de sección */
+.sh a.lkl{font-size:15.5px;font-weight:400;color:var(--coral-d)}
+/* Pie en teléfono: la palma centrada sobre el nombre */
+@media(max-width:760px){.ft .logo img{margin-left:auto;margin-right:auto}}
+</style>
 </body>
 </html>
