@@ -722,6 +722,12 @@ body:not(.home) .split{display:block;margin-bottom:0}
 .ag-days{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:14px 0 4px}
 .ag-days::-webkit-scrollbar{display:none}
 .ag-days:empty{display:none}
+.ag-fr{display:flex;justify-content:flex-end;padding:10px 0 0}.ag-fr:empty{display:none}
+.ag-fr button{display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:6px 0 6px 6px;font-family:var(--bb);font-size:15.5px;letter-spacing:.16em;color:var(--teal);line-height:1}
+.ag-fr button i{width:18px;height:18px;border:1.6px solid var(--teal);border-radius:5px;display:inline-flex;align-items:center;justify-content:center;background:#fff}
+.ag-fr button i svg{width:12px;height:12px;opacity:0}
+.ag-fr button.on i{background:var(--teal)}.ag-fr button.on i svg{opacity:1}
+.ag-fr button u{text-decoration:none;font-family:var(--dm);font-weight:700;font-size:14px;letter-spacing:0;color:var(--gold);font-variant-numeric:tabular-nums}
 .ag-ser:empty{display:none}.ag-ser{padding:14px 0 0}
 .ag-ser button{position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;width:100%;min-height:62px;text-align:left;border:0;background:#7A1E14 url(/fotos/mm-artweek-franja-libros.jpg) center 86%/cover no-repeat;border-radius:10px;padding:11px 16px 9px;color:#fff;box-shadow:0 8px 20px -10px rgba(120,30,20,.6)}
 .ag-ser button:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,27,48,.9) 0,rgba(14,27,48,.8) 250px,rgba(14,27,48,0) 420px);pointer-events:none}
@@ -1283,6 +1289,7 @@ body{background:#fff;text-rendering:optimizeLegibility}
     </div>
     <div class="ag-ser" id="agSer"></div>
     <div class="ag-days" id="agDays"></div>
+    <div class="ag-fr" id="agFr"></div>
     <div class="ag-l" id="agL"></div>
     <div class="ag-f"><button type="button" class="ag-mb" id="agMb" style="display:none"></button></div>
   </section>
@@ -1838,6 +1845,7 @@ fetch('/portada.json',{cache:'no-store'}).then(function(r){return r.json()}).the
 /* ── agenda: lee el mismo eventos.json de la app ── */
 var AGD=null,AGS={tab:'sem',n:6,day:-1};
 function agDate(x){var p=String(x||'').split('-');return p.length===3?new Date(+p[0],+p[1]-1,+p[2]):null}
+function agFree(e){return e.free===true||/^\s*(gratis|free)\b/i.test(e.price_es||e.price||'')}
 function agList(){
   if(!AGD)return [];
   var t0=new Date();t0.setHours(0,0,0,0);var t7=new Date(t0);t7.setDate(t7.getDate()+6);var t90=new Date(t0);t90.setDate(t90.getDate()+100);
@@ -1845,6 +1853,7 @@ function agList(){
   var all=(AGD.semana||[]).concat(AGD.proximos||[]),seen={},out=[];
   all.forEach(function(e){
     if(!e||!e.d||!e.name||quit[e.id]||e.id==='realestate-semana'||e.type==='Real Estate')return;
+    if(AGS.free&&!agFree(e))return;
     if(AGS.serie&&!AGS.cnt){if(e.serie!==AGS.serie)return;var a1=agDate(e.d),b1=agDate(e.d2||e.d);if(!a1||!b1||b1<t0)return;var k1=(e.name||'').toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,22);if(seen[k1])return;seen[k1]=1;out.push({e:e,a:a1,b:b1,s:a1<t0?t0:a1,o:0});return}
     var isK=e.scope==='keys'||e.zone==='keys';if(AGS.tab==='keys'&&!isK)return;
     var a=agDate(e.d),b=agDate(e.d2||e.d);if(!a||!b||b<t0)return;
@@ -1876,6 +1885,10 @@ function renderAg(){
     if(AGS.day>=0&&!cn[AGS.day][1])AGS.day=-1;
     dz.innerHTML='<button type="button" class="all'+(AGS.day<0?' on':'')+'" data-d="-1">'+(en?'ALL WEEK':'TODA LA SEMANA')+'</button>'+cn.map(function(c,d){return c[1]?'<button type="button" data-d="'+d+'"'+(AGS.day===d?' class="on"':'')+' aria-label="'+DW[c[0].getDay()]+' '+c[0].getDate()+'"><i>'+(d===0?(en?'TODAY':'HOY'):DW[c[0].getDay()])+'</i><b>'+c[0].getDate()+'</b><u>'+c[1]+' '+(en?(c[1]===1?'plan':'plans'):(c[1]===1?'plan':'planes'))+'</u></button>':''}).join('');
   } else dz.innerHTML='';
+  (function(){var fz=document.getElementById('agFr');if(!fz)return;var was=AGS.free;AGS.free=false;var nf=agList().filter(function(o){return agFree(o.e)}).length;AGS.free=was;
+    if(!nf){fz.innerHTML='';AGS.free=false;return}
+    fz.innerHTML='<button type="button" id="agFrB" class="'+(AGS.free?'on':'')+'" aria-pressed="'+(AGS.free?'true':'false')+'"><i><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.3l2.3 2.3 4.7-5"/></svg></i><span>'+(en?'FREE ONLY':'SOLO GRATIS')+'</span><u>'+nf+'</u></button>';
+    document.getElementById('agFrB').onclick=function(){AGS.free=!AGS.free;AGS.n=6;renderAg()}})();
   var li=agList();
   document.getElementById('agL').innerHTML=li.length?li.slice(0,AGS.n).map(function(o){
     var e=o.e,multi=o.b>o.a,same=o.a.getMonth()===o.b.getMonth(),lng=multi&&o.a>t0&&(o.b-o.a)>8*864e5;
