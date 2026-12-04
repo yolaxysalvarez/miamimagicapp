@@ -57,6 +57,83 @@
   "videos": [],
   "notas": [
     {
+      "id": "fort-zachary-taylor-key-west-fuerte-playa",
+      "scope": "cayos",
+      "tema": "historia",
+      "hamaca": true,
+      "destacada": false,
+      "fecha": "2026-12-04",
+      "publicada": "2026-12-04T17:25:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "fk-fort-taylor-rodeado-de-agua.jpg",
+      "foto_alt": "Fort Taylor visto desde la orilla, con sus tres niveles y rodeado de mar, y un velero anclado delante",
+      "foto_pie": "Fort Taylor cuando conservaba sus tres niveles y el mar lo rodeaba. Foto: State Archives of Florida, Florida Memory.",
+      "foto_pie_en": "Fort Taylor when it still had its three tiers and the sea surrounded it. Photo: State Archives of Florida, Florida Memory.",
+      "foto_mm": false,
+      "fuentes": [
+        {
+          "n": "Florida State Parks · Fort Zachary Taylor Historic State Park",
+          "u": "https://www.floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park"
+        },
+        {
+          "n": "Florida State Parks · Historia del fuerte",
+          "u": "https://www.floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/history"
+        },
+        {
+          "n": "American Battlefield Trust · Fort Zachary Taylor",
+          "u": "https://www.battlefields.org/visit/heritage-sites/fort-zachary-taylor-historic-state-park"
+        },
+        {
+          "n": "Fotos: State Archives of Florida, Florida Memory",
+          "u": "https://www.floridamemory.com/"
+        }
+      ],
+      "es": {
+        "etiqueta": "HISTORIA",
+        "titulo": "Fort Zachary Taylor: el fuerte y la playa",
+        "bajada": "Nació rodeado de mar para defender el puerto de Key West. Hoy guarda cañones de la Guerra Civil y la playa donde termina la isla.",
+        "toca": [
+          "El parque abre todos los días del año, de 8:00 a.m. hasta el atardecer; el fuerte cierra a las 5:00 p.m., según [Florida State Parks](https://floridastateparks.org/hours-and-fees/fort-taylor). Se paga entrada.",
+          "Está en el 601 de Howard England Way: se llega por el final de Southard Street, cruzando Truman Annex.",
+          "Hay recorrido guiado del fuerte todos los días a las 11:00 a.m.",
+          "La playa es de arena y piedra y no tiene salvavidas: conviene llevar zapatos de agua."
+        ],
+        "cuerpo": [
+          "Donde se acaba Key West hay un fuerte de ladrillo que durante más de un siglo no estuvo en la isla, sino delante de ella. El Ejército empezó a levantarlo en 1845, a 1,200 pies de la orilla, para proteger el puerto, y le dio el nombre del presidente Zachary Taylor. Tardó 21 años en terminarlo.",
+          "Cuando Florida se separó de la Unión, en 1861, Fort Taylor siguió en manos federales; fue uno de solo tres fuertes del estado que lo lograron, y sirvió de cuartel al escuadrón naval que bloqueaba el este del Golfo, cuenta [el parque](https://www.floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/history).",
+          "::img fk-fort-taylor-aerea-1930.jpg|Vista aérea del fuerte hacia 1930, todavía con el mar a sus pies. Foto: State Archives of Florida, Florida Memory.",
+          "La silueta cambió en 1898, con la guerra contra España: los ingenieros del Ejército le quitaron los dos niveles de arriba y construyeron baterías nuevas sobre las casamatas, y muchos de los cañones viejos quedaron enterrados dentro de la obra, de acuerdo con [American Battlefield Trust](https://www.battlefields.org/visit/heritage-sites/fort-zachary-taylor-historic-state-park). El fuerte estuvo en servicio activo hasta 1947.",
+          "Después vino el olvido. En los años 60 la Marina dragó la zona y rellenó el agua que lo separaba de tierra, y en 1968 un ingeniero naval, Howard S. England, recibió el encargo de averiguar qué valor tenía aquel lugar, que entonces era un vertedero cubierto de maleza. Lo que encontró fue una de las mayores colecciones de armamento histórico del país: cañones, miles de proyectiles y hasta una planta desalinizadora de la época, [relata Florida State Parks](https://floridastateparks.org/learn/where-do-you-keep-cannon). La calle de entrada lleva hoy su nombre.",
+          "Fort Taylor es Monumento Histórico Nacional desde 1973 y el parque estatal más al sur de Florida. Adentro se camina entre las casamatas y los cañones; afuera, al fondo del parque, está la playa que en Key West llaman Fort Zach.",
+          "## La playa",
+          "Los rompeolas de piedra atraen peces tropicales, así que se hace snorkel a pocos pasos de la orilla, y el equipo se alquila en el mismo parque. También se pesca desde la escollera que da al canal de navegación, con licencia. Hay mesas y parrillas bajo los árboles, duchas, estacionamiento para bicicletas y un café frente al mar, el Cayo Hueso Café. Las sillas de ruedas para la arena se prestan sin costo, según [la página del parque](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
+        ]
+      },
+      "en": {
+        "etiqueta": "HISTORY",
+        "titulo": "Fort Zachary Taylor: the fort and the beach",
+        "bajada": "It was built surrounded by sea to defend Key West Harbor. Today it holds Civil War cannons and the beach where the island ends.",
+        "toca": [
+          "The park is open every day of the year, from 8:00 a.m. until sundown; the fort closes at 5:00 p.m., according to [Florida State Parks](https://floridastateparks.org/hours-and-fees/fort-taylor). There is an entrance fee.",
+          "It is at 601 Howard England Way: you reach it at the end of Southard Street, through Truman Annex.",
+          "There is a guided tour of the fort every day at 11:00 a.m.",
+          "The beach is sand and pebbles and has no lifeguards: water shoes are a good idea."
+        ],
+        "cuerpo": [
+          "Where Key West ends stands a brick fort that for more than a century was not on the island but in front of it. The Army began building it in 1845, 1,200 feet from shore, to protect the harbor, and named it for President Zachary Taylor. It took 21 years to finish.",
+          "When Florida seceded in 1861, Fort Taylor stayed in federal hands; it was one of only three forts in the state to do so, and it served as headquarters for the naval squadron blockading the eastern Gulf, [the park](https://www.floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/history) notes.",
+          "::img fk-fort-taylor-aerea-1930.jpg|Aerial view of the fort around 1930, with the sea still at its walls. Photo: State Archives of Florida, Florida Memory.",
+          "Its outline changed in 1898, with the war against Spain: Army engineers removed the top two tiers and built new batteries over the casemates, and many of the old cannons ended up buried inside the works, according to the [American Battlefield Trust](https://www.battlefields.org/visit/heritage-sites/fort-zachary-taylor-historic-state-park). The fort remained on active duty until 1947.",
+          "Then came neglect. In the 1960s the Navy dredged the area and filled in the water that separated the fort from land, and in 1968 a Navy engineer, Howard S. England, was assigned to find out what that place, by then an overgrown dump, was worth. What he found was one of the largest collections of historic armaments in the country: cannons, thousands of projectiles and even a desalination plant from the period, [Florida State Parks recounts](https://floridastateparks.org/learn/where-do-you-keep-cannon). The entrance road now bears his name.",
+          "Fort Taylor has been a National Historic Landmark since 1973 and is Florida's southernmost state park. Inside, you walk among the casemates and the cannons; outside, at the far end of the park, is the beach Key West calls Fort Zach.",
+          "## The beach",
+          "The stone breakwaters draw tropical fish, so you can snorkel a few steps from shore, and gear is rented in the park. You can also fish from the jetty beside the shipping channel, with a license. There are tables and grills under the trees, showers, bike racks and an oceanfront café, the Cayo Hueso Café. Beach wheelchairs are lent free of charge, according to [the park's page](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
+        ]
+      },
+      "ultima": 3,
+      "arriba": 1
+    },
+    {
       "id": "hemingway-casa-key-west-gatos",
       "scope": "cayos",
       "tema": "historia",
@@ -126,8 +203,8 @@
           "::img fk-hemingway-casa-jardin.jpg|The house among the garden trees. Photo: State Archives of Florida, Florida Memory."
         ]
       },
-      "arriba": 1,
-      "ultima": 6
+      "arriba": 2,
+      "ultima": 7
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -235,9 +312,9 @@
           "::img fk-pigeon-key-trencito-puente-viejo.jpg|The visitor train on the old bridge, 2006. Photo: State Archives of Florida, Florida Memory."
         ]
       },
-      "arriba": 2,
+      "arriba": 3,
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 9
+      "ultima": 10
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -447,8 +524,8 @@
           "Miller, a longtime resident involved in village affairs since its founding, arrived with her own agenda: a special meeting to set the year's priorities, a finance committee for closer spending oversight, and she pulled six consent items totaling more than $4 million for public discussion. She said the eight candidates this year agreed on the essentials: the environment, spending and transparency."
         ]
       },
-      "arriba": 5,
-      "ultima": 17
+      "arriba": 6,
+      "ultima": 18
     },
     {
       "hamaca": false,
@@ -510,8 +587,8 @@
           "Fully paid for by state and federal grants, the project is Islamorada's tenth major water-quality improvement, with more on the way."
         ]
       },
-      "arriba": 4,
-      "ultima": 14
+      "arriba": 5,
+      "ultima": 15
     },
     {
       "hamaca": false,
@@ -571,8 +648,8 @@
           "None of it is immediate. The increase needs residents' votes, and the county plans to put it on the ballot in fall 2028. It will also ask state lawmakers to let the money pay for upkeep of boat ramps, mooring fields, parks, pools and reefs, plus tourism-related public safety and emergency costs."
         ]
       },
-      "arriba": 3,
-      "ultima": 10
+      "arriba": 4,
+      "ultima": 11
     },
     {
       "hamaca": false,
@@ -781,7 +858,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 12
+      "ultima": 13
     },
     {
       "hamaca": false,
@@ -858,7 +935,7 @@
         ]
       },
       "actualizada": "2026-12-04T11:05:00-05:00",
-      "ultima": 3
+      "ultima": 4
     },
     {
       "hamaca": false,
@@ -1281,7 +1358,7 @@
       "actualizada": "2026-12-02T14:35:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 7
+      "ultima": 8
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -1541,7 +1618,7 @@
       },
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 5
+      "ultima": 6
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -1614,7 +1691,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 16
+      "ultima": 17
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -1709,7 +1786,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 20
+      "ultima": 21
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -2821,7 +2898,7 @@
           "u": "https://citibikemiami.com"
         }
       ],
-      "ultima": 8
+      "ultima": 9
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -4264,7 +4341,7 @@
       },
       "foto_mm": false,
       "actualizada": "2026-11-20T21:45:00-05:00",
-      "arriba": 8
+      "arriba": 9
     },
     {
       "id": "mr-bean-coffee-shop-the-falls-cafe-para-quedarse",
@@ -4655,7 +4732,7 @@
         }
       ],
       "desarrollo": false,
-      "arriba": 10,
+      "arriba": 11,
       "es": {
         "etiqueta": "LAS REGLAS",
         "titulo": "Key West tendrá 100 boyas de amarre nuevas, y con ellas llega el límite de 90 días para anclar",
@@ -6954,7 +7031,7 @@
       ],
       "actualizada": "2026-12-02T21:05:00-05:00",
       "desarrollo": false,
-      "ultima": 4
+      "ultima": 5
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -8113,7 +8190,7 @@
       ],
       "actualizada": "2026-11-29T00:55:00-05:00",
       "serie": "artweek",
-      "ultima": 11
+      "ultima": 12
     },
     {
       "id": "mercado-miami-dade-dos-velocidades",
@@ -8780,7 +8857,7 @@
       "foto_pie": "Las calles de Old Town, en Key West, desde el aire.",
       "foto_pie_en": "The streets of Old Town, Key West, from the air.",
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "arriba": 6
+      "arriba": 7
     },
     {
       "id": "cayos-santuario-anclaje-2027",
@@ -8934,7 +9011,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 19
+      "ultima": 20
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -9780,7 +9857,7 @@
       "foto_mm": false,
       "actualizada": "2026-11-20T15:55:00-05:00",
       "tambien": 3,
-      "arriba": 11
+      "arriba": 12
     },
     {
       "id": "larry-penny-thompson-park",
@@ -10545,7 +10622,7 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 15,
+      "ultima": 16,
       "arriba": 5
     },
     {
@@ -10806,7 +10883,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 18
+      "ultima": 19
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -11810,7 +11887,7 @@
         }
       ],
       "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 13
+      "ultima": 14
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -12250,7 +12327,7 @@
       "arriba": 2
     }
   ],
-  "updated_at": "2026-12-04T11:05:00-05:00",
+  "updated_at": "2026-12-04T17:25:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
