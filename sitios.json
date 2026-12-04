@@ -1,6 +1,6 @@
 {
  "_como_usar": "Este archivo cambia los lugares de la guía sin pasar por Apple. Funciona por id: si el id YA EXISTE, corrige solo los campos que pongas y el resto se queda igual; si el id es NUEVO y lleva \"name\", AÑADE el lugar a su sección; \"active\": false lo quita de la guía sin borrarlo de aquí. Sube el archivo a GitHub y lo ven iPhone, Android y web la próxima vez que se abra la app. Cambia 'updated' cada vez.",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "_campos": "Los más usados: photo_url (el video de YouTube de la ficha), hrs y hrs_es (horario), addr (dirección), price ($ a $$$$), link (sitio web), desc y desc_es (la descripción), pnote y pnote_es (el aviso en amarillo). Solo para lugares nuevos: zone (little-havana, brickell, south-beach…), photo (fotos/….jpg para la tarjeta) y top (true = sale primero).",
  "_secciones": "restaurantes, hoteles, noche, playas, museos, lugares, teatros, parques, compras, cafes, ninos, galerias, excursiones, conciertos, estadios, botes, lujo, cruceros, cines, aeropuertos",
  "_app": {
@@ -428,7 +428,10 @@
   },
   "r96": {
    "photo": "fotos/mm-little-havana-mural-letras.jpg",
-   "area_photo": "Little Havana"
+   "area_photo": "Little Havana",
+   "badge": "",
+   "desc": "Little Havana's chef-forward Cuban dining room, from the Tinta y Café team — Cuban cooking with a French and Italian accent.",
+   "desc_es": "La sala cubana con toque de chef en La Pequeña Habana, del equipo de Tinta y Café — cocina cubana con acento francés e italiano."
   },
   "r51": {
    "photo": "fotos/mm-little-havana-mural-letras.jpg",
@@ -444,7 +447,10 @@
   },
   "r97": {
    "photo": "fotos/mm-dk-haulover-inlet.jpg",
-   "area_photo": "Haulover · Bal Harbour"
+   "area_photo": "Haulover · Bal Harbour",
+   "badge": "",
+   "desc": "The restaurant that defined Miami's power-dinner era in the '90s is back — this time at Bal Harbour Shops.",
+   "desc_es": "El restaurante que definió la era de las cenas de poder en Miami en los 90 está de vuelta — ahora en Bal Harbour Shops."
   },
   "r72": {
    "photo": "fotos/mm-haulover-inlet-app.jpg",
@@ -452,7 +458,10 @@
   },
   "r98": {
    "photo": "fotos/mm-brickell-rio-noche.jpg",
-   "area_photo": "Brickell"
+   "area_photo": "Brickell",
+   "badge": "",
+   "desc": "Brickell's lush rainforest escape where Latin America, Asia, and nightlife all meet at the table — a three-story jungle-inspired venue with a rooftop lounge.",
+   "desc_es": "El exuberante escape amazónico de Brickell donde Latinoamérica, Asia y la vida nocturna se encuentran en la mesa — tres pisos inspirados en la selva con rooftop lounge."
   },
   "r05": {
    "photo": "fotos/mm-week-brickell.jpg",
