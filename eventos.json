@@ -1,6 +1,6 @@
 {
   "_como_usar": "Este archivo manda sobre la cartelera de la app, sin pasar por Apple. Lo que pongas aquí se suma o corrige lo que ya trae la app; lo que no toques se queda igual. Sube el archivo a GitHub y lo ven iPhone, Android y web la próxima vez que se abra la app. Cambia \"updated\" cada vez.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "semana": [
     {
       "id": "realestate-semana",
@@ -5999,6 +5999,52 @@
         "Culture"
       ],
       "link": "https://www.poshkeywest.com/"
+    },
+    {
+      "id": "ky-casamarina-sands26",
+      "scope": "keys",
+      "zone": "keys",
+      "d": "2026-12-03",
+      "d2": "2027-01-11",
+      "name": "Sands of the Season Holiday Village",
+      "name_es": "Villa navideña de arena en Casa Marina",
+      "venue": "Casa Marina Key West · 1500 Reynolds St, Key West",
+      "venue_es": "Casa Marina Key West · 1500 Reynolds St, Key West",
+      "time": "Through Jan 11",
+      "time_es": "Hasta el 11 de ene",
+      "price": "Free",
+      "price_es": "Gratis",
+      "free": true,
+      "type": "Holidays · Family",
+      "type_es": "Navidad · Familia",
+      "desc": "Sand sculptors shape 80 tons of sand into holiday scenes on the beach of the historic resort, including what organizers call the tallest sand Christmas tree in the Keys. Free and open to the public.",
+      "desc_es": "Escultores dan forma a 80 toneladas de arena con escenas navideñas en la playa del histórico resort, entre ellas el que los organizadores presentan como el árbol de Navidad de arena más alto de los Cayos. Gratis y abierto al público.",
+      "tags": [
+        "Family",
+        "Free"
+      ],
+      "link": "https://casamarinaresort.com/event-calendar/sands-of-the-season-holiday-village/"
+    },
+    {
+      "id": "villagers-housetour26",
+      "scope": "local",
+      "d": "2026-12-12",
+      "name": "Miami Villagers Holiday House Tour",
+      "name_es": "Recorrido navideño de casas de Miami Villagers",
+      "venue": "South Gables & Pinecrest · check-in at Christ the King Lutheran Church",
+      "venue_es": "Sur de Coral Gables y Pinecrest · registro en Christ the King Lutheran Church",
+      "time": "Sat · 10 AM–3 PM",
+      "time_es": "Sáb · 10 AM–3 PM",
+      "price": "Advance tickets on the official page",
+      "price_es": "Entradas por adelantado en la página oficial",
+      "type": "Culture · Architecture",
+      "type_es": "Cultura · Arquitectura",
+      "desc": "The 41st annual tour, \"Timeless Roots, Artful Living\", opens distinctive private homes from different decades, decorated for the holidays. It benefits historic preservation in Miami-Dade.",
+      "desc_es": "La edición 41 del recorrido, «Timeless Roots, Artful Living», abre casas particulares de distintas décadas, decoradas para las fiestas. Lo recaudado apoya la preservación histórica en Miami-Dade.",
+      "tags": [
+        "Culture"
+      ],
+      "link": "https://www.eventbrite.com/e/miami-villagers-house-tour-timeless-roots-artful-living-tickets-2003249255449"
     }
   ],
   "mes": [
