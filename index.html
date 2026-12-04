@@ -36,7 +36,8 @@
 <title>Miami Magic — Your Insider Miami Guide | Tu Guía Insider de Miami</title>
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.miamimagicapp.com/">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<script>/* Zoom: libre en el navegador; fijo solo dentro de la app instalada. En iPhone se limita la escala para que los campos no hagan zoom solos (el gesto de pellizcar sigue funcionando en Safari). */(function(){try{var m=document.querySelector('meta[name=viewport]'),ua=navigator.userAgent,ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),app=!!window.Capacitor||navigator.standalone===true||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);if(app)m.setAttribute('content','width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover');else if(ios)m.setAttribute('content','width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover');}catch(e){}})();</script>
 <meta name="apple-itunes-app" content="app-id=6808848681">
 <script type="application/ld+json">
 {
@@ -3967,7 +3968,6 @@ body{padding-bottom:0;}
       </div>
       <div class="hero-stats-row">
         <div class="hsr-item"><div class="hsr-n">300+</div><div class="hsr-l">Places</div></div>
-        <div class="hsr-item"><div class="hsr-n">4.9★</div><div class="hsr-l">Rated</div></div>
         <div class="hsr-item"><div class="hsr-n">24/7</div><div class="hsr-l">Live Data</div></div>
       </div>
     </div>
@@ -4605,7 +4605,7 @@ var mmIO=('IntersectionObserver' in window)?new IntersectionObserver(function(es
     im.onerror=function(){ el.style.backgroundImage='url("'+u+'")'; el.classList.remove('mm-shim'); };
     im.src=u;
     mmIO.unobserve(el); } });
-},{rootMargin:'1100px'}):null;
+},{rootMargin:'500px 320px'}):null;
 function mmDeferEl(el){
   if(!mmIO||el.dataset.mmbg) return;
   var st=el.getAttribute('style')||'';
@@ -4667,8 +4667,22 @@ function mmPreload(){
   }
   next();
 }
-setTimeout(mmPreload, 300);
-setInterval(mmPreload, 25000);
+/* La precarga ya no compite con la apertura: espera al primer gesto de la persona (tocar, rueda o teclado; no el scroll, que también lo disparan los carruseles)
+   (o 10 s después de cargar) y no corre con ahorro de datos ni en conexiones lentas. */
+(function(){
+  var on=false;
+  function lenta(){ try{ var c=navigator.connection||navigator.mozConnection||navigator.webkitConnection; return !!(c&&(c.saveData||/(^|-)2g|3g/.test(c.effectiveType||''))); }catch(e){ return false; } }
+  function go(){
+    if(on) return; on=true;
+    ['wheel','touchstart','pointerdown','keydown'].forEach(function(ev){ window.removeEventListener(ev,go,true); });
+    if(lenta()) return;
+    setTimeout(mmPreload, 600);
+    setInterval(mmPreload, 25000);
+  }
+  ['wheel','touchstart','pointerdown','keydown'].forEach(function(ev){ window.addEventListener(ev,go,{capture:true,passive:true}); });
+  function tarde(){ setTimeout(go, 10000); }
+  if(document.readyState==='complete') tarde(); else window.addEventListener('load',tarde);
+})();
 
 
 const D={
