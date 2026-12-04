@@ -1394,9 +1394,9 @@ body{background:#fff;text-rendering:optimizeLegibility}
 'use strict';
 var SB='https://rlhawyyhqhjhwdeghkon.supabase.co/rest/v1/', SBK='sb_publishable_lZ80XlA7N30lx2JEzRX2kg_QFuipRAF';
 var Q=new URLSearchParams(location.search);
-if(/^\/news\/?$/.test(location.pathname)&&!Q.get('lang'))Q.set('lang','en');
+if(/^\/(news|events)\/?$/.test(location.pathname)&&!Q.get('lang'))Q.set('lang','en');
 /* El idioma lo manda la dirección: /news/ es inglés y /noticias/ es español (así Google ve cada versión en su idioma) */
-var L=(Q.get('lang')||(/^\/news(\/|$)/i.test(location.pathname)?'en':/^\/noticias(\/|$)/i.test(location.pathname)?'es':null)||(function(){try{return localStorage.getItem('mm_lang')}catch(e){return null}})()||((navigator.language||'es').slice(0,2)==='en'?'en':'es'));try{if(!localStorage.getItem('mm_lang'))localStorage.setItem('mm_lang',L==='en'?'en':'es')}catch(e){}
+var L=(Q.get('lang')||(/^\/(news|events)(\/|$)/i.test(location.pathname)?'en':/^\/(noticias|eventos)(\/|$)/i.test(location.pathname)?'es':null)||(function(){try{return localStorage.getItem('mm_lang')}catch(e){return null}})()||((navigator.language||'es').slice(0,2)==='en'?'en':'es'));try{if(!localStorage.getItem('mm_lang'))localStorage.setItem('mm_lang',L==='en'?'en':'es')}catch(e){}
 if(L!=='en')L='es';
 var DEMO=Q.get('demo')==='1';
 var ST={scope:Q.get('s')||'miami',tema:Q.get('t')||'todo',hamaca:Q.get('s')==='hamaca',muelle:Q.get('s')==='muelle',casa:Q.get('s')==='casa',ky:Q.get('s')==='cayos',hi:Q.get('s')==='historia',op:Q.get('s')==='opinion',dp:Q.get('s')==='deportes'};
@@ -1406,9 +1406,9 @@ function isOp(n){return n&&n.tema==='opinion'}
 function isDp(n){return n&&n.tema==='deporte'}
 function isSecN(n){return isOp(n)||isDp(n)}
 var SECN=[];function ALLN(){return (DATA.notas||[]).concat(SECN)}
-var AGO=location.hash==='#ag'&&!Q.get('ev');if(AGO)document.documentElement.classList.add('ag-only');
+/* /eventos y /events abren directo en la Agenda */var EVP=/^\/(eventos|events)\/?$/i.test(location.pathname);var AGO=(location.hash==='#ag'||EVP)&&!Q.get('ev');if(AGO)document.documentElement.classList.add('ag-only');
 var WAIT=!!Q.get('s')&&!Q.get('ev');if(WAIT){document.documentElement.classList.add('mm-wait');setTimeout(function(){document.documentElement.classList.remove('mm-wait')},3000)}
-document.addEventListener('click',function(e){if(!document.documentElement.classList.contains('ag-only'))return;if(e.target.closest&&e.target.closest('.tab,.vt,[data-sc],#hmPill,#dkPill,#ccPill,.hdr a,.ag-back')){document.documentElement.classList.remove('ag-only');try{history.replaceState(null,'',location.pathname+location.search)}catch(x){}if(e.target.closest('.ag-back')){e.preventDefault();window.scrollTo(0,0)}}},true);
+document.addEventListener('click',function(e){if(!document.documentElement.classList.contains('ag-only'))return;if(e.target.closest&&e.target.closest('.tab,.vt,[data-sc],#hmPill,#dkPill,#ccPill,.hdr a,.ag-back')){document.documentElement.classList.remove('ag-only');try{history.replaceState(null,'',(/^\/(eventos|events)\/?$/i.test(location.pathname)?(L==='en'?'/news':'/noticias'):location.pathname)+location.search)}catch(x){}if(e.target.closest('.ag-back')){e.preventDefault();window.scrollTo(0,0)}}},true);
 /* Eventos en la cabecera: abre la Agenda sola, igual que entrar con #ag */
 function GUIAHTML(en){return '<a class="cc-guia" href="'+(en?'/buyers-guide':'/guia-compradores')+'"><span class="g-k">'+(en?'FREE GUIDE':'GUÍA GRATUITA')+'</span><span class="g-t">'+(en?'Buying in Miami and the Keys':'Comprar en Miami y los Cayos')+'</span><span class="g-d">'+(en?'A buyer’s guide, from Brickell to Key West · 15 pages':'Guía del comprador, de Brickell a Key West · 15 páginas')+'</span><b>'+(en?'Download':'Descargar')+' →</b></a>'}
 function evSync(){try{var gh=document.getElementById('ccGuiaHome');if(gh)gh.innerHTML=GUIAHTML(typeof L!=='undefined'&&L==='en')}catch(x){}try{var on=document.documentElement.classList.contains('ag-only'),p=document.getElementById('evPill');if(!p)return;p.classList.toggle('on',on);p.setAttribute('aria-pressed',on?'true':'false');var w=document.getElementById('evPillW');if(w)w.textContent=(typeof L!=='undefined'&&L==='en')?'Events':'Eventos';var k=document.getElementById('bkAppW');if(k)k.textContent='App';['bkApp','bkApp2'].forEach(function(i){var ka=document.getElementById(i);if(ka)ka.setAttribute('href',document.documentElement.classList.contains('app21')?'miamimagic://cerrar':((typeof L!=='undefined'&&L==='en')?'/?lang=en':'/'))})}catch(x){}}
@@ -1687,7 +1687,7 @@ function loadWx(){
 }
 
 /* ── eventos ── */
-function setLang(l){setTimeout(renderAg,0);setTimeout(evSync,30);L=l;try{localStorage.setItem('mm_lang',l)}catch(e){}var u=new URL(location.href);if(/^\/(news|noticias)(\/|$)/i.test(u.pathname)){u.pathname=u.pathname.replace(/^\/(news|noticias)/i,l==='en'?'/news':'/noticias');u.searchParams.delete('lang')}else if(l==='en')u.searchParams.set('lang','en');else u.searchParams.delete('lang');history.replaceState(null,'',u);render()}
+function setLang(l){setTimeout(renderAg,0);setTimeout(evSync,30);L=l;try{localStorage.setItem('mm_lang',l)}catch(e){}var u=new URL(location.href);if(/^\/(eventos|events)\/?$/i.test(u.pathname)){u.pathname=l==='en'?'/events':'/eventos';u.searchParams.delete('lang')}else if(/^\/(news|noticias)(\/|$)/i.test(u.pathname)){u.pathname=u.pathname.replace(/^\/(news|noticias)/i,l==='en'?'/news':'/noticias');u.searchParams.delete('lang')}else if(l==='en')u.searchParams.set('lang','en');else u.searchParams.delete('lang');history.replaceState(null,'',u);render()}
 document.querySelectorAll('.lng button').forEach(function(b){b.onclick=function(){setLang(b.dataset.l)}});
 document.getElementById('otros').addEventListener('click',function(e){var b=e.target.closest('.vt');if(!b)return;ST.scope=b.dataset.go;ST.hamaca=false;ST.muelle=false;ST.ky=false;ST.hi=false;ST.op=false;ST.dp=false;ST.casa=false;ST.tema='todo';render();scrollTo({top:0,behavior:'smooth'})});
 document.querySelector('.tabs').addEventListener('click',function(e){var b=e.target.closest('.tab');if(!b)return;ST.all=false;ST.scope=b.dataset.s;ST.hamaca=false;ST.muelle=false;ST.ky=false;ST.hi=false;ST.op=false;ST.dp=false;ST.casa=false;ST.tema='todo';render();if(scrollY>200)scrollTo({top:0,behavior:'smooth'})});
