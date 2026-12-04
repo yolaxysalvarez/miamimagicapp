@@ -30,6 +30,10 @@
       "use": "@vercel/node"
     },
     {
+      "src": "api/eventos.js",
+      "use": "@vercel/node"
+    },
+    {
       "src": "api/sitemap.js",
       "use": "@vercel/node"
     },
@@ -114,6 +118,14 @@
     {
       "src": "/api/stripe-webhook",
       "dest": "/api/stripe-webhook.js"
+    },
+    {
+      "src": "/eventos/?",
+      "dest": "/api/eventos.js"
+    },
+    {
+      "src": "/events/?",
+      "dest": "/api/eventos.js?lang=en"
     },
     {
       "src": "/sitemap-noticias\\.xml",
