@@ -34,6 +34,10 @@
       "use": "@vercel/node"
     },
     {
+      "src": "api/lugar.js",
+      "use": "@vercel/node"
+    },
+    {
       "src": "api/sitemap.js",
       "use": "@vercel/node"
     },
@@ -118,6 +122,22 @@
     {
       "src": "/api/stripe-webhook",
       "dest": "/api/stripe-webhook.js"
+    },
+    {
+      "src": "/lugar/([a-z0-9\\-]+)/?",
+      "dest": "/api/lugar.js?slug=$1"
+    },
+    {
+      "src": "/place/([a-z0-9\\-]+)/?",
+      "dest": "/api/lugar.js?slug=$1&lang=en"
+    },
+    {
+      "src": "/lugares/?",
+      "dest": "/api/lugar.js"
+    },
+    {
+      "src": "/places/?",
+      "dest": "/api/lugar.js?lang=en"
     },
     {
       "src": "/eventos/?",

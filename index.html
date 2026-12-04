@@ -13013,7 +13013,7 @@ function build(){
   var F1SEC=['sec-rest','sec-beach','sec-museum','sec-theater','sec-stad'];
   document.getElementById('fLinks1').innerHTML=t.fLinks1.map(function(l,i){
     return '<a role="button" tabindex="0" onclick="mmFootGo(\''+F1SEC[i]+'\')">'+l+'</a>';
-  }).join('')+'<a href="'+(lang==='es'?'/eventos':'/events')+'">'+(lang==='es'?'Eventos de la semana':'Events this week')+'</a>';
+  }).join('')+'<a href="'+(lang==='es'?'/eventos':'/events')+'">'+(lang==='es'?'Eventos de la semana':'Events this week')+'</a><a href="'+(lang==='es'?'/lugares':'/places')+'">'+(lang==='es'?'Todos los lugares':'All places')+'</a>';
   var F2ACT=['mmFootAbout()','mmFootContact()','openPrivacy()','mmFootSubmit()','mmFootBiz()'];
   var _apl=(typeof mmIsAppleApp==='function'&&mmIsAppleApp());
   document.getElementById('fLinks2').innerHTML=t.fLinks2.map(function(l,i){
