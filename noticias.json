@@ -57,6 +57,80 @@
   "videos": [],
   "notas": [
     {
+      "id": "sirs-estudio-reservas-condominio-cuota",
+      "scope": "florida",
+      "tema": "casa",
+      "hamaca": false,
+      "destacada": false,
+      "fecha": "2026-12-05",
+      "publicada": "2026-12-05T07:55:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-sunny-isles-playa-torres.jpg",
+      "foto_alt": "Torres de condominios frente a la playa en Sunny Isles Beach, con sombrillas blancas en la arena",
+      "foto_pie": "Torres de condominios frente al mar en Sunny Isles Beach. Foto: Miami Magic.",
+      "foto_pie_en": "Condo towers on the oceanfront in Sunny Isles Beach. Photo: Miami Magic.",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "Estatutos de Florida · Sección 718.112 (condominios)",
+          "u": "https://www.flsenate.gov/Laws/Statutes/2026/718.112"
+        },
+        {
+          "n": "DBPR · Estudio de reservas de integridad estructural (SIRS)",
+          "u": "https://www2.myfloridalicense.com/condos-timeshares-mobile-homes/condominiums-and-cooperatives-sirs-reporting"
+        }
+      ],
+      "es": {
+        "etiqueta": "CONDOMINIOS",
+        "titulo": "El estudio que puede subir la cuota de tu condominio",
+        "bajada": "Se llama SIRS y es obligatorio en Florida para los edificios de tres pisos o más. De él sale cuánto tiene que ahorrar la asociación.",
+        "toca": [
+          "Pide a tu asociación el estudio: la ley le da 45 días desde que lo recibe para entregarlo a los dueños o avisar de que está disponible.",
+          "Comprueba si tu edificio ya lo reportó en la [base de datos pública del DBPR](https://www2.myfloridalicense.com/condos-timeshares-mobile-homes/condominiums-and-cooperatives-sirs-reporting).",
+          "Dudas sobre el trámite: División de Condominios del DBPR, 954-202-6831 o ctmheducation@myfloridalicense.com.",
+          "Si vas a comprar, el estudio forma parte de los papeles de la asociación; conviene leerlo antes de firmar."
+        ],
+        "cuerpo": [
+          "La cuota de mantenimiento de un condominio ya no depende solo de lo que voten los vecinos. En los edificios de tres pisos habitables o más, una parte la dicta un documento técnico: el estudio de reservas de integridad estructural, SIRS por sus siglas en inglés.",
+          "El [Departamento de Regulación Profesional de Florida (DBPR)](https://www2.myfloridalicense.com/condos-timeshares-mobile-homes/condominiums-and-cooperatives-sirs-reporting) lo describe como una herramienta de presupuesto: revisa las partes del edificio que la asociación debe mantener, cuánto dinero hay guardado y cuánto hará falta para repararlas o reemplazarlas. Qué partes cubre y cada cuánto se repite está en [la nota de la recertificación](https://miamimagicapp.com/noticias/recertificacion-edificios-condos-2026).",
+          "## Por qué mueve la cuota",
+          "Para cada componente, el estudio calcula cuántos años de vida le quedan y cuánto costará reponerlo, y propone un plan de ahorro. La [ley de condominios](https://www.flsenate.gov/Laws/Statutes/2026/718.112) exige que ese plan mantenga el saldo de las reservas siempre por encima de cero.",
+          "Antes, los dueños podían votar para guardar menos o no guardar nada. Para esos componentes, la ley ya no lo permite en los presupuestos aprobados desde el 31 de diciembre de 2024. Un edificio que llevaba años sin reservar tiene que empezar a hacerlo, y ese dinero sale de las cuotas.",
+          "## Las salidas que da la ley",
+          "El texto vigente admite cuatro formas de reunir las reservas: la cuota regular, una cuota especial, una línea de crédito o un préstamo. Las tres últimas requieren el voto de la mayoría de todos los dueños con derecho a votar.",
+          "También hay una pausa posible. Si el edificio pasó la inspección estructural en los dos años anteriores, la mayoría de los dueños puede votar para detener los aportes a las reservas durante no más de dos presupuestos anuales seguidos. Vale para los presupuestos que se aprueben hasta el 31 de diciembre de 2028.",
+          "## Quién lo hace y quién responde",
+          "Lo firma un ingeniero o un arquitecto con licencia, o un especialista en reservas certificado. Las asociaciones que existían antes del 1 de julio de 2022 debían tenerlo listo el 31 de diciembre de 2025, y el estatuto considera que el directivo que deja de hacerlo a sabiendas falta a su deber con los dueños.",
+          "Cada edificio tiene su propia cuenta. Lo que le toque a un dueño en concreto lo responden el estudio de su asociación y, si hace falta, un abogado de condominios."
+        ]
+      },
+      "en": {
+        "etiqueta": "CONDOS",
+        "titulo": "The study that can raise your condo fee",
+        "bajada": "It is called a SIRS and Florida requires it for buildings of three stories or more. It sets how much the association has to save.",
+        "toca": [
+          "Ask your association for the study: the law gives it 45 days after receiving it to deliver it to owners or give notice that it is available.",
+          "Check whether your building has reported it in the [DBPR public database](https://www2.myfloridalicense.com/condos-timeshares-mobile-homes/condominiums-and-cooperatives-sirs-reporting).",
+          "Questions about the process: DBPR Division of Condominiums, 954-202-6831 or ctmheducation@myfloridalicense.com.",
+          "If you are buying, the study is part of the association's records; it is worth reading before you sign."
+        ],
+        "cuerpo": [
+          "A condo's maintenance fee no longer depends only on how the neighbors vote. In buildings of three habitable stories or more, part of it is set by a technical document: the structural integrity reserve study, or SIRS.",
+          "The [Florida Department of Business and Professional Regulation (DBPR)](https://www2.myfloridalicense.com/condos-timeshares-mobile-homes/condominiums-and-cooperatives-sirs-reporting) describes it as a budget tool: it looks at the parts of the building the association must maintain, how much money is set aside and how much will be needed to repair or replace them. Which parts it covers and how often it is repeated is explained in [the recertification story](https://miamimagicapp.com/noticias/recertificacion-edificios-condos-2026).",
+          "## Why it moves the fee",
+          "For each component, the study estimates how many years of life remain and what it will cost to replace, and proposes a savings plan. The [condominium law](https://www.flsenate.gov/Laws/Statutes/2026/718.112) requires that plan to keep the reserve balance above zero at all times.",
+          "Owners used to be able to vote to save less, or nothing. For those components, the law no longer allows it in budgets adopted since December 31, 2024. A building that went years without reserving has to start, and that money comes from the fees.",
+          "## The options the law gives",
+          "The current text allows four ways to fund the reserves: regular assessments, a special assessment, a line of credit or a loan. The last three require the vote of a majority of all owners entitled to vote.",
+          "There is also a possible pause. If the building had its structural inspection in the previous two years, a majority of owners may vote to stop reserve contributions for no more than two consecutive annual budgets. This applies to budgets adopted through December 31, 2028.",
+          "## Who does it and who answers for it",
+          "It is signed by a licensed engineer or architect, or a certified reserve specialist. Associations that existed before July 1, 2022 had to have it done by December 31, 2025, and the statute treats a board member who knowingly fails to complete it as breaching their duty to the owners.",
+          "Every building has its own numbers. What a particular owner will owe is answered by their association's study and, if needed, a condominium attorney."
+        ]
+      },
+      "ultima": 3
+    },
+    {
       "id": "fort-zachary-taylor-key-west-fuerte-playa",
       "scope": "cayos",
       "tema": "historia",
@@ -130,7 +204,7 @@
           "The stone breakwaters draw tropical fish, so you can snorkel a few steps from shore, and gear is rented in the park. You can also fish from the jetty beside the shipping channel, with a license. There are tables and grills under the trees, showers, bike racks and an oceanfront café, the Cayo Hueso Café. Beach wheelchairs are lent free of charge, according to [the park's page](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
         ]
       },
-      "ultima": 3,
+      "ultima": 4,
       "arriba": 1
     },
     {
@@ -204,7 +278,7 @@
         ]
       },
       "arriba": 2,
-      "ultima": 7
+      "ultima": 8
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -314,7 +388,7 @@
       },
       "arriba": 3,
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 10
+      "ultima": 11
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -525,7 +599,7 @@
         ]
       },
       "arriba": 6,
-      "ultima": 18
+      "ultima": 19
     },
     {
       "hamaca": false,
@@ -588,7 +662,7 @@
         ]
       },
       "arriba": 5,
-      "ultima": 15
+      "ultima": 16
     },
     {
       "hamaca": false,
@@ -649,7 +723,7 @@
         ]
       },
       "arriba": 4,
-      "ultima": 11
+      "ultima": 12
     },
     {
       "hamaca": false,
@@ -858,7 +932,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 13
+      "ultima": 14
     },
     {
       "hamaca": false,
@@ -935,7 +1009,7 @@
         ]
       },
       "actualizada": "2026-12-04T11:05:00-05:00",
-      "ultima": 4
+      "ultima": 5
     },
     {
       "hamaca": false,
@@ -1358,7 +1432,7 @@
       "actualizada": "2026-12-02T14:35:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 8
+      "ultima": 9
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -1618,7 +1692,7 @@
       },
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 6
+      "ultima": 7
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -1691,7 +1765,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 17
+      "ultima": 18
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -1786,7 +1860,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 21
+      "ultima": 22
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -2898,7 +2972,7 @@
           "u": "https://citibikemiami.com"
         }
       ],
-      "ultima": 9
+      "ultima": 10
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -7031,7 +7105,7 @@
       ],
       "actualizada": "2026-12-02T21:05:00-05:00",
       "desarrollo": false,
-      "ultima": 5
+      "ultima": 6
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -8190,7 +8264,7 @@
       ],
       "actualizada": "2026-11-29T00:55:00-05:00",
       "serie": "artweek",
-      "ultima": 12
+      "ultima": 13
     },
     {
       "id": "mercado-miami-dade-dos-velocidades",
@@ -9011,7 +9085,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 20
+      "ultima": 21
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -10622,7 +10696,7 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 16,
+      "ultima": 17,
       "arriba": 5
     },
     {
@@ -10883,7 +10957,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 19
+      "ultima": 20
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -11887,7 +11961,7 @@
         }
       ],
       "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 14
+      "ultima": 15
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -12327,7 +12401,7 @@
       "arriba": 2
     }
   ],
-  "updated_at": "2026-12-04T17:25:00-05:00",
+  "updated_at": "2026-12-05T07:55:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
