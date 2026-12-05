@@ -57,6 +57,97 @@
   "videos": [],
   "notas": [
     {
+      "id": "homestead-como-pedirlo-miami-dade-monroe",
+      "scope": "miami",
+      "ambos": true,
+      "tema": "casa",
+      "hamaca": false,
+      "destacada": false,
+      "fecha": "2026-12-05",
+      "publicada": "2026-12-05T11:25:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-canal-puente-baranda.jpg",
+      "foto_alt": "Edificios residenciales junto al agua vistos desde un puente, con los rascacielos de Miami al fondo",
+      "foto_pie": "Viviendas junto al agua en Miami, vistas desde un puente. Foto: Miami Magic.",
+      "foto_pie_en": "Homes by the water in Miami, seen from a bridge. Photo: Miami Magic.",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "Tasador de Miami-Dade · Exención homestead",
+          "u": "https://www.miamidadepa.gov/pa/file-online.asp"
+        },
+        {
+          "n": "Tasador del condado Monroe",
+          "u": "https://www.mcpafl.org/"
+        },
+        {
+          "n": "Tasador del condado Monroe · Exenciones de propiedad",
+          "u": "https://www.mcpafl.org/exemptions/real-property-exemptions/"
+        },
+        {
+          "n": "Departamento de Ingresos de Florida · Formulario DR-501",
+          "u": "https://floridarevenue.com/rules/pdf/DR-501.pdf"
+        },
+        {
+          "n": "Departamento de Ingresos de Florida · Guía de la exención homestead (PT-113)",
+          "u": "https://floridarevenue.com/property/Documents/PT113.pdf"
+        }
+      ],
+      "es": {
+        "etiqueta": "IMPUESTOS",
+        "titulo": "Homestead: cómo pedirlo en Miami-Dade y en los Cayos",
+        "bajada": "La exención no llega sola con la compra. Hay que vivir en la casa al 1 de enero y pedirla antes del 1 de marzo.",
+        "toca": [
+          "Dos fechas: la casa debe ser tu residencia permanente el 1 de enero y la solicitud se entrega a más tardar el 1 de marzo.",
+          "Miami-Dade: se pide en línea en la [página del Tasador](https://www.miamidadepa.gov/pa/file-online.asp).",
+          "Cayos: el [Tasador de Monroe](https://www.mcpafl.org/) acepta en línea las solicitudes de quien lo pide por primera vez.",
+          "Ten a mano la licencia o identificación de Florida, el registro del auto y el número de Seguro Social."
+        ],
+        "cuerpo": [
+          "Comprar una casa y mudarse no basta para pagar menos impuestos sobre ella. La exención homestead, la que rebaja el valor sobre el que se cobra el impuesto de la vivienda principal, hay que solicitarla, y el [formulario del estado](https://floridarevenue.com/rules/pdf/DR-501.pdf) resume las dos condiciones en su primera página: residencia permanente en Florida al 1 de enero y solicitud en manos del tasador a más tardar el 1 de marzo.",
+          "## Quién puede pedirlo",
+          "El [Tasador de Miami-Dade](https://www.miamidadepa.gov/pa/file-online.asp) lo detalla así: al 1 de enero hay que tener el título de la propiedad y vivir en ella de forma permanente, y el dueño debe ser ciudadano o residente permanente de Estados Unidos y residente de Florida. Si la casa está a nombre de un fideicomiso, pide copia del documento.",
+          "Una vivienda alquilada no califica, advierte el [Tasador de Monroe](https://www.mcpafl.org/exemptions/real-property-exemptions/). Si se alquila solo una parte, la exención puede aplicarse en proporción a la que ocupa el dueño.",
+          "## Los documentos",
+          "Como prueba de residencia, Miami-Dade acepta la licencia de conducir o la identificación de Florida, el registro del auto en Florida, el registro electoral, la declaración de impuestos del año anterior o el W-2 actual, estados de cuenta bancarios registrados en la propiedad, pagos de servicios de la vivienda o una declaración de domicilio inscrita. El formulario exige además el número de Seguro Social de quien solicita.",
+          "La [guía del Departamento de Ingresos de Florida](https://floridarevenue.com/property/Documents/PT113.pdf) añade que el tasador puede preguntar dónde se vivía antes, cuándo terminó esa residencia y si se entregó la licencia de otro estado.",
+          "## Dónde se entrega",
+          "En Miami-Dade la solicitud se hace por el portal en línea del Tasador. Las que llegan después del 1 de marzo se consideran tardías, aunque la oficina indica que todavía puede aceptarlas hasta la fecha límite que trae el aviso de impuestos propuestos, por lo general 25 días después de que se envía.",
+          "En los Cayos, el Tasador de Monroe permite pedirlo en línea a quien lo solicita por primera vez y a quien quiere trasladar el ahorro de su casa anterior. Para empezar hay que reunir los documentos y crear una cuenta en su página, que ya recibe las solicitudes de 2027.",
+          "## Después de pedirlo",
+          "No hay que repetir el trámite cada año: en Miami-Dade el Tasador envía en enero un recibo de renovación automática. Lo que sí toca es avisar cuando algo cambia. Monroe recuerda que, si el dueño deja de calificar y no lo comunica, la ley permite cobrarle hasta 10 años de impuestos exentos, con 15% de interés anual y una penalidad del 50%.",
+          "Con el homestead llega también el tope a la tasación, que se explica en [la nota sobre Save Our Homes](https://miamimagicapp.com/noticias/save-our-homes-portabilidad). Y cuánto vale la exención desde 2027 está en [la de la Enmienda 3](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
+        ]
+      },
+      "en": {
+        "etiqueta": "TAXES",
+        "titulo": "Homestead: how to apply in Miami-Dade and the Keys",
+        "bajada": "The exemption does not come with the purchase. You have to live in the home on January 1 and apply by March 1.",
+        "toca": [
+          "Two dates: the home must be your permanent residence on January 1 and the application is due by March 1.",
+          "Miami-Dade: apply online on the [Property Appraiser's page](https://www.miamidadepa.gov/pa/file-online.asp).",
+          "Keys: the [Monroe County Property Appraiser](https://www.mcpafl.org/) accepts first-time applications online.",
+          "Have your Florida driver license or ID, your vehicle registration and your Social Security number at hand."
+        ],
+        "cuerpo": [
+          "Buying a home and moving in is not enough to pay less tax on it. The homestead exemption, which lowers the value on which a primary residence is taxed, has to be requested, and the [state form](https://floridarevenue.com/rules/pdf/DR-501.pdf) sums up the two conditions on its first page: permanent Florida residency on January 1 and an application in the property appraiser's hands by March 1.",
+          "## Who can apply",
+          "The [Miami-Dade Property Appraiser](https://www.miamidadepa.gov/pa/file-online.asp) spells it out: as of January 1 you must hold title to the property and live in it permanently, and the owner must be a U.S. citizen or permanent resident and a Florida resident. If the home is held in a trust, the office asks for a copy of the document.",
+          "A rented home does not qualify, the [Monroe County Property Appraiser](https://www.mcpafl.org/exemptions/real-property-exemptions/) warns. If only part of it is rented, the exemption may be prorated for the part the owner occupies.",
+          "## The documents",
+          "As proof of residence, Miami-Dade accepts a Florida driver license or ID card, a Florida vehicle registration, voter registration, the prior year's tax return or a current W-2, bank statements registered at the property, utility payments for the home or a recorded declaration of domicile. The form also requires the applicant's Social Security number.",
+          "The [Florida Department of Revenue guide](https://floridarevenue.com/property/Documents/PT113.pdf) adds that the appraiser may ask where you lived before, when that residency ended and whether you gave up another state's license.",
+          "## Where to file",
+          "In Miami-Dade the application goes through the Property Appraiser's online portal. Those received after March 1 are considered late, though the office says it may still accept them up to the deadline shown on the notice of proposed property taxes, usually 25 days after it is mailed.",
+          "In the Keys, the Monroe County Property Appraiser lets first-time applicants, and those who want to transfer the savings from a previous home, file online. To start you need to gather the documents and create an account on its site, which is already taking 2027 applications.",
+          "## After you apply",
+          "You do not have to repeat the process every year: in Miami-Dade the Property Appraiser mails an automatic renewal receipt in January. What you do have to do is report any change. Monroe notes that if an owner stops qualifying and does not say so, the law allows up to 10 years of exempted taxes to be charged back, with 15% annual interest and a 50% penalty.",
+          "Homestead also brings the cap on assessed value, explained in [the Save Our Homes story](https://miamimagicapp.com/noticias/save-our-homes-portabilidad). And how much the exemption is worth from 2027 is in [the Amendment 3 story](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
+        ]
+      },
+      "ultima": 3
+    },
+    {
       "id": "sirs-estudio-reservas-condominio-cuota",
       "scope": "florida",
       "tema": "casa",
@@ -128,7 +219,7 @@
           "Every building has its own numbers. What a particular owner will owe is answered by their association's study and, if needed, a condominium attorney."
         ]
       },
-      "ultima": 3
+      "ultima": 4
     },
     {
       "id": "fort-zachary-taylor-key-west-fuerte-playa",
@@ -204,7 +295,7 @@
           "The stone breakwaters draw tropical fish, so you can snorkel a few steps from shore, and gear is rented in the park. You can also fish from the jetty beside the shipping channel, with a license. There are tables and grills under the trees, showers, bike racks and an oceanfront café, the Cayo Hueso Café. Beach wheelchairs are lent free of charge, according to [the park's page](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
         ]
       },
-      "ultima": 4,
+      "ultima": 5,
       "arriba": 1
     },
     {
@@ -278,7 +369,7 @@
         ]
       },
       "arriba": 2,
-      "ultima": 8
+      "ultima": 9
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -388,7 +479,7 @@
       },
       "arriba": 3,
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 11
+      "ultima": 12
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -599,7 +690,7 @@
         ]
       },
       "arriba": 6,
-      "ultima": 19
+      "ultima": 20
     },
     {
       "hamaca": false,
@@ -662,7 +753,7 @@
         ]
       },
       "arriba": 5,
-      "ultima": 16
+      "ultima": 17
     },
     {
       "hamaca": false,
@@ -723,7 +814,7 @@
         ]
       },
       "arriba": 4,
-      "ultima": 12
+      "ultima": 13
     },
     {
       "hamaca": false,
@@ -932,7 +1023,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 14
+      "ultima": 15
     },
     {
       "hamaca": false,
@@ -1009,7 +1100,7 @@
         ]
       },
       "actualizada": "2026-12-04T11:05:00-05:00",
-      "ultima": 5
+      "ultima": 6
     },
     {
       "hamaca": false,
@@ -1432,7 +1523,7 @@
       "actualizada": "2026-12-02T14:35:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 9
+      "ultima": 10
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -1692,7 +1783,7 @@
       },
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 7
+      "ultima": 8
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -1765,7 +1856,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 18
+      "ultima": 19
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -1860,7 +1951,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 22
+      "ultima": 23
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -2972,7 +3063,7 @@
           "u": "https://citibikemiami.com"
         }
       ],
-      "ultima": 10
+      "ultima": 11
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -7105,7 +7196,7 @@
       ],
       "actualizada": "2026-12-02T21:05:00-05:00",
       "desarrollo": false,
-      "ultima": 6
+      "ultima": 7
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -8264,7 +8355,7 @@
       ],
       "actualizada": "2026-11-29T00:55:00-05:00",
       "serie": "artweek",
-      "ultima": 13
+      "ultima": 14
     },
     {
       "id": "mercado-miami-dade-dos-velocidades",
@@ -9085,7 +9176,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 21
+      "ultima": 22
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -10696,7 +10787,7 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 17,
+      "ultima": 18,
       "arriba": 5
     },
     {
@@ -10957,7 +11048,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 20
+      "ultima": 21
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -11961,7 +12052,7 @@
         }
       ],
       "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 15
+      "ultima": 16
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -12401,7 +12492,7 @@
       "arriba": 2
     }
   ],
-  "updated_at": "2026-12-05T07:55:00-05:00",
+  "updated_at": "2026-12-05T11:25:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
