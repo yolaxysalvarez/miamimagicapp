@@ -141,7 +141,7 @@
           "The zone is confirmed by address, not by neighborhood, because the line between AE and VE can run between two neighboring houses. And in an elevated home, anything enclosed or finished on the ground level deserves a separate look: in the Keys it can be [a problem you buy with the house](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
         ]
       },
-      "ultima": 3
+      "ultima": 2
     },
     {
       "id": "homestead-como-pedirlo-miami-dade-monroe",
@@ -232,7 +232,7 @@
           "Homestead also brings the cap on assessed value, explained in [the Save Our Homes story](https://miamimagicapp.com/noticias/save-our-homes-portabilidad). And how much the exemption is worth from 2027 is in [the Amendment 3 story](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
         ]
       },
-      "ultima": 4
+      "ultima": 3
     },
     {
       "id": "sirs-estudio-reservas-condominio-cuota",
@@ -306,7 +306,7 @@
           "Every building has its own numbers. What a particular owner will owe is answered by their association's study and, if needed, a condominium attorney."
         ]
       },
-      "ultima": 5
+      "ultima": 4
     },
     {
       "id": "fort-zachary-taylor-key-west-fuerte-playa",
@@ -456,7 +456,7 @@
         ]
       },
       "arriba": 2,
-      "ultima": 10
+      "ultima": 9
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -566,7 +566,7 @@
       },
       "arriba": 3,
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 13
+      "ultima": 12
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -777,7 +777,7 @@
         ]
       },
       "arriba": 6,
-      "ultima": 21
+      "ultima": 20
     },
     {
       "hamaca": false,
@@ -840,7 +840,7 @@
         ]
       },
       "arriba": 5,
-      "ultima": 18
+      "ultima": 17
     },
     {
       "hamaca": false,
@@ -901,7 +901,7 @@
         ]
       },
       "arriba": 4,
-      "ultima": 14
+      "ultima": 13
     },
     {
       "hamaca": false,
@@ -1110,7 +1110,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 16
+      "ultima": 15
     },
     {
       "hamaca": false,
@@ -1146,17 +1146,18 @@
       ],
       "es": {
         "etiqueta": "DEPORTES",
-        "titulo": "Los Hurricanes juegan por el título; el HEAT ya suma cuatro seguidas",
-        "bajada": "La final de la ACC el sábado, el HEAT remonta 16 puntos en el Kaseya Center, los Panthers ganan en Toronto y los Dolphins van a Denver.",
+        "titulo": "Los Hurricanes pierden la final de la ACC; el HEAT suma cuatro seguidas",
+        "bajada": "Wake Forest les gana 34-31 en Charlotte con un gol de campo al final. El HEAT remonta en el Kaseya Center, los Panthers siguen de gira y los Dolphins van a Denver.",
         "toca": [
+          "Hurricanes: perdieron 34-31 con Wake Forest la final de la ACC, el sábado 5 en Charlotte.",
           "HEAT: le ganó 125-121 a Washington el jueves 3 y suma cuatro victorias seguidas; sigue el lunes 7 en Indiana.",
           "Panthers: ganaron 2-1 en Toronto el jueves 3; siguen el sábado 5 en Montreal, a la 1:00 p.m.",
-          "Hurricanes: final de la ACC el sábado 5 de diciembre, a las 12:00 p.m., en Charlotte, contra Wake Forest.",
           "Dolphins: en Denver el domingo 6, a las 4:05 p.m.",
           "Lo que pasó el fin de semana pasado, en [esta nota](https://miamimagicapp.com/noticias/panthers-heat-inter-miami-viernes-27-noviembre)."
         ],
         "cuerpo": [
-          "El partido más importante de la semana se juega lejos de casa. Los Hurricanes, 11-1 e invictos en la conferencia, se miden a Wake Forest en la final de la ACC el sábado 5 de diciembre, a las 12:00 p.m., en Charlotte. Ya le ganaron 33-20 en septiembre, y llegan después de golear 45-11 a Boston College en el Hard Rock Stadium; el resultado, y lo que significa para el College Football Playoff, está en [esta nota](https://miamimagicapp.com/noticias/hurricanes-boston-college-hard-rock-28-noviembre-previa).",
+          "Los Hurricanes se quedaron sin el título de la ACC. Wake Forest los venció 34-31 el sábado 5 de diciembre en Charlotte con un gol de campo de 45 yardas de Connor Calvert cuando quedaba 1:52 por jugar, de acuerdo con las estadísticas oficiales del partido. Miami ganaba 31-24 al terminar el tercer cuarto y no volvió a anotar.",
+          "Fue la segunda derrota del año para un equipo que llegó 11-1 e invicto en la conferencia, y ante un rival al que había vencido 33-20 en septiembre. Darian Mensah completó 28 de 32 pases para 222 yardas y dos touchdowns, y Malachi Toney atrapó 16 para 152 yardas. Lo que venía en juego para el College Football Playoff está en [esta nota](https://miamimagicapp.com/noticias/hurricanes-boston-college-hard-rock-28-noviembre-previa).",
           "## HEAT: dos de dos en el Kaseya",
           "El HEAT cerró sus dos noches en casa con dos victorias. El jueves 3 remontó 16 puntos para vencer 125-121 a los Wizards, con 29 puntos y 13 rebotes de Giannis Antetokounmpo y un Bam Adebayo que se quedó a una asistencia del triple doble, según el [resumen de la NBA](https://www.nba.com/game/was-vs-mia-0022600337). Antes, el martes, le había ganado 105-100 a los Hawks con 27 puntos de Klay Thompson. Son cuatro triunfos seguidos y marca de 14-7. El lunes 7 sale a Indiana.",
           "## Panthers: una gira por el norte",
@@ -1167,17 +1168,18 @@
       },
       "en": {
         "etiqueta": "SPORTS",
-        "titulo": "The Hurricanes play for the title; the HEAT make it four straight",
-        "bajada": "The ACC final on Saturday, the HEAT erase a 16-point deficit at Kaseya Center, the Panthers win in Toronto and the Dolphins head to Denver.",
+        "titulo": "The Hurricanes lose the ACC final; the HEAT make it four straight",
+        "bajada": "Wake Forest beats them 34-31 in Charlotte on a late field goal. The HEAT rally at Kaseya Center, the Panthers stay on the road and the Dolphins head to Denver.",
         "toca": [
+          "Hurricanes: lost the ACC final 34-31 to Wake Forest on Saturday the 5th in Charlotte.",
           "HEAT: beat Washington 125-121 on Thursday the 3rd for four straight wins; next up is Indiana on Monday the 7th.",
           "Panthers: won 2-1 in Toronto on Thursday the 3rd; they play Saturday the 5th in Montreal at 1:00 p.m.",
-          "Hurricanes: ACC final on Saturday, Dec. 5, at noon in Charlotte against Wake Forest.",
           "Dolphins: at Denver on Sunday, Dec. 6, at 4:05 p.m.",
           "What happened last weekend, in [this story](https://miamimagicapp.com/news/panthers-heat-inter-miami-viernes-27-noviembre)."
         ],
         "cuerpo": [
-          "The biggest game of the week is far from home. The Hurricanes, 11-1 and unbeaten in conference play, face Wake Forest in the ACC final on Saturday, Dec. 5, at noon in Charlotte. They beat them 33-20 in September, and arrive after routing Boston College 45-11 at Hard Rock Stadium; the result, and what it means for the College Football Playoff, is in [this story](https://miamimagicapp.com/news/hurricanes-boston-college-hard-rock-28-noviembre-previa).",
+          "The Hurricanes came up short of the ACC title. Wake Forest beat them 34-31 on Saturday, Dec. 5, in Charlotte on a 45-yard field goal by Connor Calvert with 1:52 left, according to the official game statistics. Miami led 31-24 after three quarters and did not score again.",
+          "It was the second loss of the year for a team that came in 11-1 and unbeaten in conference play, against an opponent it had beaten 33-20 in September. Darian Mensah completed 28 of 32 passes for 222 yards and two touchdowns, and Malachi Toney caught 16 for 152 yards. What was at stake for the College Football Playoff is in [this story](https://miamimagicapp.com/news/hurricanes-boston-college-hard-rock-28-noviembre-previa).",
           "## HEAT: two nights at Kaseya",
           "The HEAT closed their two home nights with two wins. On Thursday the 3rd they erased a 16-point deficit to beat the Wizards 125-121, with 29 points and 13 rebounds from Giannis Antetokounmpo and Bam Adebayo one assist shy of a triple-double, according to the [NBA's recap](https://www.nba.com/game/was-vs-mia-0022600337). On Tuesday they had beaten the Hawks 105-100 behind 27 points from Klay Thompson. That makes four straight wins and a 14-7 record. They visit Indiana on Monday the 7th.",
           "## Panthers: a northern road trip",
@@ -1186,8 +1188,8 @@
           "The Dolphins, 1-10 after losing 23-12 to the Jets, visit the Broncos on Sunday the 6th at 4:05 p.m., according to their [schedule](https://www.miamidolphins.com/schedule/). On the 13th they return to Hard Rock Stadium against Chicago."
         ]
       },
-      "actualizada": "2026-12-04T11:05:00-05:00",
-      "ultima": 7
+      "actualizada": "2026-12-05T15:26:00-05:00",
+      "ultima": 1
     },
     {
       "hamaca": false,
@@ -1610,7 +1612,7 @@
       "actualizada": "2026-12-02T14:35:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 11
+      "ultima": 10
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -1870,7 +1872,7 @@
       },
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 9
+      "ultima": 8
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -1943,7 +1945,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 20
+      "ultima": 19
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -2038,7 +2040,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 24
+      "ultima": 23
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -2591,6 +2593,10 @@
         {
           "n": "Ciudad de Miami Beach · Finalistas del Legacy Purchase Program 2026",
           "u": "https://www.miamibeachfl.gov/city-of-miami-beach-announces-top-three-finalists-for-its-2026-legacy-purchase-program-at-art-basel-miami-beach/"
+        },
+        {
+          "n": "The Art Newspaper · La obra ganadora del Legacy Purchase Program, 3 de diciembre de 2026",
+          "u": "https://www.theartnewspaper.com/2026/12/02/miami-beachs-new-threads"
         }
       ],
       "desarrollo": false,
@@ -2601,7 +2607,7 @@
         "toca": [
           "Días con boleto: del 4 al 6 de diciembre de 2026, de 11:00 a.m. a 6:00 p.m., en el Miami Beach Convention Center (1901 Convention Center Drive). Entradas en [artbasel.com](https://www.artbasel.com/miami-beach).",
           "El 2 y el 3 de diciembre se entra solo con invitación.",
-          "La obra que Miami Beach compra este año se anuncia el 2 de diciembre de 2026 y quedará expuesta en el centro de convenciones."
+          "La obra que Miami Beach compra este año es Pichla Darwaza II, de Sumakshi Singh, según The Art Newspaper; queda expuesta en el centro de convenciones."
         ],
         "cuerpo": [
           "Art Basel Miami Beach ocupa en 2026 cerca de un 12% menos de superficie y su sector principal, Galleries, tiene alrededor de un 10% menos de expositores: 204, frente a los 226 de la edición anterior, [según The Art Newspaper](https://www.theartnewspaper.com/2026/09/29/art-basel-miami-beach-scaled-down-floorplan-galleries-sector). La feria lo presenta como una decisión, no como un recorte: un piso «más enfocado», rediseñado a partir de lo que pidieron galeristas y coleccionistas.",
@@ -2613,11 +2619,12 @@
           "- Kabinett: 26 muestras pequeñas dentro de los propios puestos.",
           "- Zero 10: el espacio del arte digital, con 21 galerías y plataformas y [19 proyectos](https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1).",
           "## La obra que elige el público",
-          "Una de las piezas de la feria no volverá a su galería. Desde 2019, Miami Beach compra cada año una obra de un artista emergente para su colección pública, y son los vecinos quienes la escogen entre tres finalistas. En esta octava edición se postularon 34 galerías con 54 artistas, [detalla la ciudad](https://www.miamibeachfl.gov/city-of-miami-beach-announces-top-three-finalists-for-its-2026-legacy-purchase-program-at-art-basel-miami-beach/), y la votación cerró el 23 de noviembre. Compiten:",
+          "La ganadora es Sumakshi Singh. Su escultura Pichla Darwaza II fue comprada por la ciudad y ya está instalada en el centro de convenciones, [informó The Art Newspaper](https://www.theartnewspaper.com/2026/12/02/miami-beachs-new-threads) el 3 de diciembre. Miami Beach no había publicado el anuncio en su página al momento de esta actualización.",
+          "Una de las piezas de la feria no volverá a su galería. Desde 2019, Miami Beach compra cada año una obra de un artista emergente para su colección pública, y son los vecinos quienes la escogen entre tres finalistas. En esta octava edición se postularon 34 galerías con 54 artistas, [detalla la ciudad](https://www.miamibeachfl.gov/city-of-miami-beach-announces-top-three-finalists-for-its-2026-legacy-purchase-program-at-art-basel-miami-beach/), y la votación cerró el 23 de noviembre. Los finalistas eran:",
           "- Marlon Portales, Nocturno para Ana (2026), con Spinello Projects: un óleo de 90 por 80 pulgadas que dialoga con el legado de Ana Mendieta.",
           "- Bony Ramirez, The Custodian (2026), con Bradley Ertaskiran: técnica mixta sobre madera, un homenaje a los artesanos dominicanos.",
           "- Sumakshi Singh, Pichla Darwaza II (2026), con 193 Gallery: una escultura de hilo y encaje que reconstruye a tamaño real la casa demolida de sus abuelos en Nueva Delhi.",
-          "La ganadora se sumará a las ocho que ya cuelgan en el vestíbulo este del centro de convenciones, entre ellas la del año pasado: Modulations – Sequence XXIX, de Ximena Garrido-Lecca.",
+          "La obra se suma a una colección que ya tiene ocho piezas en el vestíbulo este del centro de convenciones, entre ellas la del año pasado: Modulations – Sequence XXIX, de Ximena Garrido-Lecca.",
           "Las demás ferias de la semana están en [la guía de ferias](https://miamimagicapp.com/noticias/semana-del-arte-otras-ferias-guia), y lo que se ve sin boleto, en [la arena](https://miamimagicapp.com/noticias/art-basel-arte-gratis-playa)."
         ]
       },
@@ -2628,7 +2635,7 @@
         "toca": [
           "Ticketed days: Dec. 4 to 6, 2026, 11 a.m. to 6 p.m., at the Miami Beach Convention Center (1901 Convention Center Drive). Tickets at [artbasel.com](https://www.artbasel.com/miami-beach).",
           "Dec. 2 and 3 are by invitation only.",
-          "The work Miami Beach buys this year is announced on Dec. 2, 2026, and will go on display at the convention center."
+          "The work Miami Beach is buying this year is Pichla Darwaza II, by Sumakshi Singh, according to The Art Newspaper; it stays on display at the convention center."
         ],
         "cuerpo": [
           "Art Basel Miami Beach takes up about 12% less floor space in 2026, and its main sector, Galleries, has around 10% fewer exhibitors: 204, down from 226 in the previous edition, [according to The Art Newspaper](https://www.theartnewspaper.com/2026/09/29/art-basel-miami-beach-scaled-down-floorplan-galleries-sector). The fair presents it as a choice rather than a cut: a \"more focused\" floor, redesigned around what dealers and collectors asked for.",
@@ -2640,15 +2647,17 @@
           "- Kabinett: 26 small shows inside the booths themselves.",
           "- Zero 10: the space for digital art, with 21 galleries and platforms and [19 projects](https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1).",
           "## The work the public picks",
-          "One of the fair’s pieces will not go back to its gallery. Since 2019, Miami Beach has bought a work by an emerging artist each year for its public collection, and residents choose it from three finalists. In this eighth edition, 34 galleries applied with 54 artists, [the city says](https://www.miamibeachfl.gov/city-of-miami-beach-announces-top-three-finalists-for-its-2026-legacy-purchase-program-at-art-basel-miami-beach/), and voting closed on Nov. 23. In the running:",
+          "The winner is Sumakshi Singh. Her sculpture Pichla Darwaza II was bought by the city and is already installed at the convention center, [The Art Newspaper reported](https://www.theartnewspaper.com/2026/12/02/miami-beachs-new-threads) on Dec. 3. Miami Beach had not posted the announcement on its website at the time of this update.",
+          "One of the fair’s pieces will not go back to its gallery. Since 2019, Miami Beach has bought a work by an emerging artist each year for its public collection, and residents choose it from three finalists. In this eighth edition, 34 galleries applied with 54 artists, [the city says](https://www.miamibeachfl.gov/city-of-miami-beach-announces-top-three-finalists-for-its-2026-legacy-purchase-program-at-art-basel-miami-beach/), and voting closed on Nov. 23. The finalists were:",
           "- Marlon Portales, Nocturno para Ana (2026), with Spinello Projects: a 90-by-80-inch oil painting in dialogue with the legacy of Ana Mendieta.",
           "- Bony Ramirez, The Custodian (2026), with Bradley Ertaskiran: mixed media on wood, a tribute to Dominican artisans.",
           "- Sumakshi Singh, Pichla Darwaza II (2026), with 193 Gallery: a thread-and-lace sculpture that rebuilds at full scale her grandparents’ demolished home in New Delhi.",
-          "The winner will join the eight already hanging in the convention center’s east lobby, among them last year’s: Modulations – Sequence XXIX, by Ximena Garrido-Lecca.",
+          "The work joins a collection that already has eight pieces in the convention center’s east lobby, among them last year’s: Modulations – Sequence XXIX, by Ximena Garrido-Lecca.",
           "The week’s other fairs are in [the fair guide](https://miamimagicapp.com/news/semana-del-arte-otras-ferias-guia), and what can be seen without a ticket, in [the sand](https://miamimagicapp.com/news/art-basel-arte-gratis-playa)."
         ]
       },
-      "foto_pos": "35% 42%"
+      "foto_pos": "35% 42%",
+      "actualizada": "2026-12-05T15:26:00-05:00"
     },
     {
       "id": "semana-del-arte-con-ninos-gratis",
@@ -3150,7 +3159,7 @@
           "u": "https://citibikemiami.com"
         }
       ],
-      "ultima": 12
+      "ultima": 11
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -7283,7 +7292,7 @@
       ],
       "actualizada": "2026-12-02T21:05:00-05:00",
       "desarrollo": false,
-      "ultima": 8
+      "ultima": 7
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -8442,7 +8451,7 @@
       ],
       "actualizada": "2026-11-29T00:55:00-05:00",
       "serie": "artweek",
-      "ultima": 15
+      "ultima": 14
     },
     {
       "id": "mercado-miami-dade-dos-velocidades",
@@ -9263,7 +9272,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 23
+      "ultima": 22
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -10874,7 +10883,7 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 19,
+      "ultima": 18,
       "arriba": 5
     },
     {
@@ -11135,7 +11144,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 22
+      "ultima": 21
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -12139,7 +12148,7 @@
         }
       ],
       "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 17
+      "ultima": 16
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -12518,7 +12527,7 @@
           "What anyone can join are the free activities that start at the store: wellness walks and 5K runs with its runners club, led by the brand's own trainers."
         ]
       },
-      "ultima": 1,
+      "ultima": 5,
       "arriba": 1
     },
     {
@@ -12574,12 +12583,10 @@
           "The agency's warning is blunt: these currents can sweep even the best swimmers out into deeper water. And they come with sunny, warm days for December, just when more people get in the water, residents and Art Week visitors alike.",
           "The agency's [safety guide](https://www.weather.gov/safety/ripcurrent) sums up what to do. First, swim where there are lifeguards. Anyone caught should not fight the current, which only wears you out: stay afloat, swim parallel to shore until you are out of it and, if you can't, wave to get attention."
         ]
-      },
-      "ultima": 2,
-      "arriba": 2
+      }
     }
   ],
-  "updated_at": "2026-12-05T14:25:00-05:00",
+  "updated_at": "2026-12-05T15:26:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
