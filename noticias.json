@@ -57,6 +57,93 @@
   "videos": [],
   "notas": [
     {
+      "id": "zona-ve-comprar-costa-oleaje-cayos-miami",
+      "scope": "miami",
+      "ambos": true,
+      "tema": "casa",
+      "hamaca": false,
+      "destacada": false,
+      "fecha": "2026-12-05",
+      "publicada": "2026-12-05T14:25:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-virginia-key-playa-puente.jpg",
+      "foto_alt": "Bañistas en la orilla de Virginia Key, con un puente y edificios al fondo",
+      "foto_pie": "La orilla de Virginia Key, en Miami. Foto: Miami Magic.",
+      "foto_pie_en": "The shore of Virginia Key, in Miami. Photo: Miami Magic.",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "FEMA · Mapas de inundación en la costa",
+          "u": "https://www.fema.gov/node/502283"
+        },
+        {
+          "n": "FEMA · Área costera de alto riesgo (zona V)",
+          "u": "https://www.fema.gov/glossary/high-hazard-area"
+        },
+        {
+          "n": "FEMA · La pieza estructural horizontal más baja",
+          "u": "https://www.fema.gov/node/500045"
+        },
+        {
+          "n": "FloodSmart · Quién debe tener seguro de inundación",
+          "u": "https://www.floodsmart.gov/get-insured/eligibility"
+        },
+        {
+          "n": "Ciudad de Key West · Preguntas sobre zonas de inundación",
+          "u": "https://cityofkeywest-fl.gov/m/faq?cat=23"
+        },
+        {
+          "n": "Condado de Monroe · Manejo de la llanura de inundación",
+          "u": "https://www.monroecounty-fl.gov/910/Floodplain-Management"
+        }
+      ],
+      "es": {
+        "etiqueta": "ANTES DE FIRMAR",
+        "titulo": "Zona VE: comprar donde rompe la ola",
+        "bajada": "Es la franja de la costa donde el agua no solo sube: llega con oleaje. Cambia cómo se construye y qué seguro pide el banco.",
+        "toca": [
+          "Busca la dirección exacta en el mapa: en Miami-Dade [se hace así](https://miamimagicapp.com/noticias/mapa-inundacion-miami-dade-direccion); en los Cayos, los mapas están en la [página del condado de Monroe](https://www.monroecounty-fl.gov/910/Floodplain-Management).",
+          "Con hipoteca de respaldo federal, el seguro de inundación es obligatorio en estas zonas.",
+          "Lo que haya construido debajo de la casa se revisa aparte: [qué se permite ahí](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
+        ],
+        "cuerpo": [
+          "En un mapa de inundación, la letra que más pesa frente al mar es la V. FEMA llama a la zona VE [área costera de alto riesgo](https://www.fema.gov/node/502283): el lugar donde, durante la inundación de referencia, el oleaje y el agua en movimiento pueden causar daños extensos. Una casa en zona AE se prepara para que el agua suba; una en VE, para que además la golpee.",
+          "## Cómo se construye",
+          "Por eso la regla es distinta. En las zonas V, indica la [agencia](https://www.fema.gov/glossary/high-hazard-area), todos los edificios deben ir elevados sobre pilotes o columnas. Y la altura no se mide en el piso, como en las zonas A, sino más abajo: la [viga horizontal más baja](https://www.fema.gov/node/500045) que sostiene la casa tiene que quedar a la altura de la cota de inundación base o por encima, para que el edificio entero esté sobre la ola que se espera.",
+          "Los gobiernos locales pueden pedir más. [Key West](https://cityofkeywest-fl.gov/m/faq?cat=23) exige que la parte de abajo de esa viga quede un pie por encima de la cota del lugar, y no acepta en estas zonas la alternativa de impermeabilizar el edificio en vez de elevarlo.",
+          "## La franja de al lado",
+          "Detrás de la VE, los mapas nuevos marcan otra franja dentro de la zona AE, la llamada zona A costera, donde las olas pueden medir entre 1.5 y 3 pies. FEMA alienta a construir allí con las mismas normas de la zona V, y Key West las aplica.",
+          "## El seguro",
+          "Las zonas V forman parte de las áreas especiales de riesgo de inundación. En ellas, [recuerda FloodSmart](https://www.floodsmart.gov/get-insured/eligibility), el programa federal de seguros, quien tiene una hipoteca con respaldo del gobierno está obligado a asegurarse contra inundación, y algunos bancos lo piden también fuera de esas áreas.",
+          "## Antes de comprar",
+          "La zona se confirma por dirección, no por barrio, porque la línea entre AE y VE puede pasar entre dos casas vecinas. Y en una vivienda elevada, lo que se haya cerrado o terminado en la planta de abajo merece una mirada aparte: en los Cayos puede ser [un problema que se compra con la casa](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
+        ]
+      },
+      "en": {
+        "etiqueta": "BEFORE YOU SIGN",
+        "titulo": "Zone VE: buying where the wave breaks",
+        "bajada": "It is the strip of coast where the water does not just rise: it arrives with waves. It changes how you build and what insurance the bank requires.",
+        "toca": [
+          "Look up the exact address on the map: in Miami-Dade [here is how](https://miamimagicapp.com/noticias/mapa-inundacion-miami-dade-direccion); in the Keys, the maps are on the [Monroe County page](https://www.monroecounty-fl.gov/910/Floodplain-Management).",
+          "With a federally backed mortgage, flood insurance is mandatory in these zones.",
+          "Whatever has been built under the house deserves a separate look: [what is allowed there](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
+        ],
+        "cuerpo": [
+          "On a flood map, the letter that matters most by the sea is V. FEMA calls Zone VE a [Coastal High Hazard Area](https://www.fema.gov/node/502283): the place where, during the base flood, waves and moving water can cause extensive damage. A house in Zone AE is prepared for the water to rise; one in VE, for the water to hit it as well.",
+          "## How it is built",
+          "That is why the rule is different. In V zones, the [agency](https://www.fema.gov/glossary/high-hazard-area) says, all buildings must be elevated on piles or columns. And the height is not measured at the floor, as in A zones, but lower down: the [lowest horizontal beam](https://www.fema.gov/node/500045) supporting the house has to sit at or above the base flood elevation, so that the whole building stays above the expected wave.",
+          "Local governments can ask for more. [Key West](https://cityofkeywest-fl.gov/m/faq?cat=23) requires the underside of that beam to be one foot above the elevation for the site, and in these zones it does not accept floodproofing the building as an alternative to raising it.",
+          "## The strip next door",
+          "Behind VE, newer maps mark another strip within Zone AE, the so-called Coastal A Zone, where waves can be between 1.5 and 3 feet high. FEMA encourages building there to V Zone standards, and Key West applies them.",
+          "## Insurance",
+          "V zones are part of the Special Flood Hazard Areas. There, [FloodSmart](https://www.floodsmart.gov/get-insured/eligibility), the federal insurance program, notes that anyone with a government-backed mortgage is required to carry flood insurance, and some banks ask for it outside those areas too.",
+          "## Before you buy",
+          "The zone is confirmed by address, not by neighborhood, because the line between AE and VE can run between two neighboring houses. And in an elevated home, anything enclosed or finished on the ground level deserves a separate look: in the Keys it can be [a problem you buy with the house](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
+        ]
+      },
+      "ultima": 3
+    },
+    {
       "id": "homestead-como-pedirlo-miami-dade-monroe",
       "scope": "miami",
       "ambos": true,
@@ -145,7 +232,7 @@
           "Homestead also brings the cap on assessed value, explained in [the Save Our Homes story](https://miamimagicapp.com/noticias/save-our-homes-portabilidad). And how much the exemption is worth from 2027 is in [the Amendment 3 story](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
         ]
       },
-      "ultima": 3
+      "ultima": 4
     },
     {
       "id": "sirs-estudio-reservas-condominio-cuota",
@@ -219,7 +306,7 @@
           "Every building has its own numbers. What a particular owner will owe is answered by their association's study and, if needed, a condominium attorney."
         ]
       },
-      "ultima": 4
+      "ultima": 5
     },
     {
       "id": "fort-zachary-taylor-key-west-fuerte-playa",
@@ -295,7 +382,7 @@
           "The stone breakwaters draw tropical fish, so you can snorkel a few steps from shore, and gear is rented in the park. You can also fish from the jetty beside the shipping channel, with a license. There are tables and grills under the trees, showers, bike racks and an oceanfront café, the Cayo Hueso Café. Beach wheelchairs are lent free of charge, according to [the park's page](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
         ]
       },
-      "ultima": 5,
+      "ultima": 6,
       "arriba": 1
     },
     {
@@ -369,7 +456,7 @@
         ]
       },
       "arriba": 2,
-      "ultima": 9
+      "ultima": 10
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -479,7 +566,7 @@
       },
       "arriba": 3,
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 12
+      "ultima": 13
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -690,7 +777,7 @@
         ]
       },
       "arriba": 6,
-      "ultima": 20
+      "ultima": 21
     },
     {
       "hamaca": false,
@@ -753,7 +840,7 @@
         ]
       },
       "arriba": 5,
-      "ultima": 17
+      "ultima": 18
     },
     {
       "hamaca": false,
@@ -814,7 +901,7 @@
         ]
       },
       "arriba": 4,
-      "ultima": 13
+      "ultima": 14
     },
     {
       "hamaca": false,
@@ -1023,7 +1110,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 15
+      "ultima": 16
     },
     {
       "hamaca": false,
@@ -1100,7 +1187,7 @@
         ]
       },
       "actualizada": "2026-12-04T11:05:00-05:00",
-      "ultima": 6
+      "ultima": 7
     },
     {
       "hamaca": false,
@@ -1523,7 +1610,7 @@
       "actualizada": "2026-12-02T14:35:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 10
+      "ultima": 11
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -1783,7 +1870,7 @@
       },
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 8
+      "ultima": 9
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -1856,7 +1943,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 19
+      "ultima": 20
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -1951,7 +2038,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 23
+      "ultima": 24
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -3063,7 +3150,7 @@
           "u": "https://citibikemiami.com"
         }
       ],
-      "ultima": 11
+      "ultima": 12
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -7196,7 +7283,7 @@
       ],
       "actualizada": "2026-12-02T21:05:00-05:00",
       "desarrollo": false,
-      "ultima": 7
+      "ultima": 8
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -8355,7 +8442,7 @@
       ],
       "actualizada": "2026-11-29T00:55:00-05:00",
       "serie": "artweek",
-      "ultima": 14
+      "ultima": 15
     },
     {
       "id": "mercado-miami-dade-dos-velocidades",
@@ -9176,7 +9263,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 22
+      "ultima": 23
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -10787,7 +10874,7 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 18,
+      "ultima": 19,
       "arriba": 5
     },
     {
@@ -11048,7 +11135,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 21
+      "ultima": 22
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -12052,7 +12139,7 @@
         }
       ],
       "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 16
+      "ultima": 17
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -12492,7 +12579,7 @@
       "arriba": 2
     }
   ],
-  "updated_at": "2026-12-05T11:25:00-05:00",
+  "updated_at": "2026-12-05T14:25:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
