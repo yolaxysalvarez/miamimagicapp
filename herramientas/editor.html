@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Editor de Miami Magic</title>
+<style>
+:root{--navy:#0E1A36;--ink:#1B2540;--coral:#FF4D35;--turq:#178F7E;--cream:#FBF7EF;--line:#E4DDCF;--mute:#6B7388}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+header{background:var(--navy);color:#fff;padding:22px 20px}
+header h1{margin:0;font:700 26px/1.2 Georgia,"Times New Roman",serif;letter-spacing:.2px}
+header p{margin:6px 0 0;color:#C9D2E6;font-size:15px}
+main{max-width:860px;margin:0 auto;padding:18px 16px 80px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
+.tabs button{border:1.5px solid var(--navy);background:#fff;color:var(--navy);padding:10px 16px;border-radius:999px;font:600 16px inherit;cursor:pointer}
+.tabs button.on{background:var(--navy);color:#fff}
+section{display:none}section.on{display:block}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin:0 0 16px}
+.card h2{margin:0 0 4px;font:700 20px Georgia,serif}
+.card .sub{margin:0 0 12px;color:var(--mute);font-size:15px}
+label{display:block;font-weight:600;margin:14px 0 4px}
+label small{font-weight:400;color:var(--mute)}
+input[type=text],input[type=date],input[type=url],select,textarea{width:100%;padding:11px 12px;border:1.5px solid #CFC8BA;border-radius:10px;font:16px inherit;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+textarea.tall{min-height:240px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.row{grid-template-columns:1fr}}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-weight:500}
+.chk input{width:20px;height:20px;margin-top:3px;flex:none}
+.go{display:inline-block;border:0;background:var(--coral);color:#fff;font:700 17px inherit;padding:13px 22px;border-radius:12px;cursor:pointer;margin:6px 8px 0 0}
+.go.alt{background:var(--navy)}
+.msg{margin:14px 0 0;padding:12px 14px;border-radius:10px;font-size:16px;display:none;white-space:pre-line}
+.msg.ok{display:block;background:#E5F5F1;border:1px solid #9AD3C8;color:#0B5C50}
+.msg.bad{display:block;background:#FDECE8;border:1px solid #F3B1A5;color:#8C2413}
+.state{font-size:15px;color:var(--mute);margin:0 0 10px}
+.state b{color:var(--turq)}
+ol.steps{margin:8px 0 0;padding-left:22px}ol.steps li{margin:6px 0}
+code{background:#F1ECE1;padding:1px 6px;border-radius:6px;font-size:15px}
+a{color:#0E5FA8}
+</style>
+</head>
+<body>
+<header>
+<h1>Editor de Miami Magic</h1>
+<p>Para publicar una nota, cambiar un lugar o un evento sin ayuda. Esta página no publica nada: prepara el archivo y tú lo subes a GitHub.</p>
+</header>
+<main>
+<div class="tabs">
+<button data-t="nota" class="on">Nota de News</button>
+<button data-t="lugar">Lugar de la app</button>
+<button data-t="evento">Evento de la cartelera</button>
+<button data-t="foto">Preparar una foto</button>
+<button data-t="subir">Cómo subirlo</button>
+</div>
+
+<!-- ───────── NOTA ───────── -->
+<section id="s-nota" class="on">
+<div class="card">
+<h2>1. Archivo de notas</h2>
+<p class="state" id="nState">Cargando las notas publicadas…</p>
+<label>Si no carga solo, elige aquí tu <code>noticias.json</code> <small>(el que descargaste de GitHub)</small></label>
+<input type="file" id="nFile" accept=".json,application/json">
+</div>
+
+<div class="card">
+<h2>2. ¿Nota nueva o corregir una?</h2>
+<label>Qué quieres hacer</label>
+<select id="nModo"><option value="nueva">Escribir una nota nueva</option><option value="editar">Corregir o actualizar una nota publicada</option></select>
+<div id="nPickWrap" style="display:none">
+<label>Cuál nota <small>(las más recientes primero)</small></label>
+<select id="nPick"></select>
+</div>
+</div>
+
+<div class="card">
+<h2>3. La nota</h2>
+<p class="sub">Todo va dos veces: en español y en inglés. Si dejas el inglés vacío, se copia el español para que no salga en blanco.</p>
+<div class="row">
+<div><label>Zona</label><select id="nScope"><option value="miami">Miami</option><option value="cayos">Los Cayos</option><option value="florida">Florida</option></select></div>
+<div><label>Sección</label><select id="nTema">
+<option value="ciudad">Ciudad</option><option value="calle">Calle (tráfico, transporte)</option><option value="bolsillo">Bolsillo (dinero)</option><option value="casa">Casa (vivienda)</option><option value="cultura">Cultura</option><option value="historia">Historia</option><option value="deporte">Deporte</option><option value="curioso">Curioso</option><option value="mar">Mar</option><option value="ruta">Ruta (paseos)</option><option value="ciencia">Ciencia</option><option value="opinion">Opinión</option></select></div>
+</div>
+<div class="row">
+<div><label>Etiqueta en español <small>(la palabrita sobre el título)</small></label><input type="text" id="nEtqEs" placeholder="CIUDAD"></div>
+<div><label>Etiqueta en inglés</label><input type="text" id="nEtqEn" placeholder="CITY"></div>
+</div>
+<div class="row">
+<div><label>Título en español <small>(corto)</small></label><input type="text" id="nTitEs"></div>
+<div><label>Título en inglés</label><input type="text" id="nTitEn"></div>
+</div>
+<div class="row">
+<div><label>Bajada en español <small>(una o dos frases)</small></label><textarea id="nBajEs"></textarea></div>
+<div><label>Bajada en inglés</label><textarea id="nBajEn"></textarea></div>
+</div>
+<div class="row">
+<div><label>Lo que te toca, en español <small>(un punto por línea)</small></label><textarea id="nTocaEs"></textarea></div>
+<div><label>Lo que te toca, en inglés</label><textarea id="nTocaEn"></textarea></div>
+</div>
+<div class="row">
+<div><label>Texto en español <small>(deja una línea en blanco entre párrafos)</small></label><textarea id="nCuEs" class="tall"></textarea></div>
+<div><label>Texto en inglés</label><textarea id="nCuEn" class="tall"></textarea></div>
+</div>
+<p class="sub">Subtítulo dentro del texto: una línea que empiece con <code>## </code>. Enlace: <code>[palabras](https://direccion.com)</code>.</p>
+<label>Fuentes <small>(una por línea: Nombre | https://direccion)</small></label>
+<textarea id="nFuentes" placeholder="Condado de Miami-Dade | https://www.miamidade.gov/..."></textarea>
+</div>
+
+<div class="card">
+<h2>4. La foto</h2>
+<p class="sub">La foto se sube aparte, dentro de la carpeta <code>fotos</code> de GitHub. Aquí solo escribes su nombre exacto.</p>
+<div class="row">
+<div><label>Nombre del archivo <small>(ej. mm-brickell-noche.jpg)</small></label><input type="text" id="nFoto" placeholder="mi-foto.jpg"></div>
+<div><label>Descripción de la foto <small>(para Google y lectores de pantalla)</small></label><input type="text" id="nAlt"></div>
+</div>
+<div class="row">
+<div><label>Pie de foto en español <small>(con el crédito)</small></label><input type="text" id="nPieEs"></div>
+<div><label>Pie de foto en inglés</label><input type="text" id="nPieEn"></div>
+</div>
+<label class="chk"><input type="checkbox" id="nMM" checked><span>La foto es mía (lleva la marca de Miami Magic). Desmárcalo si es de archivo o de otra fuente.</span></label>
+</div>
+
+<div class="card">
+<h2>5. Dónde sale en la portada</h2>
+<label class="chk"><input type="checkbox" id="nUlt" checked><span>Ponerla primera en «Lo último»</span></label>
+<label class="chk"><input type="checkbox" id="nArr"><span>Ponerla arriba en la columna de su zona</span></label>
+<label class="chk"><input type="checkbox" id="nDest"><span>Hacerla la nota principal de la portada (quita la que está ahora)</span></label>
+<label>Fecha en que vence <small>(solo si es un evento; opcional)</small></label>
+<input type="date" id="nVence">
+<label>Identificador de la nota <small>(se arma solo con el título; va en la dirección web)</small></label>
+<input type="text" id="nId">
+</div>
+
+<button class="go" id="nGo">Preparar noticias.json</button>
+<button class="go alt" id="nBack">Descargar copia de seguridad</button>
+<div class="msg" id="nMsg"></div>
+</section>
+
+<!-- ───────── LUGAR ───────── -->
+<section id="s-lugar">
+<div class="card">
+<h2>1. Archivo de lugares</h2>
+<p class="state" id="lState">Cargando los lugares…</p>
+<label>Si no carga solo, elige aquí tu <code>sitios.json</code></label>
+<input type="file" id="lFile" accept=".json,application/json">
+</div>
+<div class="card">
+<h2>2. Qué quieres hacer</h2>
+<select id="lModo"><option value="nuevo">Añadir un lugar nuevo</option><option value="corregir">Corregir un lugar que ya está</option><option value="apagar">Quitar un lugar de la guía</option><option value="encender">Volver a mostrar un lugar que quité</option></select>
+<label>Sección</label>
+<select id="lSec"></select>
+<div id="lPickWrap" style="display:none"><label>Cuál lugar</label><select id="lPick"></select></div>
+</div>
+<div class="card" id="lForm">
+<h2>3. El lugar</h2>
+<p class="sub" id="lHint">Al corregir, llena solo lo que cambia. Lo que dejes vacío se queda como está.</p>
+<div class="row">
+<div><label>Nombre</label><input type="text" id="lName"></div>
+<div><label>Dirección <small>(calle y barrio)</small></label><input type="text" id="lAddr" placeholder="2436 SW 8th St, Little Havana"></div>
+</div>
+<div class="row">
+<div><label>Tipo, en inglés <small>(ej. Cuban, Rooftop bar)</small></label><input type="text" id="lCat"></div>
+<div><label>Tipo, en español</label><input type="text" id="lCatEs"></div>
+</div>
+<div class="row">
+<div><label>Descripción en inglés</label><textarea id="lDesc"></textarea></div>
+<div><label>Descripción en español</label><textarea id="lDescEs"></textarea></div>
+</div>
+<div class="row">
+<div><label>Horario en inglés <small>(Mon–Fri 9 AM–5 PM)</small></label><input type="text" id="lHrs"></div>
+<div><label>Horario en español</label><input type="text" id="lHrsEs"></div>
+</div>
+<div class="row">
+<div><label>Precio</label><select id="lPrice"><option value="">(sin cambio)</option><option>$</option><option>$$</option><option>$$$</option><option>$$$$</option><option>Free</option></select></div>
+<div><label>Sitio web oficial</label><input type="url" id="lLink" placeholder="https://"></div>
+</div>
+<div class="row">
+<div><label>Zona <small>(para el filtro por barrios)</small></label><select id="lZone"><option value="">(ninguna)</option><option>brickell</option><option>downtown</option><option>south-beach</option><option>wynwood</option><option>design-district</option><option>little-havana</option><option>coral-gables</option><option>coconut-grove</option><option>key-biscayne</option><option>edgewater</option><option>aventura</option></select></div>
+<div><label>Cocina <small>(solo restaurantes)</small></label><select id="lFilter"><option value="">(ninguna)</option><option>cuban</option><option>latin</option><option>mexican</option><option>italian</option><option>mediterranean</option><option>american</option><option>seafood</option><option>asian</option><option>japanese</option><option>finedining</option><option>brunch</option></select></div>
+</div>
+<div class="row">
+<div><label>Foto de la tarjeta <small>(nombre del archivo en la carpeta fotos)</small></label><input type="text" id="lPhoto" placeholder="mm-mi-lugar.jpg"></div>
+<div><label>Video de YouTube de la ficha <small>(opcional)</small></label><input type="url" id="lVideo" placeholder="https://youtu.be/..."></div>
+</div>
+<div class="row">
+<div><label>Aviso amarillo en inglés <small>(opcional)</small></label><input type="text" id="lNote"></div>
+<div><label>Aviso amarillo en español</label><input type="text" id="lNoteEs"></div>
+</div>
+<label class="chk"><input type="checkbox" id="lTop"><span>Que salga primero en su sección</span></label>
+</div>
+<button class="go" id="lGo">Preparar sitios.json</button>
+<button class="go alt" id="lBack">Descargar copia de seguridad</button>
+<div class="msg" id="lMsg"></div>
+</section>
+
+<!-- ───────── EVENTO ───────── -->
+<section id="s-evento">
+<div class="card">
+<h2>1. Archivo de eventos</h2>
+<p class="state" id="eState">Cargando la cartelera…</p>
+<label>Si no carga solo, elige aquí tu <code>eventos.json</code></label>
+<input type="file" id="eFile" accept=".json,application/json">
+</div>
+<div class="card">
+<h2>2. Qué quieres hacer</h2>
+<select id="eModo"><option value="nuevo">Añadir un evento</option><option value="corregir">Corregir un evento de la cartelera</option><option value="quitar">Quitar un evento</option></select>
+<div id="ePickWrap" style="display:none"><label>Cuál evento <small>(los próximos primero)</small></label><select id="ePick"></select></div>
+</div>
+<div class="card" id="eForm">
+<h2>3. El evento</h2>
+<p class="sub">Sale en «Esta semana» de la app y en la Agenda de News cuando falten 10 días o menos; antes de eso espera su turno solo.</p>
+<div class="row">
+<div><label>Dónde es</label><select id="eScope"><option value="local">Miami y alrededores</option><option value="keys">Los Cayos</option><option value="world">Evento mundial en Miami</option></select></div>
+<div><label>Tema <small>(para los filtros)</small></label><select id="eTag"><option>Music</option><option>Family</option><option>Sports</option><option>Culture</option><option>Holidays</option><option>Food</option><option>Nightlife</option><option>Theater</option><option>Nature</option><option>Community</option><option>Film</option><option>Shopping</option></select></div>
+</div>
+<div class="row">
+<div><label>Fecha <small>(el día, o el primero si dura varios)</small></label><input type="date" id="eD"></div>
+<div><label>Último día <small>(solo si dura más de uno)</small></label><input type="date" id="eD2"></div>
+</div>
+<div class="row">
+<div><label>Nombre en inglés</label><input type="text" id="eName"></div>
+<div><label>Nombre en español</label><input type="text" id="eNameEs"></div>
+</div>
+<div class="row">
+<div><label>Lugar, en inglés <small>(sede y barrio)</small></label><input type="text" id="eVenue" placeholder="Kaseya Center · Downtown"></div>
+<div><label>Lugar, en español</label><input type="text" id="eVenueEs"></div>
+</div>
+<div class="row">
+<div><label>Hora, en inglés <small>(Sat · 8 PM)</small></label><input type="text" id="eTime"></div>
+<div><label>Hora, en español <small>(Sáb · 8 PM)</small></label><input type="text" id="eTimeEs"></div>
+</div>
+<div class="row">
+<div><label>Tipo, en inglés <small>(Concert · Pop)</small></label><input type="text" id="eType"></div>
+<div><label>Tipo, en español <small>(Concierto · Pop)</small></label><input type="text" id="eTypeEs"></div>
+</div>
+<div class="row">
+<div><label>Precio</label><select id="ePrice"><option value="">(sin cambio)</option><option value="Free">Gratis</option><option>$</option><option>$$</option><option>$$$</option><option value="See link">Ver en el enlace</option></select></div>
+<div><label>Enlace oficial <small>(la sede o su vendedor oficial)</small></label><input type="url" id="eLink" placeholder="https://"></div>
+</div>
+<div class="row">
+<div><label>Descripción en inglés</label><textarea id="eDesc"></textarea></div>
+<div><label>Descripción en español</label><textarea id="eDescEs"></textarea></div>
+</div>
+<label>Foto <small>(opcional; nombre del archivo en la carpeta fotos)</small></label>
+<input type="text" id="ePhoto" placeholder="mm-mi-evento.jpg">
+</div>
+<button class="go" id="eGo">Preparar eventos.json</button>
+<button class="go alt" id="eBack">Descargar copia de seguridad</button>
+<div class="msg" id="eMsg"></div>
+</section>
+
+<!-- ───────── FOTO ───────── -->
+<section id="s-foto">
+<div class="card">
+<h2>Preparar una foto para la web</h2>
+<p class="sub">Elige la foto y esta página la achica a 1600 píxeles y la guarda como JPG ligero, con un nombre que GitHub acepta. No le pone la marca de agua: si la foto es tuya, pónsela antes.</p>
+<label>Foto</label><input type="file" id="fFile" accept="image/*">
+<label>Nombre para el archivo <small>(sin espacios ni tildes; se arregla solo)</small></label><input type="text" id="fName" placeholder="mm-brickell-noche">
+<button class="go" id="fGo">Preparar y descargar</button>
+<div class="msg" id="fMsg"></div>
+</div>
+</section>
+
+<!-- ───────── SUBIR ───────── -->
+<section id="s-subir">
+<div class="card">
+<h2>Cómo subir el archivo a GitHub</h2>
+<ol class="steps">
+<li>Abre <a href="https://github.com/yolaxysalvarez/miamimagicapp" target="_blank" rel="noopener">github.com/yolaxysalvarez/miamimagicapp</a> y entra con tu cuenta.</li>
+<li>Arriba de la lista de archivos, a la derecha, pulsa <b>Add file</b> y luego <b>Upload files</b>.</li>
+<li>Arrastra el archivo que descargaste aquí (<code>noticias.json</code>, <code>sitios.json</code> o <code>eventos.json</code>) al recuadro gris. Tiene que llamarse exactamente así, sin «(1)» al final.</li>
+<li>Baja hasta el botón verde <b>Commit changes</b> y púlsalo. No cambies nada más.</li>
+<li>Espera 1 o 2 minutos y abre la web para comprobarlo.</li>
+</ol>
+</div>
+<div class="card">
+<h2>Cómo subir una foto</h2>
+<ol class="steps">
+<li>En la misma página de GitHub, pulsa la carpeta <b>fotos</b> para entrar en ella.</li>
+<li>Ya dentro, pulsa <b>Add file</b> y <b>Upload files</b>.</li>
+<li>Arrastra la foto y pulsa <b>Commit changes</b>.</li>
+<li>Sube siempre la foto antes que la nota o el lugar, para que no salga un hueco.</li>
+</ol>
+</div>
+<div class="card">
+<h2>Si algo sale mal</h2>
+<ol class="steps">
+<li>Antes de cada cambio, pulsa aquí <b>Descargar copia de seguridad</b>. Te guarda el archivo tal como está publicado.</li>
+<li>Si la web se ve rara después de subir, sube esa copia de seguridad a GitHub con los mismos pasos, cambiándole antes el nombre al original (<code>noticias.json</code>, <code>sitios.json</code> o <code>eventos.json</code>).</li>
+<li>En uno o dos minutos todo vuelve a como estaba.</li>
+</ol>
+</div>
+</section>
+</main>
+
+<script>
+(function(){
+'use strict';
+var $=function(id){return document.getElementById(id)};
+var NEWS=null, SITIOS=null, LUG=null, EDIT=null;
+
+/* pestañas */
+[].forEach.call(document.querySelectorAll('.tabs button'),function(b){
+  b.onclick=function(){
+    [].forEach.call(document.querySelectorAll('.tabs button'),function(x){x.classList.toggle('on',x===b)});
+    [].forEach.call(document.querySelectorAll('main section'),function(s){s.classList.toggle('on',s.id==='s-'+b.dataset.t)});
+  };
+});
+
+function msg(el,txt,ok){el.className='msg '+(ok?'ok':'bad');el.textContent=txt;el.scrollIntoView({block:'nearest'})}
+function slug(s){return (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/&/g,' y ').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,70)}
+function lines(v){return (v||'').split(/\r?\n/).map(function(x){return x.trim()}).filter(Boolean)}
+function paras(v){return (v||'').replace(/\r/g,'').split(/\n\s*\n/).map(function(x){return x.replace(/\n+/g,' ').trim()}).filter(Boolean)}
+function nyNow(){
+  var d=new Date();
+  var p={};new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(d).forEach(function(x){p[x.type]=x.value});
+  var off='-05:00';
+  try{var z=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',timeZoneName:'shortOffset'}).formatToParts(d).filter(function(x){return x.type==='timeZoneName'})[0].value;var m=/GMT([+-])(\d+)/.exec(z);if(m)off=m[1]+('0'+m[2]).slice(-2)+':00'}catch(e){}
+  var hh=p.hour==='24'?'00':p.hour;
+  return {fecha:p.year+'-'+p.month+'-'+p.day, iso:p.year+'-'+p.month+'-'+p.day+'T'+hh+':'+p.minute+':00'+off};
+}
+function download(name,text,type){
+  var b=new Blob([text],{type:type||'application/json'}),a=document.createElement('a');
+  a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
+}
+function readFile(input,cb){input.onchange=function(){var f=input.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{cb(JSON.parse(r.result))}catch(e){alert('Ese archivo no se pudo leer. Comprueba que sea el correcto.')}};r.readAsText(f)}}
+function getJSON(url,ok,bad){fetch(url+'?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(ok).catch(bad||function(){})}
+var BASE=location.protocol==='file:'?'https://miamimagicapp.com':'';
+
+/* ══════════ NOTAS ══════════ */
+function setNews(d){
+  if(!d||!Array.isArray(d.notas)){$('nState').textContent='Ese archivo no es noticias.json.';return}
+  NEWS=d;
+  $('nState').innerHTML='<b>Listo.</b> '+d.notas.length+' notas cargadas.';
+  var sel=$('nPick');sel.innerHTML='';
+  d.notas.slice().sort(function(a,b){return (b.publicada||b.fecha||'').localeCompare(a.publicada||a.fecha||'')}).forEach(function(n){
+    var o=document.createElement('option');o.value=n.id;o.textContent=(n.fecha||'')+' · '+((n.es&&n.es.titulo)||n.id);sel.appendChild(o)});
+}
+getJSON(BASE+'/noticias.json',setNews,function(){$('nState').textContent='No se pudo cargar solo. Elige el archivo abajo.'});
+readFile($('nFile'),setNews);
+
+$('nModo').onchange=function(){
+  var ed=this.value==='editar';$('nPickWrap').style.display=ed?'block':'none';
+  $('nUlt').checked=!ed;EDIT=null;
+  if(ed)loadNote();else $('nId').readOnly=false;
+};
+$('nPick').onchange=loadNote;
+function loadNote(){
+  if(!NEWS)return;var n=NEWS.notas.filter(function(x){return x.id===$('nPick').value})[0];if(!n)return;EDIT=n.id;
+  var es=n.es||{},en=n.en||{};
+  $('nScope').value=n.scope||'miami';$('nTema').value=n.tema||'ciudad';
+  $('nEtqEs').value=es.etiqueta||'';$('nEtqEn').value=en.etiqueta||'';
+  $('nTitEs').value=es.titulo||'';$('nTitEn').value=en.titulo||'';
+  $('nBajEs').value=es.bajada||'';$('nBajEn').value=en.bajada||'';
+  $('nTocaEs').value=(es.toca||[]).join('\n');$('nTocaEn').value=(en.toca||[]).join('\n');
+  $('nCuEs').value=(es.cuerpo||[]).join('\n\n');$('nCuEn').value=(en.cuerpo||[]).join('\n\n');
+  $('nFuentes').value=(n.fuentes||[]).map(function(f){return (f.n||'')+' | '+(f.u||'')}).join('\n');
+  $('nFoto').value=n.foto||'';$('nAlt').value=n.foto_alt||'';$('nPieEs').value=n.foto_pie||'';$('nPieEn').value=n.foto_pie_en||'';
+  $('nMM').checked=n.foto_mm!==false;$('nVence').value=n.vence||'';
+  $('nUlt').checked=false;$('nArr').checked=false;$('nDest').checked=!!n.destacada;
+  $('nId').value=n.id;$('nId').readOnly=true;
+}
+$('nTitEs').oninput=function(){if(!EDIT)$('nId').value=slug(this.value)};
+$('nTema').onchange=function(){if(!$('nEtqEs').value)$('nEtqEs').placeholder=this.options[this.selectedIndex].text.split(' ')[0].toUpperCase()};
+
+$('nBack').onclick=function(){if(!NEWS)return msg($('nMsg'),'Todavía no hay archivo cargado.',false);download('noticias-respaldo-'+nyNow().fecha+'.json',JSON.stringify(NEWS,null,2)+'\n')};
+
+$('nGo').onclick=function(){
+  var M=$('nMsg');
+  if(!NEWS)return msg(M,'Falta cargar noticias.json (paso 1).',false);
+  var v=function(id){return $(id).value.trim()};
+  var falta=[];
+  if(!v('nTitEs'))falta.push('el título en español');
+  if(!v('nBajEs'))falta.push('la bajada en español');
+  if(!paras($('nCuEs').value).length)falta.push('el texto en español');
+  if(!v('nFoto'))falta.push('el nombre de la foto');
+  if(falta.length)return msg(M,'Falta: '+falta.join(', ')+'.',false);
+  var foto=v('nFoto').replace(/^fotos\//,'');
+  if(!/^[A-Za-z0-9._-]+\.(jpe?g|png|webp)$/i.test(foto))return msg(M,'El nombre de la foto no vale. Debe ser algo como mi-foto.jpg, sin espacios ni tildes.',false);
+  var id=EDIT||slug(v('nId')||v('nTitEs'));
+  if(!id)return msg(M,'Falta el identificador de la nota.',false);
+  if(!EDIT&&NEWS.notas.some(function(n){return n.id===id}))return msg(M,'Ya existe una nota con ese identificador. Cámbialo un poco (paso 5).',false);
+  var fuentes=lines($('nFuentes').value).map(function(l){var p=l.split('|');return {n:(p[0]||'').trim(),u:(p.slice(1).join('|')||'').trim()}}).filter(function(f){return f.n});
+  var malas=fuentes.filter(function(f){return f.u&&!/^https?:\/\//.test(f.u)});
+  if(malas.length)return msg(M,'Esta fuente tiene mal la dirección: «'+malas[0].n+'». Debe empezar con https://',false);
+  var avis=[];
+  function bloque(l){
+    var o={etiqueta:v('nEtq'+l),titulo:v('nTit'+l),bajada:v('nBaj'+l),toca:lines($('nToca'+l).value),cuerpo:paras($('nCu'+l).value)};
+    return o;
+  }
+  var es=bloque('Es'),en=bloque('En');
+  if(!es.etiqueta)es.etiqueta=$('nTema').options[$('nTema').selectedIndex].text.split(' ')[0].toUpperCase();
+  ['etiqueta','titulo','bajada'].forEach(function(k){if(!en[k]){en[k]=es[k];if(k!=='etiqueta')avis.push(k)}});
+  if(!en.toca.length&&es.toca.length){en.toca=es.toca.slice();avis.push('lo que te toca')}
+  if(!en.cuerpo.length){en.cuerpo=es.cuerpo.slice();avis.push('el texto')}
+  var now=nyNow();
+  var data=JSON.parse(JSON.stringify(NEWS));
+  var nota;
+  if(EDIT){
+    nota=data.notas.filter(function(n){return n.id===EDIT})[0];
+    nota.actualizada=now.iso;
+  }else{
+    nota={id:id,scope:'',tema:'',destacada:false,fecha:now.fecha,publicada:now.iso,autor:'Yolaxys Alvarez'};
+    data.notas.unshift(nota);
+  }
+  nota.scope=$('nScope').value;nota.tema=$('nTema').value;
+  nota.foto=foto;nota.foto_alt=v('nAlt')||es.titulo;nota.foto_pie=v('nPieEs');nota.foto_pie_en=v('nPieEn')||v('nPieEs');
+  nota.foto_mm=$('nMM').checked;
+  if(fuentes.length)nota.fuentes=fuentes;else if(!EDIT)nota.fuentes=[];
+  if(v('nVence'))nota.vence=v('nVence');else delete nota.vence;
+  nota.es=Object.assign({},nota.es||{},es);nota.en=Object.assign({},nota.en||{},en);
+  if($('nDest').checked){data.notas.forEach(function(n){if(n!==nota)n.destacada=false});nota.destacada=true}
+  else if(!EDIT)nota.destacada=false;
+  if($('nUlt').checked){
+    data.notas.forEach(function(n){if(n!==nota&&typeof n.ultima==='number'){n.ultima+=1;if(n.ultima>20)delete n.ultima}});
+    nota.ultima=1;
+  }
+  if($('nArr').checked){
+    data.notas.forEach(function(n){if(n!==nota&&n.scope===nota.scope&&typeof n.arriba==='number')n.arriba+=1});
+    nota.arriba=1;
+  }
+  data.updated_at=now.iso;
+  var txt=JSON.stringify(data,null,2)+'\n';
+  try{JSON.parse(txt)}catch(e){return msg(M,'Algo falló al armar el archivo. No lo subas.',false)}
+  download('noticias.json',txt);
+  msg(M,'Listo: se descargó noticias.json.'+
+    (avis.length?'\nOjo: en inglés quedó copiado el español en: '+avis.join(', ')+'.':'')+
+    '\n\nAhora:\n1. Sube la foto «'+foto+'» a la carpeta fotos de GitHub (si no está ya).\n2. Sube noticias.json a GitHub (pestaña «Cómo subirlo»).\n3. En 1 o 2 minutos la nota estará en:\nhttps://miamimagicapp.com/noticias-nota.html?id='+id,true);
+};
+
+/* ══════════ LUGARES ══════════ */
+var SECS=[['restaurantes','Restaurantes','r'],['hoteles','Hoteles','h'],['noche','Vida nocturna','n'],['playas','Playas','b'],['museos','Museos','m'],['lugares','Lugares icónicos','pl'],['teatros','Teatros','t'],['parques','Parques','pk'],['compras','Compras','sh'],['cafes','Cafés','cf'],['ninos','Con niños','k'],['galerias','Galerías','art'],['excursiones','Excursiones','dt'],['estadios','Estadios','s'],['cines','Cines','ci']];
+var SEC_LUG={restaurantes:'restaurantes',hoteles:'hoteles',noche:'noche',playas:'playas',museos:'museos',lugares:'iconos',teatros:'teatros',parques:'parques',compras:'compras',cafes:'cafes',ninos:'familia',galerias:'arte',excursiones:'escapadas',estadios:'estadios',cines:'cines'};
+SECS.forEach(function(s){var o=document.createElement('option');o.value=s[0];o.textContent=s[1];$('lSec').appendChild(o)});
+function setSitios(d){
+  if(!d||typeof d!=='object'||!d._como_usar||!d.restaurantes){$('lState').textContent='Ese archivo no es sitios.json.';return}
+  SITIOS=d;$('lState').innerHTML='<b>Listo.</b> Archivo de lugares cargado.';fillPick();
+}
+getJSON(BASE+'/sitios.json',setSitios,function(){$('lState').textContent='No se pudo cargar solo. Elige el archivo abajo.'});
+getJSON(BASE+'/lugares.json',function(d){LUG=(d&&d.lugares)||[];fillPick()});
+readFile($('lFile'),setSitios);
+function fillPick(){
+  var sec=$('lSec').value,sel=$('lPick'),seen={};sel.innerHTML='';
+  var add=function(id,name){if(seen[id])return;seen[id]=1;var o=document.createElement('option');o.value=id;o.textContent=name+'  ('+id+')';sel.appendChild(o)};
+  (LUG||[]).filter(function(p){return p.sec===SEC_LUG[sec]}).forEach(function(p){add(p.id,(p.n&&(p.n.es||p.n.en))||p.id)});
+  if(SITIOS&&SITIOS[sec])Object.keys(SITIOS[sec]).forEach(function(id){var x=SITIOS[sec][id];add(id,x.name||id)});
+}
+function lModo(){
+  var m=$('lModo').value;
+  $('lPickWrap').style.display=m==='nuevo'?'none':'block';
+  $('lForm').style.display=(m==='apagar'||m==='encender')?'none':'block';
+  $('lHint').style.display=m==='corregir'?'block':'none';
+}
+$('lModo').onchange=lModo;$('lSec').onchange=fillPick;lModo();
+$('lBack').onclick=function(){if(!SITIOS)return msg($('lMsg'),'Todavía no hay archivo cargado.',false);download('sitios-respaldo-'+nyNow().fecha+'.json',JSON.stringify(SITIOS,null,2)+'\n')};
+function ytOk(u){return /^https:\/\/(www\.)?(youtube\.com|youtu\.be)\//.test(u)}
+$('lGo').onclick=function(){
+  var M=$('lMsg');
+  if(!SITIOS)return msg(M,'Falta cargar sitios.json (paso 1).',false);
+  var v=function(id){return $(id).value.trim()};
+  var modo=$('lModo').value,sec=$('lSec').value;
+  var data=JSON.parse(JSON.stringify(SITIOS));
+  if(!data[sec]||typeof data[sec]!=='object')data[sec]={};
+  var id,nombre;
+  if(modo==='nuevo'){
+    if(!v('lName'))return msg(M,'Falta el nombre del lugar.',false);
+    if(!v('lDescEs')&&!v('lDesc'))return msg(M,'Falta la descripción.',false);
+    if(!v('lAddr'))return msg(M,'Falta la dirección.',false);
+    var pre=SECS.filter(function(s){return s[0]===sec})[0][2];
+    id=pre+'-'+slug(v('lName')).slice(0,28);
+    var usados={};(LUG||[]).forEach(function(p){usados[p.id]=1});Object.keys(data).forEach(function(k){if(data[k]&&typeof data[k]==='object'&&!Array.isArray(data[k]))Object.keys(data[k]).forEach(function(i){usados[i]=1})});
+    var base=id,c=2;while(usados[id]){id=base+'-'+c;c++}
+    nombre=v('lName');
+  }else{
+    id=$('lPick').value;if(!id)return msg(M,'Elige el lugar.',false);
+    nombre=$('lPick').options[$('lPick').selectedIndex].textContent;
+  }
+  var o=data[sec][id]||{};
+  if(modo==='apagar'){o.active=false}
+  else if(modo==='encender'){delete o.active}
+  else{
+    var link=v('lLink');if(link&&!/^https?:\/\//.test(link))return msg(M,'El sitio web debe empezar con https://',false);
+    var video=v('lVideo');if(video&&!ytOk(video))return msg(M,'El video debe ser un enlace de YouTube.',false);
+    var photo=v('lPhoto').replace(/^fotos\//,'');
+    if(photo&&!/^[A-Za-z0-9._-]+\.(jpe?g|png|webp)$/i.test(photo))return msg(M,'El nombre de la foto no vale. Debe ser algo como mi-foto.jpg.',false);
+    var set=function(k,val){if(val)o[k]=val};
+    set('name',v('lName'));set('addr',v('lAddr'));
+    set('cat',v('lCat'));set('cat_es',v('lCatEs'));
+    set('desc',v('lDesc')||(modo==='nuevo'?v('lDescEs'):''));set('desc_es',v('lDescEs')||(modo==='nuevo'?v('lDesc'):''));
+    set('hrs',v('lHrs'));set('hrs_es',v('lHrsEs'));
+    set('price',v('lPrice'));set('link',link);set('zone',v('lZone'));
+    if(sec==='restaurantes')set('filter',v('lFilter'));
+    if(photo)o.photo='fotos/'+photo;
+    set('photo_url',video);set('pnote',v('lNote'));set('pnote_es',v('lNoteEs'));
+    if($('lTop').checked)o.top=true;
+  }
+  data[sec][id]=o;
+  data.updated=nyNow().fecha;
+  var txt=JSON.stringify(data,null,2)+'\n';
+  try{JSON.parse(txt)}catch(e){return msg(M,'Algo falló al armar el archivo. No lo subas.',false)}
+  download('sitios.json',txt);
+  var que={nuevo:'Se añadió',corregir:'Se corrigió',apagar:'Se quitó de la guía',encender:'Vuelve a mostrarse'}[modo];
+  msg(M,'Listo: se descargó sitios.json.\n'+que+': '+nombre+'.\n\nAhora:\n'+(o.photo&&modo!=='apagar'?'1. Sube la foto a la carpeta fotos de GitHub (si no está ya).\n2. ':'1. ')+'Sube sitios.json a GitHub (pestaña «Cómo subirlo»).\nEl cambio se ve la próxima vez que se abra la app o la web.',true);
+};
+
+/* ══════════ EVENTOS ══════════ */
+var EVS=null,EEDIT=null;
+function setEvs(d){
+  if(!d||!Array.isArray(d.semana)){$('eState').textContent='Ese archivo no es eventos.json.';return}
+  EVS=d;$('eState').innerHTML='<b>Listo.</b> '+d.semana.length+' eventos en la cartelera.';
+  var hoy=nyNow().fecha,sel=$('ePick');sel.innerHTML='';
+  d.semana.filter(function(x){return x.d&&(x.d2||x.d)>=hoy}).sort(function(a,b){return (a.d||'').localeCompare(b.d||'')}).forEach(function(x){
+    var o=document.createElement('option');o.value=x.id;o.textContent=(x.d||'sin fecha')+' · '+(x.name_es||x.name||x.id);sel.appendChild(o)});
+}
+getJSON(BASE+'/eventos.json',setEvs,function(){$('eState').textContent='No se pudo cargar solo. Elige el archivo abajo.'});
+readFile($('eFile'),setEvs);
+var EF={scope:'eScope',d:'eD',d2:'eD2',name:'eName',name_es:'eNameEs',venue:'eVenue',venue_es:'eVenueEs',time:'eTime',time_es:'eTimeEs',type:'eType',type_es:'eTypeEs',link:'eLink',desc:'eDesc',desc_es:'eDescEs'};
+function eLoad(){
+  if(!EVS)return;var x=EVS.semana.filter(function(i){return i.id===$('ePick').value})[0];if(!x)return;EEDIT=x.id;
+  Object.keys(EF).forEach(function(k){$(EF[k]).value=x[k]||''});
+  $('eTag').value=(x.tags&&x.tags[0])||'Music';
+  var pr=x.price||'';$('ePrice').value=[].some.call($('ePrice').options,function(o){return o.value===pr||o.text===pr})?pr:'';
+  $('ePhoto').value=(x.photo||'').replace(/^.*\/fotos\//,'');$('ePhoto').dataset.o=$('ePhoto').value;
+}
+function eModo(){
+  var m=$('eModo').value;$('ePickWrap').style.display=m==='nuevo'?'none':'block';$('eForm').style.display=m==='quitar'?'none':'block';
+  EEDIT=null;if(m==='corregir')eLoad();
+}
+$('eModo').onchange=eModo;$('ePick').onchange=function(){if($('eModo').value==='corregir')eLoad()};
+$('eBack').onclick=function(){if(!EVS)return msg($('eMsg'),'Todavía no hay archivo cargado.',false);download('eventos-respaldo-'+nyNow().fecha+'.json',JSON.stringify(EVS,null,2)+'\n')};
+$('eGo').onclick=function(){
+  var M=$('eMsg');if(!EVS)return msg(M,'Falta cargar eventos.json (paso 1).',false);
+  var v=function(id){return $(id).value.trim()},modo=$('eModo').value;
+  var data=JSON.parse(JSON.stringify(EVS)),nombre,avis=[];
+  if(modo==='quitar'){
+    var qid=$('ePick').value;if(!qid)return msg(M,'Elige el evento.',false);
+    nombre=$('ePick').options[$('ePick').selectedIndex].textContent;
+    data.semana=data.semana.filter(function(x){return x.id!==qid});
+  }else{
+    var falta=[];
+    if(!v('eD'))falta.push('la fecha');
+    if(!v('eNameEs')&&!v('eName'))falta.push('el nombre');
+    if(!v('eVenueEs')&&!v('eVenue'))falta.push('el lugar');
+    if(!v('eLink'))falta.push('el enlace oficial');
+    if(!v('eDescEs')&&!v('eDesc'))falta.push('la descripción');
+    if(falta.length)return msg(M,'Falta: '+falta.join(', ')+'.',false);
+    if(!/^https?:\/\//.test(v('eLink')))return msg(M,'El enlace debe empezar con https://',false);
+    if(v('eD2')&&v('eD2')<v('eD'))return msg(M,'El último día no puede ser antes de la fecha.',false);
+    var photo=v('ePhoto').replace(/^.*fotos\//,'');
+    if(photo&&!/^[A-Za-z0-9._-]+\.(jpe?g|png|webp)$/i.test(photo))return msg(M,'El nombre de la foto no vale. Debe ser algo como mi-foto.jpg.',false);
+    var x;
+    if(modo==='corregir'){x=data.semana.filter(function(i){return i.id===EEDIT})[0];if(!x)return msg(M,'Elige el evento.',false)}
+    else{
+      var id=slug(v('eName')||v('eNameEs')).slice(0,30)+'-'+v('eD').slice(2).replace(/-/g,''),b=id,c=2;
+      while(data.semana.some(function(i){return i.id===id})){id=b+'-'+c;c++}
+      x={id:id};data.semana.push(x);
+    }
+    var par=function(a,bb,que){var A=v(EF[a]),B=v(EF[bb]);if(!A&&B){A=B;avis.push(que+' en inglés')}if(!B&&A){B=A;avis.push(que+' en español')}x[a]=A;x[bb]=B};
+    x.scope=$('eScope').value;x.d=v('eD');if(v('eD2'))x.d2=v('eD2');else delete x.d2;
+    par('name','name_es','el nombre');par('venue','venue_es','el lugar');par('time','time_es','la hora');par('type','type_es','el tipo');par('desc','desc_es','la descripción');
+    var pr=$('ePrice').value;
+    if(pr){x.price=pr;x.price_es={Free:'Gratis','See link':'Ver enlace'}[pr]||pr;if(pr==='Free')x.free=true;else delete x.free}
+    else if(modo==='nuevo'){x.price='See link';x.price_es='Ver enlace'}
+    if(!x.tags||!x.tags.length)x.tags=[$('eTag').value];else if(x.tags[0]!==$('eTag').value)x.tags[0]=$('eTag').value;
+    x.link=v('eLink');
+    if(photo&&!(modo==='corregir'&&v('ePhoto')===$('ePhoto').dataset.o))x.photo='https://www.miamimagicapp.com/fotos/'+photo;
+    nombre=x.name_es||x.name;
+  }
+  data.updated=nyNow().fecha;
+  var txt=JSON.stringify(data,null,2)+'\n';
+  try{JSON.parse(txt)}catch(e){return msg(M,'Algo falló al armar el archivo. No lo subas.',false)}
+  download('eventos.json',txt);
+  msg(M,'Listo: se descargó eventos.json.\n'+({nuevo:'Se añadió',corregir:'Se corrigió',quitar:'Se quitó'}[modo])+': '+nombre+'.'+
+    (avis.length?'\nOjo: se copió del otro idioma: '+avis.join(', ')+'.':'')+
+    '\n\nAhora sube eventos.json a GitHub (pestaña «Cómo subirlo»). Comprueba el evento en miamimagicapp.com/eventos',true);
+};
+
+/* ══════════ FOTO ══════════ */
+$('fFile').onchange=function(){var f=this.files[0];if(f&&!$('fName').value)$('fName').value=slug(f.name.replace(/\.[^.]+$/,''))};
+$('fGo').onclick=function(){
+  var M=$('fMsg'),f=$('fFile').files[0];if(!f)return msg(M,'Elige una foto primero.',false);
+  var name=slug($('fName').value||f.name.replace(/\.[^.]+$/,''))||'foto';
+  var img=new Image();
+  img.onload=function(){
+    var max=1600,w=img.naturalWidth,h=img.naturalHeight,k=Math.min(1,max/Math.max(w,h));
+    var c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);
+    c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+    c.toBlob(function(b){
+      var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name+'.jpg';document.body.appendChild(a);a.click();
+      setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
+      msg(M,'Listo: se descargó '+name+'.jpg ('+c.width+' × '+c.height+', '+Math.round(b.size/1024)+' KB).\nSúbela a la carpeta fotos de GitHub y escribe ese mismo nombre en la nota o en el lugar.',true);
+    },'image/jpeg',0.82);
+  };
+  img.onerror=function(){msg(M,'Esa foto no se pudo abrir. Si es HEIC del iPhone, expórtala antes como JPG.',false)};
+  img.src=URL.createObjectURL(f);
+};
+})();
+</script>
+</body>
+</html>
