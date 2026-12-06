@@ -57,6 +57,86 @@
   "videos": [],
   "notas": [
     {
+      "id": "seguro-inundacion-nfip-privado-regla-50",
+      "scope": "florida",
+      "tema": "casa",
+      "hamaca": false,
+      "destacada": false,
+      "fecha": "2026-12-06",
+      "publicada": "2026-12-06T07:54:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-rio-miami-puente.jpg",
+      "foto_alt": "El río Miami visto desde lo alto, con un puente levadizo abierto y edificios al fondo",
+      "foto_pie": "El río Miami, con un puente levadizo abierto. Foto: Miami Magic.",
+      "foto_pie_en": "The Miami River, with a drawbridge open. Photo: Miami Magic.",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "FloodSmart · Programa Nacional de Seguro de Inundación",
+          "u": "https://www.floodsmart.gov/node/4041"
+        },
+        {
+          "n": "Oficina de Regulación de Seguros de Florida · Seguro de inundación",
+          "u": "https://floir.gov/property-casualty/flood-insurance"
+        },
+        {
+          "n": "Departamento de Servicios Financieros de Florida · Seguro de inundación",
+          "u": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/flood-insurance-overview"
+        },
+        {
+          "n": "FEMA · Guía rápida sobre daño sustancial",
+          "u": "https://www.fema.gov/fact-sheet/substantial-damage-quick-guide"
+        },
+        {
+          "n": "FEMA · Qué significa daño sustancial",
+          "u": "https://www.fema.gov/press-release/20250602/what-does-substantial-damage-mean"
+        }
+      ],
+      "es": {
+        "etiqueta": "SEGUROS",
+        "titulo": "Seguro de inundación: federal o privado, y la regla del 50%",
+        "bajada": "Dos tipos de póliza para el mismo riesgo y una cuenta que decide si una casa dañada puede repararse tal como estaba.",
+        "toca": [
+          "La póliza federal cubre hasta $250,000 por la estructura y hasta $100,000 por el contenido, y se contratan por separado.",
+          "Por lo general, una póliza nueva tarda 30 días en entrar en vigor.",
+          "La lista de aseguradoras que venden inundación en Florida está en la [página del regulador estatal](https://floir.gov/property-casualty/flood-insurance).",
+          "Quien tiene póliza de Citizens necesita además una de inundación: [lo que cambia en 2027](https://miamimagicapp.com/noticias/citizens-seguro-inundacion-2027)."
+        ],
+        "cuerpo": [
+          "El seguro de la casa no cubre la inundación; para eso hay una póliza aparte, y se puede comprar por dos vías. La más extendida es el programa federal, el NFIP: según [FloodSmart](https://www.floodsmart.gov/node/4041), su página oficial, cubre hasta $250,000 de daños en la estructura y hasta $100,000 en las pertenencias, con pólizas y deducibles separados para cada cosa.",
+          "La otra vía es el mercado privado. La [Oficina de Regulación de Seguros de Florida](https://floir.gov/property-casualty/flood-insurance) señala que estas aseguradoras pueden ofrecer límites más altos o una cobertura más amplia que la federal, y recomienda hablar con la compañía o con el agente sobre lo que incluye cada póliza. El [Departamento de Servicios Financieros](https://www.myfloridacfo.com/division/consumers/understanding-insurance/flood-insurance-overview) del estado distingue varios tipos: la póliza privada estándar debe dar la misma cobertura que la federal, y hay otras pensadas para completarla.",
+          "En cualquiera de los dos casos hay una espera. El estado advierte que, por regla general, pasan 30 días entre la compra y el inicio de la cobertura, así que una póliza contratada con la tormenta en el pronóstico puede llegar tarde.",
+          "## La regla del 50%",
+          "Tener seguro no decide cómo se puede reparar. En las zonas especiales de riesgo de inundación, [explica FEMA](https://www.fema.gov/press-release/20250602/what-does-substantial-damage-mean), una estructura se considera con daño sustancial cuando arreglarla cuesta la mitad o más de lo que valía antes del daño, sea cual sea la causa. Solo cuenta el valor de la construcción; el terreno queda fuera.",
+          "Cuando eso ocurre, la casa ya no puede volver a como estaba: tiene que ponerse al día con las normas locales vigentes para zonas inundables, lo que puede significar elevarla. La misma cuenta se aplica a las reformas que alcanzan ese 50%, y el porcentaje puede variar de una jurisdicción a otra.",
+          "La decisión no la toma FEMA, sino el gobierno local. Para calcular el valor, indica la [guía de la agencia](https://www.fema.gov/fact-sheet/substantial-damage-quick-guide), muchas comunidades parten de la tasación fiscal ajustada o del valor real de la estructura con su depreciación. Cómo se ve esa regla en una casa sobre pilotes está en [la nota de los Cayos](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada).",
+          "Cada póliza y cada propiedad son un caso. Lo que cubre una en concreto está en su contrato y lo aclara el agente o la aseguradora."
+        ]
+      },
+      "en": {
+        "etiqueta": "INSURANCE",
+        "titulo": "Flood insurance: federal or private, and the 50% rule",
+        "bajada": "Two kinds of policy for the same risk and one calculation that decides whether a damaged house can be repaired just as it was.",
+        "toca": [
+          "The federal policy covers up to $250,000 for the building and up to $100,000 for contents, purchased separately.",
+          "A new policy generally takes 30 days to go into effect.",
+          "The list of insurers writing flood coverage in Florida is on the [state regulator's page](https://floir.gov/property-casualty/flood-insurance).",
+          "Anyone with a Citizens policy also needs flood coverage: [what changes in 2027](https://miamimagicapp.com/noticias/citizens-seguro-inundacion-2027)."
+        ],
+        "cuerpo": [
+          "Homeowners insurance does not cover flooding; that takes a separate policy, and there are two ways to buy it. The most common is the federal program, the NFIP: according to [FloodSmart](https://www.floodsmart.gov/node/4041), its official site, it covers up to $250,000 in damage to the building and up to $100,000 for belongings, with separate policies and deductibles for each.",
+          "The other is the private market. The [Florida Office of Insurance Regulation](https://floir.gov/property-casualty/flood-insurance) notes that these insurers may offer higher limits or broader coverage than the federal policy, and recommends talking to the company or the agent about what each policy includes. The state's [Department of Financial Services](https://www.myfloridacfo.com/division/consumers/understanding-insurance/flood-insurance-overview) distinguishes several types: the standard private policy must provide the same coverage as the federal one, and others are designed to supplement it.",
+          "Either way there is a wait. The state warns that, as a general rule, 30 days pass between purchase and the start of coverage, so a policy bought with the storm in the forecast may come too late.",
+          "## The 50% rule",
+          "Having insurance does not decide how you can repair. In Special Flood Hazard Areas, [FEMA explains](https://www.fema.gov/press-release/20250602/what-does-substantial-damage-mean), a structure is considered substantially damaged when fixing it costs half or more of what it was worth before the damage, whatever the cause. Only the value of the building counts; the land is left out.",
+          "When that happens, the house can no longer go back to what it was: it has to be brought up to current local floodplain rules, which can mean elevating it. The same calculation applies to improvements that reach that 50%, and the percentage can vary from one jurisdiction to another.",
+          "The decision is not made by FEMA but by local government. To work out the value, the [agency's guide](https://www.fema.gov/fact-sheet/substantial-damage-quick-guide) says, many communities start from the tax-assessed value, adjusted, or from the structure's actual cash value with depreciation. How that rule plays out in a house on stilts is in [the Keys story](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada).",
+          "Every policy and every property is its own case. What a particular one covers is in its contract, and the agent or the insurer can clarify it."
+        ]
+      },
+      "ultima": 2
+    },
+    {
       "id": "comprar-frente-a-un-canal-seawall-muelle-permisos",
       "scope": "miami",
       "ambos": true,
@@ -137,7 +217,7 @@
           "Every property is its own case. The answers about a particular one are in its permits and, if needed, with an engineer or an attorney."
         ]
       },
-      "ultima": 2
+      "ultima": 3
     },
     {
       "id": "zona-ve-comprar-costa-oleaje-cayos-miami",
@@ -224,7 +304,7 @@
           "The zone is confirmed by address, not by neighborhood, because the line between AE and VE can run between two neighboring houses. And in an elevated home, anything enclosed or finished on the ground level deserves a separate look: in the Keys it can be [a problem you buy with the house](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
         ]
       },
-      "ultima": 3
+      "ultima": 4
     },
     {
       "id": "homestead-como-pedirlo-miami-dade-monroe",
@@ -315,7 +395,7 @@
           "Homestead also brings the cap on assessed value, explained in [the Save Our Homes story](https://miamimagicapp.com/noticias/save-our-homes-portabilidad). And how much the exemption is worth from 2027 is in [the Amendment 3 story](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
         ]
       },
-      "ultima": 4
+      "ultima": 5
     },
     {
       "id": "sirs-estudio-reservas-condominio-cuota",
@@ -389,7 +469,7 @@
           "Every building has its own numbers. What a particular owner will owe is answered by their association's study and, if needed, a condominium attorney."
         ]
       },
-      "ultima": 5
+      "ultima": 6
     },
     {
       "id": "fort-zachary-taylor-key-west-fuerte-playa",
@@ -465,7 +545,7 @@
           "The stone breakwaters draw tropical fish, so you can snorkel a few steps from shore, and gear is rented in the park. You can also fish from the jetty beside the shipping channel, with a license. There are tables and grills under the trees, showers, bike racks and an oceanfront café, the Cayo Hueso Café. Beach wheelchairs are lent free of charge, according to [the park's page](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
         ]
       },
-      "ultima": 7,
+      "ultima": 8,
       "arriba": 1
     },
     {
@@ -539,7 +619,7 @@
         ]
       },
       "arriba": 2,
-      "ultima": 10
+      "ultima": 11
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -649,7 +729,7 @@
       },
       "arriba": 3,
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 13
+      "ultima": 14
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -860,7 +940,7 @@
         ]
       },
       "arriba": 6,
-      "ultima": 21
+      "ultima": 22
     },
     {
       "hamaca": false,
@@ -923,7 +1003,7 @@
         ]
       },
       "arriba": 5,
-      "ultima": 18
+      "ultima": 19
     },
     {
       "hamaca": false,
@@ -984,7 +1064,7 @@
         ]
       },
       "arriba": 4,
-      "ultima": 14
+      "ultima": 15
     },
     {
       "hamaca": false,
@@ -1193,7 +1273,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 16
+      "ultima": 17
     },
     {
       "hamaca": false,
@@ -1695,7 +1775,7 @@
       "actualizada": "2026-12-02T14:35:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 11
+      "ultima": 12
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -1955,7 +2035,7 @@
       },
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 9
+      "ultima": 10
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -2028,7 +2108,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 20
+      "ultima": 21
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -2123,7 +2203,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 24
+      "ultima": 25
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -3242,7 +3322,7 @@
           "u": "https://citibikemiami.com"
         }
       ],
-      "ultima": 12
+      "ultima": 13
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -7375,7 +7455,7 @@
       ],
       "actualizada": "2026-12-02T21:05:00-05:00",
       "desarrollo": false,
-      "ultima": 8
+      "ultima": 9
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -8534,7 +8614,7 @@
       ],
       "actualizada": "2026-11-29T00:55:00-05:00",
       "serie": "artweek",
-      "ultima": 15
+      "ultima": 16
     },
     {
       "id": "mercado-miami-dade-dos-velocidades",
@@ -9355,7 +9435,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 23
+      "ultima": 24
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -10966,7 +11046,7 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 19,
+      "ultima": 20,
       "arriba": 5
     },
     {
@@ -11227,7 +11307,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 22
+      "ultima": 23
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -12231,7 +12311,7 @@
         }
       ],
       "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 17
+      "ultima": 18
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -12610,7 +12690,7 @@
           "What anyone can join are the free activities that start at the store: wellness walks and 5K runs with its runners club, led by the brand's own trainers."
         ]
       },
-      "ultima": 6,
+      "ultima": 7,
       "arriba": 1
     },
     {
@@ -12669,7 +12749,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-05T17:25:00-05:00",
+  "updated_at": "2026-12-06T07:54:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
