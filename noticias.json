@@ -57,6 +57,76 @@
   "videos": [],
   "notas": [
     {
+      "id": "ventanas-de-impacto-noa-miami-dade-antes-de-firmar",
+      "scope": "miami",
+      "tema": "casa",
+      "hamaca": false,
+      "destacada": false,
+      "fecha": "2026-12-06",
+      "publicada": "2026-12-06T11:24:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-mb-calle-03.jpg",
+      "foto_alt": "Fachada verde de un edificio art déco con ventanas, junto a un letrero de Ocean Drive, en Miami Beach",
+      "foto_pie": "Ventanas de un edificio en Ocean Drive, Miami Beach. Foto: Miami Magic.",
+      "foto_pie_en": "Windows of a building on Ocean Drive, Miami Beach. Photo: Miami Magic.",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "Miami-Dade · Control de productos y Aviso de Aceptación (NOA)",
+          "u": "https://www.miamidade.gov/building/library/brochures/construction-materials.pdf"
+        },
+        {
+          "n": "Miami-Dade · Buscador de productos aprobados",
+          "u": "https://www.miamidade.gov/building/pc-search_app.asp"
+        },
+        {
+          "n": "Comisión de Construcción de Florida · Zonas de huracanes de alta velocidad",
+          "u": "https://www.floridabuilding.org/fbc/wind_2010/flyer_wind_january2012.pdf"
+        }
+      ],
+      "es": {
+        "etiqueta": "ANTES DE FIRMAR",
+        "titulo": "Ventanas de impacto: el papel que las respalda",
+        "bajada": "En Miami-Dade no basta con que el anuncio diga impact windows. Cada producto aprobado tiene un documento del condado, y se puede buscar.",
+        "toca": [
+          "Los productos aprobados se consultan en el [buscador del condado](https://www.miamidade.gov/building/pc-search_app.asp).",
+          "Dudas: Sección de Control de Productos de Miami-Dade, 786-315-2590, de lunes a viernes de 7:30 a.m. a 4:00 p.m.",
+          "La oficina está en el Centro de Permisos e Inspección, 11805 SW 26 Street."
+        ],
+        "cuerpo": [
+          "\"Ventanas de impacto\" es una de las frases que más se repiten en los anuncios de casas en Miami. Lo que la respalda no es el vidrio a simple vista, sino un documento: el Aviso de Aceptación, o NOA, que el condado emite para cada producto aprobado.",
+          "## Por qué Miami-Dade es distinto",
+          "El código de construcción de Florida reserva sus exigencias más estrictas para la llamada zona de huracanes de alta velocidad, que la [Comisión de Construcción del estado](https://www.floridabuilding.org/fbc/wind_2010/flyer_wind_january2012.pdf) define como los condados de Miami-Dade y Broward. Dentro de esa zona, [explica Miami-Dade](https://www.miamidade.gov/building/library/brochures/construction-materials.pdf), todo lo que forma la envoltura del edificio necesita aprobación para poder usarse: ventanas, puertas exteriores, contraventanas, tragaluces y materiales de techo, entre otros.",
+          "## Qué es el NOA",
+          "Esa aprobación la da la Sección de Control de Productos del condado. Su personal revisa la documentación del fabricante hasta comprobar que el producto cumple el código, y el NOA resultante indica qué hace falta para cumplirlo y sirve de base al permiso, a la instalación y a la inspección. Cada aviso lleva un número y una fecha de vencimiento, y el condado audita cada año las fábricas y los centros de distribución de quienes tienen uno.",
+          "## Las preguntas que caben",
+          "Con eso a la vista, hay tres cosas que un comprador puede pedir antes de firmar. Si todas las aberturas de la casa están protegidas o solo algunas. De qué fabricante y modelo son las ventanas y las puertas, para buscar su NOA. Y si la instalación se hizo con permiso y pasó la inspección final, algo que consta en el departamento de construcción de la ciudad donde está la casa.",
+          "Las respuestas sobre una vivienda en concreto las dan sus permisos y un inspector con licencia."
+        ]
+      },
+      "en": {
+        "etiqueta": "BEFORE YOU SIGN",
+        "titulo": "Impact windows: the paper behind them",
+        "bajada": "In Miami-Dade it is not enough for the listing to say impact windows. Every approved product has a county document, and you can look it up.",
+        "toca": [
+          "Approved products can be checked in the [county's search tool](https://www.miamidade.gov/building/pc-search_app.asp).",
+          "Questions: Miami-Dade Product Control Section, 786-315-2590, Monday to Friday, 7:30 a.m. to 4:00 p.m.",
+          "The office is at the Permitting and Inspection Center, 11805 SW 26 Street."
+        ],
+        "cuerpo": [
+          "\"Impact windows\" is one of the most repeated phrases in Miami home listings. What backs it up is not the glass you see, but a document: the Notice of Acceptance, or NOA, which the county issues for each approved product.",
+          "## Why Miami-Dade is different",
+          "The Florida Building Code reserves its strictest requirements for the so-called High-Velocity Hurricane Zone, which the [state Building Commission](https://www.floridabuilding.org/fbc/wind_2010/flyer_wind_january2012.pdf) defines as Miami-Dade and Broward counties. Within that zone, [Miami-Dade explains](https://www.miamidade.gov/building/library/brochures/construction-materials.pdf), everything that forms the building envelope needs approval before it can be used: windows, exterior doors, shutters, skylights and roofing products, among others.",
+          "## What the NOA is",
+          "That approval comes from the county's Product Control Section. Its staff reviews the manufacturer's documentation until the product is shown to meet the code, and the resulting NOA states what is needed to comply and supports the permit, the installation and the inspection. Each notice carries a number and an expiration date, and the county audits the manufacturing and distribution facilities of those who hold one every year.",
+          "## The questions worth asking",
+          "With that in view, there are three things a buyer can ask for before signing. Whether every opening in the house is protected or only some. The manufacturer and model of the windows and doors, to look up their NOA. And whether the installation was done with a permit and passed final inspection, which is on record at the building department of the city where the house is.",
+          "The answers about a particular home come from its permits and a licensed inspector."
+        ]
+      },
+      "ultima": 2
+    },
+    {
       "id": "seguro-inundacion-nfip-privado-regla-50",
       "scope": "florida",
       "tema": "casa",
@@ -134,7 +204,7 @@
           "Every policy and every property is its own case. What a particular one covers is in its contract, and the agent or the insurer can clarify it."
         ]
       },
-      "ultima": 2
+      "ultima": 3
     },
     {
       "id": "comprar-frente-a-un-canal-seawall-muelle-permisos",
@@ -217,7 +287,7 @@
           "Every property is its own case. The answers about a particular one are in its permits and, if needed, with an engineer or an attorney."
         ]
       },
-      "ultima": 3
+      "ultima": 4
     },
     {
       "id": "zona-ve-comprar-costa-oleaje-cayos-miami",
@@ -304,7 +374,7 @@
           "The zone is confirmed by address, not by neighborhood, because the line between AE and VE can run between two neighboring houses. And in an elevated home, anything enclosed or finished on the ground level deserves a separate look: in the Keys it can be [a problem you buy with the house](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
         ]
       },
-      "ultima": 4
+      "ultima": 5
     },
     {
       "id": "homestead-como-pedirlo-miami-dade-monroe",
@@ -395,7 +465,7 @@
           "Homestead also brings the cap on assessed value, explained in [the Save Our Homes story](https://miamimagicapp.com/noticias/save-our-homes-portabilidad). And how much the exemption is worth from 2027 is in [the Amendment 3 story](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
         ]
       },
-      "ultima": 5
+      "ultima": 6
     },
     {
       "id": "sirs-estudio-reservas-condominio-cuota",
@@ -469,7 +539,7 @@
           "Every building has its own numbers. What a particular owner will owe is answered by their association's study and, if needed, a condominium attorney."
         ]
       },
-      "ultima": 6
+      "ultima": 7
     },
     {
       "id": "fort-zachary-taylor-key-west-fuerte-playa",
@@ -545,7 +615,7 @@
           "The stone breakwaters draw tropical fish, so you can snorkel a few steps from shore, and gear is rented in the park. You can also fish from the jetty beside the shipping channel, with a license. There are tables and grills under the trees, showers, bike racks and an oceanfront café, the Cayo Hueso Café. Beach wheelchairs are lent free of charge, according to [the park's page](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
         ]
       },
-      "ultima": 8,
+      "ultima": 9,
       "arriba": 1
     },
     {
@@ -619,7 +689,7 @@
         ]
       },
       "arriba": 2,
-      "ultima": 11
+      "ultima": 12
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -729,7 +799,7 @@
       },
       "arriba": 3,
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 14
+      "ultima": 15
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -940,7 +1010,7 @@
         ]
       },
       "arriba": 6,
-      "ultima": 22
+      "ultima": 23
     },
     {
       "hamaca": false,
@@ -1003,7 +1073,7 @@
         ]
       },
       "arriba": 5,
-      "ultima": 19
+      "ultima": 20
     },
     {
       "hamaca": false,
@@ -1064,7 +1134,7 @@
         ]
       },
       "arriba": 4,
-      "ultima": 15
+      "ultima": 16
     },
     {
       "hamaca": false,
@@ -1273,7 +1343,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 17
+      "ultima": 18
     },
     {
       "hamaca": false,
@@ -1775,7 +1845,7 @@
       "actualizada": "2026-12-02T14:35:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 12
+      "ultima": 13
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -2035,7 +2105,7 @@
       },
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 10
+      "ultima": 11
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -2108,7 +2178,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 21
+      "ultima": 22
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -2203,7 +2273,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 25
+      "ultima": 26
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -3322,7 +3392,7 @@
           "u": "https://citibikemiami.com"
         }
       ],
-      "ultima": 13
+      "ultima": 14
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -7455,7 +7525,7 @@
       ],
       "actualizada": "2026-12-02T21:05:00-05:00",
       "desarrollo": false,
-      "ultima": 9
+      "ultima": 10
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -8614,7 +8684,7 @@
       ],
       "actualizada": "2026-11-29T00:55:00-05:00",
       "serie": "artweek",
-      "ultima": 16
+      "ultima": 17
     },
     {
       "id": "mercado-miami-dade-dos-velocidades",
@@ -9435,7 +9505,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 24
+      "ultima": 25
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -11046,7 +11116,7 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 20,
+      "ultima": 21,
       "arriba": 5
     },
     {
@@ -11307,7 +11377,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 23
+      "ultima": 24
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -12311,7 +12381,7 @@
         }
       ],
       "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 18
+      "ultima": 19
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -12690,7 +12760,7 @@
           "What anyone can join are the free activities that start at the store: wellness walks and 5K runs with its runners club, led by the brand's own trainers."
         ]
       },
-      "ultima": 7,
+      "ultima": 8,
       "arriba": 1
     },
     {
@@ -12749,7 +12819,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-06T07:54:00-05:00",
+  "updated_at": "2026-12-06T11:24:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
