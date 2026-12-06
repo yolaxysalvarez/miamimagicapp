@@ -124,7 +124,7 @@
           "The answers about a particular home come from its permits and a licensed inspector."
         ]
       },
-      "ultima": 2
+      "ultima": 4
     },
     {
       "id": "seguro-inundacion-nfip-privado-regla-50",
@@ -164,8 +164,8 @@
       ],
       "es": {
         "etiqueta": "SEGUROS",
-        "titulo": "Seguro de inundación: federal o privado, y la regla del 50%",
-        "bajada": "Dos tipos de póliza para el mismo riesgo y una cuenta que decide si una casa dañada puede repararse tal como estaba.",
+        "titulo": "Inundación: la póliza que el seguro de tu casa no trae",
+        "bajada": "Se compra aparte, por la vía federal o la privada. Y hay una regla del 50% que decide si una casa dañada puede repararse como estaba.",
         "toca": [
           "La póliza federal cubre hasta $250,000 por la estructura y hasta $100,000 por el contenido, y se contratan por separado.",
           "Por lo general, una póliza nueva tarda 30 días en entrar en vigor.",
@@ -185,8 +185,8 @@
       },
       "en": {
         "etiqueta": "INSURANCE",
-        "titulo": "Flood insurance: federal or private, and the 50% rule",
-        "bajada": "Two kinds of policy for the same risk and one calculation that decides whether a damaged house can be repaired just as it was.",
+        "titulo": "Flood: the policy your home insurance does not include",
+        "bajada": "You buy it separately, federal or private. And a 50% rule decides whether a damaged house can be repaired just as it was.",
         "toca": [
           "The federal policy covers up to $250,000 for the building and up to $100,000 for contents, purchased separately.",
           "A new policy generally takes 30 days to go into effect.",
@@ -204,7 +204,7 @@
           "Every policy and every property is its own case. What a particular one covers is in its contract, and the agent or the insurer can clarify it."
         ]
       },
-      "ultima": 3
+      "ultima": 8
     },
     {
       "id": "comprar-frente-a-un-canal-seawall-muelle-permisos",
@@ -287,7 +287,7 @@
           "Every property is its own case. The answers about a particular one are in its permits and, if needed, with an engineer or an attorney."
         ]
       },
-      "ultima": 4
+      "ultima": 9
     },
     {
       "id": "zona-ve-comprar-costa-oleaje-cayos-miami",
@@ -374,7 +374,7 @@
           "The zone is confirmed by address, not by neighborhood, because the line between AE and VE can run between two neighboring houses. And in an elevated home, anything enclosed or finished on the ground level deserves a separate look: in the Keys it can be [a problem you buy with the house](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
         ]
       },
-      "ultima": 5
+      "ultima": 10
     },
     {
       "id": "homestead-como-pedirlo-miami-dade-monroe",
@@ -415,8 +415,8 @@
       ],
       "es": {
         "etiqueta": "IMPUESTOS",
-        "titulo": "Homestead: cómo pedirlo en Miami-Dade y en los Cayos",
-        "bajada": "La exención no llega sola con la compra. Hay que vivir en la casa al 1 de enero y pedirla antes del 1 de marzo.",
+        "titulo": "El homestead no llega solo: hay que pedirlo antes de marzo",
+        "bajada": "Comprar la casa no activa la exención. Dos fechas mandan, el 1 de enero y el 1 de marzo, en Miami-Dade y en los Cayos.",
         "toca": [
           "Dos fechas: la casa debe ser tu residencia permanente el 1 de enero y la solicitud se entrega a más tardar el 1 de marzo.",
           "Miami-Dade: se pide en línea en la [página del Tasador](https://www.miamidadepa.gov/pa/file-online.asp).",
@@ -441,8 +441,8 @@
       },
       "en": {
         "etiqueta": "TAXES",
-        "titulo": "Homestead: how to apply in Miami-Dade and the Keys",
-        "bajada": "The exemption does not come with the purchase. You have to live in the home on January 1 and apply by March 1.",
+        "titulo": "Homestead does not come by itself: you have to apply by March",
+        "bajada": "Buying the house does not trigger the exemption. Two dates rule, January 1 and March 1, in Miami-Dade and in the Keys.",
         "toca": [
           "Two dates: the home must be your permanent residence on January 1 and the application is due by March 1.",
           "Miami-Dade: apply online on the [Property Appraiser's page](https://www.miamidadepa.gov/pa/file-online.asp).",
@@ -465,7 +465,7 @@
           "Homestead also brings the cap on assessed value, explained in [the Save Our Homes story](https://miamimagicapp.com/noticias/save-our-homes-portabilidad). And how much the exemption is worth from 2027 is in [the Amendment 3 story](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
         ]
       },
-      "ultima": 6
+      "ultima": 11
     },
     {
       "id": "sirs-estudio-reservas-condominio-cuota",
@@ -539,7 +539,7 @@
           "Every building has its own numbers. What a particular owner will owe is answered by their association's study and, if needed, a condominium attorney."
         ]
       },
-      "ultima": 7
+      "ultima": 12
     },
     {
       "id": "fort-zachary-taylor-key-west-fuerte-playa",
@@ -575,7 +575,7 @@
       ],
       "es": {
         "etiqueta": "HISTORIA",
-        "titulo": "Fort Zachary Taylor: el fuerte y la playa",
+        "titulo": "Fort Zachary: el fuerte que nació dentro del mar",
         "bajada": "Nació rodeado de mar para defender el puerto de Key West. Hoy guarda cañones de la Guerra Civil y la playa donde termina la isla.",
         "toca": [
           "El parque abre todos los días del año, de 8:00 a.m. hasta el atardecer; el fuerte cierra a las 5:00 p.m., según [Florida State Parks](https://floridastateparks.org/hours-and-fees/fort-taylor). Se paga entrada.",
@@ -596,7 +596,7 @@
       },
       "en": {
         "etiqueta": "HISTORY",
-        "titulo": "Fort Zachary Taylor: the fort and the beach",
+        "titulo": "Fort Zachary: the fort that was born in the sea",
         "bajada": "It was built surrounded by sea to defend Key West Harbor. Today it holds Civil War cannons and the beach where the island ends.",
         "toca": [
           "The park is open every day of the year, from 8:00 a.m. until sundown; the fort closes at 5:00 p.m., according to [Florida State Parks](https://floridastateparks.org/hours-and-fees/fort-taylor). There is an entrance fee.",
@@ -615,7 +615,7 @@
           "The stone breakwaters draw tropical fish, so you can snorkel a few steps from shore, and gear is rented in the park. You can also fish from the jetty beside the shipping channel, with a license. There are tables and grills under the trees, showers, bike racks and an oceanfront café, the Cayo Hueso Café. Beach wheelchairs are lent free of charge, according to [the park's page](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
         ]
       },
-      "ultima": 9,
+      "ultima": 6,
       "arriba": 1
     },
     {
@@ -689,7 +689,7 @@
         ]
       },
       "arriba": 2,
-      "ultima": 12
+      "ultima": 13
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -1845,7 +1845,7 @@
       "actualizada": "2026-12-02T14:35:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 13
+      "ultima": 3
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -2105,7 +2105,7 @@
       },
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 11
+      "ultima": 7
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -7525,7 +7525,7 @@
       ],
       "actualizada": "2026-12-02T21:05:00-05:00",
       "desarrollo": false,
-      "ultima": 10
+      "ultima": 2
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -12760,7 +12760,7 @@
           "What anyone can join are the free activities that start at the store: wellness walks and 5K runs with its runners club, led by the brand's own trainers."
         ]
       },
-      "ultima": 8,
+      "ultima": 5,
       "arriba": 1
     },
     {
@@ -12819,7 +12819,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-06T11:24:00-05:00",
+  "updated_at": "2026-12-06T12:03:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
