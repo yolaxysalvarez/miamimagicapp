@@ -1,8 +1,8 @@
 {
   "_como_usar": "Se actualiza cada lunes. realestate.html lee este archivo. Cada noticia lleva su fuente (url). Las cifras del mercado llevan el mes y la fuente. No escribas opiniones sobre temas políticos: solo qué es, qué cambia y qué dice cada lado.",
-  "updated": "2026-12-04",
-  "semana": "2026-11-30",
-  "semana_fin": "2026-12-06",
+  "updated": "2026-12-07",
+  "semana": "2026-12-07",
+  "semana_fin": "2026-12-13",
   "cover": "https://www.miamimagicapp.com/fotos/mm-week-brickell.jpg",
   "cover_video": "https://www.miamimagicapp.com/videos/mm-drone-1496517307.mp4",
   "intro": "What is moving Miami real estate this week, in two minutes: the numbers, the news and what they mean for you.",
@@ -36,15 +36,15 @@
   ],
   "noticias": [
     {
-      "id": "re-citizens-inundacion",
-      "tag": "Insurance · Jan 1",
-      "tag_es": "Seguros · 1 ene",
-      "title": "Citizens will require flood insurance on every wind policy",
-      "title_es": "Citizens exigirá seguro de inundación en toda póliza con viento",
-      "desc": "Starting Jan. 1, 2027, every Citizens policy with wind coverage, new or renewing, requires the home to carry flood insurance too, whatever its value and whether or not it sits in a flood zone. Citizens doesn't sell that coverage: it has to be bought separately. Tenant contents policies are included.",
-      "desc_es": "A partir del 1 de enero de 2027, toda póliza de Citizens que cubra viento, nueva o renovada, exige que la vivienda tenga también seguro de inundación, valga lo que valga y esté o no en zona inundable. Citizens no vende esa cobertura: hay que contratarla aparte. Entran también las pólizas de contenido de inquilinos.",
-      "fuente": "Citizens Property Insurance",
-      "url": "https://www.citizensfla.com/-/20230822-flood-insurance-requirements-for-coverage-limit"
+      "id": "re-homestead-marzo",
+      "tag": "Taxes · Mar 1",
+      "tag_es": "Impuestos · 1 mar",
+      "title": "Bought a home this year? Homestead has to be requested",
+      "title_es": "¿Compraste casa este año? El homestead hay que pedirlo",
+      "desc": "The exemption that lowers the taxable value of a primary residence isn't automatic: the home must be your permanent residence on Jan. 1 and the application is due by March 1, according to the Miami-Dade Property Appraiser, which takes it online. In the Keys, the Monroe County Property Appraiser also accepts first-time applications online. A rented home doesn't qualify.",
+      "desc_es": "La exención que rebaja el valor sobre el que se cobra el impuesto de la vivienda principal no es automática: la casa debe ser tu residencia permanente el 1 de enero y la solicitud se entrega a más tardar el 1 de marzo, según el Tasador de Miami-Dade, que la recibe en línea. En los Cayos, el Tasador de Monroe también acepta en línea a quien la pide por primera vez. Una vivienda alquilada no califica.",
+      "fuente": "Miami-Dade Property Appraiser",
+      "url": "https://www.miamidadepa.gov/pa/file-online.asp"
     },
     {
       "id": "re-hipoteca-dic3",
@@ -58,26 +58,26 @@
       "url": "https://www.freddiemac.com/pmms"
     },
     {
-      "id": "re-midtown-park",
-      "tag": "New project",
-      "tag_es": "Nuevo proyecto",
-      "title": "Midtown Miami is getting a $2 billion district",
-      "title_es": "Midtown Miami tendrá un distrito de $2,000 millones",
-      "desc": "The Miami City Commission approved the special permit for Midtown Park, its developers announced: up to 924 residences, more than 120,000 square feet of shops and restaurants, about 60,000 of offices and nearly two acres of public space on five acres at 3055 North Miami Avenue.",
-      "desc_es": "La Comisión de la Ciudad de Miami aprobó el permiso especial de Midtown Park, anunciaron sus desarrolladores: hasta 924 residencias, más de 120,000 pies cuadrados de comercios y restaurantes, unos 60,000 de oficinas y casi dos acres de espacio público en cinco acres, en el 3055 de North Miami Avenue.",
-      "fuente": "Rosso Development · Midtown Development",
-      "url": "https://cre-sources.com/city-of-miami-commission-approves-2-billion-midtown-park/"
+      "id": "re-inundacion-30-dias",
+      "tag": "Insurance",
+      "tag_es": "Seguros",
+      "title": "Flood insurance usually takes 30 days to kick in",
+      "title_es": "El seguro de inundación suele tardar 30 días en entrar en vigor",
+      "desc": "As a general rule, 30 days pass between buying a flood policy and the start of coverage, the Florida Department of Financial Services warns. Home insurance doesn't cover flooding: the policy is bought separately, through the federal program (up to $250,000 for the structure and $100,000 for contents, per FloodSmart) or from a private insurer. Citizens will require it on every policy with wind coverage starting Jan. 1, 2027.",
+      "desc_es": "Por regla general pasan 30 días entre la compra de una póliza de inundación y el inicio de la cobertura, advierte el Departamento de Servicios Financieros de Florida. El seguro de la casa no cubre inundación: la póliza se compra aparte, por el programa federal (hasta $250,000 por la estructura y $100,000 por el contenido, de acuerdo con FloodSmart) o con una aseguradora privada. Citizens la exigirá en toda póliza con cobertura de viento a partir del 1 de enero de 2027.",
+      "fuente": "Florida DFS · FloodSmart",
+      "url": "https://www.myfloridacfo.com/division/consumers/understanding-insurance/flood-insurance-overview"
     },
     {
-      "id": "re-mareas-diciembre",
-      "tag": "Before you sign",
-      "tag_es": "Antes de firmar",
-      "title": "December king tides: a free test for a low-lying home",
-      "title_es": "Mareas reales de diciembre: una prueba gratis para una casa en zona baja",
-      "desc": "The highest tides of the year return to the Keys Dec. 4–13 and 21–27, and to the Miami coast Dec. 22–27, according to the South Florida Water Management District's forecast. On some streets the water rises without rain: a good time to visit a property before buying or renting.",
-      "desc_es": "Las mareas más altas del año vuelven a los Cayos del 4 al 13 y del 21 al 27 de diciembre, y a la costa de Miami del 22 al 27, según el pronóstico del Distrito de Manejo del Agua del Sur de Florida. En algunas calles el agua sube sin que llueva: buen momento para visitar una propiedad antes de comprar o alquilar.",
-      "fuente": "SFWMD",
-      "url": "https://sfwmd.gov/news-events/news/2026-king-tide-season-forecast"
+      "id": "re-sirs-condominios",
+      "tag": "Condos",
+      "tag_es": "Condominios",
+      "title": "The study that can raise your condo fee",
+      "title_es": "El estudio que puede subir la cuota de tu condominio",
+      "desc": "It's called a SIRS, a structural integrity reserve study, and Florida requires it for condo buildings of three habitable stories or more: the state's DBPR describes it as a budgeting tool that shows how much the association must set aside for repairs. Under the condominium statute, owners can no longer vote to skip those reserves in budgets adopted since Dec. 31, 2024. The association has 45 days after receiving the study to share it with owners, and DBPR keeps a public database of buildings that have reported theirs.",
+      "desc_es": "Se llama SIRS, estudio de reservas de integridad estructural, y Florida lo exige en los edificios de condominios de tres pisos habitables o más: el DBPR, el regulador estatal, lo describe como una herramienta de presupuesto que indica cuánto debe guardar la asociación para reparaciones. Conforme a la ley de condominios, los dueños ya no pueden votar para dejar de reservar ese dinero en los presupuestos aprobados desde el 31 de diciembre de 2024. La asociación tiene 45 días desde que recibe el estudio para entregarlo a los dueños, y el DBPR mantiene una base de datos pública de los edificios que ya lo reportaron.",
+      "fuente": "Florida DBPR",
+      "url": "https://www2.myfloridalicense.com/condos-timeshares-mobile-homes/condominiums-and-cooperatives-sirs-reporting"
     }
   ],
   "agente": {
