@@ -57,6 +57,87 @@
   "videos": [],
   "notas": [
     {
+      "id": "wynwood-historia-de-fabrica-a-murales",
+      "scope": "miami",
+      "tema": "historia",
+      "hamaca": true,
+      "destacada": false,
+      "fecha": "2026-12-07",
+      "publicada": "2026-12-07T10:58:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-wynwood-letras-mural-morado.jpg",
+      "foto_alt": "Mural con las letras WYNWOOD en colores sobre una pared morada, en un estacionamiento del barrio",
+      "foto_pie": "Las letras de Wynwood, en un mural firmado por @ktano86. Foto: Miami Magic.",
+      "foto_pie_en": "Wynwood's letters, in a mural signed by @ktano86. Photo: Miami Magic.",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "Miami History (Casey Piket) · Historia de Wynwood",
+          "u": "https://miami-history.com/history-of-wynwood-miami"
+        },
+        {
+          "n": "Miami History · Fundadores de Wynwood",
+          "u": "https://miami-history.com/?p=3779"
+        },
+        {
+          "n": "American Planning Association · Wynwood",
+          "u": "https://www.planning.org/greatplaces/neighborhoods/2015/wynwood.htm"
+        },
+        {
+          "n": "Caplin News (FIU) · Wynwood, recorrido e historia",
+          "u": "https://caplinnews.fiu.edu/wynwood-photos-history/"
+        }
+      ],
+      "es": {
+        "etiqueta": "HISTORIA",
+        "titulo": "Cuando Wynwood era una fábrica",
+        "bajada": "Antes de los murales hubo granjas, talleres de costura y un barrio boricua. Y un nombre que llegó con una letra de más.",
+        "toca": [
+          "Wynwood queda al norte de Downtown, entre la I-95 y la vía del tren de Florida East Coast.",
+          "Los murales se ven desde la acera y no cuestan nada; el recinto de Wynwood Walls es aparte.",
+          "Lo nuevo en sus paredes: [el tigre rosado de Reda3sb](/noticias/wynwood-tigre-rosado-reda-mural-sin-nombre)."
+        ],
+        "cuerpo": [
+          "Un día como hoy, el 7 de diciembre de 1917, el periódico Miami Metropolis anunció cómo se llamaría un terreno de cultivo recién dividido al norte de la ciudad. El nombre salió de un concurso, lo propuso una mujer identificada como S. H. Ward y se escribía con una letra que hoy le sobra: Wyndwood, según el historiador [Casey Piket](https://miami-history.com/history-of-wynwood-miami).",
+          "Los dueños eran dos pioneros, Josiah Chaille y Hugh Anderson, que ese año habían comprado la tierra para lotearla. Chaille es el mismo concejal que le dio a Miami su sistema de calles numeradas, y Anderson, el que levantó las islas Venecianas. El barrio arrancó como Wyndwood Park; con el tiempo perdió el «Park» y la «d», [recuerda Piket](https://miami-history.com/?p=3779).",
+          "## Agujas y máquinas de coser",
+          "No nació para lujos. Fue un barrio obrero, con la embotelladora de Coca-Cola y una panadería industrial entre sus vecinos, y a pocas cuadras creció en los años veinte un distrito de la confección. Llegó a ser el segundo centro de producción de ropa del país, solo detrás de Nueva York, de acuerdo con la [American Planning Association](https://www.planning.org/greatplaces/neighborhoods/2015/wynwood.htm).",
+          "::img mm-wynwood-mural-tren-vias.jpg|Junto a la vía del tren, un mural recuerda el barrio de talleres que fue Wynwood. Foto: Miami Magic",
+          "## El pequeño San Juan",
+          "Los empleos atrajeron a familias de Puerto Rico. Hacia los años cincuenta el barrio ya era un enclave boricua, tanto que lo llamaban «Little San Juan» o, sencillamente, El Barrio, [según Caplin News, de FIU](https://caplinnews.fiu.edu/wynwood-photos-history/). Esa huella sigue en los nombres: el único parque público de Wynwood lleva el de Roberto Clemente.",
+          "Luego vino la cuesta abajo. Las fábricas se llevaron la costura a otros países, los almacenes quedaron vacíos y a finales de los setenta el desempleo y la droga marcaban el barrio.",
+          "## Paredes sin ventanas",
+          "Lo que para otros era abandono, para el urbanista Tony Goldman fue una oportunidad. Compró su primer edificio en Wynwood en 2004 y en 2009 invitó a artistas a pintar las paredes ciegas de seis almacenes viejos. Así nació Wynwood Walls, que abrió coincidiendo con Art Basel. Lo demás lo hicieron los propios muros: el arte se salió del recinto y ocupó el barrio entero.",
+          "::img mm-wynwood-pared-murales-sol.jpg|Una cuadra cualquiera de Wynwood, pintada de punta a punta. Foto: Miami Magic",
+          "Más de un siglo después de aquel concurso, el barrio sigue cambiando de piel. Cada semana del arte trae firmas nuevas, como [el tigre rosado que Reda3sb pintó en la esquina de NW 26th Street](/noticias/wynwood-tigre-rosado-reda-mural-sin-nombre), y lo que hoy está fresco será mañana el fondo de otra historia."
+        ]
+      },
+      "en": {
+        "etiqueta": "HISTORY",
+        "titulo": "When Wynwood Was a Factory",
+        "bajada": "Before the murals there were farms, sewing shops and a Puerto Rican barrio. And a name that came with one letter too many.",
+        "toca": [
+          "Wynwood sits north of Downtown, between I-95 and the Florida East Coast railway.",
+          "The murals are free to see from the sidewalk; the Wynwood Walls compound is separate.",
+          "New on its walls: [Reda3sb's pink tiger](/noticias/wynwood-tigre-rosado-reda-mural-sin-nombre)."
+        ],
+        "cuerpo": [
+          "On this day, December 7, 1917, the Miami Metropolis newspaper announced the name of a freshly subdivided farm tract north of the city. The name came from a contest, was submitted by a woman identified as S. H. Ward, and was spelled with a letter it no longer has: Wyndwood, according to historian [Casey Piket](https://miami-history.com/history-of-wynwood-miami).",
+          "The owners were two pioneers, Josiah Chaille and Hugh Anderson, who had bought the land that year to sell it in lots. Chaille is the same city commissioner who gave Miami its numbered street grid; Anderson built the Venetian Islands. The neighborhood started out as Wyndwood Park and later lost both the \"Park\" and the \"d\", [Piket notes](https://miami-history.com/?p=3779).",
+          "## Needles and sewing machines",
+          "It was never meant to be fancy. It was a working-class neighborhood, with the Coca-Cola bottling plant and an industrial bakery among its neighbors, and a few blocks away a garment district grew up in the 1920s. At one point it was second only to New York in clothing production, according to the [American Planning Association](https://www.planning.org/greatplaces/neighborhoods/2015/wynwood.htm).",
+          "::img mm-wynwood-mural-tren-vias.jpg|By the railroad tracks, a mural recalls the workshop neighborhood Wynwood used to be. Photo: Miami Magic",
+          "## Little San Juan",
+          "The jobs drew families from Puerto Rico. By the 1950s the neighborhood was a Puerto Rican enclave, known as \"Little San Juan\" or simply El Barrio, [according to FIU's Caplin News](https://caplinnews.fiu.edu/wynwood-photos-history/). The trace is still in the names: Wynwood's only public park is named for Roberto Clemente.",
+          "Then came the decline. The factories sent the sewing overseas, the warehouses emptied, and by the late 1970s unemployment and drugs defined the area.",
+          "## Windowless walls",
+          "Where others saw neglect, developer Tony Goldman saw an opportunity. He bought his first Wynwood building in 2004, and in 2009 he invited artists to paint the blank walls of six old warehouses. That was the birth of Wynwood Walls, which opened in time for Art Basel. The walls did the rest: the art spilled out of the compound and took over the whole neighborhood.",
+          "::img mm-wynwood-pared-murales-sol.jpg|Any block in Wynwood, painted end to end. Photo: Miami Magic",
+          "More than a century after that contest, the neighborhood keeps changing its skin. Every Art Week brings new signatures, like [the pink tiger Reda3sb painted on NW 26th Street](/noticias/wynwood-tigre-rosado-reda-mural-sin-nombre), and what is fresh today will someday be the background of another story."
+        ]
+      }
+    },
+    {
       "id": "piloto-la-habana-mylrea-desaparecido-everglades",
       "scope": "miami",
       "ambos": true,
@@ -12954,7 +13035,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-06T22:28:00-05:00",
+  "updated_at": "2026-12-07T10:58:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
