@@ -831,6 +831,11 @@
     "pie_en": "Library of Us, Faena Beach, 2025",
     "notas": [
       {
+        "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
+        "es": "El tigre rosado de Wynwood busca nombre",
+        "en": "Wynwood's pink tiger needs a name"
+      },
+      {
         "id": "no-vacancy-miami-beach-doce-hoteles-arte",
         "es": "Ruta de arte por los hoteles de Miami Beach, sin pagar entrada",
         "en": "An art route through Miami Beach hotels, with no admission"
@@ -878,7 +883,10 @@
     ],
     "intro_es": "Guías para ver, moverse y comer del 30 de noviembre al 6 de diciembre.",
     "intro_en": "Guides to see, get around and eat from Nov. 30 to Dec. 6.",
-    "serie": "artweek"
+    "serie": "artweek",
+    "recap": "2026-12-11",
+    "intro_recap_es": "Lo que dejó la semana: las paredes nuevas de Wynwood y las notas para volver a ella.",
+    "intro_recap_en": "What the week left behind: Wynwood's new walls and the stories to revisit it."
   },
   "rota_desde": "2026-11-13"
 }
