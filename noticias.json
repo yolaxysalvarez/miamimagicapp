@@ -925,7 +925,7 @@
       },
       "arriba": 3,
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 17
+      "ultima": 16
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -1136,7 +1136,7 @@
         ]
       },
       "arriba": 6,
-      "ultima": 25
+      "ultima": 23
     },
     {
       "hamaca": false,
@@ -1199,7 +1199,7 @@
         ]
       },
       "arriba": 5,
-      "ultima": 22
+      "ultima": 20
     },
     {
       "hamaca": false,
@@ -1260,7 +1260,7 @@
         ]
       },
       "arriba": 4,
-      "ultima": 18
+      "ultima": 17
     },
     {
       "hamaca": false,
@@ -1469,7 +1469,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 20
+      "ultima": 18
     },
     {
       "hamaca": false,
@@ -2304,7 +2304,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 24
+      "ultima": 22
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -2399,7 +2399,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 28
+      "ultima": 26
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -3086,8 +3086,7 @@
           "- Puppets on Lincoln Road: Marcel Dzama's installation at 434 Lincoln Road, with puppets and a chess room, opens Dec. 3 and 4, free with advance RSVP, according to the same guide.",
           "More art with no ticket, in [what to see for free](https://miamimagicapp.com/news/art-basel-arte-gratis-playa); and the routes, in [how to get around](https://miamimagicapp.com/news/semana-del-arte-como-moverse-taxi-acuatico-shuttles)."
         ]
-      },
-      "arriba": 4
+      }
     },
     {
       "id": "semana-del-arte-fuera-de-la-playa-museos-wynwood",
@@ -3517,8 +3516,7 @@
           "n": "Citi Bike Miami",
           "u": "https://citibikemiami.com"
         }
-      ],
-      "ultima": 16
+      ]
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -8810,7 +8808,7 @@
       ],
       "actualizada": "2026-11-29T00:55:00-05:00",
       "serie": "artweek",
-      "ultima": 19
+      "vence": "2026-12-06"
     },
     {
       "id": "mercado-miami-dade-dos-velocidades",
@@ -9631,7 +9629,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 27
+      "ultima": 25
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -11242,7 +11240,7 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 23,
+      "ultima": 21,
       "arriba": 5
     },
     {
@@ -11503,7 +11501,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 26
+      "ultima": 24
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -12507,7 +12505,7 @@
         }
       ],
       "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 21
+      "ultima": 19
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -12945,7 +12943,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-06T21:15:00-05:00",
+  "updated_at": "2026-12-06T22:18:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
