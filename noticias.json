@@ -57,6 +57,80 @@
   "videos": [],
   "notas": [
     {
+      "id": "wynwood-firmas-nuevas-artistas-art-week",
+      "scope": "miami",
+      "tema": "cultura",
+      "serie": "artweek",
+      "hamaca": false,
+      "destacada": false,
+      "fecha": "2026-12-07",
+      "publicada": "2026-12-07T12:05:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-wynwood-kane-tymon-beastwalls.jpg",
+      "foto_alt": "Mural de dos perros en colores de neón junto a un retrato de mujer con gola dentro de un marco dorado pintado, en una pared de Wynwood",
+      "foto_pie": "Los perros de Kane y el retrato de Tymon de Laat, en North Miami Avenue. Foto: Miami Magic.",
+      "foto_pie_en": "Kane's dogs and Tymon de Laat's portrait, on North Miami Avenue. Photo: Miami Magic.",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "Distrito de Wynwood · Patrick «Kane» McGregor",
+          "u": "https://wynwoodmiami.com/street_art/patrick-kane-mcgregor"
+        },
+        {
+          "n": "Distrito de Wynwood · Tymon de Laat",
+          "u": "https://wynwoodmiami.com/street_art/tymon"
+        },
+        {
+          "n": "Bushwick Daily · Isabelle Ewing",
+          "u": "https://bushwickdaily.com/?p=22926"
+        }
+      ],
+      "es": {
+        "etiqueta": "WYNWOOD",
+        "titulo": "Wynwood estrena firmas",
+        "bajada": "Una esquina del barrio cambió de artistas con la semana del arte.",
+        "toca": [
+          "Se ven desde la acera, a cualquier hora y gratis.",
+          "La esquina: NW 26th Street y North Miami Avenue, y sigue por toda la cuadra.",
+          "Algunas piezas no llevan firma visible; los nombres se agregan aquí cuando se confirmen."
+        ],
+        "cuerpo": [
+          "Wynwood se pinta y se vuelve a pintar. Es su manera de estar vivo. Esta vez le tocó a la esquina de NW 26th Street y North Miami Avenue, y a la cuadra que la dobla: con la semana del arte llegaron artistas nuevos, y en lo alto de uno de los muros alguien dejó escrito «BEASTWALLS 2026».",
+          "Cada firma trae su propio lenguaje. Reda3sb, que vino de Ciudad de México, estrenó en Miami [un tigre rosado que todavía no tiene nombre](/noticias/wynwood-tigre-rosado-reda-mural-sin-nombre). A unos pasos, dos perros brillan en colores de neón: los pintó Patrick «Kane» McGregor, un muralista de Denver que, [según el distrito de Wynwood](https://wynwoodmiami.com/street_art/patrick-kane-mcgregor), dejó la publicidad para dedicarse a lo que más le gusta pintar, los perros.",
+          "Pegado a ellos, el holandés Tymon de Laat se va al extremo opuesto: un retrato de mujer con gola, con aire de museo antiguo, dentro de un marco dorado pintado sobre la pared. Firmó junto a otro artista, Phybr. De Laat, formado en Róterdam, [convierte a gente común en retratos](https://wynwoodmiami.com/street_art/tymon) que parecen salidos de otro siglo.",
+          "::img mm-wynwood-esquina-tigre-rostro-morado.jpg|La esquina de NW 26th Street, con el tigre de Reda3sb y un rostro en violeta. Foto: Miami Magic",
+          "En la misma esquina del tigre aparece el nombre de Isabelle Ewing, una pintora de Brooklyn cuya obra pone a las mujeres en primer plano, con colores que parecen mármol, [según Bushwick Daily](https://bushwickdaily.com/?p=22926).",
+          "Otros pintaban sin firma a la vista. Desde una plataforma, un artista levantaba el rostro de una mujer con espejuelos; un poco más allá, dos compartían el mismo muro bajo una luna pintada. Miami Magic los encontró en plena faena. Sus nombres se publican cuando estén confirmados.",
+          "::img mm-wynwood-artista-plataforma-espejuelos.jpg|Un retrato a medio hacer, pintado desde la plataforma. Foto: Miami Magic",
+          "::img mm-wynwood-dos-artistas-tejon.jpg|Dos artistas comparten muro. Foto: Miami Magic",
+          "La gracia está en verlas ahora, recién hechas. En este barrio ninguna obra es para siempre, como cuenta [la historia de Wynwood](/noticias/wynwood-historia-de-fabrica-a-murales): algún día otra firma pintará encima, y la esquina volverá a empezar.",
+          "::img mm-wynwood-edificio-msg-plataformas.jpg|Artistas en las plataformas, frente a un edificio pintado de arriba abajo. Foto: Miami Magic"
+        ]
+      },
+      "en": {
+        "etiqueta": "WYNWOOD",
+        "titulo": "New Signatures in Wynwood",
+        "bajada": "One corner of the neighborhood changed artists during Art Week.",
+        "toca": [
+          "Free to see from the sidewalk, any time.",
+          "The corner: NW 26th Street and North Miami Avenue, continuing down the block.",
+          "Some pieces carry no visible signature; names will be added here once confirmed."
+        ],
+        "cuerpo": [
+          "Wynwood gets painted and painted again. That is how it stays alive. This time it was the turn of the corner of NW 26th Street and North Miami Avenue, and the block around it: Art Week brought new artists, and high on one wall someone wrote \"BEASTWALLS 2026\".",
+          "Each signature brings its own language. Reda3sb, from Mexico City, debuted in Miami with [a pink tiger that still has no name](/noticias/wynwood-tigre-rosado-reda-mural-sin-nombre). A few steps away, two dogs glow in neon colors: they are by Patrick \"Kane\" McGregor, a Denver muralist who, [according to the Wynwood district](https://wynwoodmiami.com/street_art/patrick-kane-mcgregor), left advertising to paint what he loves most, dogs.",
+          "Right next to them, Dutch artist Tymon de Laat goes the opposite way: a portrait of a woman in a ruff, with the air of an old museum piece, inside a gold frame painted on the wall. He signed it together with another artist, Phybr. Trained in Rotterdam, De Laat [turns everyday people into portraits](https://wynwoodmiami.com/street_art/tymon) that look like they come from another century.",
+          "::img mm-wynwood-esquina-tigre-rostro-morado.jpg|The corner of NW 26th Street, with Reda3sb's tiger and a face in violet. Photo: Miami Magic",
+          "On the same corner as the tiger appears the name of Isabelle Ewing, a Brooklyn painter whose work puts women front and center, in colors that look like marble, [according to Bushwick Daily](https://bushwickdaily.com/?p=22926).",
+          "Others were painting with no signature in sight. From a lift, one artist was building the face of a woman in glasses; a little farther on, two shared the same wall under a painted moon. Miami Magic caught them mid-work. Their names will be published once confirmed.",
+          "::img mm-wynwood-artista-plataforma-espejuelos.jpg|A portrait in progress, painted from the lift. Photo: Miami Magic",
+          "::img mm-wynwood-dos-artistas-tejon.jpg|Two artists share a wall. Photo: Miami Magic",
+          "The point is to see them now, fresh. In this neighborhood no work lasts forever, as [Wynwood's history](/noticias/wynwood-historia-de-fabrica-a-murales) shows: one day another signature will paint over it, and the corner will start again.",
+          "::img mm-wynwood-edificio-msg-plataformas.jpg|Artists on lifts, in front of a building painted top to bottom. Photo: Miami Magic"
+        ]
+      }
+    },
+    {
       "id": "wynwood-historia-de-fabrica-a-murales",
       "scope": "miami",
       "tema": "historia",
@@ -13035,7 +13109,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-07T10:58:00-05:00",
+  "updated_at": "2026-12-07T12:05:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
