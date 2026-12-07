@@ -1,6 +1,6 @@
 {
  "_como_usar": "Este archivo cambia los lugares de la guía sin pasar por Apple. Funciona por id: si el id YA EXISTE, corrige solo los campos que pongas y el resto se queda igual; si el id es NUEVO y lleva \"name\", AÑADE el lugar a su sección; \"active\": false lo quita de la guía sin borrarlo de aquí. Sube el archivo a GitHub y lo ven iPhone, Android y web la próxima vez que se abra la app. Cambia 'updated' cada vez.",
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "_campos": "Los más usados: photo_url (el video de YouTube de la ficha), hrs y hrs_es (horario), addr (dirección), price ($ a $$$$), link (sitio web), desc y desc_es (la descripción), pnote y pnote_es (el aviso en amarillo). Solo para lugares nuevos: zone (little-havana, brickell, south-beach…), photo (fotos/….jpg para la tarjeta) y top (true = sale primero).",
  "_secciones": "restaurantes, hoteles, noche, playas, museos, lugares, teatros, parques, compras, cafes, ninos, galerias, excursiones, conciertos, estadios, botes, lujo, cruceros, cines, aeropuertos",
  "_app": {
@@ -647,6 +647,35 @@
     "fotos/mm-tu-sabor-a-cuba-puente.jpg",
     "fotos/mm-tu-sabor-a-cuba-rancho.jpg"
    ]
+  },
+  "r107": {
+   "name": "Cha Cha Chá",
+   "cat": "Mexican · Seafood",
+   "cat_es": "Mexicano · Mariscos",
+   "filter": "mexican",
+   "bg": "bg-red",
+   "badge": "Wynwood",
+   "badge_es": "Wynwood",
+   "price": "$$$",
+   "occ": "Date night · Friends · Brunch",
+   "occ_es": "Cita · Amigos · Brunch",
+   "tags": [
+    "Mexican",
+    "Seafood",
+    "Wynwood",
+    "Brunch"
+   ],
+   "addr": "2637 N Miami Ave, Wynwood",
+   "hrs": "Wed, Thu & Sun 5–9:30 PM · Fri–Sat 5–10:30 PM · Brunch Sat–Sun 12–5 PM · Closed Mon–Tue",
+   "hrs_es": "Mié, Jue y Dom 5–9:30 PM · Vie–Sáb 5–10:30 PM · Brunch Sáb–Dom 12–5 PM · Cierra Lun–Mar",
+   "pro": false,
+   "link": "https://www.opentable.com/r/cha-cha-cha-miami",
+   "zone": "wynwood",
+   "photo": "fotos/mm-cha-cha-cha-wynwood-fachada.jpg",
+   "desc": "Cha Cha Chá was born in Mexico City, earned a Michelin Guide recommendation in Los Angeles and now cooks in Wynwood, behind a terracotta façade on North Miami Avenue. The menu leans on Pacific and Baja-style seafood: aguachiles, ceviches, tostadas and shareable plates, with a long list of mezcal, tequila and cocktails.",
+   "desc_es": "Cha Cha Chá nació en Ciudad de México, se ganó una recomendación de la Guía Michelin en Los Ángeles y ahora cocina en Wynwood, detrás de una fachada color terracota en la North Miami Avenue. La carta va por los mariscos del Pacífico y de Baja California: aguachiles, ceviches, tostadas y platos para compartir, con una larga lista de mezcal, tequila y cócteles.",
+   "pnote": "Look for the neon sign that reads \"Cha, mi amor\". Happy hour runs Wed–Fri 5–7 PM, and there are a few free parking spots out front. Hours change by season: confirm when you book.",
+   "pnote_es": "Búscalo por el neón que dice «Cha, mi amor». El happy hour va de miércoles a viernes, de 5 a 7 PM, y hay algunos espacios de parqueo gratis al frente. El horario cambia según la temporada: confírmalo al reservar."
   }
  },
  "hoteles": {
