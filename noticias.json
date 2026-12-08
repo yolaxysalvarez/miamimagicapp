@@ -381,7 +381,7 @@
           "::img mm-wynwood-edificio-msg-plataformas.jpg|Artists on lifts, in front of a building painted top to bottom. Photo: Miami Magic"
         ]
       },
-      "ultima": 5
+      "ultima": 6
     },
     {
       "id": "wynwood-historia-de-fabrica-a-murales",
@@ -463,7 +463,7 @@
           "More than a century after that contest, the neighborhood keeps changing its skin. Every Art Week brings new signatures, like [the pink tiger Reda3sb painted on NW 26th Street](/noticias/wynwood-tigre-rosado-reda-mural-sin-nombre), and what is fresh today will someday be the background of another story."
         ]
       },
-      "ultima": 7
+      "ultima": 8
     },
     {
       "id": "piloto-la-habana-mylrea-desaparecido-everglades",
@@ -612,7 +612,7 @@
           "The tiger sits on the sidewalk at NW 26th Street and N Miami Avenue, next to other pieces that several artists were painting at once on the same block."
         ]
       },
-      "ultima": 6,
+      "ultima": 7,
       "actualizada": "2026-12-06T21:15:00-05:00",
       "serie": "artweek"
     },
@@ -684,7 +684,7 @@
           "The answers about a particular home come from its permits and a licensed inspector."
         ]
       },
-      "ultima": 10
+      "ultima": 11
     },
     {
       "id": "seguro-inundacion-nfip-privado-regla-50",
@@ -764,7 +764,7 @@
           "Every policy and every property is its own case. What a particular one covers is in its contract, and the agent or the insurer can clarify it."
         ]
       },
-      "ultima": 14
+      "ultima": 15
     },
     {
       "id": "comprar-frente-a-un-canal-seawall-muelle-permisos",
@@ -847,7 +847,7 @@
           "Every property is its own case. The answers about a particular one are in its permits and, if needed, with an engineer or an attorney."
         ]
       },
-      "ultima": 15
+      "ultima": 16
     },
     {
       "id": "zona-ve-comprar-costa-oleaje-cayos-miami",
@@ -934,7 +934,7 @@
           "The zone is confirmed by address, not by neighborhood, because the line between AE and VE can run between two neighboring houses. And in an elevated home, anything enclosed or finished on the ground level deserves a separate look: in the Keys it can be [a problem you buy with the house](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
         ]
       },
-      "ultima": 16
+      "ultima": 17
     },
     {
       "id": "homestead-como-pedirlo-miami-dade-monroe",
@@ -1025,7 +1025,7 @@
           "Homestead also brings the cap on assessed value, explained in [the Save Our Homes story](https://miamimagicapp.com/noticias/save-our-homes-portabilidad). And how much the exemption is worth from 2027 is in [the Amendment 3 story](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
         ]
       },
-      "ultima": 17
+      "ultima": 18
     },
     {
       "id": "sirs-estudio-reservas-condominio-cuota",
@@ -1099,7 +1099,7 @@
           "Every building has its own numbers. What a particular owner will owe is answered by their association's study and, if needed, a condominium attorney."
         ]
       },
-      "ultima": 18
+      "ultima": 19
     },
     {
       "id": "fort-zachary-taylor-key-west-fuerte-playa",
@@ -1175,8 +1175,8 @@
           "The stone breakwaters draw tropical fish, so you can snorkel a few steps from shore, and gear is rented in the park. You can also fish from the jetty beside the shipping channel, with a license. There are tables and grills under the trees, showers, bike racks and an oceanfront café, the Cayo Hueso Café. Beach wheelchairs are lent free of charge, according to [the park's page](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
         ]
       },
-      "ultima": 12,
-      "arriba": 1
+      "ultima": 13,
+      "arriba": 2
     },
     {
       "id": "hemingway-casa-key-west-gatos",
@@ -1248,8 +1248,8 @@
           "::img fk-hemingway-casa-jardin.jpg|The house among the garden trees. Photo: State Archives of Florida, Florida Memory."
         ]
       },
-      "arriba": 2,
-      "ultima": 19
+      "arriba": 3,
+      "ultima": 20
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -1357,9 +1357,9 @@
           "::img fk-pigeon-key-trencito-puente-viejo.jpg|The visitor train on the old bridge, 2006. Photo: State Archives of Florida, Florida Memory."
         ]
       },
-      "arriba": 3,
+      "arriba": 4,
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 20
+      "ultima": 21
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -1569,8 +1569,8 @@
           "Miller, a longtime resident involved in village affairs since its founding, arrived with her own agenda: a special meeting to set the year's priorities, a finance committee for closer spending oversight, and she pulled six consent items totaling more than $4 million for public discussion. She said the eight candidates this year agreed on the essentials: the environment, spending and transparency."
         ]
       },
-      "arriba": 6,
-      "ultima": 27
+      "arriba": 7,
+      "ultima": 28
     },
     {
       "hamaca": false,
@@ -1596,17 +1596,24 @@
         {
           "n": "Islamorada · Canal Restoration",
           "u": "https://islamorada.fl.us/234/Canal-Restoration"
+        },
+        {
+          "n": "The Key West Citizen · canal 148",
+          "u": "https://www.keysnews.com/news/government/islamorada-council-to-consider-canal-funding-monitoring/article_8791e9ab-8327-4a0c-a8ad-a83315ec9424.html"
         }
       ],
       "es": {
         "titulo": "Islamorada pone a correr el agua de sus canales",
-        "bajada": "Una obra de $8.9 millones conectó cuatro canales sin salida en Lower Matecumbe. El agua ya corre.",
+        "bajada": "Cuatro canales de Lower Matecumbe ya tienen agua en movimiento, y el 148 es el siguiente en la lista.",
         "toca": [
+          "Canal 148, del lado del océano: el concejo considera hasta $2.5 millones estatales para restaurarlo.",
           "Canales 150, 151, 152 y 155: conectados y con agua en movimiento.",
           "Canal 157, del lado del océano: quedó pendiente; la villa busca otra ruta bajo la U.S. 1.",
           "La obra la pagaron por completo subvenciones estatales y federales."
         ],
         "cuerpo": [
+          "El siguiente canal ya está en la agenda. El 8 de diciembre, el concejo de Islamorada considera usar hasta $2.5 millones de la Ley de Administración de los Cayos de Florida para rellenar y restaurar el canal 148, en Lower Matecumbe Key, del lado del océano, entre Sea Lane y Ocean Lane. Según el personal de la villa, el dinero estatal cubriría toda la construcción, [de acuerdo con The Key West Citizen](https://www.keysnews.com/news/government/islamorada-council-to-consider-canal-funding-monitoring/article_8791e9ab-8327-4a0c-a8ad-a83315ec9424.html). En la misma sesión se propone seguir midiendo la calidad del agua y la vegetación en seis canales de la villa.",
+          "## La obra que ya corre",
           "Durante años, el agua de cuatro canales de Lower Matecumbe Key no tenía a dónde ir. Eran canales sin salida, orientados de tal forma que la marea no los recorría, y el agua se estancaba. Ahora corre: la mayor parte de un proyecto de $8.9 millones está terminada, [según Keys Weekly](https://keysweekly.com/42/canals-restoration-project-mostly-complete-in-islamorada/).",
           "Los canales 150, 151, 152 y 155 quedaron unidos por alcantarillas de concreto que pasan bajo Sandy Cove Avenue, tramos de Gulfview y Lake View y White Marlin Boulevard, del lado de la bahía de Florida. Las alcantarillas llevan barras de acero para que no se metan manatíes ni delfines.",
           "Peter Frezza, el encargado de recursos ambientales de la villa, la llamó la obra más importante de sus 27 años de carrera, y contó que los canales restaurados se vuelven «una zona de vida» en un par de meses. Islamorada medirá la calidad del agua, las plantas del fondo y los peces para comparar el antes y el después.",
@@ -1617,13 +1624,16 @@
       },
       "en": {
         "titulo": "Islamorada gets its canals flowing again",
-        "bajada": "An $8.9 million project connected four dead-end canals on Lower Matecumbe. The water is moving.",
+        "bajada": "Four Lower Matecumbe canals now have moving water, and Canal 148 is next in line.",
         "toca": [
+          "Canal 148, oceanside: the council considers up to $2.5 million in state funds to restore it.",
           "Canals 150, 151, 152 and 155: connected, with water flowing.",
           "Canal 157, on the ocean side: still pending; the village is looking for another route under U.S. 1.",
           "State and federal grants paid for the whole project."
         ],
         "cuerpo": [
+          "The next canal is already on the agenda. On December 8, the Islamorada council considers using up to $2.5 million from the Florida Keys Stewardship Act to backfill and restore Canal 148, on the oceanside of Lower Matecumbe Key, between Sea Lane and Ocean Lane. Village staff says the state money would cover the full construction cost, [according to The Key West Citizen](https://www.keysnews.com/news/government/islamorada-council-to-consider-canal-funding-monitoring/article_8791e9ab-8327-4a0c-a8ad-a83315ec9424.html). The same session proposes continued water quality and vegetation monitoring in six village canals.",
+          "## The Project Already Flowing",
           "For years, the water in four canals on Lower Matecumbe Key had nowhere to go. They were dead-end canals, oriented so the tide never ran through them, and the water went stagnant. Now it flows: most of an $8.9 million project is complete, [according to Keys Weekly](https://keysweekly.com/42/canals-restoration-project-mostly-complete-in-islamorada/).",
           "Canals 150, 151, 152 and 155 are now linked by concrete culverts under Sandy Cove Avenue, parts of Gulfview and Lake View drives and White Marlin Boulevard, on the Florida Bay side. The culverts have steel bars to keep manatees and dolphins out.",
           "Peter Frezza, the village's environmental resources manager, called it the most significant project of his 27-year career and said restored canals become \"a zone of life\" within a couple of months. Islamorada will track water quality, bottom plants and fish to compare before and after.",
@@ -1632,8 +1642,9 @@
           "Fully paid for by state and federal grants, the project is Islamorada's tenth major water-quality improvement, with more on the way."
         ]
       },
-      "arriba": 5,
-      "ultima": 24
+      "arriba": 1,
+      "ultima": 4,
+      "actualizada": "2026-12-08T16:20:00-05:00"
     },
     {
       "hamaca": false,
@@ -1693,8 +1704,8 @@
           "None of it is immediate. The increase needs residents' votes, and the county plans to put it on the ballot in fall 2028. It will also ask state lawmakers to let the money pay for upkeep of boat ramps, mooring fields, parks, pools and reefs, plus tourism-related public safety and emergency costs."
         ]
       },
-      "arriba": 4,
-      "ultima": 21
+      "arriba": 5,
+      "ultima": 22
     },
     {
       "hamaca": false,
@@ -1903,7 +1914,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 22
+      "ultima": 23
     },
     {
       "hamaca": false,
@@ -1982,7 +1993,7 @@
         ]
       },
       "actualizada": "2026-12-05T17:25:00-05:00",
-      "ultima": 8
+      "ultima": 9
     },
     {
       "hamaca": false,
@@ -2445,7 +2456,7 @@
       "actualizada": "2026-12-08T15:05:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 4
+      "ultima": 5
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -2705,7 +2716,7 @@
       },
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 13
+      "ultima": 14
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -2778,7 +2789,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 26
+      "ultima": 27
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -2873,7 +2884,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 30
+      "ultima": 31
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -5433,7 +5444,7 @@
       },
       "foto_mm": false,
       "actualizada": "2026-11-20T21:45:00-05:00",
-      "arriba": 9
+      "arriba": 10
     },
     {
       "id": "mr-bean-coffee-shop-the-falls-cafe-para-quedarse",
@@ -5821,7 +5832,7 @@
         }
       ],
       "desarrollo": false,
-      "arriba": 11,
+      "arriba": 12,
       "es": {
         "etiqueta": "LAS REGLAS",
         "titulo": "Key West tendrá 100 boyas de amarre nuevas, y con ellas llega el límite de 90 días para anclar",
@@ -8118,7 +8129,7 @@
       ],
       "actualizada": "2026-12-02T21:05:00-05:00",
       "desarrollo": false,
-      "ultima": 9
+      "ultima": 10
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -10097,7 +10108,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 29
+      "ultima": 30
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -10943,7 +10954,7 @@
       "foto_mm": false,
       "actualizada": "2026-11-20T15:55:00-05:00",
       "tambien": 3,
-      "arriba": 12
+      "arriba": 13
     },
     {
       "id": "larry-penny-thompson-park",
@@ -11708,7 +11719,7 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 25,
+      "ultima": 26,
       "arriba": 3
     },
     {
@@ -11969,7 +11980,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 28
+      "ultima": 29
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -12973,7 +12984,7 @@
         }
       ],
       "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 23
+      "ultima": 24
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -13352,7 +13363,7 @@
           "What anyone can join are the free activities that start at the store: wellness walks and 5K runs with its runners club, led by the brand's own trainers."
         ]
       },
-      "ultima": 11
+      "ultima": 12
     },
     {
       "id": "resaca-riesgo-alto-playas-miami-4-diciembre",
@@ -13410,7 +13421,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-08T15:20:00-05:00",
+  "updated_at": "2026-12-08T16:20:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
