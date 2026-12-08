@@ -57,6 +57,71 @@
   "videos": [],
   "notas": [
     {
+      "id": "frente-frio-jueves-miami-cayos-calor-record",
+      "scope": "miami",
+      "tema": "ciudad",
+      "serie": "",
+      "hamaca": false,
+      "destacada": false,
+      "fecha": "2026-12-08",
+      "publicada": "2026-12-08T19:20:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-kb-crandon-palma-cielo.jpg",
+      "foto_alt": "Palmas de coco vistas desde abajo contra un cielo azul despejado",
+      "foto_mm": true,
+      "foto_pie": "Cielo despejado en Crandon Park, Key Biscayne.",
+      "foto_pie_en": "Clear sky at Crandon Park, Key Biscayne.",
+      "fuentes": [
+        {
+          "n": "Servicio Nacional de Meteorología · Miami (8 dic)",
+          "u": "https://forecast.weather.gov/product.php?site=NWS&issuedby=MFL&product=AFD&format=CI&version=2&glossary=1"
+        },
+        {
+          "n": "Servicio Nacional de Meteorología · Key West",
+          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt"
+        }
+      ],
+      "es": {
+        "etiqueta": "EL TIEMPO",
+        "titulo": "Tras el calor récord, llega el fresco",
+        "bajada": "Un frente frío cruza el sur de Florida y los Cayos con brisa del norte y noches más frescas.",
+        "toca": [
+          "El frente pasa el jueves 10, entre la tarde y la noche; pueden caer aguaceros.",
+          "El viernes es mal día para salir en bote: se esperan condiciones de aviso para embarcaciones pequeñas.",
+          "El fresco dura poco: el calor empieza a volver el domingo."
+        ],
+        "cuerpo": [
+          "El calor de diciembre ya tiene fecha de salida. Un frente frío cruza el sur de Florida el jueves 10, entre la tarde y la noche, y detrás llega aire seco del continente. El sábado, las mínimas bajan a los 50 grados y las máximas se quedan en los 70 bajos.",
+          "El cambio llega después de varios días de récords: Miami, Fort Lauderdale y West Palm Beach empataron o rompieron marcas de calor esta semana, recoge el Servicio Nacional de Meteorología en su [discusión del pronóstico](https://forecast.weather.gov/product.php?site=NWS&issuedby=MFL&product=AFD&format=CI&version=2&glossary=1). Como el frente viene rápido y con poca humedad, sus meteorólogos no esperan tormentas fuertes ni lluvias intensas; la probabilidad de aguaceros sube a un 30 o 40 % el jueves por la tarde.",
+          "## En los Cayos",
+          "La oficina de Key West también espera el frente el jueves, probablemente seco, con brisa del noroeste que se refresca y temperaturas algo por debajo de lo normal el viernes y el sábado, según [su pronóstico](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). Hacia el final del fin de semana el viento gira al este y las temperaturas vuelven a lo normal.",
+          "## En el agua",
+          "El viernes es el día de quedarse en tierra. Las dos oficinas prevén condiciones de aviso para embarcaciones pequeñas desde el jueves, y en Miami el viento del norte sopla de 10 a 15 mph, con ráfagas de hasta 25. El sábado afloja y gira al este, buena noticia para los desfiles de botes de [la cartelera de la semana](https://miamimagicapp.com/noticias/cartelera-semana-8-14-diciembre-botes-cascanueces).",
+          "El invierno dura poco. A principios de la próxima semana la humedad regresa con otro frente que podría traer lluvias fuertes, aunque los detalles todavía no están claros."
+        ]
+      },
+      "en": {
+        "etiqueta": "WEATHER",
+        "titulo": "After the Record Heat, Cool Air Arrives",
+        "bajada": "A cold front crosses South Florida and the Keys, bringing a north breeze and cooler nights.",
+        "toca": [
+          "The front passes Thursday the 10th, between afternoon and night; showers are possible.",
+          "Friday is a bad day to go out on a boat: small craft advisory conditions are expected.",
+          "The cool air won't last: the warmth starts coming back Sunday."
+        ],
+        "cuerpo": [
+          "December's heat finally has an exit date. A cold front crosses South Florida on Thursday the 10th, between afternoon and night, with dry continental air behind it. By Saturday, lows drop into the 50s and highs stay in the low 70s.",
+          "The change follows several days of records: Miami, Fort Lauderdale and West Palm Beach tied or broke heat marks this week, the National Weather Service notes in its [forecast discussion](https://forecast.weather.gov/product.php?site=NWS&issuedby=MFL&product=AFD&format=CI&version=2&glossary=1). Since the front is fast-moving and low on moisture, its forecasters don't expect strong storms or heavy rain; shower chances rise to 30 to 40% Thursday afternoon.",
+          "## In the Keys",
+          "The Key West office also expects the front on Thursday, likely dry, with freshening northwest breezes and temperatures slightly below normal Friday and Saturday, according to [its forecast](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). Toward the end of the weekend the wind turns east and temperatures return to normal.",
+          "## On the Water",
+          "Friday is a day to stay ashore. Both offices expect small craft advisory conditions starting Thursday, and in Miami north winds blow 10 to 15 mph with gusts up to 25. On Saturday they ease and turn east, good news for the boat parades in [this week's events roundup](https://miamimagicapp.com/noticias/cartelera-semana-8-14-diciembre-botes-cascanueces).",
+          "Winter won't last. Early next week, moisture returns with another front that could bring heavy rain, though the details are still unclear."
+        ]
+      },
+      "ultima": 5
+    },
+    {
       "id": "cartelera-semana-8-14-diciembre-botes-cascanueces",
       "scope": "miami",
       "tema": "cultura",
@@ -159,7 +224,7 @@
           "Every plan, with its schedule and official link, in the [Agenda](https://miamimagicapp.com/events)."
         ]
       },
-      "ultima": 5
+      "ultima": 6
     },
     {
       "id": "nader-maestros-coleccion-wynwood",
@@ -486,7 +551,7 @@
           "::img mm-wynwood-edificio-msg-plataformas.jpg|Artists on lifts, in front of a building painted top to bottom. Photo: Miami Magic"
         ]
       },
-      "ultima": 7
+      "ultima": 8
     },
     {
       "id": "wynwood-historia-de-fabrica-a-murales",
@@ -568,7 +633,7 @@
           "More than a century after that contest, the neighborhood keeps changing its skin. Every Art Week brings new signatures, like [the pink tiger Reda3sb painted on NW 26th Street](/noticias/wynwood-tigre-rosado-reda-mural-sin-nombre), and what is fresh today will someday be the background of another story."
         ]
       },
-      "ultima": 9
+      "ultima": 10
     },
     {
       "id": "piloto-la-habana-mylrea-desaparecido-everglades",
@@ -717,7 +782,7 @@
           "The tiger sits on the sidewalk at NW 26th Street and N Miami Avenue, next to other pieces that several artists were painting at once on the same block."
         ]
       },
-      "ultima": 8,
+      "ultima": 9,
       "actualizada": "2026-12-06T21:15:00-05:00",
       "serie": "artweek"
     },
@@ -789,7 +854,7 @@
           "The answers about a particular home come from its permits and a licensed inspector."
         ]
       },
-      "ultima": 12
+      "ultima": 13
     },
     {
       "id": "seguro-inundacion-nfip-privado-regla-50",
@@ -869,7 +934,7 @@
           "Every policy and every property is its own case. What a particular one covers is in its contract, and the agent or the insurer can clarify it."
         ]
       },
-      "ultima": 16
+      "ultima": 17
     },
     {
       "id": "comprar-frente-a-un-canal-seawall-muelle-permisos",
@@ -952,7 +1017,7 @@
           "Every property is its own case. The answers about a particular one are in its permits and, if needed, with an engineer or an attorney."
         ]
       },
-      "ultima": 17
+      "ultima": 18
     },
     {
       "id": "zona-ve-comprar-costa-oleaje-cayos-miami",
@@ -1039,7 +1104,7 @@
           "The zone is confirmed by address, not by neighborhood, because the line between AE and VE can run between two neighboring houses. And in an elevated home, anything enclosed or finished on the ground level deserves a separate look: in the Keys it can be [a problem you buy with the house](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
         ]
       },
-      "ultima": 18
+      "ultima": 19
     },
     {
       "id": "homestead-como-pedirlo-miami-dade-monroe",
@@ -1130,7 +1195,7 @@
           "Homestead also brings the cap on assessed value, explained in [the Save Our Homes story](https://miamimagicapp.com/noticias/save-our-homes-portabilidad). And how much the exemption is worth from 2027 is in [the Amendment 3 story](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
         ]
       },
-      "ultima": 19
+      "ultima": 20
     },
     {
       "id": "sirs-estudio-reservas-condominio-cuota",
@@ -1204,7 +1269,7 @@
           "Every building has its own numbers. What a particular owner will owe is answered by their association's study and, if needed, a condominium attorney."
         ]
       },
-      "ultima": 20
+      "ultima": 21
     },
     {
       "id": "fort-zachary-taylor-key-west-fuerte-playa",
@@ -1280,7 +1345,7 @@
           "The stone breakwaters draw tropical fish, so you can snorkel a few steps from shore, and gear is rented in the park. You can also fish from the jetty beside the shipping channel, with a license. There are tables and grills under the trees, showers, bike racks and an oceanfront café, the Cayo Hueso Café. Beach wheelchairs are lent free of charge, according to [the park's page](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
         ]
       },
-      "ultima": 14,
+      "ultima": 15,
       "arriba": 2
     },
     {
@@ -1354,7 +1419,7 @@
         ]
       },
       "arriba": 3,
-      "ultima": 21
+      "ultima": 22
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -1464,7 +1529,7 @@
       },
       "arriba": 4,
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 22
+      "ultima": 23
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -1675,7 +1740,7 @@
         ]
       },
       "arriba": 7,
-      "ultima": 29
+      "ultima": 30
     },
     {
       "hamaca": false,
@@ -1810,7 +1875,7 @@
         ]
       },
       "arriba": 5,
-      "ultima": 23
+      "ultima": 24
     },
     {
       "hamaca": false,
@@ -2019,7 +2084,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 24
+      "ultima": 25
     },
     {
       "hamaca": false,
@@ -2098,7 +2163,7 @@
         ]
       },
       "actualizada": "2026-12-05T17:25:00-05:00",
-      "ultima": 10
+      "ultima": 11
     },
     {
       "hamaca": false,
@@ -2561,7 +2626,7 @@
       "actualizada": "2026-12-08T15:05:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 6
+      "ultima": 7
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -2821,7 +2886,7 @@
       },
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 15
+      "ultima": 16
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -2894,7 +2959,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 28
+      "ultima": 29
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -2989,7 +3054,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 32
+      "ultima": 33
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -8234,7 +8299,7 @@
       ],
       "actualizada": "2026-12-02T21:05:00-05:00",
       "desarrollo": false,
-      "ultima": 11
+      "ultima": 12
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -10213,7 +10278,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 31
+      "ultima": 32
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -11824,7 +11889,7 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 27,
+      "ultima": 28,
       "arriba": 3
     },
     {
@@ -12085,7 +12150,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 30
+      "ultima": 31
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -13089,7 +13154,7 @@
         }
       ],
       "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 25
+      "ultima": 26
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -13468,7 +13533,7 @@
           "What anyone can join are the free activities that start at the store: wellness walks and 5K runs with its runners club, led by the brand's own trainers."
         ]
       },
-      "ultima": 13
+      "ultima": 14
     },
     {
       "id": "resaca-riesgo-alto-playas-miami-4-diciembre",
@@ -13526,7 +13591,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-08T19:30:00-05:00",
+  "updated_at": "2026-12-08T19:20:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
