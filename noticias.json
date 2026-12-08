@@ -147,7 +147,8 @@
           "All of it is free, on the same visit as [the record-setting Lam](/noticias/lam-ogue-orisa-wynwood). And about fifteen blocks north, the [Nader Sculpture Park](/lugar/nader-sculpture-park) takes the collection outdoors."
         ]
       },
-      "ultima": 3
+      "ultima": 3,
+      "arriba": 1
     },
     {
       "id": "lam-ogue-orisa-wynwood",
@@ -304,7 +305,7 @@
           "Happy birthday to Lam, to his Villa del Undoso and to every sagüero, wherever they may be. And thank you to Gary Nader for bringing to Miami, with open doors, a painting that also holds the memory of that town."
         ]
       },
-      "ultima": 2,
+      "ultima": 1,
       "actualizada": "2026-12-08T14:05:00-05:00"
     },
     {
@@ -530,7 +531,7 @@
           "Friday's flight, in which he dropped leaflets over Havana, left from Summerland Key, in the Keys, and returned to the same airstrip. Mylrea was questioned by federal agents and released without charges. Homeland Security Investigations is looking into that first trip."
         ]
       },
-      "ultima": 1,
+      "ultima": 2,
       "actualizada": "2026-12-06T22:28:00-05:00"
     },
     {
@@ -2275,7 +2276,7 @@
       "tema": "calle",
       "hamaca": false,
       "muelle": false,
-      "destacada": false,
+      "destacada": true,
       "fecha": "2026-12-01",
       "publicada": "2026-12-01T10:10:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -2327,6 +2328,14 @@
         {
           "n": "Kaseya Center · America Business Forum 2026",
           "u": "https://www.kaseyacenter.com/news/detail/america-business-forum-announces-return-to-kaseya-center"
+        },
+        {
+          "n": "FAA · aviso de vuelo G20",
+          "u": "https://www.faasafety.gov/files/notices/2026/Nov/G20_Flight_Advisory_Final.pdf"
+        },
+        {
+          "n": "Ciudad de Doral · G20",
+          "u": "https://www.cityofdoral.com/Elected-officials/Christi-Fraga/G20"
         }
       ],
       "es": {
@@ -2339,13 +2348,18 @@
           "El trolley de Doral se suspende; Freebee sigue.",
           "Turnpike cerrado el 14 de diciembre entre la SR 836 y Southern Boulevard: hacia el norte de 3:00 a 7:00 p.m.; hacia el sur de 9:00 p.m. a 1:00 a.m.",
           "Miami Beach: del 10 al 16 de diciembre, Collins Avenue cerrada hacia el norte entre las calles 44 y 47, sin estacionamiento en ese tramo y con el Beachwalk cerrado.",
-          "Los controles pueden empezar el jueves 10 de diciembre; los días más fuertes son el 14 y el 15.",
+          "Los retenes empiezan el sábado 12 de diciembre a las 8:00 a.m.; los días más fuertes son el 14 y el 15.",
+          "Drones prohibidos sin autorización: habrá restricciones de vuelo sobre Miami-Dade, Broward y Palm Beach.",
           "La zona más afectada es la de la NW 36 Street y la NW 87 Avenue, junto al Trump National Doral.",
           "Para recibir los avisos de la ciudad, inscríbete en [Doral Alerts](https://member.everbridge.net/453003085615436/login).",
           "Lo que la cumbre mueve en la economía local, en [esta nota](https://miamimagicapp.com/noticias/g20-doral-puerta-de-carga-de-las-americas)."
         ],
         "cuerpo": [
-          "El plan de la cumbre ya está completo. En una conferencia de prensa el 4 de diciembre, la alcaldesa de Miami-Dade, Daniella Levine Cava, pidió trabajar desde casa el 14 y el 15 a quien pueda, y anunció que el condado congelará esos dos días las obras en las vías que mantiene. El Metrorail y el Metromover funcionarán como siempre; los autobuses de Doral y Miami Beach tendrán desvíos y demoras, según la información del condado en [miamidade.gov/G20](https://www.miamidade.gov/G20).",
+          "Los retenes en Doral empiezan el sábado 12 de diciembre a las 8:00 a.m. Así lo informaron las autoridades en la conferencia de prensa del 8 de diciembre. Antes de llegar a los controles del Servicio Secreto habrá un primer filtro de la policía de Doral: un agente solo pregunta adónde vas, sin pedir identificación. Quien tenga una razón legítima para estar dentro tendrá acceso, aseguró el jefe de la policía de Doral, Matt Castillo.",
+          "Desde ese mismo sábado, los traslados de las delegaciones pueden afectar el tráfico en todo Miami-Dade, advirtió Michael Townsend, del Servicio Secreto. El cielo también se cierra: habrá restricciones temporales de vuelo sobre Miami-Dade, Broward y Palm Beach, para aviones y para drones, y volar un dron sin autorización puede traer sanciones. Los mapas de la zona restringida estarán en las páginas de la FAA y la TSA, según el [aviso de vuelo de la FAA](https://www.faasafety.gov/files/notices/2026/Nov/G20_Flight_Advisory_Final.pdf).",
+          "La Policía de Miami pondrá más de 400 agentes, y unos diez hoteles dentro de la ciudad alojarán a jefes de Estado y delegaciones. Sobre las protestas, la sheriff de Miami-Dade y el jefe de Doral coincidieron: se respetará la libertad de expresión, pero no se tolerarán la violencia ni los daños a la propiedad. La zona para manifestarse, según la [ciudad de Doral](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/G20), está en el 6200 NW 87th Avenue, entre las calles 58 y 61. Preguntado por el papel de ICE, su portavoz explicó que se trata de un evento de seguridad y no de inmigración.",
+          "Los tribunales siguen abiertos, aclaró la fiscal estatal Katherine Fernández Rundle, que recordó que en el caso de las armas lo que cuenta es cómo y dónde se llevan y si se usan. En Palm Beach, las escuelas públicas saldrán temprano el lunes 14.",
+          "En una conferencia de prensa previa, el 4 de diciembre, la alcaldesa de Miami-Dade, Daniella Levine Cava, pidió trabajar desde casa el 14 y el 15 a quien pueda, y anunció que el condado congelará esos dos días las obras en las vías que mantiene. El Metrorail y el Metromover funcionarán como siempre; los autobuses de Doral y Miami Beach tendrán desvíos y demoras, según la información del condado en [miamidade.gov/G20](https://www.miamidade.gov/G20).",
           "En Doral se suspende el trolley, aunque el servicio de Freebee sigue; el refugio de Animal Services deja de dar sus servicios habituales durante la cumbre, y el lunes 14, de 3:00 a 7:00 p.m., la NW 41 Street cierra entre la 94 Avenue y el Turnpike, anunció la alcaldesa de Doral, Christi Fraga.",
           "Alrededor del resort habrá dos anillos. El más cercano lo controla el Servicio Secreto, con acceso solo para quienes viven dentro, [según The Florida Press](https://www.thefloridapress.com/news/g20-summit-at-trump-national-doral-is-three-weeks-away-what-miami-dade-residents); por fuera, la policía de Doral tendrá controles más ligeros. Fraga aseguró que en esos puntos no se pedirá más documento que la identificación necesaria para llegar a un lugar, y el agente especial del Servicio Secreto Michael Townsend comparó la revisión con la de un aeropuerto, [recoge POLITICO](https://www.yahoo.com/news/us/articles/south-florida-finalizes-preparation-g20-191456580.html). Para las protestas se habilitará una «zona de la Primera Enmienda» en un terreno vacío cercano.",
           "El aeropuerto también se prepara: unos 40 aviones con 19 delegaciones llegarán a Miami, y algunos quedarán estacionados en Homestead, según el director del Aeropuerto Internacional de Miami, Ralph Cutié, citado por [POLITICO](https://www.yahoo.com/news/us/articles/south-florida-finalizes-preparation-g20-191456580.html).",
@@ -2379,12 +2393,17 @@
           "The Doral trolley is suspended; Freebee keeps running.",
           "Turnpike closed Dec. 14 between SR 836 and Southern Boulevard: northbound 3:00 to 7:00 p.m.; southbound 9:00 p.m. to 1:00 a.m.",
           "Miami Beach: Dec. 10–16, northbound Collins Avenue closed between 44th and 47th streets, no parking on that stretch and the Beachwalk closed.",
-          "Security measures may begin Thursday, Dec. 10; the heaviest days are Dec. 14 and 15.",
+          "Checkpoints begin Saturday, Dec. 12, at 8:00 a.m.; the heaviest days are Dec. 14 and 15.",
+          "No drones without authorization: flight restrictions will cover Miami-Dade, Broward and Palm Beach.",
           "The most affected area is around NW 36th Street and NW 87th Avenue, next to Trump National Doral.",
           "To get the city's alerts, sign up for [Doral Alerts](https://member.everbridge.net/453003085615436/login).",
           "What the summit means for the local economy, in [this story](https://miamimagicapp.com/news/g20-doral-puerta-de-carga-de-las-americas)."
         ],
         "cuerpo": [
+          "Checkpoints in Doral begin Saturday, December 12, at 8:00 a.m., officials said at the December 8 press conference. Before reaching the Secret Service checkpoints, there will be a first filter by Doral police: an officer only asks where you are going, without asking for ID. Anyone with a legitimate reason to be inside will have access, said Doral Police Chief Matt Castillo.",
+          "From that Saturday on, delegation movements may affect traffic across Miami-Dade, warned Michael Townsend of the Secret Service. The sky closes too: temporary flight restrictions will cover Miami-Dade, Broward and Palm Beach, for aircraft and drones, and flying a drone without authorization can bring penalties. Maps of the restricted area will be posted by the FAA and TSA, according to the [FAA flight advisory](https://www.faasafety.gov/files/notices/2026/Nov/G20_Flight_Advisory_Final.pdf).",
+          "Miami Police will deploy more than 400 officers, and about ten hotels within the city will house heads of state and delegations. On protests, the Miami-Dade sheriff and the Doral chief agreed: free speech will be respected, but violence and property damage will not be tolerated. The protest area, according to the [City of Doral](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/G20), is at 6200 NW 87th Avenue, between 58th and 61st streets. Asked about ICE's role, its spokesperson said this is a security event, not an immigration one.",
+          "Courts remain open, State Attorney Katherine Fernández Rundle said, noting that with firearms what matters is how and where they are carried and whether they are used. In Palm Beach, public schools will dismiss early on Monday the 14th.",
           "The summit plan is now complete. At a December 4 press conference, Miami-Dade Mayor Daniella Levine Cava asked anyone who can to work from home on the 14th and 15th, and announced that the county will freeze work on the roads it maintains on those two days. Metrorail and Metromover will run as usual; buses in Doral and Miami Beach will face detours and delays, according to the county's information at [miamidade.gov/G20](https://www.miamidade.gov/G20).",
           "In Doral, the trolley is suspended, though Freebee keeps running; the Animal Services shelter halts its regular services during the summit, and on Monday the 14th, from 3 to 7 p.m., NW 41 Street closes between 94 Avenue and the Turnpike, Doral Mayor Christi Fraga announced.",
           "There will be two rings around the resort. The innermost is controlled by the Secret Service, with access only for people who live inside it, [according to The Florida Press](https://www.thefloridapress.com/news/g20-summit-at-trump-national-doral-is-three-weeks-away-what-miami-dade-residents); outside it, Doral police will run lighter checkpoints. Fraga said no document beyond the ID needed to reach a location will be requested, and Secret Service Special Agent Michael Townsend compared the screening to airport security, [POLITICO reports](https://www.yahoo.com/news/us/articles/south-florida-finalizes-preparation-g20-191456580.html). A \"First Amendment zone\" for protests will be set up on a nearby vacant lot.",
@@ -2409,7 +2428,7 @@
           "The big week doesn't end with the summit, either. On Dec. 16 and 17, the America Business Forum [returns to the Kaseya Center](https://www.kaseyacenter.com/news/detail/america-business-forum-announces-return-to-kaseya-center), downtown, with figures from business, politics and sports. In Doral, the summit wraps up on the 15th. Downtown, the week goes on."
         ]
       },
-      "actualizada": "2026-12-07T13:20:00-05:00",
+      "actualizada": "2026-12-08T15:05:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
       "ultima": 4
@@ -13384,7 +13403,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-08T14:55:00-05:00",
+  "updated_at": "2026-12-08T15:05:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
