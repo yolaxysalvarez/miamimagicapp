@@ -775,6 +775,12 @@
   ],
   "historia": [
     {
+      "a": "1902",
+      "es": "Un 8 de diciembre nace Wifredo Lam en Sagua la Grande, el mismo día en que la villa cumplía 90 años de fundada.",
+      "en": "On a December 8, Wifredo Lam is born in Sagua la Grande, on the very day the town turned 90.",
+      "id": "lam-ogue-orisa-wynwood"
+    },
+    {
       "a": "1917",
       "es": "Un 7 de diciembre, el Miami Metropolis anuncia el nombre del barrio nuevo: Wyndwood, con una d que después perdió.",
       "en": "On a December 7, the Miami Metropolis announces the new neighborhood's name: Wyndwood, with a d it later lost.",
@@ -836,6 +842,11 @@
     "pie_es": "Library of Us, Faena Beach, 2025",
     "pie_en": "Library of Us, Faena Beach, 2025",
     "notas": [
+      {
+        "id": "lam-ogue-orisa-wynwood",
+        "es": "El Lam de récord se ve gratis en Wynwood",
+        "en": "The Record-Setting Lam, Free in Wynwood"
+      },
       {
         "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
         "es": "El tigre rosado de Wynwood busca nombre",
