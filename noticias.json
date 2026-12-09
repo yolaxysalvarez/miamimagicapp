@@ -68,6 +68,70 @@
   "videos": [],
   "notas": [
     {
+      "id": "cayos-arrecifes-artificiales-postes-vida-20-veces-santuario",
+      "scope": "cayos",
+      "tema": "mar",
+      "serie": "",
+      "hamaca": false,
+      "destacada": false,
+      "fecha": "2026-12-08",
+      "publicada": "2026-12-08T21:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-keys-peces-kw-cardumen.jpg",
+      "foto_alt": "Un cardumen de peces nada junto a la escalera de un bote en aguas turquesa de los Cayos",
+      "foto_mm": false,
+      "foto_pie": "Peces junto a un bote en aguas de los Cayos, frente a Key West.",
+      "foto_pie_en": "Fish beside a boat in Keys waters, off Key West.",
+      "fuentes": [
+        {
+          "n": "The Key West Citizen · Programa de arrecifes del condado",
+          "u": "https://www.keysnews.com/news/government/county-reef-program-enhances-marine-habitat-and-fishing-options/article_95f37970-8143-448e-a4af-26c069d33834.html"
+        },
+        {
+          "n": "Monroe County · Artificial Reefs Program",
+          "u": "https://www.monroecounty-fl.gov/1325"
+        }
+      ],
+      "es": {
+        "etiqueta": "EL MAR",
+        "titulo": "Postes de luz bajo el mar: la vida se multiplicó por 20",
+        "bajada": "Los arrecifes artificiales de Monroe ya tienen tiburones, tortugas y corales, y uno nuevo irá dentro del santuario.",
+        "toca": [
+          "El arrecife Gulfside 10-Mile está a unas 10 millas de Key West, del lado del Golfo.",
+          "Los nuevos arrecifes abren sitios de pesca y buceo, y alivian la presión sobre los arrecifes naturales.",
+          "El condado tiene el primer permiso para un arrecife artificial dentro del santuario marino desde 2009."
+        ],
+        "cuerpo": [
+          "Hace dos años eran postes de luz de concreto. Hoy, en el fondo del Golfo frente a Key West, son un barrio submarino donde la biodiversidad se multiplicó unas 20 veces desde antes de hundirlos. Allí se han identificado más de 100 especies: más de 45 de peces y tiburones, más de 50 de invertebrados, entre ellos corales duros y blandos, y tortugas marinas.",
+          "Las cifras salen de los muestreos del programa de arrecifes artificiales del condado de Monroe, [publicados por The Key West Citizen](https://www.keysnews.com/news/government/county-reef-program-enhances-marine-habitat-and-fishing-options/article_95f37970-8143-448e-a4af-26c069d33834.html) con información de la oficina de prensa del condado. El sitio, conocido como Gulfside 10-Mile, muestra esponjas en abundancia, grandes cardúmenes y señales de que los peces se reproducen allí.",
+          "## Un permiso que no se daba desde el Vandenberg",
+          "El condado recibió su primer permiso para colocar materiales de arrecife artificial dentro del Santuario Marino Nacional de los Cayos de Florida. El santuario no aprobaba un proyecto así desde que se hundió el barco Vandenberg frente a Key West, en 2009.",
+          "La red sigue creciendo. En el verano de 2026 el condado colocó 156 estructuras de cuatro diseños en 12 parches de arrecife, en los sitios Gulfside 5, 8 y 9 Mile, y dos meses después ya había esponjas creciendo, cobias y meros goliat. La primera fase debe terminar en el verano de 2027 con dos sitios más, y para 2027 o 2028 se espera un arrecife profundo, a unos 600 pies, del lado del Atlántico cerca del puente de las Siete Millas.",
+          "La idea detrás de todo esto es práctica: más lugares para pescar y bucear, y menos presión sobre los arrecifes de coral naturales, según explica el [programa del condado](https://www.monroecounty-fl.gov/1325)."
+        ]
+      },
+      "en": {
+        "etiqueta": "THE SEA",
+        "titulo": "Utility Poles Under the Sea: Marine Life Up 20-Fold",
+        "bajada": "Monroe's artificial reefs now host sharks, turtles and corals, and a new one is headed inside the sanctuary.",
+        "toca": [
+          "The Gulfside 10-Mile reef sits about 10 miles off Key West, on the Gulf side.",
+          "The new reefs open fishing and diving spots and ease pressure on natural reefs.",
+          "The county holds the first artificial reef permit inside the marine sanctuary since 2009."
+        ],
+        "cuerpo": [
+          "Two years ago they were concrete utility poles. Today, on the Gulf floor off Key West, they are an underwater neighborhood where biodiversity has grown about 20-fold since before they were sunk. More than 100 species have been identified there: over 45 fish and shark species, over 50 invertebrates, including hard and soft corals, and sea turtles.",
+          "The figures come from surveys by Monroe County's artificial reefs program, [published by The Key West Citizen](https://www.keysnews.com/news/government/county-reef-program-enhances-marine-habitat-and-fishing-options/article_95f37970-8143-448e-a4af-26c069d33834.html) with information from the county's press office. The site, known as Gulfside 10-Mile, shows abundant sponges, large schools of fish and signs that fish are reproducing there.",
+          "## A Permit Not Seen Since the Vandenberg",
+          "The county received its first permit to place artificial reef materials inside the Florida Keys National Marine Sanctuary. The sanctuary had not approved such a project since the Vandenberg was sunk off Key West in 2009.",
+          "The network keeps growing. In summer 2026 the county placed 156 structures of four designs across 12 patch reefs at the Gulfside 5, 8 and 9 Mile sites, and two months later sponges were already growing, with cobia and goliath grouper around. The first phase should wrap up in summer 2027 with two more sites, and a deepwater reef, about 600 feet down on the Atlantic side near the Seven Mile Bridge, is expected in 2027 or 2028.",
+          "The idea behind it all is practical: more places to fish and dive, and less pressure on natural coral reefs, as the [county program explains](https://www.monroecounty-fl.gov/1325)."
+        ]
+      },
+      "ultima": 2,
+      "arriba": 1
+    },
+    {
       "id": "tesla-cybercab-miami-robotaxi-miami-beach",
       "scope": "miami",
       "tema": "ciudad",
@@ -214,7 +278,7 @@
           "Questions go to Javier Fernández at jfernandez@ermita.org or (305) 854-2404, ext. 106, and the Ermita posts updates on its [Instagram](https://www.instagram.com/ermitadelacaridadmiami/)."
         ]
       },
-      "ultima": 7,
+      "ultima": 8,
       "actualizada": "2026-12-08T20:58:00-05:00"
     },
     {
@@ -280,7 +344,7 @@
           "Winter won't last. Early next week, moisture returns with another front that could bring heavy rain, though the details are still unclear."
         ]
       },
-      "ultima": 6
+      "ultima": 7
     },
     {
       "id": "cartelera-semana-8-14-diciembre-botes-cascanueces",
@@ -385,7 +449,7 @@
           "Every plan, with its schedule and official link, in the [Agenda](https://miamimagicapp.com/events)."
         ]
       },
-      "ultima": 8
+      "ultima": 9
     },
     {
       "id": "nader-maestros-coleccion-wynwood",
@@ -478,7 +542,7 @@
           "All of it is free, on the same visit as [the record-setting Lam](/noticias/lam-ogue-orisa-wynwood). And about fifteen blocks north, the [Nader Sculpture Park](/lugar/nader-sculpture-park) takes the collection outdoors."
         ]
       },
-      "ultima": 4,
+      "ultima": 5,
       "arriba": 2,
       "actualizada": "2026-12-08T19:20:00-05:00"
     },
@@ -637,7 +701,7 @@
           "Happy birthday to Lam, to his Villa del Undoso and to every sagüero, wherever they may be. And thank you to Gary Nader for bringing to Miami, with open doors, a painting that also holds the memory of that town."
         ]
       },
-      "ultima": 2,
+      "ultima": 3,
       "actualizada": "2026-12-08T14:05:00-05:00"
     },
     {
@@ -713,7 +777,7 @@
           "::img mm-wynwood-edificio-msg-plataformas.jpg|Artists on lifts, in front of a building painted top to bottom. Photo: Miami Magic"
         ]
       },
-      "ultima": 10
+      "ultima": 11
     },
     {
       "id": "wynwood-historia-de-fabrica-a-murales",
@@ -795,7 +859,7 @@
           "More than a century after that contest, the neighborhood keeps changing its skin. Every Art Week brings new signatures, like [the pink tiger Reda3sb painted on NW 26th Street](/noticias/wynwood-tigre-rosado-reda-mural-sin-nombre), and what is fresh today will someday be the background of another story."
         ]
       },
-      "ultima": 12
+      "ultima": 13
     },
     {
       "id": "piloto-la-habana-mylrea-desaparecido-everglades",
@@ -877,7 +941,7 @@
           "Friday's flight, in which he dropped leaflets over Havana, left from Summerland Key, in the Keys, and returned to the same airstrip. Mylrea was questioned by federal agents and released without charges. Homeland Security Investigations is looking into that first trip."
         ]
       },
-      "ultima": 3,
+      "ultima": 4,
       "actualizada": "2026-12-08T15:20:00-05:00"
     },
     {
@@ -944,7 +1008,7 @@
           "The tiger sits on the sidewalk at NW 26th Street and N Miami Avenue, next to other pieces that several artists were painting at once on the same block."
         ]
       },
-      "ultima": 11,
+      "ultima": 12,
       "actualizada": "2026-12-06T21:15:00-05:00",
       "serie": "artweek"
     },
@@ -1016,7 +1080,7 @@
           "The answers about a particular home come from its permits and a licensed inspector."
         ]
       },
-      "ultima": 15
+      "ultima": 16
     },
     {
       "id": "seguro-inundacion-nfip-privado-regla-50",
@@ -1096,7 +1160,7 @@
           "Every policy and every property is its own case. What a particular one covers is in its contract, and the agent or the insurer can clarify it."
         ]
       },
-      "ultima": 19
+      "ultima": 20
     },
     {
       "id": "comprar-frente-a-un-canal-seawall-muelle-permisos",
@@ -1179,7 +1243,7 @@
           "Every property is its own case. The answers about a particular one are in its permits and, if needed, with an engineer or an attorney."
         ]
       },
-      "ultima": 20
+      "ultima": 21
     },
     {
       "id": "zona-ve-comprar-costa-oleaje-cayos-miami",
@@ -1266,7 +1330,7 @@
           "The zone is confirmed by address, not by neighborhood, because the line between AE and VE can run between two neighboring houses. And in an elevated home, anything enclosed or finished on the ground level deserves a separate look: in the Keys it can be [a problem you buy with the house](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
         ]
       },
-      "ultima": 21
+      "ultima": 22
     },
     {
       "id": "homestead-como-pedirlo-miami-dade-monroe",
@@ -1357,7 +1421,7 @@
           "Homestead also brings the cap on assessed value, explained in [the Save Our Homes story](https://miamimagicapp.com/noticias/save-our-homes-portabilidad). And how much the exemption is worth from 2027 is in [the Amendment 3 story](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
         ]
       },
-      "ultima": 22
+      "ultima": 23
     },
     {
       "id": "sirs-estudio-reservas-condominio-cuota",
@@ -1431,7 +1495,7 @@
           "Every building has its own numbers. What a particular owner will owe is answered by their association's study and, if needed, a condominium attorney."
         ]
       },
-      "ultima": 23
+      "ultima": 24
     },
     {
       "id": "fort-zachary-taylor-key-west-fuerte-playa",
@@ -1507,7 +1571,7 @@
           "The stone breakwaters draw tropical fish, so you can snorkel a few steps from shore, and gear is rented in the park. You can also fish from the jetty beside the shipping channel, with a license. There are tables and grills under the trees, showers, bike racks and an oceanfront café, the Cayo Hueso Café. Beach wheelchairs are lent free of charge, according to [the park's page](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
         ]
       },
-      "ultima": 17
+      "ultima": 18
     },
     {
       "id": "hemingway-casa-key-west-gatos",
@@ -1579,7 +1643,7 @@
           "::img fk-hemingway-casa-jardin.jpg|The house among the garden trees. Photo: State Archives of Florida, Florida Memory."
         ]
       },
-      "ultima": 24
+      "ultima": 25
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -1687,9 +1751,9 @@
           "::img fk-pigeon-key-trencito-puente-viejo.jpg|The visitor train on the old bridge, 2006. Photo: State Archives of Florida, Florida Memory."
         ]
       },
-      "arriba": 2,
+      "arriba": 3,
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 25
+      "ultima": 26
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -1899,8 +1963,8 @@
           "Miller, a longtime resident involved in village affairs since its founding, arrived with her own agenda: a special meeting to set the year's priorities, a finance committee for closer spending oversight, and she pulled six consent items totaling more than $4 million for public discussion. She said the eight candidates this year agreed on the essentials: the environment, spending and transparency."
         ]
       },
-      "arriba": 6,
-      "ultima": 32
+      "arriba": 7,
+      "ultima": 33
     },
     {
       "hamaca": false,
@@ -1972,8 +2036,8 @@
           "Fully paid for by state and federal grants, the project is Islamorada's tenth major water-quality improvement, with more on the way."
         ]
       },
-      "arriba": 1,
-      "ultima": 5,
+      "arriba": 2,
+      "ultima": 6,
       "actualizada": "2026-12-08T16:20:00-05:00"
     },
     {
@@ -2034,8 +2098,8 @@
           "None of it is immediate. The increase needs residents' votes, and the county plans to put it on the ballot in fall 2028. It will also ask state lawmakers to let the money pay for upkeep of boat ramps, mooring fields, parks, pools and reefs, plus tourism-related public safety and emergency costs."
         ]
       },
-      "arriba": 3,
-      "ultima": 26
+      "arriba": 4,
+      "ultima": 27
     },
     {
       "hamaca": false,
@@ -2166,7 +2230,7 @@
           "Spike's death happened inside a tank, but at sea it happens every day: turtles mistake plastic for food, and five of the world's seven species swim in Florida waters. Sunglasses that slip off a boat, a dock or a railing can end the same way."
         ]
       },
-      "arriba": 5
+      "arriba": 6
     },
     {
       "id": "opinion-balseros-velero-key-largo",
@@ -2245,7 +2309,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 27
+      "ultima": 28
     },
     {
       "hamaca": false,
@@ -2324,7 +2388,7 @@
         ]
       },
       "actualizada": "2026-12-05T17:25:00-05:00",
-      "ultima": 13
+      "ultima": 14
     },
     {
       "hamaca": false,
@@ -2389,7 +2453,7 @@
           "The night's top honors went to David Cross and Edward Burns, for career achievement, and to costume designer Amy Roth, for her work on \"Paper Tiger.\""
         ]
       },
-      "arriba": 4
+      "arriba": 5
     },
     {
       "hamaca": false,
@@ -2788,7 +2852,7 @@
       "actualizada": "2026-12-08T15:05:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 9
+      "ultima": 10
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -3048,7 +3112,7 @@
       },
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 18
+      "ultima": 19
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -3121,7 +3185,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 31
+      "ultima": 32
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -3216,7 +3280,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 35
+      "ultima": 36
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -6163,7 +6227,7 @@
         }
       ],
       "desarrollo": false,
-      "arriba": 22,
+      "arriba": 23,
       "es": {
         "etiqueta": "LAS REGLAS",
         "titulo": "Key West tendrá 100 boyas de amarre nuevas, y con ellas llega el límite de 90 días para anclar",
@@ -8460,7 +8524,7 @@
       ],
       "actualizada": "2026-12-02T21:05:00-05:00",
       "desarrollo": false,
-      "ultima": 14
+      "ultima": 15
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -10439,7 +10503,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 34
+      "ultima": 35
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -12049,7 +12113,7 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 30,
+      "ultima": 31,
       "arriba": 3
     },
     {
@@ -12310,7 +12374,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 33
+      "ultima": 34
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -13314,7 +13378,7 @@
         }
       ],
       "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 28
+      "ultima": 29
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -13693,7 +13757,7 @@
           "What anyone can join are the free activities that start at the store: wellness walks and 5K runs with its runners club, led by the brand's own trainers."
         ]
       },
-      "ultima": 16
+      "ultima": 17
     },
     {
       "id": "resaca-riesgo-alto-playas-miami-4-diciembre",
@@ -13751,7 +13815,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-08T21:15:00-05:00",
+  "updated_at": "2026-12-08T21:45:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
