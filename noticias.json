@@ -68,6 +68,75 @@
   "videos": [],
   "notas": [
     {
+      "id": "tesla-cybercab-miami-robotaxi-miami-beach",
+      "scope": "miami",
+      "tema": "ciudad",
+      "serie": "",
+      "hamaca": false,
+      "destacada": false,
+      "fecha": "2026-12-08",
+      "publicada": "2026-12-08T21:15:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-macarthur-cruceros-02.jpg",
+      "foto_alt": "Autos en la MacArthur Causeway al atardecer, con palmas, cruceros en el puerto y el skyline de Miami",
+      "foto_mm": false,
+      "foto_pie": "La MacArthur Causeway, una de las calzadas por las que el Robotaxi de Tesla ya cruza a Miami Beach.",
+      "foto_pie_en": "The MacArthur Causeway, one of the routes Tesla's Robotaxi now takes to Miami Beach.",
+      "fuentes": [
+        {
+          "n": "Teslarati · Cybercab Miami 12/10",
+          "u": "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/"
+        },
+        {
+          "n": "Tesla North · Invitaciones al lanzamiento",
+          "u": "https://teslanorth.com/2026/12/08/tesla-sends-out-invites-for-its-miami-cybercab-launch/"
+        },
+        {
+          "n": "Robotaxi Tracker · Zona de Miami",
+          "u": "https://robotaxitracker.com/updates"
+        },
+        {
+          "n": "Not a Tesla App · Plan para Miami",
+          "u": "https://www.notateslaapp.com/news/5121/tesla-to-launch-cybercab-rides-in-miami-on-december-10"
+        }
+      ],
+      "es": {
+        "etiqueta": "TU CIUDAD",
+        "titulo": "El auto sin timón llega a Miami",
+        "bajada": "Tesla estrena en Miami su Cybercab, y su Robotaxi ya cruza a Miami Beach.",
+        "toca": [
+          "El Cybercab empieza a dar viajes en Miami el 10 de diciembre.",
+          "El Robotaxi de Tesla ya llega a Miami Beach, Doral, Hialeah, Coral Gables y South Miami.",
+          "Los viajes se piden en la app Tesla Robotaxi; Tesla no ha anunciado tarifas para Miami."
+        ],
+        "cuerpo": [
+          "Miami estrena el 10 de diciembre el auto que Tesla diseñó para manejarse solo: el Cybercab, un biplaza dorado sin timón ni pedales y con puertas de mariposa. Es la primera ciudad fuera de Texas donde la compañía lo pone a dar viajes al público, después de Austin y Dallas, y llega con un mapa de servicio que acaba de duplicarse.",
+          "La fecha la adelantó la cuenta oficial de Robotaxi de Tesla con un video de un Cybercab dorado sobre sombras de palmas y la leyenda «12/10», [cuenta Teslarati](https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/). Para ese día, la compañía invita a residentes a una fiesta de lanzamiento con aperitivos, un DJ en vivo y una instalación de arte interactiva, [de acuerdo con Tesla North](https://teslanorth.com/2026/12/08/tesla-sends-out-invites-for-its-miami-cybercab-launch/); la invitación pide a quien vaya a tomar que llegue en Robotaxi.",
+          "## Un mapa que cruza la bahía",
+          "El 7 de diciembre Tesla amplió la zona de su Robotaxi en Miami de unas 59 a unas 125 millas cuadradas, según las [mediciones de Robotaxi Tracker](https://robotaxitracker.com/updates). El servicio ahora cruza a Miami Beach por las calzadas MacArthur, Venetian y Julia Tuttle, y se extiende hacia Doral, Sweetwater, Hialeah, Coral Gables y South Miami.",
+          "Hasta ahora, los viajes sin conductor en Miami se hacían en Model Y, un servicio que Tesla abrió en julio, y se piden en la app Tesla Robotaxi. Una presentación que Tesla mostró a bomberos durante un entrenamiento hablaba de 175 a 250 Cybercab y 25,000 viajes por semana en Miami-Dade, [reporta Not a Tesla App](https://www.notateslaapp.com/news/5121/tesla-to-launch-cybercab-rides-in-miami-on-december-10). En ese entrenamiento participaron bomberos de la Ciudad de Miami, Hialeah, Coral Gables, Miami-Dade, Miami Beach y Broward, para aprender a responder a emergencias con vehículos autónomos."
+        ]
+      },
+      "en": {
+        "etiqueta": "YOUR CITY",
+        "titulo": "The Car With No Steering Wheel Arrives in Miami",
+        "bajada": "Tesla brings its Cybercab to Miami, and its Robotaxi now crosses to Miami Beach.",
+        "toca": [
+          "The Cybercab starts giving rides in Miami on December 10.",
+          "Tesla's Robotaxi now reaches Miami Beach, Doral, Hialeah, Coral Gables and South Miami.",
+          "Rides are booked in the Tesla Robotaxi app; Tesla hasn't announced Miami fares."
+        ],
+        "cuerpo": [
+          "Miami gets the car Tesla designed to drive itself on December 10: the Cybercab, a gold two-seater with no steering wheel or pedals and butterfly doors. It is the first city outside Texas where the company puts it to work giving public rides, after Austin and Dallas, and it arrives with a service map that just doubled.",
+          "Tesla's official Robotaxi account previewed the date with a video of a gold Cybercab over palm-tree shadows and the caption \"12/10,\" [Teslarati reports](https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/). For that day, the company is inviting residents to a launch party with appetizers, a live DJ and an interactive art installation, [according to Tesla North](https://teslanorth.com/2026/12/08/tesla-sends-out-invites-for-its-miami-cybercab-launch/); the invitation asks anyone planning to drink to arrive by Robotaxi.",
+          "## A Map That Crosses the Bay",
+          "On December 7, Tesla expanded its Miami Robotaxi zone from about 59 to about 125 square miles, by [Robotaxi Tracker's measurements](https://robotaxitracker.com/updates). The service now crosses to Miami Beach over the MacArthur, Venetian and Julia Tuttle causeways, and stretches toward Doral, Sweetwater, Hialeah, Coral Gables and South Miami.",
+          "Until now, driverless rides in Miami ran in Model Y vehicles, a service Tesla opened in July, booked through the Tesla Robotaxi app. A presentation Tesla showed firefighters during a training session pointed to 175 to 250 Cybercabs and 25,000 weekly rides in Miami-Dade, [Not a Tesla App reports](https://www.notateslaapp.com/news/5121/tesla-to-launch-cybercab-rides-in-miami-on-december-10). Firefighters from the City of Miami, Hialeah, Coral Gables, Miami-Dade, Miami Beach and Broward took part, learning how to respond to emergencies involving autonomous vehicles."
+        ]
+      },
+      "ultima": 1
+    },
+    {
       "id": "ermita-caridad-concurso-pintura-2027-mural-teok-carrasco",
       "scope": "miami",
       "tema": "cultura",
@@ -138,7 +207,7 @@
           "Questions go to Javier Fernández at jfernandez@ermita.org or (305) 854-2404, ext. 106, and the Ermita posts updates on its [Instagram](https://www.instagram.com/ermitadelacaridadmiami/)."
         ]
       },
-      "ultima": 6,
+      "ultima": 7,
       "actualizada": "2026-12-08T20:58:00-05:00"
     },
     {
@@ -204,7 +273,7 @@
           "Winter won't last. Early next week, moisture returns with another front that could bring heavy rain, though the details are still unclear."
         ]
       },
-      "ultima": 5
+      "ultima": 6
     },
     {
       "id": "cartelera-semana-8-14-diciembre-botes-cascanueces",
@@ -309,7 +378,7 @@
           "Every plan, with its schedule and official link, in the [Agenda](https://miamimagicapp.com/events)."
         ]
       },
-      "ultima": 7
+      "ultima": 8
     },
     {
       "id": "nader-maestros-coleccion-wynwood",
@@ -402,7 +471,7 @@
           "All of it is free, on the same visit as [the record-setting Lam](/noticias/lam-ogue-orisa-wynwood). And about fifteen blocks north, the [Nader Sculpture Park](/lugar/nader-sculpture-park) takes the collection outdoors."
         ]
       },
-      "ultima": 3,
+      "ultima": 4,
       "arriba": 2,
       "actualizada": "2026-12-08T19:20:00-05:00"
     },
@@ -561,7 +630,7 @@
           "Happy birthday to Lam, to his Villa del Undoso and to every sagüero, wherever they may be. And thank you to Gary Nader for bringing to Miami, with open doors, a painting that also holds the memory of that town."
         ]
       },
-      "ultima": 1,
+      "ultima": 2,
       "actualizada": "2026-12-08T14:05:00-05:00"
     },
     {
@@ -637,7 +706,7 @@
           "::img mm-wynwood-edificio-msg-plataformas.jpg|Artists on lifts, in front of a building painted top to bottom. Photo: Miami Magic"
         ]
       },
-      "ultima": 9
+      "ultima": 10
     },
     {
       "id": "wynwood-historia-de-fabrica-a-murales",
@@ -719,7 +788,7 @@
           "More than a century after that contest, the neighborhood keeps changing its skin. Every Art Week brings new signatures, like [the pink tiger Reda3sb painted on NW 26th Street](/noticias/wynwood-tigre-rosado-reda-mural-sin-nombre), and what is fresh today will someday be the background of another story."
         ]
       },
-      "ultima": 11
+      "ultima": 12
     },
     {
       "id": "piloto-la-habana-mylrea-desaparecido-everglades",
@@ -801,7 +870,7 @@
           "Friday's flight, in which he dropped leaflets over Havana, left from Summerland Key, in the Keys, and returned to the same airstrip. Mylrea was questioned by federal agents and released without charges. Homeland Security Investigations is looking into that first trip."
         ]
       },
-      "ultima": 2,
+      "ultima": 3,
       "actualizada": "2026-12-08T15:20:00-05:00"
     },
     {
@@ -868,7 +937,7 @@
           "The tiger sits on the sidewalk at NW 26th Street and N Miami Avenue, next to other pieces that several artists were painting at once on the same block."
         ]
       },
-      "ultima": 10,
+      "ultima": 11,
       "actualizada": "2026-12-06T21:15:00-05:00",
       "serie": "artweek"
     },
@@ -940,7 +1009,7 @@
           "The answers about a particular home come from its permits and a licensed inspector."
         ]
       },
-      "ultima": 14
+      "ultima": 15
     },
     {
       "id": "seguro-inundacion-nfip-privado-regla-50",
@@ -1020,7 +1089,7 @@
           "Every policy and every property is its own case. What a particular one covers is in its contract, and the agent or the insurer can clarify it."
         ]
       },
-      "ultima": 18
+      "ultima": 19
     },
     {
       "id": "comprar-frente-a-un-canal-seawall-muelle-permisos",
@@ -1103,7 +1172,7 @@
           "Every property is its own case. The answers about a particular one are in its permits and, if needed, with an engineer or an attorney."
         ]
       },
-      "ultima": 19
+      "ultima": 20
     },
     {
       "id": "zona-ve-comprar-costa-oleaje-cayos-miami",
@@ -1190,7 +1259,7 @@
           "The zone is confirmed by address, not by neighborhood, because the line between AE and VE can run between two neighboring houses. And in an elevated home, anything enclosed or finished on the ground level deserves a separate look: in the Keys it can be [a problem you buy with the house](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
         ]
       },
-      "ultima": 20
+      "ultima": 21
     },
     {
       "id": "homestead-como-pedirlo-miami-dade-monroe",
@@ -1281,7 +1350,7 @@
           "Homestead also brings the cap on assessed value, explained in [the Save Our Homes story](https://miamimagicapp.com/noticias/save-our-homes-portabilidad). And how much the exemption is worth from 2027 is in [the Amendment 3 story](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
         ]
       },
-      "ultima": 21
+      "ultima": 22
     },
     {
       "id": "sirs-estudio-reservas-condominio-cuota",
@@ -1355,7 +1424,7 @@
           "Every building has its own numbers. What a particular owner will owe is answered by their association's study and, if needed, a condominium attorney."
         ]
       },
-      "ultima": 22
+      "ultima": 23
     },
     {
       "id": "fort-zachary-taylor-key-west-fuerte-playa",
@@ -1431,7 +1500,7 @@
           "The stone breakwaters draw tropical fish, so you can snorkel a few steps from shore, and gear is rented in the park. You can also fish from the jetty beside the shipping channel, with a license. There are tables and grills under the trees, showers, bike racks and an oceanfront café, the Cayo Hueso Café. Beach wheelchairs are lent free of charge, according to [the park's page](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
         ]
       },
-      "ultima": 16,
+      "ultima": 17,
       "arriba": 2
     },
     {
@@ -1505,7 +1574,7 @@
         ]
       },
       "arriba": 3,
-      "ultima": 23
+      "ultima": 24
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -1615,7 +1684,7 @@
       },
       "arriba": 4,
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 24
+      "ultima": 25
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -1826,7 +1895,7 @@
         ]
       },
       "arriba": 7,
-      "ultima": 31
+      "ultima": 32
     },
     {
       "hamaca": false,
@@ -1899,7 +1968,7 @@
         ]
       },
       "arriba": 1,
-      "ultima": 4,
+      "ultima": 5,
       "actualizada": "2026-12-08T16:20:00-05:00"
     },
     {
@@ -1961,7 +2030,7 @@
         ]
       },
       "arriba": 5,
-      "ultima": 25
+      "ultima": 26
     },
     {
       "hamaca": false,
@@ -2170,7 +2239,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 26
+      "ultima": 27
     },
     {
       "hamaca": false,
@@ -2249,7 +2318,7 @@
         ]
       },
       "actualizada": "2026-12-05T17:25:00-05:00",
-      "ultima": 12
+      "ultima": 13
     },
     {
       "hamaca": false,
@@ -2712,7 +2781,7 @@
       "actualizada": "2026-12-08T15:05:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 8
+      "ultima": 9
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -2972,7 +3041,7 @@
       },
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 17
+      "ultima": 18
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -3045,7 +3114,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 30
+      "ultima": 31
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -3140,7 +3209,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 34
+      "ultima": 35
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -8385,7 +8454,7 @@
       ],
       "actualizada": "2026-12-02T21:05:00-05:00",
       "desarrollo": false,
-      "ultima": 13
+      "ultima": 14
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -10364,7 +10433,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 33
+      "ultima": 34
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -11975,7 +12044,7 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 29,
+      "ultima": 30,
       "arriba": 3
     },
     {
@@ -12236,7 +12305,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 32
+      "ultima": 33
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -13240,7 +13309,7 @@
         }
       ],
       "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 27
+      "ultima": 28
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -13619,7 +13688,7 @@
           "What anyone can join are the free activities that start at the store: wellness walks and 5K runs with its runners club, led by the brand's own trainers."
         ]
       },
-      "ultima": 15
+      "ultima": 16
     },
     {
       "id": "resaca-riesgo-alto-playas-miami-4-diciembre",
@@ -13677,7 +13746,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-08T20:15:00-05:00",
+  "updated_at": "2026-12-08T21:15:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
