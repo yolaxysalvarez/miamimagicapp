@@ -236,11 +236,11 @@
       "fecha": "2026-12-08",
       "publicada": "2026-12-08T14:55:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "foto": "mm-nader-picasso-portada.jpg",
-      "foto_alt": "Retrato cubista de Picasso de un hombre con pluma y cuaderno, en marco dorado",
-      "foto_mm": true,
-      "foto_pie": "«Buste d'homme écrivant (Autoportrait)», Pablo Picasso, 1971, en la colección del Gary Nader Art Centre. Foto: Miami Magic.",
-      "foto_pie_en": "\"Buste d'homme écrivant (Autoportrait),\" Pablo Picasso, 1971, in the Gary Nader Art Centre collection. Photo: Miami Magic.",
+      "foto": "mm-nader-rivera-portada.jpg",
+      "foto_alt": "«Una familia de vendedores callejeros», de Diego Rivera, con su marco, en el Gary Nader Art Centre",
+      "foto_mm": false,
+      "foto_pie": "«Una familia de vendedores callejeros», Diego Rivera, 1936, en la colección del Gary Nader Art Centre. Foto: Miami Magic",
+      "foto_pie_en": "\"Una familia de vendedores callejeros\" (A Family of Street Vendors), Diego Rivera, 1936, in the Gary Nader Art Centre collection. Photo: Miami Magic",
       "fuentes": [
         {
           "n": "Christie's · Buste d'homme écrivant (Autoportrait)",
@@ -281,7 +281,6 @@
           "## El último autorretrato",
           "De Picasso cuelga «Buste d'homme écrivant (Autoportrait)», un óleo del 28 de junio de 1971, pintado dos años antes de su muerte. Es un hombre que se detiene con la pluma en la mano y el cuaderno abierto. Durante años se catalogó con ese título descriptivo y después se presentó como un autorretrato, [según la ficha de Christie's](https://www.christies.com.cn/lot/lot-5729539).",
           "## Rivera y la calle",
-          "::img mm-nader-rivera-vendedores-1936.jpg|«Una familia de vendedores callejeros», Diego Rivera, 1936, en la colección del Gary Nader Art Centre. Foto: Miami Magic",
           "De Diego Rivera hay varias obras, entre ellas «Una familia de vendedores callejeros», de 1936: una madre que abraza a sus hijos junto a un canasto, en el México que el muralista pintó toda la vida.",
           "## Para golpear el corazón",
           "::img mm-nader-guayasamin-frase.jpg|La frase de Guayasamín en la sala que lleva su obra, en el Gary Nader Art Centre. Foto: Miami Magic",
@@ -306,7 +305,6 @@
           "## The Last Self-Portrait",
           "From Picasso hangs \"Buste d'homme écrivant (Autoportrait),\" an oil from June 28, 1971, painted two years before his death. It shows a man pausing with pen in hand and notebook open. For years it was catalogued under that descriptive title and was later presented as a self-portrait, [according to Christie's](https://www.christies.com.cn/lot/lot-5729539).",
           "## Rivera and the Street",
-          "::img mm-nader-rivera-vendedores-1936.jpg|\"Una familia de vendedores callejeros\" (A Family of Street Vendors), Diego Rivera, 1936, in the Gary Nader Art Centre collection. Photo: Miami Magic",
           "Diego Rivera is present with several works, among them \"Una familia de vendedores callejeros\" (A Family of Street Vendors), from 1936: a mother embracing her children beside a basket, in the Mexico the muralist painted all his life.",
           "## To Strike the Heart",
           "::img mm-nader-guayasamin-frase.jpg|Guayasamín's words in the room devoted to his work, at Gary Nader Art Centre. Photo: Miami Magic",
@@ -318,7 +316,8 @@
         ]
       },
       "ultima": 3,
-      "arriba": 2
+      "arriba": 2,
+      "actualizada": "2026-12-08T19:15:00-05:00"
     },
     {
       "id": "lam-ogue-orisa-wynwood",
