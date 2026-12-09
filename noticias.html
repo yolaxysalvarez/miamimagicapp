@@ -1766,7 +1766,7 @@ function renderHome(lead,rest){
   /* El Muelle en la fila de portada: manda la nota con 'muelle_portada': true; si no hay, la más reciente */
   var mun=(DATA.notas||[]).filter(function(n){return n.muelle&&!vsU[n.id]&&img(n)&&!(n.vence&&n.vence<HOYNY())}).sort(function(x,y){return (y.muelle_portada?1:0)-(x.muelle_portada?1:0)||byD(x,y)})[0];
   /* dic 2026: Cultura · Eventos · Deportes (Hamaca Mood y El Muelle siguen en cabecera y pie) */
-  var okV=function(n){return !vsU[n.id]&&img(n)&&!(n.vence&&n.vence<HOYNY())};
+  var okV=function(n){return !vsU[n.id]&&!(typeof used!=='undefined'&&used[n.id])&&img(n)&&!(n.vence&&n.vence<HOYNY())};
   var evn=(DATA.notas||[]).filter(function(n){return n.serie==='cartelera'&&img(n)&&!(lead&&lead.id===n.id)&&!(n.vence&&n.vence<HOYNY())}).sort(byD)[0];if(evn){vsU[evn.id]=1;ul=ul.filter(function(n){return n.id!==evn.id})}
   var cun=(DATA.notas||[]).filter(function(n){return n.tema==='cultura'&&n.serie!=='cartelera'&&!n.hamaca&&!n.muelle&&okV(n)}).sort(byD)[0];
   document.getElementById('vs').innerHTML=vsC('c','c',L==='en'?'CULTURE':'CULTURA',cun,'cultura')+vsC('v','v',L==='en'?'EVENTS':'EVENTOS',evn,'eventos')+vsC('d','d',L==='en'?'SPORTS':'DEPORTES',dpn,'deportes');
