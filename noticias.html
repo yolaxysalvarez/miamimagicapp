@@ -613,7 +613,7 @@ body:not(.home) #vs,body:not(.home) #pzU,body:not(.home) #pzF,body:not(.home) #d
 .vs .ph{position:relative;aspect-ratio:16/10;display:block;overflow:hidden;margin-bottom:10px}
 .vs .ph img{width:100%;height:100%;object-fit:cover}
 .vs .vk{display:block;font-size:15.5px;font-weight:800;letter-spacing:.14em;margin-bottom:5px}
-.vs .vk.o{color:#C93A25}.vs .vk.d{color:#0E7A63}.vs .vk.e{color:var(--gold)}.vs .vk.m{color:#0B5C7A}
+.vs .vk.c{color:#8A4FA0}.vs .vk.v{color:#C93A25}.vs .vk.o{color:#C93A25}.vs .vk.d{color:#0E7A63}.vs .vk.e{color:var(--gold)}.vs .vk.m{color:#0B5C7A}
 #opB{margin:0 0 56px}#opB .sh h3{color:#C93A25}
 .op-c{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:26px;align-items:center;color:var(--ink)}.op-c:hover{text-decoration:none}
 .op-c .ph{position:relative;display:block;aspect-ratio:16/10;overflow:hidden}.op-c .ph img{width:100%;height:100%;object-fit:cover}
@@ -1764,7 +1764,11 @@ function renderHome(lead,rest){
   var vsC=function(k,cl,lb,n,more){if(!n)return '';return '<a href="'+href(n)+'">'+ph(n)+'<span><span class="vk '+cl+'">'+lb+'</span><b class="hl">'+esc(F(n).titulo)+'</b>'+(more?'<span class="vm" data-vs="'+more+'">'+(L==='en'?'ALL →':'VER TODO →')+'</span>':'')+'</span></a>'};
   /* El Muelle en la fila de portada: manda la nota con 'muelle_portada': true; si no hay, la más reciente */
   var mun=(DATA.notas||[]).filter(function(n){return n.muelle&&!vsU[n.id]&&img(n)&&!(n.vence&&n.vence<HOYNY())}).sort(function(x,y){return (y.muelle_portada?1:0)-(x.muelle_portada?1:0)||byD(x,y)})[0];
-  document.getElementById('vs').innerHTML=vsC('d','d',L==='en'?'SPORTS':'DEPORTES',dpn,'deportes')+vsC('e','e','HAMACA MOOD',ed,'hamaca')+vsC('m','m',L==='en'?'THE DOCK':'EL MUELLE',mun,'muelle');
+  /* dic 2026: Cultura · Eventos · Deportes (Hamaca Mood y El Muelle siguen en cabecera y pie) */
+  var okV=function(n){return !vsU[n.id]&&img(n)&&!(n.vence&&n.vence<HOYNY())};
+  var evn=(DATA.notas||[]).filter(function(n){return n.serie==='cartelera'&&img(n)&&!(lead&&lead.id===n.id)&&!(n.vence&&n.vence<HOYNY())}).sort(byD)[0];if(evn){vsU[evn.id]=1;ul=ul.filter(function(n){return n.id!==evn.id})}
+  var cun=(DATA.notas||[]).filter(function(n){return n.tema==='cultura'&&n.serie!=='cartelera'&&!n.hamaca&&!n.muelle&&okV(n)}).sort(byD)[0];
+  document.getElementById('vs').innerHTML=vsC('c','c',L==='en'?'CULTURE':'CULTURA',cun,'cultura')+vsC('v','v',L==='en'?'EVENTS':'EVENTOS',evn,'eventos')+vsC('d','d',L==='en'?'SPORTS':'DEPORTES',dpn,'deportes');
   var ob=document.getElementById('opB');if(ob){if(opn){var of=F(opn);ob.style.display='';ob.innerHTML='<div class="sh"><h3>'+(L==='en'?'OPINION':'OPINIÓN')+'</h3><button class="vt" type="button" id="opAll">'+(L==='en'?'SEE ALL →':'VER TODO →')+'</button></div><a class="op-c" href="'+href(opn)+'">'+ph(opn)+'<span><b class="hl">'+esc(of.titulo)+'</b><em>'+esc(of.bajada||'')+'</em>'+(opn.autor?'<i>'+(L==='en'?'By ':'Por ')+esc(opn.autor)+'</i>':'')+'</span></a>';document.getElementById('opAll').onclick=function(){goSec('op')}}else{ob.style.display='none';ob.innerHTML=''}}
   document.getElementById('pzU').innerHTML=ul.length?'<div class="sh"><h3>'+(L==='en'?'LATEST':'LO ÚLTIMO')+'</h3></div>'+ul.map(function(n,i){return '<a href="'+href(n)+'"><i>'+(i+1)+'</i><span><span class="eb">'+eb(n)+'</span><b class="hl">'+esc(F(n).titulo)+'</b></span></a>'}).join(''):'';
   fitU();
@@ -1967,7 +1971,7 @@ document.getElementById('dkMb').onclick=function(){ST.dkN=99;render()};
 function goSec(k){ST.hamaca=false;ST.muelle=false;ST.ky=false;ST.hi=false;ST.casa=false;ST.op=k==='op';ST.dp=k==='dp';render();scrollTo({top:0,behavior:'smooth'})}
 document.getElementById('hmPill').onclick=document.getElementById('hmMore').onclick=function(){ST.hamaca=true;ST.muelle=false;ST.ky=false;ST.hi=false;ST.op=false;ST.dp=false;ST.casa=false;render();scrollTo({top:0,behavior:'smooth'})};
 document.getElementById('dkPill').onclick=document.getElementById('dkMore').onclick=function(){ST.muelle=true;ST.ky=false;ST.hi=false;ST.op=false;ST.dp=false;ST.hamaca=false;ST.casa=false;render();scrollTo({top:0,behavior:'smooth'})};
-document.getElementById('vs').addEventListener('click',function(e){var m=e.target.closest('.vm');if(!m)return;e.preventDefault();var k=m.dataset.vs;if(k==='hamaca')document.getElementById('hmMore').onclick();else if(k==='muelle')document.getElementById('dkMore').onclick();else goSec(k==='opinion'?'op':'dp')});
+document.getElementById('vs').addEventListener('click',function(e){var m=e.target.closest('.vm');if(!m)return;e.preventDefault();var k=m.dataset.vs;if(k==='eventos'){location.href=L==='en'?'/events':'/eventos';return}if(k==='cultura'){ST.hamaca=false;ST.muelle=false;ST.ky=false;ST.hi=false;ST.op=false;ST.dp=false;ST.casa=false;ST.all=true;ST.tema='cultura';render();scrollTo({top:0,behavior:'smooth'});return}if(k==='hamaca')document.getElementById('hmMore').onclick();else if(k==='muelle')document.getElementById('dkMore').onclick();else goSec(k==='opinion'?'op':'dp')});
 document.querySelectorAll('[data-sc]').forEach(function(a){a.onclick=function(e){e.preventDefault();var s=a.dataset.sc;if(s==='opinion'){goSec('op');return}if(s==='deportes'){goSec('dp');return}if(s==='hamaca'){ST.hamaca=true;ST.muelle=false;ST.ky=false;ST.hi=false;ST.op=false;ST.dp=false;ST.casa=false}else if(s==='muelle'){ST.muelle=true;ST.ky=false;ST.hi=false;ST.op=false;ST.dp=false;ST.hamaca=false;ST.casa=false}else if(s==='casa'){ST.casa=true;ST.hamaca=false;ST.muelle=false;ST.ky=false;ST.hi=false;ST.op=false;ST.dp=false}else{ST.scope=s;ST.hamaca=false;ST.muelle=false;ST.ky=false;ST.hi=false;ST.op=false;ST.dp=false;ST.casa=false;ST.tema='todo'}render();scrollTo({top:0,behavior:'smooth'})}});
 /* ── pronóstico desplegable ── */
 var wxb=document.getElementById('wxb'), wxp=document.getElementById('wxp');
