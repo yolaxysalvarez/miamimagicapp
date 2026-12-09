@@ -606,7 +606,7 @@
       "es": {
         "etiqueta": "WYNWOOD",
         "titulo": "Un Lam de $11.6 millones, gratis en Wynwood",
-        "bajada": "Hoy cumplen años Lam y su Sagua la Grande, y su «Ogue Orisa» cuelga junto a obras de Basquiat.",
+        "bajada": "Nació un 8 de diciembre, el mismo día que su Sagua la Grande. Su «Ogue Orisa» cuelga junto a obras de Basquiat.",
         "toca": [
           "La entrada es gratis.",
           "Gary Nader Art Centre, 62 NE 27th Street, Wynwood.",
@@ -634,7 +634,7 @@
           "Esa maleza de El Estero es la misma que, décadas después, se convirtió en «La jungla» y en «Ogue Orisa».",
           "::video AVpmKeU73p8|Lam en Sagua la Grande: El Estero, el parque La Libertad y el puente El Triunfo, sobre el río Sagua la Grande. Fragmento del documental «Wifredo Lam» (1979), de Humberto Solás. Subtítulos en inglés: Miami Magic",
           "## La Villa del Undoso",
-          "Hoy, 8 de diciembre, es doble fecha en Sagua la Grande. Un día como este, en 1812, junto al río, se ofició la primera misa de la villa, el acto que se toma como su fundación, y la ciudad cumple 214 años. Y un 8 de diciembre de 1902, cuando el pueblo celebraba sus noventa, nació Wifredo Lam.",
+          "El 8 de diciembre es doble fecha en Sagua la Grande. Un día como ese, en 1812, junto al río, se ofició la primera misa de la villa, el acto que se toma como su fundación: 214 años en 2026. Y un 8 de diciembre de 1902, cuando el pueblo celebraba sus noventa, nació Wifredo Lam.",
           "::img sagua-embarcadero-mialhe.jpg|El embarcadero de Sagua la Grande, en una litografía de Frédéric Mialhe, de mediados del siglo XIX. El Embarcadero fue uno de los primeros nombres de la ciudad. Imagen de archivo",
           "::img sagua-rio-finales-siglo19.jpg|El río y la villa, a finales del siglo XIX. Imagen de archivo",
           "La Villa del Undoso, como le dicen por su río, tiene desde 2011 su centro histórico declarado monumento nacional de Cuba, y una lista de hijos que no cabe en un solo museo. De allí salieron el flautista Ramón Solís, primer premio con medalla de oro del Conservatorio de Madrid; Antonio Machín, la voz de «El manisero», que terminó adoptado por Sevilla; los músicos Rodrigo Prats y Enrique González Mántici; el escritor Jorge Mañach y el pintor y ceramista Alfredo Sosabravo, entre muchos otros.",
@@ -655,7 +655,7 @@
       "en": {
         "etiqueta": "WYNWOOD",
         "titulo": "An $11.6 Million Lam, Free in Wynwood",
-        "bajada": "Lam and his hometown of Sagua la Grande share a birthday today, and his \"Ogue Orisa\" hangs beside works by Basquiat.",
+        "bajada": "He was born on a December 8, the same day as his Sagua la Grande. His \"Ogue Orisa\" hangs beside works by Basquiat.",
         "toca": [
           "Admission is free.",
           "Gary Nader Art Centre, 62 NE 27th Street, Wynwood.",
@@ -683,7 +683,7 @@
           "That thicket of El Estero is the same one that, decades later, became \"The Jungle\" and \"Ogue Orisa.\"",
           "::video AVpmKeU73p8|Lam in Sagua la Grande: El Estero, Parque La Libertad and the El Triunfo bridge over the Sagua la Grande River. Excerpt from the documentary \"Wifredo Lam\" (1979), directed by Humberto Solás. English subtitles: Miami Magic",
           "## The Villa del Undoso",
-          "Today, December 8, is a double date in Sagua la Grande. On this day in 1812, beside the river, the town's first Mass was held, the act taken as its founding, and the city turns 214. And on December 8, 1902, as the town celebrated its ninetieth, Wifredo Lam was born.",
+          "December 8 is a double date in Sagua la Grande. On that day in 1812, beside the river, the town's first Mass was held, the act taken as its founding: 214 years in 2026. And on December 8, 1902, as the town celebrated its ninetieth, Wifredo Lam was born.",
           "::img sagua-embarcadero-mialhe.jpg|The Sagua la Grande landing, in a lithograph by Frédéric Mialhe, mid-19th century. El Embarcadero was one of the city's first names. Archive image",
           "::img sagua-rio-finales-siglo19.jpg|The river and the town, late 19th century. Archive image",
           "La Villa del Undoso, as it is called for its river, has had its historic center declared a national monument of Cuba since 2011, and a list of native sons too long for a single museum. From there came flutist Ramón Solís, first prize with gold medal at the Madrid Conservatory; Antonio Machín, the voice of \"El manisero,\" who ended up adopted by Seville; musicians Rodrigo Prats and Enrique González Mántici; writer Jorge Mañach and painter and ceramist Alfredo Sosabravo, among many others.",
@@ -702,7 +702,7 @@
         ]
       },
       "ultima": 3,
-      "actualizada": "2026-12-08T14:05:00-05:00"
+      "actualizada": "2026-12-09T00:01:00-05:00"
     },
     {
       "id": "wynwood-firmas-nuevas-artistas-art-week",
@@ -13845,7 +13845,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-08T22:25:00-05:00",
+  "updated_at": "2026-12-09T00:01:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
