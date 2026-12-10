@@ -1,0 +1,38 @@
+name: Miniaturas de fotos
+# Cada vez que entra o cambia una foto en fotos/, crea sus miniaturas (fotos/s y fotos/m)
+# para que la web no baje la foto grande en cada tarjeta. Ver tools/miniaturas.py y mm-img.js.
+on:
+  push:
+    branches: [main]
+    paths: ['fotos/*.jpg', 'fotos/*.jpeg', 'fotos/*.png']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: miniaturas
+  cancel-in-progress: false
+jobs:
+  miniaturas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pillow
+      - name: Crear las que faltan
+        run: |
+          # una foto reemplazada con el mismo nombre: se borra su miniatura vieja para rehacerla
+          git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" -- fotos 2>/dev/null | grep -E '^fotos/[^/]+\.(jpg|jpeg|png)$' | while read f; do rm -f "fotos/s/$(basename "$f").webp" "fotos/m/$(basename "$f").webp"; done || true
+          python3 tools/miniaturas.py
+      - name: Guardar
+        run: |
+          git config user.name "miniaturas-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add fotos/s fotos/m
+          git diff --cached --quiet && exit 0
+          git commit -m "Miniaturas de fotos nuevas"
+          git pull --rebase
+          git push

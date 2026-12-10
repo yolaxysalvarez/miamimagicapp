@@ -74,6 +74,14 @@
       "use": "@vercel/static"
     },
     {
+      "src": "fotos/s/*.webp",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "fotos/m/*.webp",
+      "use": "@vercel/static"
+    },
+    {
       "src": "*.json",
       "use": "@vercel/static"
     },
@@ -107,6 +115,13 @@
     }
   ],
   "routes": [
+    {
+      "src": "/fotos/(.*)",
+      "headers": {
+        "Cache-Control": "public, max-age=2592000, stale-while-revalidate=31536000"
+      },
+      "continue": true
+    },
     {
       "src": "/api/sugerencias",
       "dest": "/api/sugerencias.js"

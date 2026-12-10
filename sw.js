@@ -20,7 +20,7 @@ var API_CACHE   = VERSION + '-api';
 var OFF_CACHE   = VERSION + '-offline';   /* guardado a propósito por el usuario — NUNCA se poda */
 var ALL_CACHES  = [SHELL_CACHE, IMG_CACHE, API_CACHE, OFF_CACHE];
 
-var IMG_MAX = 220;
+var IMG_MAX = 400;
 
 self.addEventListener('install', function (e) {
   self.skipWaiting();
