@@ -1,6 +1,6 @@
 {
  "_como_usar": "Este archivo cambia los lugares de la guía sin pasar por Apple. Funciona por id: si el id YA EXISTE, corrige solo los campos que pongas y el resto se queda igual; si el id es NUEVO y lleva \"name\", AÑADE el lugar a su sección; \"active\": false lo quita de la guía sin borrarlo de aquí. Sube el archivo a GitHub y lo ven iPhone, Android y web la próxima vez que se abra la app. Cambia 'updated' cada vez.",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "_campos": "Los más usados: photo_url (el video de YouTube de la ficha), hrs y hrs_es (horario), addr (dirección), price ($ a $$$$), link (sitio web), desc y desc_es (la descripción), pnote y pnote_es (el aviso en amarillo). Solo para lugares nuevos: zone (little-havana, brickell, south-beach…), photo (fotos/….jpg para la tarjeta) y top (true = sale primero).",
  "_secciones": "restaurantes, hoteles, noche, playas, museos, lugares, teatros, parques, compras, cafes, ninos, galerias, excursiones, conciertos, estadios, botes, lujo, cruceros, cines, aeropuertos",
  "_app": {
@@ -33,7 +33,8 @@
    ]
   },
   "r99": {
-   "photo_url": "https://youtu.be/4XOSsAGfTeM"
+   "photo_url": "https://youtu.be/4XOSsAGfTeM",
+   "pro": false
   },
   "r76": {
    "photo_url": "https://youtu.be/H3_xFwbRCCs",
@@ -59,7 +60,8 @@
     "fotos/mm-elia-pulpo.jpg",
     "fotos/mm-elia-bruschetta.jpg",
     "fotos/mm-elia-tiramisu.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r34": {
    "photo_url": "https://youtu.be/cMcjduVQ_Lw"
@@ -73,7 +75,8 @@
     "fotos/mm-sramartinez-letrero.jpg",
     "https://i.ytimg.com/vi/HpNgTQxfH6E/maxres3.jpg",
     "https://i.ytimg.com/vi/HpNgTQxfH6E/maxres2.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r78": {
    "photo_url": "https://youtu.be/PY2xL1rdRDw",
@@ -84,7 +87,8 @@
     "https://i.ytimg.com/vi/PY2xL1rdRDw/maxres3.jpg",
     "https://i.ytimg.com/vi/PY2xL1rdRDw/maxres2.jpg",
     "https://i.ytimg.com/vi/PY2xL1rdRDw/maxres1.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r102": {
    "name": "Casa Juancho",
@@ -188,7 +192,8 @@
     "https://i.ytimg.com/vi/VvIvPXMoJDk/maxres2.jpg",
     "https://i.ytimg.com/vi/VvIvPXMoJDk/maxres1.jpg",
     "https://i.ytimg.com/vi/VvIvPXMoJDk/maxres3.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r84": {
    "photo_url": "https://youtu.be/A5i0vuQ-z-w",
@@ -199,7 +204,8 @@
     "fotos/mm-kiki-rio.jpg",
     "https://i.ytimg.com/vi/A5i0vuQ-z-w/maxres3.jpg",
     "https://i.ytimg.com/vi/A5i0vuQ-z-w/maxres1.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r92": {
    "photo_url": "https://youtu.be/GaVecc2NLz0",
@@ -210,7 +216,8 @@
     "https://i.ytimg.com/vi/GaVecc2NLz0/maxres2.jpg",
     "https://i.ytimg.com/vi/GaVecc2NLz0/maxres3.jpg",
     "https://i.ytimg.com/vi/GaVecc2NLz0/maxres1.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r64": {
    "photo_url": "https://youtu.be/2TdU6DsxWus",
@@ -232,7 +239,8 @@
    ]
   },
   "r33": {
-   "photo_url": "https://youtu.be/p_YC19ewj98"
+   "photo_url": "https://youtu.be/p_YC19ewj98",
+   "pro": false
   },
   "r06": {
    "photo_url": "https://youtu.be/ZCC2FLhRaRE",
@@ -271,7 +279,8 @@
    "hrs": "Tue–Sat · Golden Hour 5–7 PM · Dinner from 6 PM · Sun 3–9 PM · Closed Mon",
    "hrs_es": "Mar–Sáb · Golden Hour 5–7 PM · Cena desde las 6 PM · Dom 3–9 PM · Cierra Lun",
    "pnote": "Golden Hour (Tue–Sat 5–7 PM) is half off the signature cocktails, beer and wine by the glass. Sundays run 3–9 PM as “Sunday on the Water”; closed Monday. It is a scene — dress up and don't expect a quiet conversation.",
-   "pnote_es": "El Golden Hour (Mar–Sáb 5–7 PM) es mitad de precio en cócteles de la casa, cerveza y vino por copa. Los domingos abre de 3 a 9 PM con “Sunday on the Water”; cierra el lunes. Es ambiente de fiesta — vístete para la ocasión y no esperes una conversación tranquila."
+   "pnote_es": "El Golden Hour (Mar–Sáb 5–7 PM) es mitad de precio en cócteles de la casa, cerveza y vino por copa. Los domingos abre de 3 a 9 PM con “Sunday on the Water”; cierra el lunes. Es ambiente de fiesta — vístete para la ocasión y no esperes una conversación tranquila.",
+   "pro": false
   },
   "r24": {
    "photo": "https://i.ytimg.com/vi/bw7zbEqBprc/maxres2.jpg",
@@ -293,7 +302,8 @@
     "fotos/mm-abiaka-carne-parrilla.jpg",
     "fotos/mm-abiaka-pasta-crujiente.jpg",
     "fotos/mm-abiaka-postre-merengue.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r18": {
    "active": false,
@@ -357,7 +367,8 @@
     "fotos/mm-labirra-barra.jpg",
     "https://i.ytimg.com/vi/vwuUaPLiLbM/maxres3.jpg",
     "https://i.ytimg.com/vi/vwuUaPLiLbM/maxres2.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r44": {
    "photo": "fotos/mm-calledragones-salon.jpg",
@@ -367,7 +378,8 @@
     "https://i.ytimg.com/vi/iiMnTgNSZlA/maxres2.jpg",
     "https://i.ytimg.com/vi/iiMnTgNSZlA/maxres3.jpg",
     "https://i.ytimg.com/vi/iiMnTgNSZlA/maxres1.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r08": {
    "photo": "https://i.ytimg.com/vi/mu-XK8sEcWo/maxres3.jpg",
@@ -375,7 +387,8 @@
     "https://i.ytimg.com/vi/mu-XK8sEcWo/maxres3.jpg",
     "https://i.ytimg.com/vi/mu-XK8sEcWo/maxres1.jpg",
     "https://i.ytimg.com/vi/mu-XK8sEcWo/maxres2.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r10": {
    "photo": "https://i.ytimg.com/vi/jCnTjUJavzM/maxres3.jpg",
@@ -383,7 +396,8 @@
     "https://i.ytimg.com/vi/jCnTjUJavzM/maxres3.jpg",
     "https://i.ytimg.com/vi/jCnTjUJavzM/maxres2.jpg",
     "https://i.ytimg.com/vi/jCnTjUJavzM/maxres1.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r13": {
    "photo": "https://i.ytimg.com/vi/Qofs2E0TfEI/maxres3.jpg",
@@ -398,7 +412,8 @@
    "photos": [
     "https://i.ytimg.com/vi/pL_XuNaATaw/maxres1.jpg",
     "https://i.ytimg.com/vi/pL_XuNaATaw/maxres2.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r23": {
    "photo": "https://i.ytimg.com/vi/bfOYw8BVqx0/maxres1.jpg",
@@ -406,7 +421,8 @@
     "https://i.ytimg.com/vi/bfOYw8BVqx0/maxres1.jpg",
     "https://i.ytimg.com/vi/bfOYw8BVqx0/maxres3.jpg",
     "https://i.ytimg.com/vi/bfOYw8BVqx0/maxres2.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r29": {
    "photo": "fotos/mm-cho-salon.jpg",
@@ -417,7 +433,8 @@
     "https://i.ytimg.com/vi/kovQ9WDHV98/maxres1.jpg",
     "https://i.ytimg.com/vi/kovQ9WDHV98/maxres3.jpg",
     "https://i.ytimg.com/vi/kovQ9WDHV98/maxres2.jpg"
-   ]
+   ],
+   "pro": false
   },
   "r30": {
    "photo": "https://i.ytimg.com/vi/ExyV5C0q2eY/maxres2.jpg",
@@ -454,7 +471,8 @@
   },
   "r72": {
    "photo": "fotos/mm-haulover-inlet-app.jpg",
-   "area_photo": "Haulover · Bal Harbour"
+   "area_photo": "Haulover · Bal Harbour",
+   "pro": false
   },
   "r98": {
    "photo": "fotos/mm-brickell-rio-noche.jpg",
@@ -465,15 +483,18 @@
   },
   "r05": {
    "photo": "fotos/mm-week-brickell.jpg",
-   "area_photo": "Brickell"
+   "area_photo": "Brickell",
+   "pro": false
   },
   "r70": {
    "photo": "fotos/mm-brickell-metromover.jpg",
-   "area_photo": "Brickell"
+   "area_photo": "Brickell",
+   "pro": false
   },
   "r93": {
    "photo": "fotos/mm-x-7.jpg",
-   "area_photo": "Brickell"
+   "area_photo": "Brickell",
+   "pro": false
   },
   "r02": {
    "photo": "fotos/mm-mb-calle-03.jpg",
@@ -481,11 +502,13 @@
   },
   "r04": {
    "photo": "fotos/mm-mb-edificio-washington.jpg",
-   "area_photo": "South Beach"
+   "area_photo": "South Beach",
+   "pro": false
   },
   "r07": {
    "photo": "fotos/mm-mb-ocean-plaza.jpg",
-   "area_photo": "South Beach"
+   "area_photo": "South Beach",
+   "pro": false
   },
   "r21": {
    "photo": "fotos/mm-mb-art-deco-letrero.jpg",
@@ -497,7 +520,8 @@
   },
   "r65": {
    "photo": "fotos/mm-mb-calle-01.jpg",
-   "area_photo": "South Beach"
+   "area_photo": "South Beach",
+   "pro": false
   },
   "r83": {
    "photo": "fotos/mm-mb-banos-14-street.jpg",
@@ -505,7 +529,8 @@
   },
   "r94": {
    "photo": "fotos/mm-mb-art-deco-letrero-02.jpg",
-   "area_photo": "South Beach"
+   "area_photo": "South Beach",
+   "pro": false
   },
   "br8": {
    "photo": "fotos/mm-mb-calle-02.jpg",
@@ -529,11 +554,13 @@
   },
   "r71": {
    "photo": "fotos/mm-wynwood-mural-robot-completo.jpg",
-   "area_photo": "Wynwood"
+   "area_photo": "Wynwood",
+   "pro": false
   },
   "r86": {
    "photo": "fotos/mm-wynwood-mural-robot.jpg",
-   "area_photo": "Wynwood"
+   "area_photo": "Wynwood",
+   "pro": false
   },
   "r26": {
    "photo": "fotos/mm-pl6.jpg",
@@ -541,7 +568,8 @@
   },
   "r90": {
    "photo": "fotos/mm-pl6.jpg",
-   "area_photo": "Design District"
+   "area_photo": "Design District",
+   "pro": false
   },
   "r09": {
    "photo": "fotos/mm-pl7.jpg",
@@ -553,7 +581,8 @@
   },
   "r66": {
    "photo": "fotos/mm-river-landing-sunset.jpg",
-   "area_photo": "Miami River"
+   "area_photo": "Miami River",
+   "pro": false
   },
   "rk1": {
    "photo": "fotos/mm-kb-faro-torre.jpg",
@@ -565,7 +594,8 @@
   },
   "rk3": {
    "photo": "fotos/mm-kb-faro-sendero.jpg",
-   "area_photo": "Key Biscayne"
+   "area_photo": "Key Biscayne",
+   "pro": false
   },
   "rn11": {
    "photo": "fotos/mm-miracle-mile-letrero.jpg",
@@ -676,6 +706,27 @@
    "desc_es": "Cha Cha Chá nació en Ciudad de México, se ganó una recomendación de la Guía Michelin en Los Ángeles y ahora cocina en Wynwood, detrás de una fachada color terracota en la North Miami Avenue. La carta va por los mariscos del Pacífico y de Baja California: aguachiles, ceviches, tostadas y platos para compartir, con una larga lista de mezcal, tequila y cócteles.",
    "pnote": "Look for the neon sign that reads \"Cha, mi amor\". Happy hour runs Wed–Fri 5–7 PM, and there are a few free parking spots out front. Hours change by season: confirm when you book.",
    "pnote_es": "Búscalo por el neón que dice «Cha, mi amor». El happy hour va de miércoles a viernes, de 5 a 7 PM, y hay algunos espacios de parqueo gratis al frente. El horario cambia según la temporada: confírmalo al reservar."
+  },
+  "r46": {
+   "active": false
+  },
+  "r01": {
+   "pro": false
+  },
+  "r39": {
+   "pro": false
+  },
+  "r45": {
+   "pro": false
+  },
+  "r31": {
+   "pro": false
+  },
+  "r36": {
+   "pro": false
+  },
+  "r37": {
+   "pro": false
   }
  },
  "hoteles": {
@@ -1472,7 +1523,8 @@
   },
   "cf12": {
    "photo": "fotos/mm-bayside-aerea.jpg",
-   "area_photo": "Downtown"
+   "area_photo": "Downtown",
+   "active": false
   },
   "cf1": {
    "photo": "fotos/mm-wynwood-mural-retrato.jpg",
@@ -1768,7 +1820,15 @@
   }
  },
  "cruceros": {},
- "cines": {},
+ "cines": {
+  "ci8": {
+   "active": false
+  },
+  "ci2": {
+   "pnote": "Closed for renovation. Miami Dade College is running it again and preparing the reopening with two screens; check its site before you go.",
+   "pnote_es": "Cerrado por renovación. Miami Dade College vuelve a operarlo y prepara la reapertura con dos salas; consulta su sitio antes de ir."
+  }
+ },
  "aeropuertos": {},
  "_ejemplo": {
   "corregir": {
