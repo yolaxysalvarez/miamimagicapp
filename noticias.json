@@ -68,6 +68,205 @@
   "videos": [],
   "notas": [
     {
+      "id": "miami-dade-desempleo-1-4-mas-bajo-divisiones-metropolitanas",
+      "scope": "miami",
+      "tema": "bolsillo",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-10",
+      "publicada": "2026-12-10T13:00:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-kaseya-center-desde-pamm.jpg",
+      "foto_mm": false,
+      "foto_alt": "El Kaseya Center y los edificios del downtown de Miami bajo un cielo con nubes",
+      "foto_pie": "El downtown de Miami, visto desde el Pérez Art Museum.",
+      "foto_pie_en": "Downtown Miami, seen from the Pérez Art Museum.",
+      "fuentes": [
+        {
+          "n": "Oficina de Estadísticas Laborales (BLS) · Empleo y desempleo en áreas metropolitanas, octubre de 2026 (publicado el 2 de diciembre)",
+          "u": "https://www.bls.gov/news.release/archives/metro_12022026.pdf"
+        }
+      ],
+      "es": {
+        "etiqueta": "EMPLEO",
+        "titulo": "1.4%: el desempleo más bajo entre las grandes ciudades",
+        "bajada": "Miami-Dade cerró octubre con la tasa más baja de las 37 divisiones metropolitanas que mide el gobierno federal.",
+        "toca": [
+          "La tasa de Miami-Dade en octubre: 1.4%. La del país: 3.9%.",
+          "Al norte la foto es otra: 4.1% en Broward y 4.3% en Palm Beach.",
+          "La tasa cuenta a quien busca trabajo y no lo encuentra. No dice cuánto pagan los empleos ni cuánto cuesta vivir aquí."
+        ],
+        "cuerpo": [
+          "En Miami-Dade, casi todo el que busca trabajo lo tiene. El condado registró en octubre una tasa de desempleo de 1.4%, la más baja entre las 37 divisiones metropolitanas en que el gobierno federal reparte las 13 áreas más pobladas del país, según el [informe de la Oficina de Estadísticas Laborales](https://www.bls.gov/news.release/archives/metro_12022026.pdf) publicado el 2 de diciembre. La división se llama Miami-Miami Beach-Kendall y abarca todo el condado.",
+          "Detrás quedó Rockingham-Strafford, en New Hampshire, con 1.9%. En el otro extremo está Detroit, con 6.1%. La tasa nacional de ese mes fue de 3.9%.",
+          "## Al cruzar la línea del condado",
+          "El dato no se repite en los vecinos. La división de Fort Lauderdale marcó 4.1% y la de West Palm Beach, 4.3%. Juntas, las tres forman el área metropolitana del sur de Florida, que quedó en 2.9% y sumó 14,200 empleos en un año, un 0.5% más, de acuerdo con el mismo informe.",
+          "## Cómo leer la cifra",
+          "Son números preliminares y sin ajuste estacional, es decir, sin descontar los altibajos propios de cada época del año. Y esta vez no hay comparación con octubre de 2025: ese mes no se hizo la encuesta de hogares por el cierre del gobierno federal, y la oficina aclara que esos datos no se recogieron después.",
+          "La tasa mide una sola cosa: cuántas personas que buscan empleo no lo consiguen. No dice cuánto pagan esos empleos ni cuántas horas dan, y tampoco cuánto cuesta el alquiler."
+        ]
+      },
+      "en": {
+        "etiqueta": "JOBS",
+        "titulo": "1.4%: The Lowest Unemployment Among Big Cities",
+        "bajada": "Miami-Dade closed October with the lowest rate of the 37 metropolitan divisions the federal government tracks.",
+        "toca": [
+          "Miami-Dade's rate in October: 1.4%. The nation's: 3.9%.",
+          "To the north the picture is different: 4.1% in Broward and 4.3% in Palm Beach.",
+          "The rate counts people who look for work and cannot find it. It does not say what the jobs pay or what it costs to live here."
+        ],
+        "cuerpo": [
+          "In Miami-Dade, nearly everyone looking for a job has one. The county posted an unemployment rate of 1.4% in October, the lowest among the 37 metropolitan divisions into which the federal government splits the nation's 13 most populous areas, according to the [Bureau of Labor Statistics report](https://www.bls.gov/news.release/archives/metro_12022026.pdf) released Dec. 2. The division is called Miami-Miami Beach-Kendall and covers the whole county.",
+          "Next came Rockingham-Strafford, in New Hampshire, at 1.9%. At the other end is Detroit, at 6.1%. The national rate that month was 3.9%.",
+          "## Across the County Line",
+          "The number does not repeat next door. The Fort Lauderdale division came in at 4.1% and West Palm Beach at 4.3%. Together, the three make up the South Florida metro area, which stood at 2.9% and added 14,200 jobs in a year, up 0.5%, according to the same report.",
+          "## How to Read the Number",
+          "These are preliminary figures, not seasonally adjusted, meaning they do not strip out the swings typical of each time of year. And this time there is no comparison with October 2025: the household survey was not conducted that month because of the federal government shutdown, and the bureau notes those data were not collected afterward.",
+          "The rate measures one thing: how many people looking for a job cannot get one. It does not say what those jobs pay or how many hours they offer, and it does not say what rent costs."
+        ]
+      },
+      "ultima": 4,
+      "arriba": 3
+    },
+    {
+      "id": "cayos-turismo-ano-fiscal-2026-hoteles-1100-millones",
+      "scope": "cayos",
+      "tema": "bolsillo",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-10",
+      "publicada": "2026-12-10T13:00:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-keys-kw-old-town-aereo.jpg",
+      "foto_mm": true,
+      "foto_alt": "Vista aérea del casco antiguo de Key West, con sus techos entre árboles y el mar al fondo",
+      "foto_pie": "El casco antiguo de Key West, desde el aire.",
+      "foto_pie_en": "Key West's Old Town, from the air.",
+      "fuentes": [
+        {
+          "n": "Visit Florida Keys & Key West · Balance del año fiscal 2026 (comunicado publicado por el Keys Citizen)",
+          "u": "https://www.keysnews.com/business/hotel-room-revenue-reaches-1-1b-in-keys/article_12a25cae-3736-4f65-8423-826d1052c9fe.html"
+        }
+      ],
+      "es": {
+        "etiqueta": "TURISMO",
+        "titulo": "Los Cayos cierran el año con $1,100 millones en hoteles",
+        "bajada": "Más ingresos por habitación, más pasajeros en Key West y un impuesto de hospedaje que el condado ya mira con otros ojos.",
+        "toca": [
+          "Ingresos por habitaciones de hotel en el año fiscal 2026: unos $1,100 millones, 9.2% más.",
+          "El impuesto de hospedaje recaudó $63.7 millones, 2.6% más que el año anterior.",
+          "El aeropuerto de Key West movió más de 1.56 millones de pasajeros, 6.7% más."
+        ],
+        "cuerpo": [
+          "Los hoteles de los Cayos ingresaron unos $1,100 millones por habitaciones en el año fiscal 2026, un 9.2% más que el anterior, según el balance que difundió la oficina de turismo del condado, Visit Florida Keys & Key West, y que [publicó el Keys Citizen](https://www.keysnews.com/business/hotel-room-revenue-reaches-1-1b-in-keys/article_12a25cae-3736-4f65-8423-826d1052c9fe.html). El año fiscal terminó con un septiembre especialmente fuerte, indica el comunicado.",
+          "El impuesto de hospedaje, los cuatro centavos que el condado cobra por cada dólar de alojamiento, dejó $63.7 millones, unos $1.6 millones más que el año pasado. Y el Aeropuerto Internacional de Key West superó los 1.56 millones de pasajeros entre llegadas y salidas, un 6.7% más.",
+          "## Por qué importa ese impuesto",
+          "La recaudación crece justo cuando Monroe busca de dónde sacar el dinero que dejará de recibir por la Enmienda 3. Una de las ideas sobre la mesa es subir un 1% el impuesto de hospedaje, como contamos en [esta nota](https://miamimagicapp.com/noticias/monroe-impuesto-hospedaje-enmienda-3). Con estas cifras, cada punto del impuesto vale unos $16 millones al año.",
+          "Las cifras de ingresos vienen de la firma STR/CoStar y las del impuesto, de la recaudación del propio condado, precisa el comunicado. Es el balance de quien promueve el destino: dice cuánto entró, no cuánto costó atender a esos visitantes."
+        ]
+      },
+      "en": {
+        "etiqueta": "TOURISM",
+        "titulo": "The Keys Close the Year With $1.1 Billion in Hotel Revenue",
+        "bajada": "More room revenue, more passengers in Key West and a lodging tax the county is now looking at differently.",
+        "toca": [
+          "Hotel room revenue in fiscal year 2026: about $1.1 billion, up 9.2%.",
+          "The lodging tax brought in $63.7 million, 2.6% more than the year before.",
+          "Key West's airport handled more than 1.56 million passengers, up 6.7%."
+        ],
+        "cuerpo": [
+          "Hotels in the Keys took in about $1.1 billion in room revenue in fiscal year 2026, up 9.2% from the year before, according to the year-end summary released by the county's tourism office, Visit Florida Keys & Key West, and [published by the Keys Citizen](https://www.keysnews.com/business/hotel-room-revenue-reaches-1-1b-in-keys/article_12a25cae-3736-4f65-8423-826d1052c9fe.html). The fiscal year ended with a particularly strong September, the release says.",
+          "The lodging tax, the four cents the county charges on every dollar of accommodation, brought in $63.7 million, about $1.6 million more than last year. And Key West International Airport passed 1.56 million arriving and departing passengers, up 6.7%.",
+          "## Why That Tax Matters",
+          "Collections are growing just as Monroe looks for a way to replace the money it will stop receiving under Amendment 3. One idea on the table is raising the lodging tax by 1%, as we reported in [this story](https://miamimagicapp.com/news/monroe-impuesto-hospedaje-enmienda-3). At these figures, each point of the tax is worth about $16 million a year.",
+          "The revenue figures come from the firm STR/CoStar and the tax figures from the county's own collections, the release notes. It is the tally of the office that promotes the destination: it says how much came in, not what it cost to serve those visitors."
+        ]
+      },
+      "ultima": 5,
+      "arriba": 1
+    },
+    {
+      "id": "corte-suprema-deportaciones-terceros-paises-demandante-cubano",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-10",
+      "publicada": "2026-12-10T13:00:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-freedom-tower-desde-pamm.jpg",
+      "foto_mm": false,
+      "foto_pos": "50% 40%",
+      "foto_alt": "La Freedom Tower entre los edificios del downtown de Miami",
+      "foto_pie": "La Freedom Tower, en el downtown de Miami, donde se atendió a los refugiados cubanos en los años sesenta.",
+      "foto_pie_en": "The Freedom Tower, in downtown Miami, where Cuban refugees were processed in the 1960s.",
+      "fuentes": [
+        {
+          "n": "SCOTUSblog · El caso DHS v. D.V.D. y lo que alega cada parte",
+          "u": "https://www.scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/"
+        },
+        {
+          "n": "Roll Call · La audiencia del 9 de diciembre",
+          "u": "https://www.rollcall.com/2026/12/09/supreme-court-wrestles-with-trumps-deportations"
+        },
+        {
+          "n": "NewsNation · El demandante principal es cubano",
+          "u": "https://www.yahoo.com/news/us/articles/supreme-court-weigh-legality-third-110000878.html"
+        },
+        {
+          "n": "Associated Press (vía PBS News) · El caso de Yasmany Moreno de Armas",
+          "u": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump"
+        }
+      ],
+      "es": {
+        "etiqueta": "INMIGRACIÓN",
+        "titulo": "Un cubano lleva al Supremo las deportaciones a terceros países",
+        "bajada": "Los jueces oyeron el caso el 9 de diciembre. Mientras deciden, los vuelos siguen.",
+        "toca": [
+          "El caso se llama DHS v. D.V.D. y lo encabeza un cubano identificado solo por sus iniciales.",
+          "Se discute si alguien puede ser enviado a un país que no es el suyo sin aviso previo ni oportunidad de objetar.",
+          "Las deportaciones a terceros países continúan: la Corte lo permitió en septiembre.",
+          "El fallo se espera antes de que termine el período de la Corte, en junio."
+        ],
+        "cuerpo": [
+          "La Corte Suprema escuchó el miércoles 9 de diciembre los argumentos de un caso que en Miami se sigue de cerca: si el gobierno puede deportar a una persona a un país que no es el suyo, y que no figura en su orden de deportación, sin avisarle con tiempo ni dejarla objetar. El caso se llama Department of Homeland Security v. D.V.D., y D.V.D. son las iniciales del demandante principal, un cubano, [de acuerdo con NewsNation](https://www.yahoo.com/news/us/articles/supreme-court-weigh-legality-third-110000878.html).",
+          "Varios jueces se mostraron escépticos con la práctica, pero también reacios a pronunciarse sobre su legalidad, [resume Roll Call](https://www.rollcall.com/2026/12/09/supreme-court-wrestles-with-trumps-deportations). Brett Kavanaugh preguntó por qué los inmigrantes tienen solo 24 horas para plantear que temen ser torturados, y qué problema habría en darles 72. John Roberts expresó reparos a que los tribunales revisen decisiones diplomáticas del Ejecutivo. Neil Gorsuch sugirió un fallo más estrecho, que permita reclamar caso por caso y no en grupo, y Samuel Alito advirtió que los procesos podrían alargarse sin fin.",
+          "## Lo que dice cada parte",
+          "El gobierno, representado por el procurador general D. John Sauer, sostiene que la ley federal impide a los tribunales revisar estas decisiones, que las 24 horas de aviso son una cortesía y no una obligación, y que hasta una demora de 72 horas puede desbaratar un vuelo ya negociado con otro país. El abogado de los inmigrantes, Matthew Adams, respondió que la política abandona décadas de práctica, se apoya en garantías genéricas de otros gobiernos y no deja comprobar si la persona será enviada después a un lugar donde corra peligro, según el mismo medio.",
+          "El caso empezó en marzo de 2025 en un tribunal federal de Massachusetts. El juez Brian Murphy ordenó dar aviso por escrito del país de destino y una oportunidad real de objetar, y en febrero de 2026 anuló la política; el Primer Circuito lo respaldó en septiembre. El 29 de septiembre, la Corte Suprema dejó esa orden en suspenso mientras resuelve, con el voto en contra de las tres juezas nombradas por presidentes demócratas, [explica SCOTUSblog](https://www.scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/).",
+          "## Un nombre detrás del expediente",
+          "Entre las historias que rodean el caso está la de Yasmany Moreno de Armas, un cubano que llevaba 15 meses detenido cuando lo subieron a un avión con otros inmigrantes. Preguntó adónde iba y nadie le respondió hasta cinco horas después del despegue; hoy está en la República Centroafricana, en un lugar que describe como una prisión, [relata la agencia AP](https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump).",
+          "Los expedientes judiciales hablan de miles de personas enviadas a terceros países desde que empezó el segundo gobierno de Trump, indica Roll Call. La decisión se espera antes de que la Corte cierre su período, en junio."
+        ]
+      },
+      "en": {
+        "etiqueta": "IMMIGRATION",
+        "titulo": "A Cuban Takes Third-Country Deportations to the Supreme Court",
+        "bajada": "The justices heard the case on Dec. 9. While they decide, the flights continue.",
+        "toca": [
+          "The case is DHS v. D.V.D., and its lead plaintiff is a Cuban identified only by his initials.",
+          "At issue: whether someone can be sent to a country that is not their own without advance notice or a chance to object.",
+          "Third-country deportations continue: the Court allowed it in September.",
+          "A ruling is expected before the Court's term ends in June."
+        ],
+        "cuerpo": [
+          "The Supreme Court heard arguments on Wednesday, Dec. 9, in a case closely watched in Miami: whether the government can deport a person to a country that is not their own, and that is not named in their removal order, without timely notice or a chance to object. The case is Department of Homeland Security v. D.V.D., and D.V.D. are the initials of the lead plaintiff, a Cuban, [according to NewsNation](https://www.yahoo.com/news/us/articles/supreme-court-weigh-legality-third-110000878.html).",
+          "Several justices were skeptical of the practice, but also reluctant to rule on its legality, [Roll Call reports](https://www.rollcall.com/2026/12/09/supreme-court-wrestles-with-trumps-deportations). Brett Kavanaugh asked why immigrants get only 24 hours to raise a fear of torture, and what the problem would be with giving them 72. John Roberts voiced concern about courts second-guessing the executive on diplomatic matters. Neil Gorsuch suggested a narrower ruling that would allow challenges one by one rather than as a group, and Samuel Alito warned that proceedings could drag on indefinitely.",
+          "## What Each Side Says",
+          "The government, represented by Solicitor General D. John Sauer, argues that federal law bars courts from reviewing these decisions, that the 24-hour notice is a courtesy and not a requirement, and that even a 72-hour delay can derail a flight already negotiated with another country. The immigrants' lawyer, Matthew Adams, answered that the policy abandons decades of practice, relies on generic assurances from other governments and gives no way to check whether a person will later be sent on to a place where they face danger, according to the same outlet.",
+          "The case began in March 2025 in federal court in Massachusetts. Judge Brian Murphy ordered written notice of the destination country and a meaningful chance to object, and in February 2026 he struck down the policy; the 1st Circuit largely upheld him in September. On Sept. 29, the Supreme Court put that order on hold while it decides, over the dissent of the three justices appointed by Democratic presidents, [SCOTUSblog explains](https://www.scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/).",
+          "## A Name Behind the Docket",
+          "Among the stories surrounding the case is that of Yasmany Moreno de Armas, a Cuban who had been in custody for 15 months when he was put on a plane with other immigrants. He asked where he was going and no one answered until five hours into the flight; today he is in the Central African Republic, in a place he describes as a prison, [The Associated Press reports](https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump).",
+          "Court records show thousands of people sent to third countries since the second Trump administration began, Roll Call notes. A decision is expected before the Court's term ends in June."
+        ]
+      },
+      "ultima": 3,
+      "arriba": 2
+    },
+    {
       "id": "g20-quince-maneras-de-decir-bienvenidos",
       "scope": "miami",
       "tema": "cultura",
@@ -136,7 +335,7 @@
       "fecha": "2026-12-09",
       "publicada": "2026-12-09T22:52:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 5,
+      "ultima": 10,
       "foto": "mm-keys-largo-angles-park.jpg",
       "foto_pos": "50% 72%",
       "foto_alt": "Una silla de playa frente a la bahía en calma al atardecer, bajo una palma, en Key Largo",
@@ -212,7 +411,8 @@
           "## Mile 0 · Key West",
           "The trip ends on a pier. Every evening, Key West gathers at [Mallory Square](https://www.miamimagicapp.com/place/sunset-celebration-at-mallory-square) to applaud the sunset, among musicians, artisans and street performers."
         ]
-      }
+      },
+      "arriba": 2
     },
     {
       "id": "g20-doral-donde-comer-cerca-de-la-cumbre",
@@ -225,7 +425,7 @@
       "publicada": "2026-12-09T22:50:00-05:00",
       "autor": "Yolaxys Alvarez",
       "vence": "2026-12-15",
-      "ultima": 2,
+      "ultima": 8,
       "foto": "mm-doral-avion-palmas.jpg",
       "foto_alt": "Un avión desciende hacia el Aeropuerto Internacional de Miami sobre las palmas de Doral",
       "foto_pie": "Un avión en aproximación al Aeropuerto Internacional de Miami, visto desde Doral.",
@@ -351,8 +551,8 @@
           "The idea behind it all is practical: more places to fish and dive, and less pressure on natural coral reefs, as the [county program explains](https://www.monroecounty-fl.gov/1325)."
         ]
       },
-      "ultima": 2,
-      "arriba": 1
+      "ultima": 11,
+      "arriba": 3
     },
     {
       "id": "tesla-cybercab-miami-robotaxi-miami-beach",
@@ -427,7 +627,7 @@
           "Tesla isn't alone on Miami's streets: Waymo, Alphabet's self-driving company, opened its driverless rides to the public in the city in January, [the company announced](https://waymo.com/blog/2026/01/miami-your-waymo-ride-is-ready/)."
         ]
       },
-      "ultima": 1,
+      "ultima": 12,
       "actualizada": "2026-12-08T21:25:00-05:00"
     },
     {
@@ -501,7 +701,7 @@
           "Questions go to Javier Fernández at jfernandez@ermita.org or (305) 854-2404, ext. 106, and the Ermita posts updates on its [Instagram](https://www.instagram.com/ermitadelacaridadmiami/)."
         ]
       },
-      "ultima": 9,
+      "ultima": 21,
       "actualizada": "2026-12-08T20:58:00-05:00"
     },
     {
@@ -521,6 +721,18 @@
       "foto_pie_en": "Clear sky at Crandon Park, Key Biscayne.",
       "fuentes": [
         {
+          "n": "Servicio Nacional de Meteorología · Miami (10 dic)",
+          "u": "https://www.weather.gov/mfl/"
+        },
+        {
+          "n": "Servicio Nacional de Meteorología · Pronóstico por zonas, Miami-Dade",
+          "u": "https://forecast.weather.gov/MapClick.php?zoneid=FLZ074"
+        },
+        {
+          "n": "Servicio Nacional de Meteorología · Pronóstico marino de Key West (10 dic)",
+          "u": "https://www.ndbc.noaa.gov/data/Forecasts/FZUS52.KKEY.html"
+        },
+        {
           "n": "Servicio Nacional de Meteorología · Miami (8 dic)",
           "u": "https://forecast.weather.gov/product.php?site=NWS&issuedby=MFL&product=AFD&format=CI&version=2&glossary=1"
         },
@@ -532,42 +744,48 @@
       "es": {
         "etiqueta": "EL TIEMPO",
         "titulo": "Del calor récord a noches de 50 grados",
-        "bajada": "Un frente frío cruza el sur de Florida y los Cayos con brisa del norte y noches más frescas.",
+        "bajada": "El frente frío cruza el sur de Florida y los Cayos en la noche del jueves 10. El viernes amanece con brisa del norte y unos quince grados menos.",
         "toca": [
-          "El frente pasa el jueves 10, entre la tarde y la noche; pueden caer aguaceros.",
-          "El viernes es mal día para salir en bote: se esperan condiciones de aviso para embarcaciones pequeñas.",
-          "El fresco dura poco: el calor empieza a volver el domingo."
+          "El frente pasa el jueves 10 por la noche; antes pueden caer aguaceros aislados.",
+          "El viernes 11 la máxima en Miami se queda cerca de los 70 grados, y la noche baja a los 50 y tantos.",
+          "En el agua, mejor esperar: Key West prevé aviso para embarcaciones pequeñas desde la noche del jueves.",
+          "El fresco dura poco: el sábado vuelve a los 70 altos y el domingo a los 80."
         ],
         "cuerpo": [
-          "El calor de diciembre ya tiene fecha de salida. Un frente frío cruza el sur de Florida el jueves 10, entre la tarde y la noche, y detrás llega aire seco del continente. El sábado, las mínimas bajan a los 50 grados y las máximas se quedan en los 70 bajos.",
-          "El cambio llega después de varios días de récords: Miami, Fort Lauderdale y West Palm Beach empataron o rompieron marcas de calor esta semana, recoge el Servicio Nacional de Meteorología en su [discusión del pronóstico](https://forecast.weather.gov/product.php?site=NWS&issuedby=MFL&product=AFD&format=CI&version=2&glossary=1). Como el frente viene rápido y con poca humedad, sus meteorólogos no esperan tormentas fuertes ni lluvias intensas; la probabilidad de aguaceros sube a un 30 o 40 % el jueves por la tarde.",
+          "El calor de diciembre se despide el jueves 10. Un frente frío cruza el sur de Florida ese día, con aguaceros aislados por delante y brisa del suroeste, informa la oficina de Miami del [Servicio Nacional de Meteorología](https://www.weather.gov/mfl/). Detrás llega aire seco del continente: el viernes 11 el viento gira al norte, de 10 a 15 mph con ráfagas de hasta 25, y la máxima se queda en los 60 altos o 70 bajos, unos quince grados menos que el jueves, de acuerdo con su [pronóstico para Miami-Dade](https://forecast.weather.gov/MapClick.php?zoneid=FLZ074).",
+          "La noche del viernes es la más fresca, con mínimas en los 50 y tantos. El sábado 12 sale el sol y la temperatura sube a los 70 altos; el domingo ya ronda los 80, y por la noche regresa la humedad, con un 50 % de probabilidad de lluvia.",
+          "El cambio llega después de varios días de récords: Miami, Fort Lauderdale y West Palm Beach empataron o rompieron marcas de calor esta semana, según la [discusión del pronóstico](https://forecast.weather.gov/product.php?site=NWS&issuedby=MFL&product=AFD&format=CI&version=2&glossary=1) de la misma oficina.",
           "## En los Cayos",
-          "La oficina de Key West también espera el frente el jueves, probablemente seco, con brisa del noroeste que se refresca y temperaturas algo por debajo de lo normal el viernes y el sábado, según [su pronóstico](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). Hacia el final del fin de semana el viento gira al este y las temperaturas vuelven a lo normal.",
+          "En Key West, la máxima del jueves 10 ronda los 83 grados, y la del viernes baja a los 70 bajos, con brisa del norte. Para el agua, el [pronóstico marino](https://www.ndbc.noaa.gov/data/Forecasts/FZUS52.KKEY.html) de la oficina de Key West adelanta que probablemente haga falta un aviso para embarcaciones pequeñas desde la noche del jueves, en Florida Bay, el lado del golfo y Hawk Channel.",
           "## En el agua",
-          "El viernes es el día de quedarse en tierra. Las dos oficinas prevén condiciones de aviso para embarcaciones pequeñas desde el jueves, y en Miami el viento del norte sopla de 10 a 15 mph, con ráfagas de hasta 25. El sábado afloja y gira al este, buena noticia para los desfiles de botes de [la cartelera de la semana](https://miamimagicapp.com/noticias/cartelera-semana-8-14-diciembre-botes-cascanueces).",
-          "El invierno dura poco. A principios de la próxima semana la humedad regresa con otro frente que podría traer lluvias fuertes, aunque los detalles todavía no están claros."
+          "El viernes es día de quedarse en tierra, en Miami y en los Cayos. El sábado el viento afloja, buena noticia para los desfiles de botes de [la cartelera de la semana](https://miamimagicapp.com/noticias/cartelera-semana-8-14-diciembre-botes-cascanueces), aunque en Key West el suyo pasa a la noche siguiente si hay viento fuerte o lluvia.",
+          "El invierno dura poco. A principios de la próxima semana la humedad regresa con otro frente, y el pronóstico todavía puede cambiar."
         ]
       },
       "en": {
         "etiqueta": "WEATHER",
         "titulo": "From Record Heat to 50-Degree Nights",
-        "bajada": "A cold front crosses South Florida and the Keys, bringing a north breeze and cooler nights.",
+        "bajada": "The cold front crosses South Florida and the Keys on the night of Thursday the 10th. Friday dawns with a north breeze and about fifteen degrees cooler.",
         "toca": [
-          "The front passes Thursday the 10th, between afternoon and night; showers are possible.",
-          "Friday is a bad day to go out on a boat: small craft advisory conditions are expected.",
-          "The cool air won't last: the warmth starts coming back Sunday."
+          "The front passes Thursday night, Dec. 10; isolated showers are possible ahead of it.",
+          "On Friday the 11th, Miami's high stays near 70 degrees, and the night drops into the 50s.",
+          "On the water, better to wait: Key West expects a Small Craft Advisory starting Thursday night.",
+          "The cool-down is brief: Saturday is back in the upper 70s and Sunday in the 80s."
         ],
         "cuerpo": [
-          "December's heat finally has an exit date. A cold front crosses South Florida on Thursday the 10th, between afternoon and night, with dry continental air behind it. By Saturday, lows drop into the 50s and highs stay in the low 70s.",
-          "The change follows several days of records: Miami, Fort Lauderdale and West Palm Beach tied or broke heat marks this week, the National Weather Service notes in its [forecast discussion](https://forecast.weather.gov/product.php?site=NWS&issuedby=MFL&product=AFD&format=CI&version=2&glossary=1). Since the front is fast-moving and low on moisture, its forecasters don't expect strong storms or heavy rain; shower chances rise to 30 to 40% Thursday afternoon.",
+          "December's heat checks out on Thursday the 10th. A cold front crosses South Florida that day, with isolated showers ahead of it and a southwest breeze, says the Miami office of the [National Weather Service](https://www.weather.gov/mfl/). Dry continental air follows: on Friday the 11th the wind turns north, 10 to 15 mph with gusts up to 25, and the high stays in the upper 60s to low 70s, about fifteen degrees below Thursday, according to its [forecast for Miami-Dade](https://forecast.weather.gov/MapClick.php?zoneid=FLZ074).",
+          "Friday night is the coolest, with lows in the mid-50s. Saturday the 12th is sunny and back in the upper 70s; by Sunday it is near 80, and the humidity returns that night, with a 50% chance of rain.",
+          "The change comes after several days of records: Miami, Fort Lauderdale and West Palm Beach tied or broke heat marks this week, according to the same office's [forecast discussion](https://forecast.weather.gov/product.php?site=NWS&issuedby=MFL&product=AFD&format=CI&version=2&glossary=1).",
           "## In the Keys",
-          "The Key West office also expects the front on Thursday, likely dry, with freshening northwest breezes and temperatures slightly below normal Friday and Saturday, according to [its forecast](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). Toward the end of the weekend the wind turns east and temperatures return to normal.",
-          "## On the Water",
-          "Friday is a day to stay ashore. Both offices expect small craft advisory conditions starting Thursday, and in Miami north winds blow 10 to 15 mph with gusts up to 25. On Saturday they ease and turn east, good news for the boat parades in [this week's events roundup](https://miamimagicapp.com/noticias/cartelera-semana-8-14-diciembre-botes-cascanueces).",
-          "Winter won't last. Early next week, moisture returns with another front that could bring heavy rain, though the details are still unclear."
+          "In Key West, Thursday's high is near 83 degrees, and Friday's drops to the low 70s, with a north breeze. On the water, the Key West office's [marine forecast](https://www.ndbc.noaa.gov/data/Forecasts/FZUS52.KKEY.html) says a Small Craft Advisory will likely be required starting Thursday night, for Florida Bay, the Gulf side and Hawk Channel.",
+          "## On the water",
+          "Friday is a day to stay ashore, in Miami and in the Keys. On Saturday the wind eases, good news for the boat parades in [this week's listings](https://miamimagicapp.com/news/cartelera-semana-8-14-diciembre-botes-cascanueces), though in Key West the parade moves to the following night if there is strong wind or rain.",
+          "Winter is brief. Early next week the humidity returns with another front, and the forecast can still change."
         ]
       },
-      "ultima": 8
+      "ultima": 2,
+      "actualizada": "2026-12-10T13:00:00-05:00",
+      "arriba": 4
     },
     {
       "id": "cartelera-semana-8-14-diciembre-botes-cascanueces",
@@ -616,6 +834,14 @@
         {
           "n": "Casa Marina · Sands of the Season",
           "u": "https://casamarinaresort.com/event-calendar/sands-of-the-season-holiday-village/"
+        },
+        {
+          "n": "Ciudad de Miami Beach · Fiestas de fin de año",
+          "u": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/"
+        },
+        {
+          "n": "Keys Weekly · Reapertura de Aqua",
+          "u": "https://keysweekly.com/42/iconic-key-west-nightclub-reopens-under-original-owners-after-huge-renovation/"
         }
       ],
       "es": {
@@ -636,9 +862,11 @@
           "## En escena",
           "Gente de Zona trae su Isla Viva Tour al [Kaseya Center](https://www.kaseyacenter.com/news/detail/gente-de-zona-announce-isla-viva-tour-coming-to-kaseya-center) el viernes 11 a las 8 p.m. Ese mismo día, Miami City Ballet sube al Arsht el Cascanueces de Balanchine, que sigue hasta el 27 de diciembre, según la [programación del centro](https://www.arshtcenter.org/subscription-series/miami-city-ballet/miami-city-ballet-2026-27/). Del 11 al 13, Black Nativity cuenta la Navidad con gospel y danza en la misma casa.",
           "El sábado 12 trae dos planes sin costo. Sounds of Christmas reúne voces gospel del sur de Florida a las 7 p.m. en el Knight Concert Hall, con [reserva previa](https://www.arshtcenter.org/tickets/2026-2027/arsht-for-miami/sounds-of-christmas-a-south-florida-gospel-celebration/). A las 7:30 p.m., la New World Symphony proyecta su concierto WALLCAST en la pared del New World Center: en SoundScape Park no hace falta boleto, solo manta o silla. Más al norte, el pianista HAVASI toca esa noche en el Hard Rock Live de Hollywood.",
+          "En Ocean Drive, el Miami Beach Holiday Festival of Lights enciende Lummus Park el sábado 12 y el domingo 13, de 6 a 9 p.m., entre las calles 13 y 14, con orquesta en vivo y proyecciones sobre las fachadas; repite el fin de semana siguiente, anuncia [la ciudad](https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/).",
           "## Navidad para recorrer",
           "El miércoles 9, [Vizcaya](https://vizcaya.org/holiday) abre de noche, de 6:30 a 9:30, con manualidades navideñas, presentaciones en vivo y chocolate caliente, anuncia el museo. Siguen encendidos Christmas Wonderland en Tropical Park, Nights of Lights en Pinecrest Gardens, Zoo Lights en Zoo Miami y NightGarden en Fairchild, cada uno en noches seleccionadas. Y el sábado, de 10 a.m. a 3 p.m., el recorrido navideño de Miami Villagers abre casas privadas del sur de Coral Gables y Pinecrest.",
           "Key West tiene su propia lista. La villa de arena de [Casa Marina](https://casamarinaresort.com/event-calendar/sands-of-the-season-holiday-village/) se visita gratis hasta el 11 de enero, y el viernes el Custom House pone concierto y bazar navideño, también gratis, de 5 a 8 p.m. El sábado, Pigeon Key celebra su Holiday Spectacular de 1 a 9 p.m.; la entrada y el transporte a la isla conviene reservarlos antes. El domingo, la granja de animales del Sheriff, en Stock Island, abre vestida de Navidad de 1 a 3 p.m., sin costo.",
+          "Y Duval Street recupera una de sus pistas de baile: Aqua, en el 711, reabre el viernes 11 después de casi cinco meses de obras, con escenario, techo, pisos y barras nuevos y de vuelta en manos de su fundadora, Jill McDonald, [cuenta Keys Weekly](https://keysweekly.com/42/iconic-key-west-nightclub-reopens-under-original-owners-after-huge-renovation/).",
           "## En casa",
           "El HEAT recibe a los Cavaliers el jueves 10 a las 7:30 p.m. y a los Knicks el sábado 12 a las 8:30 p.m., en el Kaseya Center. Los Panthers juegan el jueves a las 7 p.m. contra Pittsburgh en Sunrise, y los Dolphins reciben a los Bears el domingo a la 1 p.m. en el Hard Rock Stadium.",
           "Para moverse el sábado por el oeste de la ciudad hay que contar con los puntos de control del G20 en Doral, que empiezan a las 8 a.m.; lo que cambia está en [esta nota](https://miamimagicapp.com/noticias/g20-doral-lo-que-cambia-en-la-ciudad).",
@@ -663,16 +891,19 @@
           "## On Stage",
           "Gente de Zona brings its Isla Viva Tour to [Kaseya Center](https://www.kaseyacenter.com/news/detail/gente-de-zona-announce-isla-viva-tour-coming-to-kaseya-center) on Friday the 11th at 8 p.m. That same day, Miami City Ballet opens George Balanchine's The Nutcracker at the Arsht, running through December 27, according to the [center's season](https://www.arshtcenter.org/subscription-series/miami-city-ballet/miami-city-ballet-2026-27/). From the 11th to the 13th, Black Nativity tells the Christmas story with gospel and dance in the same house.",
           "Saturday the 12th has two no-cost plans. Sounds of Christmas gathers South Florida gospel voices at 7 p.m. in the Knight Concert Hall, [with an RSVP](https://www.arshtcenter.org/tickets/2026-2027/arsht-for-miami/sounds-of-christmas-a-south-florida-gospel-celebration/). At 7:30 p.m., the New World Symphony projects its WALLCAST concert on the wall of the New World Center: no ticket needed in SoundScape Park, just a blanket or a chair. Farther north, pianist HAVASI plays Hard Rock Live in Hollywood that night.",
+          "On Ocean Drive, the Miami Beach Holiday Festival of Lights brightens Lummus Park on Saturday the 12th and Sunday the 13th, 6 to 9 p.m., between 13th and 14th streets, with a live orchestra and projections on the facades; it returns the following weekend, [the city announces](https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/).",
           "## Holiday Strolls",
           "On Wednesday the 9th, [Vizcaya](https://vizcaya.org/holiday) opens after dark, from 6:30 to 9:30, with holiday crafts, live performances and hot chocolate, the museum says. Christmas Wonderland at Tropical Park, Nights of Lights at Pinecrest Gardens, Zoo Lights at Zoo Miami and NightGarden at Fairchild stay lit on select nights. And on Saturday, from 10 a.m. to 3 p.m., the Miami Villagers holiday tour opens private homes in South Coral Gables and Pinecrest.",
           "Key West has its own list. The sand village at [Casa Marina](https://casamarinaresort.com/event-calendar/sands-of-the-season-holiday-village/) is free to visit through January 11, and on Friday the Custom House hosts a holiday concert and bazaar, also free, from 5 to 8 p.m. On Saturday, Pigeon Key holds its Holiday Spectacular from 1 to 9 p.m.; book admission and transport to the island ahead. On Sunday, the Sheriff's Animal Farm on Stock Island opens in holiday dress from 1 to 3 p.m., at no cost.",
+          "And Duval Street gets one of its dance floors back: Aqua, at 711, reopens Friday the 11th after nearly five months of work, with a new stage, roof, floors and bars and back in the hands of its founder, Jill McDonald, [Keys Weekly reports](https://keysweekly.com/42/iconic-key-west-nightclub-reopens-under-original-owners-after-huge-renovation/).",
           "## Home Games",
           "The HEAT hosts the Cavaliers on Thursday the 10th at 7:30 p.m. and the Knicks on Saturday the 12th at 8:30 p.m. at Kaseya Center. The Panthers face Pittsburgh on Thursday at 7 p.m. in Sunrise, and the Dolphins host the Bears on Sunday at 1 p.m. at Hard Rock Stadium.",
           "If you're heading through the west side of the city on Saturday, plan for the G20 checkpoints in Doral, which start at 8 a.m.; what changes is in [this story](https://miamimagicapp.com/noticias/g20-doral-lo-que-cambia-en-la-ciudad).",
           "Every plan, with its schedule and official link, in the [Agenda](https://miamimagicapp.com/events)."
         ]
       },
-      "ultima": 10
+      "ultima": 7,
+      "actualizada": "2026-12-10T13:00:00-05:00"
     },
     {
       "id": "nader-maestros-coleccion-wynwood",
@@ -765,8 +996,7 @@
           "All of it is free, on the same visit as [the record-setting Lam](/noticias/lam-ogue-orisa-wynwood). And about fifteen blocks north, the [Nader Sculpture Park](/lugar/nader-sculpture-park) takes the collection outdoors."
         ]
       },
-      "ultima": 6,
-      "arriba": 2,
+      "ultima": 18,
       "actualizada": "2026-12-08T19:20:00-05:00"
     },
     {
@@ -924,7 +1154,7 @@
           "Happy birthday to Lam, to his Villa del Undoso and to every sagüero, wherever they may be. And thank you to Gary Nader for bringing to Miami, with open doors, a painting that also holds the memory of that town."
         ]
       },
-      "ultima": 3,
+      "ultima": 15,
       "actualizada": "2026-12-09T00:01:00-05:00"
     },
     {
@@ -1000,7 +1230,7 @@
           "::img mm-wynwood-edificio-msg-plataformas.jpg|Artists on lifts, in front of a building painted top to bottom. Photo: Miami Magic"
         ]
       },
-      "ultima": 12
+      "ultima": 24
     },
     {
       "id": "wynwood-historia-de-fabrica-a-murales",
@@ -1082,7 +1312,7 @@
           "More than a century after that contest, the neighborhood keeps changing its skin. Every Art Week brings new signatures, like [the pink tiger Reda3sb painted on NW 26th Street](/noticias/wynwood-tigre-rosado-reda-mural-sin-nombre), and what is fresh today will someday be the background of another story."
         ]
       },
-      "ultima": 14
+      "ultima": 26
     },
     {
       "id": "piloto-la-habana-mylrea-desaparecido-everglades",
@@ -1100,6 +1330,14 @@
       "foto_pie_en": "Aerial view of Everglades National Park. File image: Adobe Stock.",
       "foto_mm": false,
       "fuentes": [
+        {
+          "n": "Keys Weekly · Dónde está el piloto y qué dicen las autoridades (10 de diciembre)",
+          "u": "https://keysweekly.com/42/off-the-radar-pilot-who-made-havanna-airdrop-lands-plane-in-the-everglades/"
+        },
+        {
+          "n": "WSVN · El capitán Mike Merritt cuenta cómo lo sacó del parque",
+          "u": "https://wsvn.com/news/local/miami-dade/fishing-boat-captain-shares-story-of-his-meeting-with-pilot-in-the-everglades-after-havana-flight-bringing-him-to-land/"
+        },
         {
           "n": "Miami Herald · Sheriff de Monroe, Rick Ramsay, citando a la FAA",
           "u": "https://www.yahoo.com/news/us/articles/pilot-flew-over-cuba-forced-181244886.html"
@@ -1124,14 +1362,19 @@
       "desarrollo": true,
       "es": {
         "etiqueta": "EVERGLADES",
-        "titulo": "Lo encontraron en los Everglades: «No estamos desaparecidos»",
-        "bajada": "Unos pescadores dieron con Steven Mylrea, su perro y su avioneta en una isla del parque. Él no quiere revelar dónde está.",
+        "titulo": "El piloto de La Habana salió de los Everglades en el bote de un guía",
+        "bajada": "Un capitán de Everglades City lo llevó a tierra con su perro. Las autoridades, que lo buscan en el parque, no lo han localizado.",
         "toca": [
-          "Mylrea apareció con vida en una isla del Parque Nacional Everglades, junto a su perro y su avioneta.",
-          "Por radio, le dijo a la Guardia Costera que no están desaparecidos, y no quiere dar su ubicación al parque.",
+          "Steven Mylrea salió del Parque Nacional Everglades el martes 8 de diciembre, en el bote de un guía de pesca.",
+          "Su paradero no se conoce; no se ha informado de cargos en su contra.",
+          "Cuba condenó el vuelo sobre La Habana y pidió que Estados Unidos y Canadá lo investiguen.",
           "Esta nota se actualiza aquí mismo cuando hablen las autoridades."
         ],
         "cuerpo": [
+          "Steven Mylrea ya no está en la isla donde lo encontraron. El martes 8 de diciembre, el capitán Mike Merritt, guía de pesca de Everglades City, le llevó combustible y una batería por el río, y esa tarde lo trajo a él y a su perro hasta su muelle. Allí los recogió un amigo, y salieron hacia un lugar a unas cuatro horas de camino para buscar una pieza de la avioneta, contó el propio Merritt a [WSVN](https://wsvn.com/news/local/miami-dade/fishing-boat-captain-shares-story-of-his-meeting-with-pilot-in-the-everglades-after-havana-flight-bringing-him-to-land/). El capitán dijo que avisó a la Guardia Costera y al parque, y que Mylrea pensaba volver para intentar despegar.",
+          "Las autoridades no lo han localizado. El Servicio de Parques Nacionales lo busca y lo supone escondido en los Everglades, mientras su cuenta de Facebook sigue transmitiendo desde la orilla de una isla, [reporta Keys Weekly](https://keysweekly.com/42/off-the-radar-pilot-who-made-havanna-airdrop-lands-plane-in-the-everglades/). No se ha informado de cargos. La oficina del sheriff de Monroe, que el lunes 7 lo daba por no localizado pero fuera de peligro, remite las preguntas sobre el vuelo a Cuba a la Oficina de Aduanas y Protección Fronteriza.",
+          "El caso ya es asunto de tres países. El Ministerio de Relaciones Exteriores de Cuba condenó el vuelo como una provocación y pidió que Estados Unidos y Canadá lo investiguen, y el gobierno canadiense dijo estar al tanto del incidente, que involucra a un ciudadano suyo y a una avioneta registrada en Canadá, según el mismo semanario.",
+          "## Cómo lo encontraron",
           "Un grupo de pescadores encontró a Steven Mylrea, a su perro Mexicali y a su avioneta en una isla dentro del Parque Nacional Everglades, y él mismo lo transmitió en vivo por Facebook. Los hombres le dieron comida y agua, y avisaron a las autoridades por radio. «No están desaparecidos», le respondió Mylrea a la Guardia Costera, [según el Miami Herald](https://www.yahoo.com/news/us/articles/livestream-shows-boaters-pilot-went-181730214.html).",
           "El canadiense, de 37 años, contó que la avioneta tiene daños en la puerta y en una ventana. No quiso decirle al parque dónde está porque, según él, eso lo pondría en peligro, y aseguró que ya buscó a alguien que se lleve a su perro. Durante la transmisión no dio su ubicación exacta: solo dijo que es un lugar seguro, [de acuerdo con CubaHeadlines](https://www.cubaheadlines.com/articles/347600).",
           "## Lo que se sabía antes",
@@ -1145,14 +1388,19 @@
       },
       "en": {
         "etiqueta": "EVERGLADES",
-        "titulo": "Found in the Everglades: \"They Are Not Missing\"",
-        "bajada": "Boaters came across Steven Mylrea, his dog and his plane on an island in the park. He won't reveal where he is.",
+        "titulo": "The Havana Pilot Left the Everglades on a Fishing Guide's Boat",
+        "bajada": "A captain from Everglades City brought him and his dog ashore. Authorities, who are searching the park, have not located him.",
         "toca": [
-          "Mylrea turned up alive on an island in Everglades National Park, with his dog and his plane.",
-          "By radio, he told the Coast Guard they are not missing, and he won't give his location to the park.",
+          "Steven Mylrea left Everglades National Park on Tuesday, Dec. 8, on a fishing guide's boat.",
+          "His whereabouts are unknown; no charges have been reported.",
+          "Cuba condemned the flight over Havana and asked the United States and Canada to investigate.",
           "This story is updated right here when authorities speak."
         ],
         "cuerpo": [
+          "Steven Mylrea is no longer on the island where he was found. On Tuesday, Dec. 8, Capt. Mike Merritt, a fishing guide from Everglades City, brought him fuel and a battery by river, and that afternoon carried him and his dog back to his dock. A friend picked them up there, and they left for a place about four hours away to look for a part for the plane, Merritt himself told [WSVN](https://wsvn.com/news/local/miami-dade/fishing-boat-captain-shares-story-of-his-meeting-with-pilot-in-the-everglades-after-havana-flight-bringing-him-to-land/). The captain said he notified the Coast Guard and the park, and that Mylrea planned to return and try to take off.",
+          "Authorities have not located him. The National Park Service is searching and presumes he is hiding in the Everglades, while his Facebook account keeps livestreaming from the shore of an island, [Keys Weekly reports](https://keysweekly.com/42/off-the-radar-pilot-who-made-havanna-airdrop-lands-plane-in-the-everglades/). No charges have been reported. The Monroe County Sheriff's Office, which on Monday the 7th listed him as unaccounted for but not believed to be in harm's way, refers questions about the Cuba flight to U.S. Customs and Border Protection.",
+          "The case now involves three countries. Cuba's Foreign Ministry condemned the flight as a provocation and asked the United States and Canada to investigate, and the Canadian government said it was aware of the incident, which involves one of its citizens and a Canadian-registered aircraft, according to the same weekly.",
+          "## How He Was Found",
           "A group of boaters found Steven Mylrea, his dog Mexicali and his plane on an island inside Everglades National Park, and he broadcast it live on Facebook. The men gave him food and water and alerted authorities by radio. \"They are not missing,\" Mylrea told the Coast Guard, [according to the Miami Herald](https://www.yahoo.com/news/us/articles/livestream-shows-boaters-pilot-went-181730214.html).",
           "The 37-year-old Canadian said the plane's door and a window are damaged. He declined to tell park officials where he is, saying it would put him in danger, and said he has arranged for someone to take his dog. During the broadcast he gave no exact location, saying only that it is a safe place, [according to CubaHeadlines](https://www.cubaheadlines.com/articles/347600).",
           "## What Was Known Before",
@@ -1164,8 +1412,8 @@
           "Friday's flight, in which he dropped leaflets over Havana, left from Summerland Key, in the Keys, and returned to the same airstrip. Mylrea was questioned by federal agents and released without charges. Homeland Security Investigations is looking into that first trip."
         ]
       },
-      "ultima": 4,
-      "actualizada": "2026-12-08T15:20:00-05:00"
+      "ultima": 6,
+      "actualizada": "2026-12-10T13:00:00-05:00"
     },
     {
       "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
@@ -1231,7 +1479,7 @@
           "The tiger sits on the sidewalk at NW 26th Street and N Miami Avenue, next to other pieces that several artists were painting at once on the same block."
         ]
       },
-      "ultima": 13,
+      "ultima": 25,
       "actualizada": "2026-12-06T21:15:00-05:00",
       "serie": "artweek"
     },
@@ -1303,7 +1551,7 @@
           "The answers about a particular home come from its permits and a licensed inspector."
         ]
       },
-      "ultima": 17
+      "ultima": 29
     },
     {
       "id": "seguro-inundacion-nfip-privado-regla-50",
@@ -1383,7 +1631,7 @@
           "Every policy and every property is its own case. What a particular one covers is in its contract, and the agent or the insurer can clarify it."
         ]
       },
-      "ultima": 21
+      "ultima": 33
     },
     {
       "id": "comprar-frente-a-un-canal-seawall-muelle-permisos",
@@ -1466,7 +1714,7 @@
           "Every property is its own case. The answers about a particular one are in its permits and, if needed, with an engineer or an attorney."
         ]
       },
-      "ultima": 22
+      "ultima": 34
     },
     {
       "id": "zona-ve-comprar-costa-oleaje-cayos-miami",
@@ -1553,7 +1801,7 @@
           "The zone is confirmed by address, not by neighborhood, because the line between AE and VE can run between two neighboring houses. And in an elevated home, anything enclosed or finished on the ground level deserves a separate look: in the Keys it can be [a problem you buy with the house](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
         ]
       },
-      "ultima": 23
+      "ultima": 35
     },
     {
       "id": "homestead-como-pedirlo-miami-dade-monroe",
@@ -1644,7 +1892,7 @@
           "Homestead also brings the cap on assessed value, explained in [the Save Our Homes story](https://miamimagicapp.com/noticias/save-our-homes-portabilidad). And how much the exemption is worth from 2027 is in [the Amendment 3 story](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
         ]
       },
-      "ultima": 24
+      "ultima": 36
     },
     {
       "id": "sirs-estudio-reservas-condominio-cuota",
@@ -1718,7 +1966,7 @@
           "Every building has its own numbers. What a particular owner will owe is answered by their association's study and, if needed, a condominium attorney."
         ]
       },
-      "ultima": 25
+      "ultima": 37
     },
     {
       "id": "fort-zachary-taylor-key-west-fuerte-playa",
@@ -1794,7 +2042,7 @@
           "The stone breakwaters draw tropical fish, so you can snorkel a few steps from shore, and gear is rented in the park. You can also fish from the jetty beside the shipping channel, with a license. There are tables and grills under the trees, showers, bike racks and an oceanfront café, the Cayo Hueso Café. Beach wheelchairs are lent free of charge, according to [the park's page](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
         ]
       },
-      "ultima": 19
+      "ultima": 31
     },
     {
       "id": "hemingway-casa-key-west-gatos",
@@ -1866,7 +2114,7 @@
           "::img fk-hemingway-casa-jardin.jpg|The house among the garden trees. Photo: State Archives of Florida, Florida Memory."
         ]
       },
-      "ultima": 26
+      "ultima": 38
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -1974,9 +2222,9 @@
           "::img fk-pigeon-key-trencito-puente-viejo.jpg|The visitor train on the old bridge, 2006. Photo: State Archives of Florida, Florida Memory."
         ]
       },
-      "arriba": 3,
+      "arriba": 5,
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 27
+      "ultima": 39
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -2186,8 +2434,7 @@
           "Miller, a longtime resident involved in village affairs since its founding, arrived with her own agenda: a special meeting to set the year's priorities, a finance committee for closer spending oversight, and she pulled six consent items totaling more than $4 million for public discussion. She said the eight candidates this year agreed on the essentials: the environment, spending and transparency."
         ]
       },
-      "arriba": 7,
-      "ultima": 34
+      "ultima": 46
     },
     {
       "hamaca": false,
@@ -2259,8 +2506,7 @@
           "Fully paid for by state and federal grants, the project is Islamorada's tenth major water-quality improvement, with more on the way."
         ]
       },
-      "arriba": 2,
-      "ultima": 7,
+      "ultima": 19,
       "actualizada": "2026-12-08T16:20:00-05:00"
     },
     {
@@ -2322,7 +2568,7 @@
         ]
       },
       "arriba": 4,
-      "ultima": 28
+      "ultima": 40
     },
     {
       "hamaca": false,
@@ -2452,8 +2698,7 @@
           "Veterinarian Doug Mader told the paper the sharp pieces perforated her intestines and the complications proved fatal. The aquarium said goodbye on Nov. 18 with a message that now leads its [home page](https://www.keywestaquarium.com/).",
           "Spike's death happened inside a tank, but at sea it happens every day: turtles mistake plastic for food, and five of the world's seven species swim in Florida waters. Sunglasses that slip off a boat, a dock or a railing can end the same way."
         ]
-      },
-      "arriba": 6
+      }
     },
     {
       "id": "opinion-balseros-velero-key-largo",
@@ -2532,7 +2777,7 @@
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
       },
-      "ultima": 29
+      "ultima": 41
     },
     {
       "hamaca": false,
@@ -2611,7 +2856,7 @@
         ]
       },
       "actualizada": "2026-12-05T17:25:00-05:00",
-      "ultima": 15
+      "ultima": 27
     },
     {
       "hamaca": false,
@@ -2675,8 +2920,7 @@
           "## The Golden Key awards",
           "The night's top honors went to David Cross and Edward Burns, for career achievement, and to costume designer Amy Roth, for her work on \"Paper Tiger.\""
         ]
-      },
-      "arriba": 5
+      }
     },
     {
       "hamaca": false,
@@ -2930,6 +3174,26 @@
       "foto_pie_en": "A plane on approach to Miami International Airport, over the Dolphin Expressway next to Doral.",
       "fuentes": [
         {
+          "n": "Ciudad de Doral · Cierres, escuelas y servicios (actualizado el 9 de diciembre)",
+          "u": "https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20"
+        },
+        {
+          "n": "Ciudad de Miami Beach · Se cancela el cierre de Collins Avenue",
+          "u": "https://www.miamibeachfl.gov/G20/"
+        },
+        {
+          "n": "CBS Miami · Ralph Cutié, director del aeropuerto, sobre las llegadas y las tres horas",
+          "u": "https://www.cbsnews.com/miami/news/g20-summit-delegations-arrive-miami-international-airport-delays-flight-restrictions-secret-service/"
+        },
+        {
+          "n": "WSVN · Cierres en el downtown y cerca de Vizcaya",
+          "u": "https://wsvn.com/news/us-world/miami-traffic-changes-g20/"
+        },
+        {
+          "n": "WSVN · Comunicado del distrito escolar: ocho escuelas con clases virtuales",
+          "u": "https://wsvn.com/news/local/miami-dade/mdcps-g20-summit-schedule/"
+        },
+        {
           "n": "Miami-Dade · Cumbre del G20 (transporte, obras, trabajo a distancia)",
           "u": "https://www.miamidade.gov/G20"
         },
@@ -2940,14 +3204,6 @@
         {
           "n": "Florida Highway Patrol · Cierre del Turnpike (anuncio del 1 de diciembre, vía WFLA News Radio)",
           "u": "https://wflanews.iheart.com/featured/florida-news/content/2026-12-01-g20-summit-to-close-70-miles-of-floridas-turnpike-in-december/"
-        },
-        {
-          "n": "Ciudad de Miami Beach · Cumbre del G20 (tráfico, estacionamiento y Beachwalk)",
-          "u": "https://www.miamibeachfl.gov/G20/"
-        },
-        {
-          "n": "Ciudad de Doral · Cumbre del G20 (avisos, escuelas, negocios)",
-          "u": "https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20"
         },
         {
           "n": "Ciudad de Doral · Doral Alerts",
@@ -2985,13 +3241,15 @@
       "es": {
         "etiqueta": "G20 EN DORAL",
         "titulo": "G20 en Doral: lo que cambia en tu calle, tu escuela y tu trabajo",
-        "bajada": "¿Vives o trabajas en Doral? Controles en las calles, clases en casa, un parque y una alcaldía cerrados: así cambia tu rutina esos días.",
+        "bajada": "Las delegaciones ya llegan. Controles en Doral desde el sábado, clases en casa, el Turnpike cerrado el lunes y un cambio de planes en Miami Beach.",
         "toca": [
           "Si puedes, trabaja desde casa el 14 y el 15: lo pidió la alcaldesa del condado.",
-          "Metrorail y Metromover funcionan normal; los autobuses de Doral y Miami Beach tendrán desvíos.",
+          "¿Vuelas del 10 al 16? El director del aeropuerto recomienda llegar al menos tres horas antes de la salida.",
+          "Metrorail y Metromover funcionan normal; los autobuses de Doral tendrán desvíos.",
           "El trolley de Doral se suspende; Freebee sigue.",
           "Turnpike cerrado el 14 de diciembre entre la SR 836 y Southern Boulevard: hacia el norte de 3:00 a 7:00 p.m.; hacia el sur de 9:00 p.m. a 1:00 a.m.",
-          "Miami Beach: del 10 al 16 de diciembre, Collins Avenue cerrada hacia el norte entre las calles 44 y 47, sin estacionamiento en ese tramo y con el Beachwalk cerrado.",
+          "Miami Beach canceló el cierre de Collins Avenue: la avenida y el Beachwalk siguen abiertos. Solo cierra el parqueo municipal de la 46 y Collins (P71), del sábado 12 al miércoles 16.",
+          "En el downtown ya hay calles cerradas junto al JW Marriott Marquis, hasta la mañana del jueves 17.",
           "Los retenes empiezan el sábado 12 de diciembre a las 8:00 a.m.; los días más fuertes son el 14 y el 15.",
           "Drones prohibidos sin autorización: habrá restricciones de vuelo sobre Miami-Dade, Broward y Palm Beach.",
           "La zona más afectada es la de la NW 36 Street y la NW 87 Avenue, junto al Trump National Doral.",
@@ -2999,6 +3257,7 @@
           "Lo que la cumbre mueve en la economía local, en [esta nota](https://miamimagicapp.com/noticias/g20-doral-puerta-de-carga-de-las-americas)."
         ],
         "cuerpo": [
+          "Las delegaciones del G20 empezaron a llegar el jueves 10 de diciembre al Aeropuerto Internacional de Miami, y con ellas empiezan las demoras. Son 34 delegaciones, algunas de más de 100 personas, en unos 80 aviones, [reporta CBS Miami](https://www.cbsnews.com/miami/news/g20-summit-delegations-arrive-miami-international-airport-delays-flight-restrictions-secret-service/). El aeropuerto solo tiene sitio en la rampa para 15 de esas naves: las demás dejan a sus pasajeros y se van a Homestead hasta que termine la cumbre, explicó su director, Ralph Cutié. Cada llegada trae una pausa temporal de vuelos comerciales, y como no se sabe cuánto dura cada una, Cutié recomendó a los viajeros llegar al menos tres horas antes de la salida.",
           "Los retenes en Doral empiezan el sábado 12 de diciembre a las 8:00 a.m. Así lo informaron las autoridades en la conferencia de prensa del 8 de diciembre. Antes de llegar a los controles del Servicio Secreto habrá un primer filtro de la policía de Doral: un agente solo pregunta adónde vas, sin pedir identificación. Quien tenga una razón legítima para estar dentro tendrá acceso, aseguró el jefe de la policía de Doral, Matt Castillo.",
           "Desde ese mismo sábado, los traslados de las delegaciones pueden afectar el tráfico en todo Miami-Dade, advirtió Michael Townsend, del Servicio Secreto. El cielo también se cierra: habrá restricciones temporales de vuelo sobre Miami-Dade, Broward y Palm Beach, para aviones y para drones, y volar un dron sin autorización puede traer sanciones. Los mapas de la zona restringida estarán en las páginas de la FAA y la TSA, según el [aviso de vuelo de la FAA](https://www.faasafety.gov/files/notices/2026/Nov/G20_Flight_Advisory_Final.pdf).",
           "La Policía de Miami pondrá más de 400 agentes, y unos diez hoteles dentro de la ciudad alojarán a jefes de Estado y delegaciones. Sobre las protestas, la sheriff de Miami-Dade y el jefe de Doral coincidieron: se respetará la libertad de expresión, pero no se tolerarán la violencia ni los daños a la propiedad. La zona para manifestarse, según la [ciudad de Doral](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/G20), está en el 6200 NW 87th Avenue, entre las calles 58 y 61. Preguntado por el papel de ICE, su portavoz explicó que se trata de un evento de seguridad y no de inmigración.",
@@ -3006,22 +3265,22 @@
           "En una conferencia de prensa previa, el 4 de diciembre, la alcaldesa de Miami-Dade, Daniella Levine Cava, pidió trabajar desde casa el 14 y el 15 a quien pueda, y anunció que el condado congelará esos dos días las obras en las vías que mantiene. El Metrorail y el Metromover funcionarán como siempre; los autobuses de Doral y Miami Beach tendrán desvíos y demoras, según la información del condado en [miamidade.gov/G20](https://www.miamidade.gov/G20).",
           "En Doral se suspende el trolley, aunque el servicio de Freebee sigue; el refugio de Animal Services deja de dar sus servicios habituales durante la cumbre, y el lunes 14, de 3:00 a 7:00 p.m., la NW 41 Street cierra entre la 94 Avenue y el Turnpike, anunció la alcaldesa de Doral, Christi Fraga.",
           "Alrededor del resort habrá dos anillos. El más cercano lo controla el Servicio Secreto, con acceso solo para quienes viven dentro, [según The Florida Press](https://www.thefloridapress.com/news/g20-summit-at-trump-national-doral-is-three-weeks-away-what-miami-dade-residents); por fuera, la policía de Doral tendrá controles más ligeros. Fraga aseguró que en esos puntos no se pedirá más documento que la identificación necesaria para llegar a un lugar, y el agente especial del Servicio Secreto Michael Townsend comparó la revisión con la de un aeropuerto, [recoge POLITICO](https://www.yahoo.com/news/us/articles/south-florida-finalizes-preparation-g20-191456580.html). Para las protestas se habilitará una «zona de la Primera Enmienda» en un terreno vacío cercano.",
-          "El aeropuerto también se prepara: unos 40 aviones con 19 delegaciones llegarán a Miami, y algunos quedarán estacionados en Homestead, según el director del Aeropuerto Internacional de Miami, Ralph Cutié, citado por [POLITICO](https://www.yahoo.com/news/us/articles/south-florida-finalizes-preparation-g20-191456580.html).",
           "## El cierre del Turnpike",
           "El cierre más grande ya tiene fecha y hora. El lunes 14 de diciembre, la Florida Highway Patrol cerrará unas 70 millas del Turnpike entre la SR 836 (Dolphin Expressway), en Miami-Dade, y Southern Boulevard, en Palm Beach: hacia el norte, de 3:00 a 7:00 p.m., y hacia el sur, de 9:00 p.m. a 1:00 a.m., [según anunció la patrulla](https://wflanews.iheart.com/featured/florida-news/content/2026-12-01-g20-summit-to-close-70-miles-of-floridas-turnpike-in-december/). Los horarios pueden cambiar según las necesidades de seguridad, advirtieron.",
-          "::img mm-g20-turnpike-mapa-pie-es.jpg|El cierre del Turnpike, los controles en Doral y el cierre de Collins Avenue en Miami Beach. Gráfico: Miami Magic, con datos de la Florida Highway Patrol y las ciudades de Doral y Miami Beach.",
-          "Las demás calles que se cerrarán no se publican de antemano. El Servicio Secreto, que dirige la seguridad porque la cumbre es un evento especial de seguridad nacional, no da a conocer las rutas de las caravanas, y la ciudad advierte que algunas medidas pueden anunciarse con poco aviso, [según The Florida Press](https://www.thefloridapress.com/news/g20-summit-at-trump-national-doral-is-three-weeks-away-what-miami-dade-residents). Lo que sí está dicho: desde el jueves 10 de diciembre puede haber cierres, desvíos, puntos de control y accesos restringidos, con el peor tráfico en la NW 87 Avenue y la NW 36 Street, [advierte la ciudad](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20). Los controles serán de inspección de vehículos, explicó un agente del Servicio Secreto en una reunión con vecinos el 4 de noviembre.",
+          "::img mm-g20-turnpike-mapa-pie-es.jpg|El cierre del Turnpike y los controles en Doral. Miami Beach canceló el cierre de Collins Avenue. Gráfico: Miami Magic, con datos de la Florida Highway Patrol y las ciudades de Doral y Miami Beach.",
+          "Los tramos de Doral ya están publicados. Del 12 al 16 de diciembre cierran la NW 36 Street entre la NW 94 Avenue y la cuadra 8400, la NW 87 Avenue entre la NW 58 Street y la NW 35 Lane, y la NW 41 Street entre la NW 87 Avenue y la cuadra 8400. Los puntos de control estarán solo en las zonas restringidas de la 87 Avenue y la 36 Street, y los vehículos comerciales tienen que pasar antes por una inspección en Doral Central Park, [detalla la ciudad](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20), que advierte que los horarios pueden cambiar. Las rutas de las caravanas, en cambio, no se publican: el Servicio Secreto, que dirige la seguridad porque la cumbre es un evento especial de seguridad nacional, no las da a conocer, y algunas medidas pueden anunciarse con poco aviso, [según The Florida Press](https://www.thefloridapress.com/news/g20-summit-at-trump-national-doral-is-three-weeks-away-what-miami-dade-residents).",
           "La sheriff de Miami-Dade, Rosie Cordero-Stutz, advirtió que este operativo no se parece al de un gran evento deportivo, porque se trata de proteger a jefes de Estado y de gobierno. El jefe de la policía de Doral, Matt Castillo, pidió a los negocios que dependen de empleados que viajan, de proveedores o de entregas preparar alternativas para el 14 y el 15, [recoge CiberCuba](https://en.cibercuba.com/noticias/2026-10-20-u1-e135253-s27061-nid343344-cierres-calles-escuelas-afectadas-teletrabajo-deben).",
           "::img mm-g20-doral-entrada.jpg|El acceso al resort, en el corazón del perímetro de seguridad. Foto: Yoel Rivero Marín / Miami Magic.",
           "## Parques, oficinas y trámites",
           "El Doral Central Park cierra al público del 11 al 16 de diciembre, y sus programas se mudan a otros parques cuando sea posible. El Government Center cierra del 14 al 16, con servicios a distancia donde se pueda; la policía de Doral sigue abierta todo el tiempo, [informa la ciudad](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20). El 14 y el 15 no habrá inspecciones municipales de obras, permisos ni zonificación, y el sábado 12 una actualización del sistema de permisos puede interrumpir por ratos el servicio en línea, de acuerdo con los avisos oficiales que reúne [CiberCuba](https://en.cibercuba.com/noticias/2026-11-30-u1-e129488-s27061-nid346998-g20-doral-guia-negocios-cierres-calles-restricciones).",
           "## Escuelas",
-          "Siete escuelas públicas tendrán clases virtuales el 14 y el 15: Eugenia B. Thomas K-8, J.C. Bermudez Doral Senior High, Dr. Rolando Espinosa K-8, John I. Smith K-8, Dr. Toni Bilbao Preparatory Academy, Andrea Castillo Preparatory Academy y Ronald W. Reagan/Doral Senior High. Las clases son en vivo, con asistencia y cámara encendida. Los autobuses pueden cambiar de ruta, los deportes y los programas antes y después de clase pueden suspenderse, y se pide evitar exámenes del 14 al 17. El distrito todavía evalúa el Air Base K-8 Center, [según la ciudad](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20).",
+          "Ya son ocho las escuelas públicas con clases virtuales el 14 y el 15. A las siete que lista la ciudad (Eugenia B. Thomas K-8, J.C. Bermudez Doral Senior High, Dr. Rolando Espinosa K-8, John I. Smith K-8, Dr. Toni Bilbao Preparatory Academy, Andrea Castillo Preparatory Academy y Ronald W. Reagan/Doral Senior High) el distrito escolar sumó el campus de Doral de School for Advanced Studies, y confirmó que el resto de las escuelas del condado mantiene su horario, [recoge WSVN](https://wsvn.com/news/local/miami-dade/mdcps-g20-summit-schedule/) de su comunicado. Las clases son en vivo, con asistencia y cámara encendida. Los autobuses pueden cambiar de ruta, los deportes y los programas antes y después de clase pueden suspenderse, y se pide evitar exámenes del 14 al 17. El distrito todavía evalúa el Air Base K-8 Center, [según la ciudad](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20).",
           "Entre las chárter y privadas, Downtown Doral Charter, Doral Academy, BridgePrep, Renaissance Charter Upper at Doral y Academir Charter East pasan a clases virtuales; Shelton Academy suspende las presenciales; DIAMS no tendrá clases, y Divine Savior Academy cierra toda la semana. Las autoridades locales pidieron al estado un tercer día de clases virtuales, porque las calles seguirán bloqueadas, contó la alcaldesa Christi Fraga a [POLITICO](https://www.yahoo.com/news/us/articles/doral-gears-g20-traffic-protests-213812430.html).",
           "## Trabajo y negocios",
           "La ciudad recomienda a los empleadores de la zona el trabajo remoto el 14 y el 15, y ofrece una carta modelo para que los empleados se la entreguen a su empresa. También pide planificar las entregas, y abrió un programa para presentar restaurantes, tiendas y servicios locales a las delegaciones, [indica su página](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20). No es una orden de cerrar: los negocios pueden abrir.",
           "## Más allá de Doral",
-          "En Miami Beach, del jueves 10 al miércoles 16 de diciembre se cierran todos los carriles hacia el norte de Collins Avenue entre las calles 44 y 47, y el tráfico en ambos sentidos pasa por los carriles hacia el sur. En ese tramo no se podrá estacionar en la calle, el parqueo municipal de la calle 46 y Collins (P71) no estará disponible y el Beachwalk también cierra, con un paso alterno para peatones, [detalla la ciudad](https://www.miamibeachfl.gov/G20/). Los trolleys gratis siguen, pero pueden cambiar de ruta en Collins, la calle 41 y Alton Road. Para recibir alertas, envía MBAlert al 888777.",
+          "Miami Beach dio marcha atrás. El cierre de los carriles hacia el norte de Collins Avenue entre las calles 44 y 47, anunciado para estos días, ya no se aplicará, y tampoco las restricciones para estacionar en ese tramo. El Beachwalk y Mid Beach Park siguen abiertos, y los trolleys mantienen sus rutas, [informa la ciudad](https://www.miamibeachfl.gov/G20/). Lo único que cierra es el parqueo municipal de la calle 46 y Collins (P71), del sábado 12 a las 6:00 a.m. al miércoles 16 a las 7:00 p.m.; quien tiene pase mensual entra después de una revisión. Para recibir alertas, envía MBAlert al 888777.",
+          "En el downtown de Miami ya hay calles cerradas alrededor del JW Marriott Marquis: la SE 2nd Avenue entre la SE 2nd Street y Biscayne Boulevard Way, la SE 3rd Street al oeste de la 2nd Avenue y el tramo de Biscayne Boulevard Way junto al hotel. Seguirán así hasta la mañana del jueves 17. El domingo 13 y el lunes 14 se esperan interrupciones en South Miami Avenue, entre la SW 32nd Road y Mercy Way, cerca de Vizcaya, [según WSVN](https://wsvn.com/news/us-world/miami-traffic-changes-g20/), que cita a las autoridades locales.",
           "La ciudad de Doral habilitó una zona para manifestaciones, y un grupo a favor de Ucrania ya pidió permiso para protestar, dijo Fraga a [POLITICO](https://www.yahoo.com/news/us/articles/doral-gears-g20-traffic-protests-213812430.html). Castillo advirtió que las protestas deben ser pacíficas: no se tolerarán la violencia ni los daños a la propiedad, según el mismo [reporte](https://en.cibercuba.com/noticias/2026-10-20-u1-e135253-s27061-nid343344-cierres-calles-escuelas-afectadas-teletrabajo-deben). Para quien vuele drones, conviene revisar esos días los avisos de la FAA, que suele restringir el espacio aéreo cuando hay jefes de Estado.",
           "¿Vienes de fuera? Busca hotel lejos de Doral: según la alcaldesa Christi Fraga, en la ciudad ya no quedan cuartos libres.",
           "La semana grande, además, no termina con la cumbre. El 16 y el 17 de diciembre, el America Business Forum [vuelve al Kaseya Center](https://www.kaseyacenter.com/news/detail/america-business-forum-announces-return-to-kaseya-center), en el downtown, con figuras de los negocios, la política y el deporte. En Doral, la cumbre cierra el 15. En el downtown, la semana sigue."
@@ -3030,13 +3289,15 @@
       "en": {
         "etiqueta": "G20 IN DORAL",
         "titulo": "G20 in Doral: what changes on your street, at your school and at work",
-        "bajada": "Live or work in Doral? Street checkpoints, classes from home, a park and city hall closed: how your routine changes those days.",
+        "bajada": "The delegations are arriving. Checkpoints in Doral from Saturday, classes at home, the Turnpike closed Monday and a change of plans in Miami Beach.",
         "toca": [
           "If you can, work from home on the 14th and 15th: the county mayor asked for it.",
-          "Metrorail and Metromover run normally; buses in Doral and Miami Beach will be detoured.",
+          "Flying Dec. 10–16? The airport director recommends arriving at least three hours before departure.",
+          "Metrorail and Metromover run normally; buses in Doral will be detoured.",
           "The Doral trolley is suspended; Freebee keeps running.",
           "Turnpike closed Dec. 14 between SR 836 and Southern Boulevard: northbound 3:00 to 7:00 p.m.; southbound 9:00 p.m. to 1:00 a.m.",
-          "Miami Beach: Dec. 10–16, northbound Collins Avenue closed between 44th and 47th streets, no parking on that stretch and the Beachwalk closed.",
+          "Miami Beach canceled the Collins Avenue closure: the avenue and the Beachwalk stay open. Only the municipal lot at 46th and Collins (P71) closes, from Saturday the 12th through Wednesday the 16th.",
+          "Downtown, streets next to the JW Marriott Marquis are already closed, through the morning of Thursday the 17th.",
           "Checkpoints begin Saturday, Dec. 12, at 8:00 a.m.; the heaviest days are Dec. 14 and 15.",
           "No drones without authorization: flight restrictions will cover Miami-Dade, Broward and Palm Beach.",
           "The most affected area is around NW 36th Street and NW 87th Avenue, next to Trump National Doral.",
@@ -3044,6 +3305,7 @@
           "What the summit means for the local economy, in [this story](https://miamimagicapp.com/news/g20-doral-puerta-de-carga-de-las-americas)."
         ],
         "cuerpo": [
+          "G20 delegations began landing at Miami International Airport on Thursday, Dec. 10, and the delays begin with them. There are 34 delegations, some with more than 100 people, on about 80 aircraft, [CBS Miami reports](https://www.cbsnews.com/miami/news/g20-summit-delegations-arrive-miami-international-airport-delays-flight-restrictions-secret-service/). The airport has ramp space for only 15 of those planes: the rest drop off their passengers and move to Homestead until the summit ends, said its director, Ralph Cutié. Each arrival brings a temporary pause in commercial flights, and because no one can say how long each will last, Cutié recommended that travelers arrive at least three hours before departure.",
           "Checkpoints in Doral begin Saturday, December 12, at 8:00 a.m., officials said at the December 8 press conference. Before reaching the Secret Service checkpoints, there will be a first filter by Doral police: an officer only asks where you are going, without asking for ID. Anyone with a legitimate reason to be inside will have access, said Doral Police Chief Matt Castillo.",
           "From that Saturday on, delegation movements may affect traffic across Miami-Dade, warned Michael Townsend of the Secret Service. The sky closes too: temporary flight restrictions will cover Miami-Dade, Broward and Palm Beach, for aircraft and drones, and flying a drone without authorization can bring penalties. Maps of the restricted area will be posted by the FAA and TSA, according to the [FAA flight advisory](https://www.faasafety.gov/files/notices/2026/Nov/G20_Flight_Advisory_Final.pdf).",
           "Miami Police will deploy more than 400 officers, and about ten hotels within the city will house heads of state and delegations. On protests, the Miami-Dade sheriff and the Doral chief agreed: free speech will be respected, but violence and property damage will not be tolerated. The protest area, according to the [City of Doral](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/G20), is at 6200 NW 87th Avenue, between 58th and 61st streets. Asked about ICE's role, its spokesperson said this is a security event, not an immigration one.",
@@ -3051,31 +3313,31 @@
           "The summit plan is now complete. At a December 4 press conference, Miami-Dade Mayor Daniella Levine Cava asked anyone who can to work from home on the 14th and 15th, and announced that the county will freeze work on the roads it maintains on those two days. Metrorail and Metromover will run as usual; buses in Doral and Miami Beach will face detours and delays, according to the county's information at [miamidade.gov/G20](https://www.miamidade.gov/G20).",
           "In Doral, the trolley is suspended, though Freebee keeps running; the Animal Services shelter halts its regular services during the summit, and on Monday the 14th, from 3 to 7 p.m., NW 41 Street closes between 94 Avenue and the Turnpike, Doral Mayor Christi Fraga announced.",
           "There will be two rings around the resort. The innermost is controlled by the Secret Service, with access only for people who live inside it, [according to The Florida Press](https://www.thefloridapress.com/news/g20-summit-at-trump-national-doral-is-three-weeks-away-what-miami-dade-residents); outside it, Doral police will run lighter checkpoints. Fraga said no document beyond the ID needed to reach a location will be requested, and Secret Service Special Agent Michael Townsend compared the screening to airport security, [POLITICO reports](https://www.yahoo.com/news/us/articles/south-florida-finalizes-preparation-g20-191456580.html). A \"First Amendment zone\" for protests will be set up on a nearby vacant lot.",
-          "The airport is getting ready too: about 40 aircraft carrying 19 delegations will arrive in Miami, and some will park in Homestead, said Miami International Airport CEO Ralph Cutié, as quoted by [POLITICO](https://www.yahoo.com/news/us/articles/south-florida-finalizes-preparation-g20-191456580.html).",
           "## The Turnpike closure",
           "The biggest closure now has a date and time. On Monday, Dec. 14, the Florida Highway Patrol will close about 70 miles of the Turnpike between SR 836 (Dolphin Expressway) in Miami-Dade and Southern Boulevard in Palm Beach: northbound from 3:00 to 7:00 p.m. and southbound from 9:00 p.m. to 1:00 a.m., [the patrol announced](https://wflanews.iheart.com/featured/florida-news/content/2026-12-01-g20-summit-to-close-70-miles-of-floridas-turnpike-in-december/). Times may change based on security needs, officials warned.",
-          "::img mm-g20-turnpike-mapa-pie-en.jpg|The Turnpike closure, the Doral checkpoints and the Collins Avenue closure in Miami Beach. Graphic: Miami Magic, with data from the Florida Highway Patrol and the cities of Doral and Miami Beach.",
-          "The other streets that will close are not published in advance. The Secret Service, which leads security because the summit is a National Special Security Event, does not release motorcade routes, and the city warns that some measures may be announced on short notice, [according to The Florida Press](https://www.thefloridapress.com/news/g20-summit-at-trump-national-doral-is-three-weeks-away-what-miami-dade-residents). What has been said: from Thursday, Dec. 10, there may be closures, detours, checkpoints and restricted access, with the worst traffic on NW 87th Avenue and NW 36th Street, [the city warns](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20). The checkpoints will be vehicle inspections, a Secret Service agent explained at a residents' meeting on Nov. 4.",
+          "::img mm-g20-turnpike-mapa-pie-en.jpg|The Turnpike closure and the Doral checkpoints. Miami Beach canceled the Collins Avenue closure. Graphic: Miami Magic, with data from the Florida Highway Patrol and the cities of Doral and Miami Beach.",
+          "The Doral segments are now public. From Dec. 12 to 16, NW 36th Street closes between NW 94th Avenue and the 8400 block, NW 87th Avenue between NW 58th Street and NW 35th Lane, and NW 41st Street between NW 87th Avenue and the 8400 block. Checkpoints will stand only at the restricted areas along 87th Avenue and 36th Street, and commercial vehicles must first go through an inspection at Doral Central Park, [the city says](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20), warning that times may change. Motorcade routes, however, are not published: the Secret Service, which leads security because the summit is a National Special Security Event, does not release them, and some measures may be announced on short notice, [according to The Florida Press](https://www.thefloridapress.com/news/g20-summit-at-trump-national-doral-is-three-weeks-away-what-miami-dade-residents).",
           "Miami-Dade Sheriff Rosie Cordero-Stutz warned that this operation is nothing like the one for a major sporting event, because it means protecting heads of state and government. Doral Police Chief Matt Castillo asked businesses that depend on commuting employees, suppliers or deliveries to plan alternatives for Dec. 14 and 15, [CiberCuba reports](https://en.cibercuba.com/noticias/2026-10-20-u1-e135253-s27061-nid343344-cierres-calles-escuelas-afectadas-teletrabajo-deben).",
           "::img mm-g20-doral-entrada.jpg|The road into the resort, at the heart of the security perimeter. Photo: Yoel Rivero Marín / Miami Magic.",
           "## Parks, offices and permits",
           "Doral Central Park closes to the public Dec. 11 to 16, and its programs move to other parks where possible. The Government Center closes Dec. 14 to 16, with services offered remotely where possible; the Doral Police Department stays open throughout, [the city says](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20). On Dec. 14 and 15 there will be no city inspections for construction, permits or zoning, and on Saturday, Dec. 12, an update to the permit system may briefly interrupt online service, according to the official notices compiled by [CiberCuba](https://en.cibercuba.com/noticias/2026-11-30-u1-e129488-s27061-nid346998-g20-doral-guia-negocios-cierres-calles-restricciones).",
           "## Schools",
-          "Seven public schools will hold virtual classes on Dec. 14 and 15: Eugenia B. Thomas K-8, J.C. Bermudez Doral Senior High, Dr. Rolando Espinosa K-8, John I. Smith K-8, Dr. Toni Bilbao Preparatory Academy, Andrea Castillo Preparatory Academy and Ronald W. Reagan/Doral Senior High. Classes are live, with attendance taken and cameras on. Bus routes may change, sports and before- and after-school programs may be canceled, and schools are asked to avoid testing Dec. 14 to 17. The district is still evaluating Air Base K-8 Center, [according to the city](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20).",
+          "Eight public schools now hold virtual classes on Dec. 14 and 15. To the seven the city lists (Eugenia B. Thomas K-8, J.C. Bermudez Doral Senior High, Dr. Rolando Espinosa K-8, John I. Smith K-8, Dr. Toni Bilbao Preparatory Academy, Andrea Castillo Preparatory Academy and Ronald W. Reagan/Doral Senior High) the school district added the Doral campus of School for Advanced Studies, and it confirmed that every other school in the county keeps its regular schedule, [WSVN reports](https://wsvn.com/news/local/miami-dade/mdcps-g20-summit-schedule/) from its statement. Classes are live, with attendance taken and cameras on. Bus routes may change, sports and before- and after-school programs may be canceled, and schools are asked to avoid testing Dec. 14 to 17. The district is still evaluating Air Base K-8 Center, [according to the city](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20).",
           "Among charter and private schools, Downtown Doral Charter, Doral Academy, BridgePrep, Renaissance Charter Upper at Doral and Academir Charter East switch to virtual classes; Shelton Academy suspends in-person classes; DIAMS will have no classes, and Divine Savior Academy closes for the whole week. Local officials have asked the state for a third virtual day because roads will still be blocked, Mayor Christi Fraga told [POLITICO](https://www.yahoo.com/news/us/articles/doral-gears-g20-traffic-protests-213812430.html).",
           "## Work and business",
           "The city recommends that employers in the area allow remote work on Dec. 14 and 15, and offers a template letter employees can give their employers. It also asks businesses to plan deliveries, and it opened a program to present local restaurants, shops and services to the delegations, [its page says](https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20). It is not an order to close: businesses can stay open.",
           "## Beyond Doral",
-          "In Miami Beach, from Thursday, Dec. 10, through Wednesday, Dec. 16, all northbound lanes of Collins Avenue between 44th and 47th streets close, and traffic in both directions shifts to the southbound lanes. There is no street parking on that stretch, the municipal lot at 46th Street and Collins (P71) is unavailable and the Beachwalk closes too, with an alternate path for pedestrians, [the city says](https://www.miamibeachfl.gov/G20/). The free trolleys keep running but may be rerouted on Collins, 41st Street and Alton Road. For alerts, text MBAlert to 888777.",
+          "Miami Beach reversed course. The closure of the northbound lanes of Collins Avenue between 44th and 47th streets, announced for these days, will no longer take place, and neither will the parking restrictions on that stretch. The Beachwalk and Mid Beach Park stay open, and the trolleys keep their routes, [the city says](https://www.miamibeachfl.gov/G20/). The only closure is the municipal lot at 46th Street and Collins (P71), from Saturday the 12th at 6:00 a.m. to Wednesday the 16th at 7:00 p.m.; monthly pass holders get in after a security check. For alerts, text MBAlert to 888777.",
+          "In downtown Miami, streets around the JW Marriott Marquis are already closed: SE 2nd Avenue between SE 2nd Street and Biscayne Boulevard Way, SE 3rd Street west of 2nd Avenue, and the stretch of Biscayne Boulevard Way next to the hotel. They stay that way through the morning of Thursday the 17th. On Sunday the 13th and Monday the 14th, disruptions are expected on South Miami Avenue between SW 32nd Road and Mercy Way, near Vizcaya, [according to WSVN](https://wsvn.com/news/us-world/miami-traffic-changes-g20/), which cites local authorities.",
           "Doral set up a zone for demonstrations, and a pro-Ukraine group has already requested a permit to protest, Fraga told [POLITICO](https://www.yahoo.com/news/us/articles/doral-gears-g20-traffic-protests-213812430.html). Castillo warned that protests must be peaceful: violence and property damage will not be tolerated, according to the same [report](https://en.cibercuba.com/noticias/2026-10-20-u1-e135253-s27061-nid343344-cierres-calles-escuelas-afectadas-teletrabajo-deben). Drone pilots should check FAA notices those days, since the agency usually restricts airspace when heads of state are present.",
           "Coming from out of town? Look for a hotel outside Doral: according to Mayor Christi Fraga, there are no rooms left in the city.",
           "The big week doesn't end with the summit, either. On Dec. 16 and 17, the America Business Forum [returns to the Kaseya Center](https://www.kaseyacenter.com/news/detail/america-business-forum-announces-return-to-kaseya-center), downtown, with figures from business, politics and sports. In Doral, the summit wraps up on the 15th. Downtown, the week goes on."
         ]
       },
-      "actualizada": "2026-12-08T15:05:00-05:00",
+      "actualizada": "2026-12-10T13:00:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true,
-      "ultima": 11
+      "ultima": 23
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -3093,6 +3355,10 @@
       "foto_pie": "Brickell de noche, desde la bahía.",
       "foto_pie_en": "Brickell at night, from the bay.",
       "fuentes": [
+        {
+          "n": "Agencia dpa · El Kremlin confirma que Putin envía a Lavrov (4 de diciembre)",
+          "u": "https://www.yahoo.com/news/politics/articles/kremlin-confirms-putin-send-lavrov-174840323.html"
+        },
         {
           "n": "The Rio Times · La lista de participantes del G20 en Miami (30 de octubre de 2026)",
           "u": "https://www.riotimesonline.com/us-drops-south-africa-from-g20-invites/"
@@ -3137,18 +3403,18 @@
       "es": {
         "etiqueta": "G20 EN DORAL",
         "titulo": "Quién se sienta a la mesa del G20 en Doral",
-        "bajada": "Un país nuevo en la mesa, uno que se queda fuera, una invitación sin respuesta y una agenda corta.",
+        "bajada": "Un país nuevo en la mesa, uno que se queda fuera, un presidente que manda a su canciller y una agenda corta.",
         "toca": [
           "La cumbre es el 14 y el 15 de diciembre en el Trump National Doral.",
           "Sudáfrica, miembro del grupo, no fue invitada; Polonia ocupa un lugar en la mesa.",
-          "Vladimir Putin está invitado, pero su asistencia no está confirmada.",
+          "Vladimir Putin no viene: el canciller Serguéi Lavrov encabeza la delegación rusa.",
           "Lo que significa la cumbre para la economía de Miami, en [esta nota](https://miamimagicapp.com/noticias/g20-doral-puerta-de-carga-de-las-americas)."
         ],
         "cuerpo": [
           "La mesa del G20 en Doral ya tiene lista. El sitio oficial de la presidencia estadounidense registra 19 países participantes, la Unión Europea y la Unión Africana, más 12 invitados, [según The Rio Times](https://www.riotimesonline.com/us-drops-south-africa-from-g20-invites/), que revisó la página el 30 de octubre. Entre esos invitados figuran España, Noruega, Catar y Singapur.",
           "En la lista hay un cambio que no tiene precedente: Sudáfrica, miembro del grupo, no está. El presidente Donald Trump anunció en noviembre de 2025 que no la invitaría, después de que el gobierno sudafricano se negó a entregar la presidencia del grupo a un funcionario de rango menor de la embajada estadounidense, [contó el Daily Maverick](https://dailymaverick.co.za/article/sa-not-invited-to-first-g20-meeting-in-us-this-month). Pretoria respondió que se quedaría fuera este año y volvería cuando el Reino Unido asuma la presidencia, [según eNCA](https://www.enca.com/business/south-africa-prepared-take-break-g20-after-us-ban).",
           "Su silla la ocupa, en cierto modo, Polonia. El secretario de Estado, Marco Rubio, escribió que el país, que vivió detrás de la Cortina de Hierro y hoy está entre las 20 mayores economías del mundo, se unirá al G20 para ocupar el lugar que le corresponde, [recogió The Guardian Nigeria](https://guardian.ng/news/g20-u-s-replaces-safrica-with-poland-for-2026-summit/). El presidente polaco, Karol Nawrocki, irá a Miami, confirmó su jefe de política internacional a [Notes from Poland](https://notesfrompoland.com/2026/09/26/polish-president-doesnt-like-trump-inviting-putin-to-g20-but-will-still-attend-summit).",
-          "La gran pregunta tiene nombre propio. Rubio confirmó el 23 de septiembre que Vladimir Putin está invitado. El presidente ruso no ha dicho si viene, y no asiste en persona a una cumbre del G20 desde Osaka, en 2019, [señala The Rio Times](https://www.riotimesonline.com/g20-heads-to-miami-without-atlanta-consensus/).",
+          "La gran pregunta ya tiene respuesta: Vladimir Putin no vendrá a Doral. El canciller Serguéi Lavrov encabezará la delegación rusa, dijo el viernes 4 de diciembre el portavoz del Kremlin, Dmitri Peskov, a la agencia Interfax, [según la agencia dpa](https://www.yahoo.com/news/politics/articles/kremlin-confirms-putin-send-lavrov-174840323.html). Horas antes, el presidente Donald Trump había adelantado que no lo esperaba. Rubio había confirmado la invitación el 23 de septiembre, y Putin no asiste en persona a una cumbre del G20 desde Osaka, en 2019, [señala The Rio Times](https://www.riotimesonline.com/g20-heads-to-miami-without-atlanta-consensus/).",
           "## De qué van a hablar",
           "La agenda es más corta que en otros años. Estados Unidos fijó tres prioridades: quitar cargas regulatorias, asegurar cadenas de energía asequibles y confiables, y abrir paso a nuevas tecnologías, [resume Brookings](https://www.brookings.edu/projects/informal-t20-harnessing-knowledge-and-continuity-for-better-policymaking/). El trabajo se organizó en cuatro grupos, que suman un comercio que Washington define como justo, recíproco y equilibrado, [de acuerdo con el Instituto Lowy](https://www.lowyinstitute.org/the-interpreter/the-g20-under-trump-the-impact-of-a-leaner-agenda). Temas como el cambio climático, la deuda, el desarrollo y la desigualdad quedaron fuera, [observa el Council on Foreign Relations](https://www.cfr.org/articles/us-g20-presidency-narrow-agenda-2026).",
           "El camino hasta Doral pasó por varias ciudades del país. En Houston, en septiembre, los ministros de Energía acordaron cuatro compromisos, entre ellos el acceso de los hogares a la energía; en Chapel Hill, los de Innovación firmaron los llamados Principios de Carolina para las tecnologías emergentes, [detalla el Instituto Lowy](https://www.lowyinstitute.org/the-interpreter/the-g20-under-trump-the-impact-of-a-leaner-agenda). Los cancilleres, reunidos en Atlanta a finales de octubre, no lograron un texto común. \"Tenemos guerras en curso, y participantes de esas guerras alrededor de la mesa\", explicó Rubio, [citado por The Rio Times](https://www.riotimesonline.com/g20-heads-to-miami-without-atlanta-consensus/).",
@@ -3158,18 +3424,18 @@
       "en": {
         "etiqueta": "G20 IN DORAL",
         "titulo": "Who sits at the G20 table in Doral",
-        "bajada": "A new country at the table, one left out, an invitation still unanswered and a short agenda.",
+        "bajada": "A new country at the table, one left out, a president who sends his foreign minister and a short agenda.",
         "toca": [
           "The summit is Dec. 14 and 15 at Trump National Doral.",
           "South Africa, a member of the group, was not invited; Poland takes a seat at the table.",
-          "Vladimir Putin is invited, but his attendance has not been confirmed.",
+          "Vladimir Putin is not coming: Foreign Minister Sergey Lavrov leads the Russian delegation.",
           "What the summit means for Miami's economy, in [this story](https://miamimagicapp.com/news/g20-doral-puerta-de-carga-de-las-americas)."
         ],
         "cuerpo": [
           "The G20 table in Doral now has its list. The official site of the U.S. presidency shows 19 participating countries, the European Union and the African Union, plus 12 invited guests, [according to The Rio Times](https://www.riotimesonline.com/us-drops-south-africa-from-g20-invites/), which reviewed the page on Oct. 30. Spain, Norway, Qatar and Singapore are among the guests.",
           "The list carries a change without precedent: South Africa, a member of the group, is not on it. President Donald Trump announced in November 2025 that he would not invite it, after the South African government refused to hand the group's presidency to a junior official from the U.S. embassy, [the Daily Maverick reported](https://dailymaverick.co.za/article/sa-not-invited-to-first-g20-meeting-in-us-this-month). Pretoria said it would sit out this year and return when the United Kingdom takes over the presidency, [according to eNCA](https://www.enca.com/business/south-africa-prepared-take-break-g20-after-us-ban).",
           "In a way, Poland takes its chair. Secretary of State Marco Rubio wrote that the country, once trapped behind the Iron Curtain and now among the world's 20 largest economies, will join the G20 to assume its rightful place, [The Guardian Nigeria reported](https://guardian.ng/news/g20-u-s-replaces-safrica-with-poland-for-2026-summit/). Polish President Karol Nawrocki is going to Miami, his chief foreign policy aide confirmed to [Notes from Poland](https://notesfrompoland.com/2026/09/26/polish-president-doesnt-like-trump-inviting-putin-to-g20-but-will-still-attend-summit).",
-          "The big question has a name. Rubio confirmed on Sept. 23 that Vladimir Putin is invited. The Russian president has not said whether he will come, and he has not attended a G20 summit in person since Osaka in 2019, [The Rio Times notes](https://www.riotimesonline.com/g20-heads-to-miami-without-atlanta-consensus/).",
+          "The big question now has an answer: Vladimir Putin will not come to Doral. Foreign Minister Sergey Lavrov will lead the Russian delegation, Kremlin spokesman Dmitry Peskov told the Interfax agency on Friday, Dec. 4, [according to the dpa news agency](https://www.yahoo.com/news/politics/articles/kremlin-confirms-putin-send-lavrov-174840323.html). Hours earlier, President Donald Trump had said he did not expect him. Rubio had confirmed the invitation on Sept. 23, and Putin has not attended a G20 summit in person since Osaka in 2019, [The Rio Times notes](https://www.riotimesonline.com/g20-heads-to-miami-without-atlanta-consensus/).",
           "## What they will talk about",
           "The agenda is shorter than in other years. The United States set three priorities: removing regulatory burdens, securing affordable and reliable energy supply chains, and opening the way for new technologies, [Brookings sums up](https://www.brookings.edu/projects/informal-t20-harnessing-knowledge-and-continuity-for-better-policymaking/). The work was organized into four groups, which add trade that Washington calls fair, reciprocal and balanced, [according to the Lowy Institute](https://www.lowyinstitute.org/the-interpreter/the-g20-under-trump-the-impact-of-a-leaner-agenda). Issues such as climate change, debt, development and inequality were left out, [the Council on Foreign Relations observes](https://www.cfr.org/articles/us-g20-presidency-narrow-agenda-2026).",
           "The road to Doral ran through several U.S. cities. In Houston, in September, energy ministers agreed on four outcomes, including household access to energy; in Chapel Hill, innovation ministers signed the so-called Carolina Principles for emerging technologies, [the Lowy Institute details](https://www.lowyinstitute.org/the-interpreter/the-g20-under-trump-the-impact-of-a-leaner-agenda). The foreign ministers, meeting in Atlanta in late October, did not reach a common text. \"We have wars going on, and we have participants in those wars around the table,\" Rubio explained, [as quoted by The Rio Times](https://www.riotimesonline.com/g20-heads-to-miami-without-atlanta-consensus/).",
@@ -3177,7 +3443,9 @@
         ]
       },
       "foto_mm": false,
-      "arriba": 1
+      "arriba": 1,
+      "actualizada": "2026-12-10T13:00:00-05:00",
+      "ultima": 1
     },
     {
       "id": "g20-doral-puerta-de-carga-de-las-americas",
@@ -3335,7 +3603,7 @@
       },
       "foto_pos": "50% 60%",
       "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 20
+      "ultima": 32
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -3408,7 +3676,7 @@
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
       },
-      "ultima": 33
+      "ultima": 45
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -3503,7 +3771,7 @@
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
       },
-      "ultima": 37
+      "ultima": 49
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -8382,7 +8650,7 @@
           "Dos días después de la votación, en la conferencia regional del clima en Fort Lauderdale, funcionarios locales advirtieron que también peligran las obras contra inundaciones; [un análisis estatal](https://www.wlrn.org/government-politics/2026-11-05/voters-face-rude-awakening-in-wake-of-amendment-3-passage) proyecta para Miami-Dade $3,500 millones menos en cinco años.",
           "En ese mismo reportaje hablan las dos orillas. La representante republicana Monique Miller, que impulsó un recorte de impuestos en la Legislatura, comparó a los gobiernos locales con una familia que pierde un ingreso y tiene que sentarse a ajustar, tras años de presupuestos que crecieron con el valor de las propiedades. Jeff Kottkamp, presidente de Florida TaxWatch, advirtió del riesgo contrario: que quien esperaba ahorrar $2,000 descubra en dos años que su condado subió cargos e impuestos y el ahorro se quedó en $50.",
           "## Lo que viene",
-          "DeSantis quiere una sesión especial antes de dejar el cargo para fijar cómo se aplica y limitar que los gobiernos locales compensen con otros impuestos y cargos. Los próximos líderes de la Legislatura no tienen prisa: el senador Jim Boyd, que presidirá el Senado, [dijo el jueves 12](https://www.tallahassee.com/story/news/state/2026/11/12/desantis-pushes-florida-property-tax-session-before-exit/92711190007/) que el asunto puede esperar a enero y que el gobernador electo, Byron Donalds, debe opinar. Donalds asume el 5 de enero, cuatro días después de que la enmienda entre en vigor."
+          "No habrá sesión especial. El gobernador Ron DeSantis dijo el 2 de diciembre que la convocaría ese mismo mes si dependiera solo de él, pero aceptó la decisión de los legisladores de esperar, [recoge el Florida Keys Free Press](https://www.keysnews.com/flkeysfreepress/news/state/desantis-touts-property-tax-framework-but-backs-off-special-session/article_e0879094-6ea3-4627-9f25-b91a02c2cbb4.html). Las reglas para aplicar la enmienda, y los límites a que los gobiernos locales compensen con otros impuestos y cargos, quedan para la sesión ordinaria, que empieza el 2 de marzo. Los nuevos líderes de la Legislatura ya habían avisado que no tenían prisa: el senador Jim Boyd, que presidirá el Senado, [dijo el 12 de noviembre](https://www.tallahassee.com/story/news/state/2026/11/12/desantis-pushes-florida-property-tax-session-before-exit/92711190007/) que el asunto podía esperar y que el gobernador electo, Byron Donalds, debía opinar. Donalds asume el 5 de enero, cuatro días después de que la enmienda entre en vigor."
         ]
       },
       "en": {
@@ -8414,10 +8682,14 @@
           "Two days after the vote, at the regional climate conference in Fort Lauderdale, local officials warned that flood-control work is also at risk; [a state analysis](https://www.wlrn.org/government-politics/2026-11-05/voters-face-rude-awakening-in-wake-of-amendment-3-passage) projects $3.5 billion less for Miami-Dade over five years.",
           "Both sides speak in that same report. Republican Rep. Monique Miller, who sponsored a property tax cut in the Legislature, compared local governments to a family that loses an income and has to sit down and adjust, after years of budgets that grew with property values. Jeff Kottkamp, president of Florida TaxWatch, warned of the opposite risk: that someone expecting to save $2,000 finds out in two years that their county raised fees and taxes and the savings came to $50.",
           "## What comes next",
-          "DeSantis wants a special session before he leaves office to set how it is applied and to limit local governments from making up the money with other taxes and fees. The Legislature's incoming leaders are in no hurry: Sen. Jim Boyd, who will preside over the Senate, [said Thursday, Nov. 12](https://www.tallahassee.com/story/news/state/2026/11/12/desantis-pushes-florida-property-tax-session-before-exit/92711190007/) that the matter can wait until January and that Gov.-elect Byron Donalds should have a say. Donalds takes office Jan. 5, four days after the amendment takes effect."
+          "There will be no special session. Gov. Ron DeSantis said on Dec. 2 that he would call one that same month if it were up to him alone, but he accepted lawmakers' decision to wait, [the Florida Keys Free Press reports](https://www.keysnews.com/flkeysfreepress/news/state/desantis-touts-property-tax-framework-but-backs-off-special-session/article_e0879094-6ea3-4627-9f25-b91a02c2cbb4.html). The rules for applying the amendment, and the limits on local governments making up the money with other taxes and fees, are left for the regular session, which starts March 2. The Legislature's incoming leaders had already said they were in no hurry: Sen. Jim Boyd, who will preside over the Senate, [said on Nov. 12](https://www.tallahassee.com/story/news/state/2026/11/12/desantis-pushes-florida-property-tax-session-before-exit/92711190007/) that the matter could wait and that Gov.-elect Byron Donalds should have a say. Donalds takes office Jan. 5, four days after the amendment takes effect."
         ]
       },
       "fuentes": [
+        {
+          "n": "Florida Keys Free Press · DeSantis descarta la sesión especial (2 de diciembre)",
+          "u": "https://www.keysnews.com/flkeysfreepress/news/state/desantis-touts-property-tax-framework-but-backs-off-special-session/article_e0879094-6ea3-4627-9f25-b91a02c2cbb4.html"
+        },
         {
           "n": "Miami Herald · La alcaldesa y el hueco de $586 millones, 3 de diciembre de 2026",
           "u": "https://www.yahoo.com/news/politics/articles/miami-dade-faces-almost-600m-100500271.html"
@@ -8474,7 +8746,7 @@
         "es": "El mercado de casas en Miami, en la app",
         "en": "Miami's housing market, in the app"
       },
-      "actualizada": "2026-12-04T11:05:00-05:00"
+      "actualizada": "2026-12-10T13:00:00-05:00"
     },
     {
       "id": "faa-parada-nacional-vuelos-13-noviembre",
@@ -8777,7 +9049,7 @@
       ],
       "actualizada": "2026-12-08T22:25:00-05:00",
       "desarrollo": false,
-      "ultima": 5
+      "ultima": 17
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -10756,7 +11028,7 @@
         }
       ],
       "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 36
+      "ultima": 48
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -12366,8 +12638,8 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 32,
-      "arriba": 3
+      "ultima": 44,
+      "arriba": 5
     },
     {
       "id": "manaties-noviembre-botes-despacio",
@@ -12627,7 +12899,7 @@
         }
       ],
       "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 35
+      "ultima": 47
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -13631,7 +13903,7 @@
         }
       ],
       "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 30
+      "ultima": 42
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -14010,7 +14282,7 @@
           "What anyone can join are the free activities that start at the store: wellness walks and 5K runs with its runners club, led by the brand's own trainers."
         ]
       },
-      "ultima": 18
+      "ultima": 30
     },
     {
       "id": "resaca-riesgo-alto-playas-miami-4-diciembre",
@@ -14068,7 +14340,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-09T22:55:00-05:00",
+  "updated_at": "2026-12-10T13:00:00-05:00",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…).",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
 }
