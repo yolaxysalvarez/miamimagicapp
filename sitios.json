@@ -1,7 +1,7 @@
 {
  "_como_usar": "Este archivo cambia los lugares de la guía sin pasar por Apple. Funciona por id: si el id YA EXISTE, corrige solo los campos que pongas y el resto se queda igual; si el id es NUEVO y lleva \"name\", AÑADE el lugar a su sección; \"active\": false lo quita de la guía sin borrarlo de aquí. Sube el archivo a GitHub y lo ven iPhone, Android y web la próxima vez que se abra la app. Cambia 'updated' cada vez.",
  "updated": "2026-12-09",
- "_campos": "Los más usados: photo_url (el video de YouTube de la ficha), hrs y hrs_es (horario), addr (dirección), price ($ a $$$$), link (sitio web), desc y desc_es (la descripción), pnote y pnote_es (el aviso en amarillo). Solo para lugares nuevos: zone (little-havana, brickell, south-beach…), photo (fotos/….jpg para la tarjeta) y top (true = sale primero).",
+ "_campos": "Los más usados: photo_url (el video de YouTube de la ficha), hrs y hrs_es (horario), addr (dirección), price ($ a $$$$), link (sitio web), desc y desc_es (la descripción), pnote y pnote_es (el aviso en amarillo). Solo para lugares nuevos: zone (little-havana, brickell, south-beach…), photo (fotos/….jpg para la tarjeta) y top (true = sale primero). Foto que no es del lugar: ilus (true = la tarjeta lleva el rótulo \"Foto ilustrativa\"; se usa cuando la foto es de un plato parecido, no del restaurante) y photo_src (de dónde salió, solo para nosotros). area_photo (\"Downtown\") pone el rótulo \"Foto de la zona\".",
  "_secciones": "restaurantes, hoteles, noche, playas, museos, lugares, teatros, parques, compras, cafes, ninos, galerias, excursiones, conciertos, estadios, botes, lujo, cruceros, cines, aeropuertos",
  "_app": {
   "ios": "2.1",
@@ -750,13 +750,14 @@
    "hrs_es": "Almuerzo todos los días 12–2:45 PM · Cena Dom–Mié 5–11 PM · Jue–Sáb 5 PM–12 AM",
    "link": "https://www.cotekoreansteakhouse.com/",
    "zone": "design-district",
-   "photo": "fotos/mm-design-district-domo-noche.jpg",
-   "area_photo": "Design District",
+   "photo": "fotos/mm-ilus-r108-parrilla-coreana.jpg",
    "desc": "Korean barbecue meets the American steakhouse at the entrance to the Design District. Simon Kim brought the concept from New York: every table has its own smokeless grill, the servers cook the cuts for you, and the beef ages in a room you can see from the dining room. It is listed in the Michelin Guide.",
    "desc_es": "La parrilla coreana se cruza con el steakhouse americano en la entrada del Design District. Simon Kim trajo el concepto desde Nueva York: cada mesa tiene su propia parrilla sin humo, los meseros cocinan los cortes por ti y la carne madura en un cuarto que se ve desde el salón. Figura en la Guía Michelin.",
    "pnote": "Reservations by phone at (305) 434-4668, daily from 12 to 10 PM.",
    "pnote_es": "Reservas por teléfono al (305) 434-4668, todos los días de 12 a 10 PM.",
-   "pro": false
+   "pro": false,
+   "ilus": true,
+   "photo_src": "https://unsplash.com/photos/xk3er6C7oWM · Daniel · Unsplash"
   },
   "r109": {
    "name": "Bali Café",
@@ -778,13 +779,14 @@
    "hrs": "Mon–Sat 12–9:30 PM · Closed Sun",
    "hrs_es": "Lun–Sáb 12–9:30 PM · Cierra Dom",
    "zone": "downtown",
-   "photo": "fotos/mm-downtown-freedom-tower.jpg",
-   "area_photo": "Downtown",
+   "photo": "fotos/mm-ilus-r109-nasi-goreng.jpg",
    "desc": "A small Indonesian dining room in the middle of downtown, with about 30 seats and barong masks on the walls. Regulars order the nasi goreng special, which comes with chicken and beef stewed in coconut milk, the beef rendang, or the rijsttafel, a meal of several small courses. There is a sushi list too.",
    "desc_es": "Un pequeño comedor indonesio en pleno downtown, con unos 30 asientos y máscaras barong en las paredes. Los habituales piden el nasi goreng especial, que llega con pollo y res guisados en leche de coco, el rendang de res o el rijsttafel, una comida de varios platos pequeños. También hay carta de sushi.",
    "pnote": "Cash only: bring bills. No reservations; confirm hours at (305) 358-5751.",
    "pnote_es": "Solo aceptan efectivo: lleva billetes. No toman reservas; confirma el horario al (305) 358-5751.",
-   "pro": false
+   "pro": false,
+   "ilus": true,
+   "photo_src": "https://unsplash.com/photos/EdX2lJKAPWM · R Eris · Unsplash"
   },
   "r110": {
    "name": "Hell's Kitchen Miami",
@@ -808,13 +810,14 @@
    "hrs_es": "Dom–Jue 11:45 AM–3 PM y 5–10 PM · Vie–Sáb 11:45 AM–3 PM y 5–11 PM",
    "link": "https://gordonramsayhellskitchen.com/miami/",
    "zone": "downtown",
-   "photo": "fotos/mm-rio-miami-puente.jpg",
-   "area_photo": "Downtown",
+   "photo": "fotos/mm-ilus-r110-beef-wellington.jpg",
    "desc": "Gordon Ramsay's restaurant from the TV show, on the north bank of the Miami River. Two floors, two bars and an open kitchen split into the red and blue teams, just like on screen. The classics are here: beef Wellington, pan-seared scallops, lobster risotto and sticky toffee pudding.",
    "desc_es": "El restaurante de Gordon Ramsay inspirado en su programa de televisión, en la orilla norte del río Miami. Dos pisos, dos bares y una cocina abierta dividida en los equipos rojo y azul, igual que en pantalla. Están los clásicos: beef Wellington, vieiras selladas, risotto de langosta y sticky toffee pudding.",
    "pnote": "It closes between lunch and dinner, from 3 to 5 PM. Book ahead on weekends.",
    "pnote_es": "Cierra entre el almuerzo y la cena, de 3 a 5 PM. Reserva con tiempo los fines de semana.",
-   "pro": false
+   "pro": false,
+   "ilus": true,
+   "photo_src": "https://unsplash.com/photos/Lf2dvyS-d2E · Loija Nguyen · Unsplash"
   },
   "r111": {
    "name": "Fritz & Franz Bierhaus",
@@ -839,13 +842,14 @@
    "hrs_es": "Mar–Jue 11 AM–11 PM · Vie 11 AM–12 AM · Sáb 9 AM–12 AM · Dom 9 AM–11 PM · Cierra Lun",
    "link": "https://www.bierhaus.cc/",
    "zone": "coral-gables",
-   "photo": "fotos/mm-miracle-mile-letrero.jpg",
-   "area_photo": "Coral Gables",
+   "photo": "fotos/mm-ilus-r111-codillo-cerveza.jpg",
    "desc": "An Austrian and German beer hall that has poured in Coral Gables for more than two decades. Long red-and-white checkered tables, indoors and out, German and Austrian beers on tap, sausage platters, roast pork and goulash. On match days it fills with fans of the German, Swiss and Austrian national teams.",
    "desc_es": "Una cervecería austriaca y alemana que lleva más de dos décadas sirviendo en Coral Gables. Mesas largas de cuadros rojos y blancos, adentro y afuera, cervezas alemanas y austriacas de barril, platos de salchichas, cerdo asado y gulash. Los días de partido se llena con los fanáticos de las selecciones de Alemania, Suiza y Austria.",
    "pnote": "It opens at 9 AM on weekends. Closed on Mondays.",
    "pnote_es": "Los fines de semana abre desde las 9 AM. Cierra los lunes.",
-   "pro": false
+   "pro": false,
+   "ilus": true,
+   "photo_src": "https://unsplash.com/photos/9JNsMz9R7iQ · sofia lyu · Unsplash"
   },
   "r112": {
    "name": "Awash Ethiopian Restaurant",
@@ -869,13 +873,14 @@
    "hrs_es": "Mar–Dom 12–10 PM · Cierra Lun",
    "link": "https://awashmiami.com/",
    "zone": "other",
-   "photo": "fotos/mm-hard-rock-stadium-techo.jpg",
-   "area_photo": "Miami Gardens",
+   "photo": "fotos/mm-ilus-r112-injera.jpg",
    "desc": "A family-run Ethiopian restaurant in Miami Gardens, opened in 2017 by Fouad and Ekka Wassel and named after the Awash River. Stews of chicken, beef and vegetables arrive on injera, the sourdough flatbread you tear and use to scoop. The platters let you taste several dishes at once, and the coffee is roasted, ground and poured in three rounds from a clay jebena.",
    "desc_es": "Un restaurante etíope familiar en Miami Gardens, abierto en 2017 por Fouad y Ekka Wassel, con el nombre del río Awash. Los guisos de pollo, res y vegetales llegan sobre injera, el pan plano de masa madre que se parte con la mano y sirve de cuchara. Las bandejas permiten probar varios platos a la vez, y el café se tuesta, se muele y se sirve en tres rondas desde una jebena de barro.",
    "pnote": "You eat with your hands, using the injera. First time? Order a platter to share.",
    "pnote_es": "Se come con las manos, usando la injera. ¿Primera vez? Pide una bandeja para compartir.",
-   "pro": false
+   "pro": false,
+   "ilus": true,
+   "photo_src": "https://unsplash.com/photos/Hd27ljXm2tY · yoseph hailu · Unsplash"
   },
   "r113": {
    "name": "Sufrat Mediterranean Grill",
@@ -899,13 +904,14 @@
    "hrs_es": "Dom–Jue 12–10 PM · Vie–Sáb 12 PM–12 AM",
    "link": "https://www.opentable.com/r/sufrat-mediterranean-grill-doral",
    "zone": "other",
-   "photo": "fotos/mm-doral-avion-palmas.jpg",
-   "area_photo": "Doral",
+   "photo": "fotos/mm-ilus-r113-kebab-hummus.jpg",
    "desc": "Sufrat means \"table\" in Arabic, and the Altillawi brothers set theirs with the Jordanian recipes they grew up on. In Downtown Doral that means hummus and baba ghanoush, kibbeh, shawarma, grilled meats to share and baklava to finish, with options for vegetarians.",
    "desc_es": "Sufrat quiere decir «mesa» en árabe, y los hermanos Altillawi sirven la suya con las recetas jordanas con las que crecieron. En Downtown Doral eso se traduce en hummus y baba ghanoush, kibbeh, shawarma, carnes a la parrilla para compartir y baklava de cierre, con opciones para vegetarianos.",
    "pnote": "There is a second Miami-Dade location at 1570 Alton Rd, Miami Beach.",
    "pnote_es": "Tiene otro local en Miami-Dade: 1570 Alton Rd, Miami Beach.",
-   "pro": false
+   "pro": false,
+   "ilus": true,
+   "photo_src": "https://unsplash.com/photos/0gSpvtwdKuk · Husien Bisky · Unsplash"
   }
  },
  "hoteles": {

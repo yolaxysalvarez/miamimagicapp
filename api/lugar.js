@@ -35,6 +35,7 @@ function aplica(e, o) {
   if (o.addr) e.addr = o.addr;
   if (o.link && /^https?:/.test(o.link) && !/google\.com\/maps/.test(o.link)) e.web = o.link;
   if (o.photo) e.f = o.photo; else if (Array.isArray(o.photos) && o.photos[0] && !e.f) e.f = o.photos[0];
+  if (o.ilus) e.ilus = true;
   if (o.active === false) e._off = true;
   return e;
 }
@@ -79,6 +80,7 @@ a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
 .hero{position:relative;overflow:hidden;border-radius:22px;background:#0E1B30;height:min(64vh,560px);min-height:360px}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,16,32,.06) 30%,rgba(8,16,32,.52) 62%,rgba(8,16,32,.9) 100%)}
+.hero .ilus{position:absolute;left:14px;top:14px;z-index:2;font:700 11.5px var(--dm);letter-spacing:.1em;text-transform:uppercase;color:#fff;background:rgba(8,23,46,.6);padding:5px 9px;border-radius:4px}
 .hero .tx{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:30px 34px 30px;color:#fff}
 .kick{font-family:var(--bb);font-size:17px;letter-spacing:.24em;color:var(--gold-l);display:flex;align-items:center;gap:12px}
 .kick::before{content:"";width:34px;height:3px;border-radius:2px;background:var(--gold-l)}
@@ -222,7 +224,7 @@ export default async function handler(req, res) {
     rel = rel.slice(0, 4);
     const body = '<main class="w">'
       + '<nav class="crumb" aria-label="' + T('Ruta', 'Breadcrumb') + '"><a href="/">MIAMI MAGIC</a><s>›</s><a href="' + hub + '">' + T('LUGARES', 'PLACES') + '</a><s>›</s><a href="' + hub + '#' + e.sec + '">' + esc(secN(e.sec).toUpperCase()) + '</a></nav>'
-      + '<section class="hero"><img src="' + esc(img) + '" alt="' + esc(nombre) + '" fetchpriority="high"><div class="tx"><div class="kick' + (e.keys ? ' ky' : '') + '">' + esc(k.toUpperCase()) + '</div><h1>' + esc(nombre) + '</h1>'
+      + '<section class="hero"><img src="' + esc(img) + '" alt="' + esc(e.ilus ? T('Foto ilustrativa', 'Illustrative photo') + ' · ' + k : nombre) + '" fetchpriority="high">' + (e.ilus ? '<span class="ilus">' + T('Foto ilustrativa', 'Illustrative photo') + '</span>' : '') + '<div class="tx"><div class="kick' + (e.keys ? ' ky' : '') + '">' + esc(k.toUpperCase()) + '</div><h1>' + esc(nombre) + '</h1>'
       + (donde(e) ? '<div class="zona">' + ico('pin') + '<span>' + esc(donde(e)) + '</span></div>' : '') + '</div></section>'
       + '<div class="grid"><article><p class="lead">' + esc(lead) + '</p>' + (resto ? '<p class="body">' + esc(resto) + '</p>' : '')
       + (P(e.note) ? '<div class="box"><h2>' + T('LO QUE CONVIENE SABER', 'GOOD TO KNOW') + '</h2><p>' + esc(P(e.note)) + '</p></div>' : '')
@@ -236,6 +238,7 @@ export default async function handler(req, res) {
     const title = corto(nombre + ' · ' + k + (donde(e) && !e.keys ? T(' en ', ' in ') + donde(e) : (e.town ? ' · ' + e.town : '')), 58) + ' · Miami Magic';
     const desc = corto(d, 158);
     const lugar = { '@context': 'https://schema.org', '@type': TIPO_LD[e.type] || 'TouristAttraction', name: nombre, description: d, image: abs(img), url: SITE + url(e) };
+    if (e.ilus) delete lugar.image; // una foto ilustrativa no se le presenta a Google como la foto del lugar
     if (e.addr || e.town) lugar.address = { '@type': 'PostalAddress', streetAddress: e.addr || undefined, addressLocality: e.town || (e.keys ? 'Florida Keys' : 'Miami'), addressRegion: 'FL', addressCountry: 'US' };
     if (e.ll) lugar.geo = { '@type': 'GeoCoordinates', latitude: e.ll[0], longitude: e.ll[1] };
     if (e.web) lugar.sameAs = e.web;
