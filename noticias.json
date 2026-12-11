@@ -4486,7 +4486,8 @@
         ]
       },
       "foto_pos": "35% 42%",
-      "actualizada": "2026-12-05T15:26:00-05:00"
+      "actualizada": "2026-12-05T15:26:00-05:00",
+      "aviso_vence": true
     },
     {
       "id": "semana-del-arte-con-ninos-gratis",
@@ -4556,7 +4557,8 @@
           "- Puppets on Lincoln Road: Marcel Dzama's installation at 434 Lincoln Road, with puppets and a chess room, opens Dec. 3 and 4, free with advance RSVP, according to the same guide.",
           "More art with no ticket, in [what to see for free](https://miamimagicapp.com/news/art-basel-arte-gratis-playa); and the routes, in [how to get around](https://miamimagicapp.com/news/semana-del-arte-como-moverse-taxi-acuatico-shuttles)."
         ]
-      }
+      },
+      "aviso_vence": true
     },
     {
       "id": "semana-del-arte-fuera-de-la-playa-museos-wynwood",
@@ -4568,7 +4570,6 @@
       "fecha": "2026-11-27",
       "publicada": "2026-11-27T11:33:18-05:00",
       "autor": "Yolaxys Alvarez",
-      "vence": "2026-12-06",
       "serie": "artweek",
       "foto": "mm-wynwood-mural-retrato.jpg",
       "foto_alt": "Mural con el retrato de una mujer y formas de colores en una pared de Wynwood",
@@ -4614,24 +4615,23 @@
         "titulo": "Museos y murales: el arte que se queda del lado de Miami",
         "bajada": "Museos, una colección abierta sin costo y los murales de Wynwood, del lado de Miami.",
         "toca": [
-          "El ICA Miami, en el Design District (61 NE 41 Street), no cobra entrada.",
-          "En Wynwood, diez artistas pintan murales nuevos a la vista de todos, del amanecer al atardecer, hasta el jueves 3 de diciembre. Verlos es gratis.",
-          "En Wynwood, el Gary Nader Art Centre abre gratis su exposición a partir del 2 de diciembre.",
-          "Hay un shuttle gratis entre el centro de convenciones de Miami Beach y el Design District."
+          "El ICA Miami, en el Design District (61 NE 41 Street), no cobra entrada; su exposición de Sheroanawë Hakihiiwë sigue hasta el 28 de marzo de 2027.",
+          "Los diez murales nuevos de Wynwood ya están terminados y se ven gratis desde la acera, entre la NW 20 Street y la NW 29 Street.",
+          "El Gary Nader Art Centre, en Wynwood, abrió su exposición sin costo.",
+          "Wynwood Walls, el Rubell Museum y el PAMM cobran entrada."
         ],
         "cuerpo": [
-          "La semana del arte no se queda en Miami Beach. Del otro lado de la bahía hay museos con exposiciones nuevas y arte que se ve desde la acera.",
+          "El arte de diciembre no se quedó en Miami Beach, y del otro lado de la bahía buena parte sigue a la vista: museos con las exposiciones que estrenaron para la semana del arte y murales recién pintados que se ven desde la acera.",
           "## Design District",
-          "El ICA Miami (61 NE 41 Street) tiene entrada gratis y presenta la primera exposición individual en un museo de Estados Unidos de Sheroanawë Hakihiiwë, con más de cien obras, hasta el 28 de marzo de 2027, [según Artsy](https://www.artsy.net/article/artsy-editorial-art-miami-art-week-2026). Se llega sin auto con el shuttle gratis que sale del centro de convenciones; la ruta está en [cómo moverse](https://miamimagicapp.com/noticias/semana-del-arte-como-moverse-taxi-acuatico-shuttles).",
-          "En las aceras del barrio hay además obra nueva: el encargo anual de diseño del distrito, que este año firma el estudio Objects of Common Interest, repartió por las calles unas formas totémicas que responden al tacto, sueltan vapor o emiten sonidos, [describe Miami Living](https://www.miamilivingmagazine.com/post/miami-art-week-2026-ica-miami-exhibitions-and-design-district-highlights). A una cuadra del museo, en el 23 NE 41 Street, el ICA abre a partir del 29 de noviembre una muestra sobre las marcas ocultas que Basquiat pintó con materiales ultravioleta.",
+          "El ICA Miami (61 NE 41 Street) tiene entrada gratis y presenta la primera exposición individual en un museo de Estados Unidos de Sheroanawë Hakihiiwë, con más de cien obras, hasta el 28 de marzo de 2027, [según Artsy](https://www.artsy.net/article/artsy-editorial-art-miami-art-week-2026).",
+          "En las aceras del barrio hay además obra nueva: el encargo anual de diseño del distrito, que en 2026 firmó el estudio Objects of Common Interest, repartió por las calles unas formas totémicas que responden al tacto, sueltan vapor o emiten sonidos, [describe Miami Living](https://www.miamilivingmagazine.com/post/miami-art-week-2026-ica-miami-exhibitions-and-design-district-highlights). A una cuadra del museo, en el 23 NE 41 Street, el ICA abrió el 29 de noviembre una muestra sobre las marcas ocultas que Basquiat pintó con materiales ultravioleta.",
           "## Wynwood y Allapattah",
-          "El Gary Nader Art Centre (62 NE 27 Street) abre al público sin costo, desde el 2 de diciembre, una exposición con obras de Wifredo Lam y Jean-Michel Basquiat, [informa el propio centro](https://garynader.com/journal/miami-art-week-guide/). En las calles del barrio, los murales se ven gratis a cualquier hora.",
-          "Este año, además, se pueden ver nacer. Diez artistas del sur de Florida, elegidos por voto del público, pintan diez murales nuevos en paredes entre la NW 20 Street y la NW 29 Street, del amanecer al atardecer, hasta el jueves 3 de diciembre. Es la primera edición del Wynwood Public Mural Project, un programa del distrito comercial del barrio y el Museum of Graffiti que, [según sus organizadores](https://www.seegreatart.art/live-mural-painting-in-wynwood-miami-november-27-december-3-2026/), volverá cada año. Pintan ABSTRK, CPWON, DAM Crew, Didi, DISEM, Freaky, Grab, Ivan Roque, Mars y Tragek, detalla la [guía del distrito](https://wynwoodmiami.com/wynwood-art-week-guide/); el jueves 3, a las 4:00 p.m., se reúnen con el público en el museo (276 NW 26 Street), con entrada gratis y registro previo.",
-          "Wynwood Walls (2516 NW 2 Avenue) dedica la semana a Work in Progress: seis murales nuevos, de D*Face, GIZ, Hebru Brantley, Mr B Baby, Sonny Sundancer y Timur Fork, que se pintan a la vista del público hasta el 4 de diciembre, y un trol de gran tamaño del danés Thomas Dambo, [según el programa del museo](https://ma.to/event/work-in-progress-at-wynwood-walls-26-nov-2026). Se entra con el boleto general.",
-          "A pocos minutos, en Allapattah, el Rubell Museum (1100 NW 23 Street) estrena exposiciones el 1 de diciembre y mantiene las dos Infinity Rooms de Yayoi Kusama, de acuerdo con Artsy. Cobra entrada.",
+          "El Gary Nader Art Centre (62 NE 27 Street) abrió al público sin costo, el 2 de diciembre, una exposición con obras de Wifredo Lam y Jean-Michel Basquiat, [informa el propio centro](https://garynader.com/journal/miami-art-week-guide/). Lo que se ve allí está en [los maestros que esperan en el Nader](https://miamimagicapp.com/noticias/nader-maestros-coleccion-wynwood). En las calles del barrio, los murales se ven gratis a cualquier hora.",
+          "En 2026, además, se pudieron ver nacer. Diez artistas del sur de Florida, elegidos por voto del público, pintaron diez murales nuevos en paredes entre la NW 20 Street y la NW 29 Street, del amanecer al atardecer, hasta el 3 de diciembre. Fue la primera edición del Wynwood Public Mural Project, un programa del distrito comercial del barrio y el Museum of Graffiti que, [según sus organizadores](https://www.seegreatart.art/live-mural-painting-in-wynwood-miami-november-27-december-3-2026/), volverá cada año. Pintaron ABSTRK, CPWON, DAM Crew, Didi, DISEM, Freaky, Grab, Ivan Roque, Mars y Tragek, detalla la [guía del distrito](https://wynwoodmiami.com/wynwood-art-week-guide/), y sus paredes se suman a [las firmas nuevas del barrio](https://miamimagicapp.com/noticias/wynwood-firmas-nuevas-artistas-art-week).",
+          "Wynwood Walls (2516 NW 2 Avenue) dedicó la semana a Work in Progress: seis murales nuevos, de D*Face, GIZ, Hebru Brantley, Mr B Baby, Sonny Sundancer y Timur Fork, que se pintaron a la vista del público hasta el 4 de diciembre, y un trol de gran tamaño del danés Thomas Dambo, [según el programa del museo](https://ma.to/event/work-in-progress-at-wynwood-walls-26-nov-2026). Se entra con el boleto general.",
+          "A pocos minutos, en Allapattah, el Rubell Museum (1100 NW 23 Street) estrenó exposiciones el 1 de diciembre y mantiene las dos Infinity Rooms de Yayoi Kusama, de acuerdo con Artsy. Cobra entrada.",
           "## Frente a la bahía",
-          "El Pérez Art Museum Miami (1103 Biscayne Boulevard) abre los siete días de la semana del arte, de 11:00 a.m. a 6:00 p.m., salvo el jueves 3 de diciembre, cuando cierra a las 5:00 p.m., [informa el museo](https://www.pamm.org/en/press/perez-art-museum-miami-announces-2026-miami-art-week-programming/). Sus dos muestras grandes son Picasso–Klee–Matisse, con obras llegadas del Museum Berggruen de Berlín, y Basquiat: Figures, Signs, Symbols. Cobra entrada.",
-          "Las ferias de este lado, de Art Miami a Pinta, están en [las otras ferias](https://miamimagicapp.com/noticias/semana-del-arte-otras-ferias-guia)."
+          "El Pérez Art Museum Miami (1103 Biscayne Boulevard) llegó a la semana del arte con dos muestras grandes: Picasso–Klee–Matisse, con obras llegadas del Museum Berggruen de Berlín, y Basquiat: Figures, Signs, Symbols, [informa el museo](https://www.pamm.org/en/press/perez-art-museum-miami-announces-2026-miami-art-week-programming/). Cobra entrada."
         ]
       },
       "en": {
@@ -4639,27 +4639,26 @@
         "titulo": "Museums and murals: the art that stays on the Miami side",
         "bajada": "Museums, a collection open at no cost and Wynwood's murals, on the Miami side.",
         "toca": [
-          "ICA Miami, in the Design District (61 NE 41st Street), does not charge admission.",
-          "In Wynwood, ten artists are painting new murals in plain view, from dawn to dusk, through Thursday, Dec. 3. Watching is free.",
-          "In Wynwood, the Gary Nader Art Centre opens its exhibition free starting Dec. 2.",
-          "There is a free shuttle between the Miami Beach Convention Center and the Design District."
+          "ICA Miami, in the Design District (61 NE 41st Street), does not charge admission; its Sheroanawë Hakihiiwë exhibition runs through March 28, 2027.",
+          "The ten new Wynwood murals are finished and free to see from the sidewalk, between NW 20th Street and NW 29th Street.",
+          "The Gary Nader Art Centre, in Wynwood, opened its exhibition at no cost.",
+          "Wynwood Walls, the Rubell Museum and PAMM charge admission."
         ],
         "cuerpo": [
-          "Art week does not stay in Miami Beach. Across the bay there are museums with new exhibitions and art you can see from the sidewalk.",
+          "December's art did not stay in Miami Beach, and across the bay much of it is still on view: museums with the exhibitions they opened for art week and freshly painted murals you can see from the sidewalk.",
           "## Design District",
-          "ICA Miami (61 NE 41st Street) has free admission and is presenting the first solo museum exhibition in the United States by Sheroanawë Hakihiiwë, with more than a hundred works, through March 28, 2027, [according to Artsy](https://www.artsy.net/article/artsy-editorial-art-miami-art-week-2026). You can get there without a car on the free shuttle from the convention center; the route is in [how to get around](https://miamimagicapp.com/news/semana-del-arte-como-moverse-taxi-acuatico-shuttles).",
-          "There is also new work on the neighborhood’s sidewalks: the district’s annual design commission, this year by the studio Objects of Common Interest, scattered totemic forms through the streets that respond to touch, release vapor or emit sounds, [Miami Living reports](https://www.miamilivingmagazine.com/post/miami-art-week-2026-ica-miami-exhibitions-and-design-district-highlights). A block from the museum, at 23 NE 41st Street, ICA opens on Nov. 29 a show about the hidden marks Basquiat painted with ultraviolet materials.",
+          "ICA Miami (61 NE 41st Street) has free admission and is presenting the first solo museum exhibition in the United States by Sheroanawë Hakihiiwë, with more than a hundred works, through March 28, 2027, [according to Artsy](https://www.artsy.net/article/artsy-editorial-art-miami-art-week-2026).",
+          "There is also new work on the neighborhood’s sidewalks: the district’s annual design commission, in 2026 by the studio Objects of Common Interest, scattered totemic forms through the streets that respond to touch, release vapor or emit sounds, [Miami Living reports](https://www.miamilivingmagazine.com/post/miami-art-week-2026-ica-miami-exhibitions-and-design-district-highlights). A block from the museum, at 23 NE 41st Street, ICA opened on Nov. 29 a show about the hidden marks Basquiat painted with ultraviolet materials.",
           "## Wynwood and Allapattah",
-          "The Gary Nader Art Centre (62 NE 27th Street) opens to the public at no cost, starting Dec. 2, an exhibition with works by Wifredo Lam and Jean-Michel Basquiat, [the center itself says](https://garynader.com/journal/miami-art-week-guide/). On the neighborhood's streets, the murals are free to see at any hour.",
-          "This year you can also watch them being made. Ten South Florida artists, chosen by public vote, are painting ten new murals on walls between NW 20th Street and NW 29th Street, from dawn to dusk, through Thursday, Dec. 3. It is the first edition of the Wynwood Public Mural Project, a program of the neighborhood's business district and the Museum of Graffiti that, [according to its organizers](https://www.seegreatart.art/live-mural-painting-in-wynwood-miami-november-27-december-3-2026/), will return every year. The painters are ABSTRK, CPWON, DAM Crew, Didi, DISEM, Freaky, Grab, Ivan Roque, Mars and Tragek, the [district's guide](https://wynwoodmiami.com/wynwood-art-week-guide/) shows; on Thursday the 3rd, at 4 p.m., they meet the public at the museum (276 NW 26th Street), free with advance registration.",
-          "Wynwood Walls (2516 NW 2nd Avenue) devotes the week to Work in Progress: six new murals, by D*Face, GIZ, Hebru Brantley, Mr B Baby, Sonny Sundancer and Timur Fork, painted in front of visitors through Dec. 4, and a large troll by Danish artist Thomas Dambo, [according to the museum’s program](https://ma.to/event/work-in-progress-at-wynwood-walls-26-nov-2026). Entry is with general admission.",
-          "A few minutes away, in Allapattah, the Rubell Museum (1100 NW 23rd Street) opens new exhibitions on Dec. 1 and keeps Yayoi Kusama's two Infinity Rooms, according to Artsy. It charges admission.",
+          "The Gary Nader Art Centre (62 NE 27th Street) opened to the public at no cost, on Dec. 2, an exhibition with works by Wifredo Lam and Jean-Michel Basquiat, [the center itself says](https://garynader.com/journal/miami-art-week-guide/). What is on view there is in [the masters waiting at the Nader](https://miamimagicapp.com/news/nader-maestros-coleccion-wynwood). On the neighborhood's streets, the murals are free to see at any hour.",
+          "In 2026 you could also watch them being made. Ten South Florida artists, chosen by public vote, painted ten new murals on walls between NW 20th Street and NW 29th Street, from dawn to dusk, through Dec. 3. It was the first edition of the Wynwood Public Mural Project, a program of the neighborhood's business district and the Museum of Graffiti that, [according to its organizers](https://www.seegreatart.art/live-mural-painting-in-wynwood-miami-november-27-december-3-2026/), will return every year. The painters were ABSTRK, CPWON, DAM Crew, Didi, DISEM, Freaky, Grab, Ivan Roque, Mars and Tragek, the [district's guide](https://wynwoodmiami.com/wynwood-art-week-guide/) shows, and their walls join [the neighborhood's new signatures](https://miamimagicapp.com/news/wynwood-firmas-nuevas-artistas-art-week).",
+          "Wynwood Walls (2516 NW 2nd Avenue) devoted the week to Work in Progress: six new murals, by D*Face, GIZ, Hebru Brantley, Mr B Baby, Sonny Sundancer and Timur Fork, painted in front of visitors through Dec. 4, and a large troll by Danish artist Thomas Dambo, [according to the museum’s program](https://ma.to/event/work-in-progress-at-wynwood-walls-26-nov-2026). Entry is with general admission.",
+          "A few minutes away, in Allapattah, the Rubell Museum (1100 NW 23rd Street) opened new exhibitions on Dec. 1 and keeps Yayoi Kusama's two Infinity Rooms, according to Artsy. It charges admission.",
           "## On the bay",
-          "The Pérez Art Museum Miami (1103 Biscayne Boulevard) opens all seven days of art week, 11 a.m. to 6 p.m., except Thursday, Dec. 3, when it closes at 5 p.m., [the museum says](https://www.pamm.org/en/press/perez-art-museum-miami-announces-2026-miami-art-week-programming/). Its two big shows are Picasso–Klee–Matisse, with works from Berlin’s Museum Berggruen, and Basquiat: Figures, Signs, Symbols. It charges admission.",
-          "The fairs on this side, from Art Miami to Pinta, are in [the other fairs](https://miamimagicapp.com/news/semana-del-arte-otras-ferias-guia)."
+          "The Pérez Art Museum Miami (1103 Biscayne Boulevard) came to art week with two big shows: Picasso–Klee–Matisse, with works from Berlin's Museum Berggruen, and Basquiat: Figures, Signs, Symbols, [the museum says](https://www.pamm.org/en/press/perez-art-museum-miami-announces-2026-miami-art-week-programming/). It charges admission."
         ]
       },
-      "actualizada": "2026-11-29T14:50:00-05:00"
+      "actualizada": "2026-12-11T11:25:00-05:00"
     },
     {
       "id": "semana-del-arte-donde-comer-miami-beach",
@@ -4671,7 +4670,6 @@
       "fecha": "2026-11-27",
       "publicada": "2026-11-27T11:32:03-05:00",
       "autor": "Yolaxys Alvarez",
-      "vence": "2026-12-06",
       "serie": "artweek",
       "foto": "mm-oceansocial-1.jpg",
       "foto_alt": "Letrero luminoso con el nombre Ocean Social sobre fondo oscuro",
@@ -4690,60 +4688,59 @@
       "desarrollo": false,
       "es": {
         "etiqueta": "A LA MESA",
-        "titulo": "Entre feria y feria, once mesas a pocos pasos",
-        "bajada": "Once mesas de Miami Beach, ordenadas por lo cerca que quedan del centro de convenciones y de las rutas gratis.",
+        "titulo": "Once mesas a pocos pasos del Convention Center",
+        "bajada": "Once mesas de Miami Beach, ordenadas por lo cerca que quedan del centro de convenciones.",
         "toca": [
           "A pie del centro de convenciones: CHŌ Funky Asian Bistro y Bodega Taqueria y Tequila.",
-          "Junto al muelle del taxi acuático, en Sunset Harbour: Pubbelly Sushi.",
-          "Reserva con tiempo: es una de las semanas más concurridas del año en la playa."
+          "En Sunset Harbour: Pubbelly Sushi.",
+          "En semanas de feria o de congreso conviene reservar con tiempo."
         ],
         "cuerpo": [
-          "Entre feria y feria hay que comer, y esa semana conviene tenerlo decidido antes de salir. Estos son los restaurantes de Miami Beach que están en la app de Miami Magic, agrupados por zona; cada nombre abre su ficha, con dirección y horario.",
+          "Quien va a una feria o a un congreso en el centro de convenciones de Miami Beach tiene dónde comer bien sin alejarse. Estos son los restaurantes de la zona que están en la app de Miami Magic, agrupados por lo cerca que quedan; cada nombre abre su ficha, con dirección y horario.",
           "## A pie del centro de convenciones",
           "- [CHŌ Funky Asian Bistro](https://miamimagicapp.com/?item=r29&type=rest), en el 1209 de la calle 17: cocina china, coreana y tailandesa, con dumplings y wok.",
           "- [Bodega Taqueria y Tequila](https://miamimagicapp.com/?item=r59&type=rest), en el 1220 de la calle 16: tacos y margaritas de día, y un club detrás de una puerta escondida de noche.",
-          "## Junto al taxi acuático",
+          "## En Sunset Harbour",
           "- [Pubbelly Sushi](https://miamimagicapp.com/?item=r73&type=rest), en el 1424 de la calle 20, en Sunset Harbour: sushi latino-japonés del chef José Mendín, a unos pasos de Maurice Gibb Memorial Park.",
-          "## Mid-Beach, en la ruta del shuttle",
+          "## Mid-Beach",
           "- [Hakkasan](https://miamimagicapp.com/?item=r20&type=rest), en el Fontainebleau (4441 Collins Ave.): cocina cantonesa y dim sum.",
           "- [Ocean Social](https://miamimagicapp.com/?item=r39&type=rest), en el Eden Roc (4525 Collins Ave.): cocina americana con vista al mar.",
           "## Al sur, en South of Fifth",
-          "- [Joe's Stone Crab](https://miamimagicapp.com/?item=r02&type=rest), en el 11 de Washington Avenue: mariscos desde 1913, en plena temporada de cangrejo moro.",
+          "- [Joe's Stone Crab](https://miamimagicapp.com/?item=r02&type=rest), en el 11 de Washington Avenue: mariscos desde 1913; la temporada de cangrejo moro va de mediados de octubre a mayo.",
           "- [Stubborn Seed](https://miamimagicapp.com/?item=r04&type=rest), en el 101 de Washington Avenue: el menú degustación de Jeremy Ford, con estrella Michelin.",
           "- [Carbone](https://miamimagicapp.com/?item=r07&type=rest), en el 49 de Collins Avenue: italoamericano, conocido por su rigatoni al vodka.",
           "- [Azabu Miami Beach](https://miamimagicapp.com/?item=r21&type=rest) y [Lolo's Surf Cantina](https://miamimagicapp.com/?item=r60&type=rest), los dos en el 161 de Ocean Drive: omakase japonés el primero, tacos de pescado y ceviche el segundo.",
-          "- [Papi Steak](https://miamimagicapp.com/?item=r94&type=rest), en el 736 de la calle 1: carnes, con la cena convertida en espectáculo.",
-          "Las rutas gratis que conectan estas zonas están en [cómo moverse](https://miamimagicapp.com/noticias/semana-del-arte-como-moverse-taxi-acuatico-shuttles)."
+          "- [Papi Steak](https://miamimagicapp.com/?item=r94&type=rest), en el 736 de la calle 1: carnes, con la cena convertida en espectáculo."
         ]
       },
       "en": {
         "etiqueta": "AT THE TABLE",
-        "titulo": "Between fairs, eleven tables a few steps away",
-        "bajada": "Eleven Miami Beach tables, sorted by how close they are to the convention center and the free routes.",
+        "titulo": "Eleven tables a few steps from the Convention Center",
+        "bajada": "Eleven Miami Beach tables, sorted by how close they are to the convention center.",
         "toca": [
           "Walking distance from the convention center: CHŌ Funky Asian Bistro and Bodega Taqueria y Tequila.",
-          "Next to the water taxi dock, in Sunset Harbour: Pubbelly Sushi.",
-          "Book ahead: it is one of the busiest weeks of the year on the beach."
+          "In Sunset Harbour: Pubbelly Sushi.",
+          "In fair or convention weeks, it pays to book ahead."
         ],
         "cuerpo": [
-          "Between fairs you have to eat, and that week it pays to decide before heading out. These are the Miami Beach restaurants in the Miami Magic app, grouped by area; each name opens its listing, with address and hours.",
+          "Anyone going to a fair or a convention at the Miami Beach Convention Center can eat well without going far. These are the area restaurants in the Miami Magic app, grouped by how close they are; each name opens its listing, with address and hours.",
           "## Walking distance from the convention center",
           "- [CHŌ Funky Asian Bistro](https://miamimagicapp.com/?item=r29&type=rest), at 1209 17th Street: Chinese, Korean and Thai cooking, with dumplings and wok dishes.",
           "- [Bodega Taqueria y Tequila](https://miamimagicapp.com/?item=r59&type=rest), at 1220 16th Street: tacos and margaritas by day, and a club behind a hidden door at night.",
-          "## Next to the water taxi",
+          "## In Sunset Harbour",
           "- [Pubbelly Sushi](https://miamimagicapp.com/?item=r73&type=rest), at 1424 20th Street, in Sunset Harbour: chef José Mendín's Latin-Japanese sushi, steps from Maurice Gibb Memorial Park.",
-          "## Mid-Beach, on the shuttle route",
+          "## Mid-Beach",
           "- [Hakkasan](https://miamimagicapp.com/?item=r20&type=rest), at the Fontainebleau (4441 Collins Ave.): Cantonese cooking and dim sum.",
           "- [Ocean Social](https://miamimagicapp.com/?item=r39&type=rest), at the Eden Roc (4525 Collins Ave.): American cooking with an ocean view.",
           "## To the south, in South of Fifth",
-          "- [Joe's Stone Crab](https://miamimagicapp.com/?item=r02&type=rest), at 11 Washington Avenue: seafood since 1913, in the middle of stone crab season.",
+          "- [Joe's Stone Crab](https://miamimagicapp.com/?item=r02&type=rest), at 11 Washington Avenue: seafood since 1913; stone crab season runs from mid-October to May.",
           "- [Stubborn Seed](https://miamimagicapp.com/?item=r04&type=rest), at 101 Washington Avenue: Jeremy Ford's Michelin-starred tasting menu.",
           "- [Carbone](https://miamimagicapp.com/?item=r07&type=rest), at 49 Collins Avenue: Italian-American, known for its rigatoni alla vodka.",
           "- [Azabu Miami Beach](https://miamimagicapp.com/?item=r21&type=rest) and [Lolo's Surf Cantina](https://miamimagicapp.com/?item=r60&type=rest), both at 161 Ocean Drive: Japanese omakase at the first, fish tacos and ceviche at the second.",
-          "- [Papi Steak](https://miamimagicapp.com/?item=r94&type=rest), at 736 1st Street: steaks, with dinner turned into a show.",
-          "The free routes connecting these areas are in [how to get around](https://miamimagicapp.com/news/semana-del-arte-como-moverse-taxi-acuatico-shuttles)."
+          "- [Papi Steak](https://miamimagicapp.com/?item=r94&type=rest), at 736 1st Street: steaks, with dinner turned into a show."
         ]
-      }
+      },
+      "actualizada": "2026-12-11T11:25:00-05:00"
     },
     {
       "id": "art-basel-miami-beach-historia-como-llego",
@@ -4894,7 +4891,8 @@
           "- AfriKin Art Fair: at the Scott Galvin Community Center in North Miami (1600 NE 126th Street). Nov. 29 to Dec. 6.",
           "What you can see without paying is in [what to see for free](https://miamimagicapp.com/news/art-basel-arte-gratis-playa), and how to get there, in [how to get around](https://miamimagicapp.com/news/semana-del-arte-como-moverse-taxi-acuatico-shuttles)."
         ]
-      }
+      },
+      "aviso_vence": true
     },
     {
       "id": "semana-del-arte-moverse-sin-auto-metromover-trolleys",
@@ -4986,7 +4984,8 @@
           "n": "Citi Bike Miami",
           "u": "https://citibikemiami.com"
         }
-      ]
+      ],
+      "aviso_vence": true
     },
     {
       "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
@@ -5075,7 +5074,8 @@
           "For the rest of the city, without a car: [what is free and when it stops](https://miamimagicapp.com/news/semana-del-arte-moverse-sin-auto-metromover-trolleys)."
         ]
       },
-      "actualizada": "2026-11-28T12:05:00-05:00"
+      "actualizada": "2026-11-28T12:05:00-05:00",
+      "aviso_vence": true
     },
     {
       "id": "panthers-heat-inter-miami-viernes-27-noviembre",
