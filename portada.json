@@ -1,6 +1,6 @@
 {
-  "_como_usar": "Extras de la portada de Miami Magic News. fechas: lo que vence (d = fecha AAAA-MM-DD, d2 = fin si es un rango, id = la nota que lo explica). videos: yid = el código del video de YouTube. mesa: restaurantes; patrocinado:true los pone primero con la etiqueta PATROCINADO. historia: Miami de antes (a = año), cada entrada enlazada a la nota donde se cuenta. hoteles: hoteles de la app con foto propia; rotan cada día. app: fichas de la app por categoría (rotan cada día); cada una lleva foto propia y un texto corto antes del enlace. rota_desde: día desde el que se cuenta la rotación; ese día cada sección abre con el primero de su lista, así que el orden de cada lista es el orden de prioridad.",
-  "updated": "2026-11-30",
+  "_como_usar": "Extras de la portada de Miami Magic News. fechas: lo que vence (d = fecha AAAA-MM-DD, d2 = fin si es un rango, id = la nota que lo explica). videos: yid = el código del video de YouTube. mesa: restaurantes; patrocinado:true los pone primero con la etiqueta PATROCINADO. historia: Miami de antes (a = año), cada entrada enlazada a la nota donde se cuenta. hoteles: hoteles de la app con foto propia; rotan cada día. app: fichas de la app por categoría (rotan cada día); cada una lleva foto propia y un texto corto antes del enlace. rota_desde: día desde el que se cuenta la rotación; ese día cada sección abre con el primero de su lista, así que el orden de cada lista es el orden de prioridad. especial: bloque del evento grande en curso (id = nota de la tarjeta, d/d2 = fechas, notas = las del listado; cinta:false evita repetir la cuenta regresiva en la cinta). seguimiento: «Sigue en cartel», el evento que ya terminó y sigue dando contenido; va debajo de la Agenda, solo uno a la vez, y sale solo después de 'hasta'.",
+  "updated": "2026-12-11",
   "canal": "https://www.youtube.com/@MiamiMagicApp",
   "fechas": [
     {
@@ -830,17 +830,48 @@
     }
   ],
   "especial": {
+    "id": "g20-doral-quien-viene-agenda",
+    "d": "2026-12-14",
+    "d2": "2026-12-15",
+    "cinta": false,
+    "k_es": "CUMBRE DEL G20 · DORAL · 14⁠–⁠15 DIC",
+    "k_en": "G20 SUMMIT · DORAL · DEC. 14⁠–⁠15",
+    "c_es": "G20 en Doral",
+    "c_en": "G20 in Doral",
+    "go_es": "QUIÉN VIENE →",
+    "go_en": "WHO IS COMING →",
+    "foto": "fotos/mm-g20-doral-resort-aereo.jpg",
+    "pos": "50% 45%",
+    "pie_es": "Trump National Doral, sede de la cumbre",
+    "pie_en": "Trump National Doral, the summit venue",
+    "intro_es": "La cumbre más allá de los cierres: quién llega, dónde comer cerca y cómo se llegó hasta aquí.",
+    "intro_en": "The summit beyond the closures: who is coming, where to eat nearby and how it got here.",
+    "notas": [
+      {
+        "id": "g20-doral-donde-comer-cerca-de-la-cumbre"
+      },
+      {
+        "id": "g20-quince-maneras-de-decir-bienvenidos"
+      },
+      {
+        "id": "g20-historia-como-nacio"
+      },
+      {
+        "id": "g20-doral-puerta-de-carga-de-las-americas"
+      }
+    ]
+  },
+  "rota_desde": "2026-11-13",
+  "seguimiento": {
     "id": "art-basel-arte-gratis-playa",
-    "d": "2026-11-30",
-    "d2": "2026-12-06",
-    "k_es": "SEMANA DEL ARTE · MIAMI BEACH · 30 NOV–6 DIC",
-    "k_en": "ART WEEK · MIAMI BEACH · NOV. 30–DEC. 6",
-    "c_es": "Semana del arte",
-    "c_en": "Art week",
-    "foto": "fotos/mm-artbasel-library-of-us.jpg",
-    "pos": "70% 36%",
-    "pie_es": "Library of Us, Faena Beach, 2025",
-    "pie_en": "Library of Us, Faena Beach, 2025",
+    "serie": "artweek",
+    "c_es": "Sigue en cartel",
+    "c_en": "Still on view",
+    "k_es": "Semana del Arte",
+    "k_en": "Art Week",
+    "intro_es": "La feria terminó, pero esto se sigue viendo: las firmas nuevas en las paredes de Wynwood y las exposiciones que continúan.",
+    "intro_en": "The fair is over, but this is still on view: the new signatures on Wynwood's walls and the exhibitions that continue.",
+    "hasta": "2026-12-31",
     "notas": [
       {
         "id": "lam-ogue-orisa-wynwood",
@@ -853,67 +884,20 @@
         "en": "The Masters Waiting at the Nader"
       },
       {
-        "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
-        "es": "El tigre rosado de Wynwood busca nombre",
-        "en": "Wynwood's pink tiger needs a name"
-      },
-      {
         "id": "wynwood-firmas-nuevas-artistas-art-week",
         "es": "Wynwood estrena firmas",
         "en": "New Signatures in Wynwood"
       },
       {
+        "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
+        "es": "El tigre rosado de Wynwood busca nombre",
+        "en": "Wynwood's pink tiger needs a name"
+      },
+      {
         "id": "no-vacancy-miami-beach-doce-hoteles-arte",
         "es": "Ruta de arte por los hoteles de Miami Beach, sin pagar entrada",
         "en": "An art route through Miami Beach hotels, with no admission"
-      },
-      {
-        "id": "art-basel-miami-beach-2026-piso-mas-pequeno-legacy-purchase",
-        "es": "Art Basel 2026: menos galerías y una obra que eligen los vecinos",
-        "en": "Art Basel 2026: fewer galleries and an artwork chosen by residents"
-      },
-      {
-        "id": "semana-del-arte-como-moverse-taxi-acuatico-shuttles",
-        "es": "A la Semana del Arte, en barco y gratis",
-        "en": "To Art Week by boat, and free"
-      },
-      {
-        "id": "semana-del-arte-moverse-sin-auto-metromover-trolleys",
-        "es": "Semana del Arte sin auto: qué es gratis y a qué hora cierra",
-        "en": "Art Week without a car: what is free and when it stops"
-      },
-      {
-        "id": "semana-del-arte-otras-ferias-guia",
-        "es": "Art Basel no viene sola: diez ferias más y dónde encontrarlas",
-        "en": "Art Basel does not come alone: ten more fairs and where to find them"
-      },
-      {
-        "id": "semana-del-arte-con-ninos-gratis",
-        "es": "Castillos de arena y ping-pong: arte para ir con niños",
-        "en": "Sandcastles and ping-pong: art to enjoy with kids"
-      },
-      {
-        "id": "semana-del-arte-donde-comer-miami-beach",
-        "es": "Entre feria y feria, once mesas a pocos pasos",
-        "en": "Between fairs, eleven tables a few steps away"
-      },
-      {
-        "id": "semana-del-arte-fuera-de-la-playa-museos-wynwood",
-        "es": "Museos y murales: el arte que se queda del lado de Miami",
-        "en": "Museums and murals: the art that stays on the Miami side"
-      },
-      {
-        "id": "art-basel-miami-beach-historia-como-llego",
-        "es": "La feria suiza que llegó a Miami Beach con un año de retraso",
-        "en": "The Swiss fair that reached Miami Beach a year late"
       }
-    ],
-    "intro_es": "Guías para ver, moverse y comer del 30 de noviembre al 6 de diciembre.",
-    "intro_en": "Guides to see, get around and eat from Nov. 30 to Dec. 6.",
-    "serie": "artweek",
-    "recap": "2026-12-11",
-    "intro_recap_es": "La feria terminó, pero esto se sigue viendo: las firmas nuevas en las paredes de Wynwood y las exposiciones que continúan.",
-    "intro_recap_en": "The fair is over, but this is still on view: the new signatures on Wynwood's walls and the exhibitions that continue."
-  },
-  "rota_desde": "2026-11-13"
+    ]
+  }
 }
