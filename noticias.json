@@ -1,5 +1,5 @@
 {
-  "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación.",
+  "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas.",
   "updated": "2026-11-08",
   "ultima_hora": {
     "activa": false,
@@ -147,10 +147,10 @@
       "autor": "Yolaxys Alvarez",
       "vence": "2026-12-13",
       "foto": "mm-heat-kaseya-noche.jpg",
-      "foto_mm": false,
+      "foto_mm": true,
       "foto_alt": "Vista aérea del downtown de Miami al anochecer, con el Kaseya Center a la izquierda junto a la bahía",
-      "foto_pie": "Kaseya Center, a la izquierda, al caer la noche sobre el downtown. Foto: Adobe Stock.",
-      "foto_pie_en": "Kaseya Center, left, as night falls over downtown. Photo: Adobe Stock.",
+      "foto_pie": "Kaseya Center, a la izquierda, al caer la noche sobre el downtown. Foto: Miami Magic.",
+      "foto_pie_en": "Kaseya Center, left, as night falls over downtown. Photo: Miami Magic.",
       "fuentes": [
         {
           "n": "Miami HEAT · El partido contra Cleveland",
@@ -865,11 +865,11 @@
       "fecha": "2026-12-08",
       "publicada": "2026-12-08T20:15:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "foto": "mm-ermita-mural-teok-carrasco.jpg",
-      "foto_alt": "El mural en tonos sepia detrás del altar de la Ermita de la Caridad, con la Virgen al centro",
+      "foto": "mm-ermita-mural-virgen-detalle.jpg",
+      "foto_alt": "Detalle del mural en tonos sepia de la Ermita de la Caridad: la Virgen con el Niño al centro, José Martí a la derecha y la imagen de la Virgen en el altar",
       "foto_mm": false,
-      "foto_pie": "El mural de Teok Carrasco detrás del altar de la Ermita de la Caridad, en Coconut Grove.",
-      "foto_pie_en": "Teok Carrasco's mural behind the altar of the Ermita de la Caridad, in Coconut Grove.",
+      "foto_pie": "El centro del mural de Teok Carrasco, con la imagen de la Virgen de la Caridad en el altar de la Ermita. Foto: Miami Magic.",
+      "foto_pie_en": "The center of Teok Carrasco's mural, with the image of Our Lady of Charity on the Ermita's altar. Photo: Miami Magic.",
       "fuentes": [
         {
           "n": "Ermita de la Caridad · Bases e inscripción del concurso",
@@ -891,7 +891,7 @@
         ],
         "cuerpo": [
           "La próxima imagen de la Caridad puede salir de cualquier mano. El Santuario Nacional de Nuestra Señora de la Caridad, la Ermita de Miami, abrió un concurso de pintura cuya obra ganadora será la imagen oficial de las celebraciones de la Virgen en 2027. El tema es «La Virgen de la Caridad en el corazón del exilio»: cómo la Virgen y su santuario han acompañado la fe, las familias y las esperanzas del pueblo cubano. Con el concurso, la Ermita celebra los 50 años del mural de Teok Carrasco, el que cubre la pared del altar.",
-          "::img mm-ermita-virgen-altar.jpg|La imagen de la Virgen de la Caridad en el altar de la Ermita, ante el mural de Teok Carrasco. Foto: Miami Magic",
+          "::img mm-ermita-mural-completo.jpg|El mural completo de Teok Carrasco sube detrás del altar hasta la cúpula de la Ermita. Foto: Miami Magic|v",
           "## Quién puede participar",
           "Cualquier persona de 18 años o más, de cualquier país, sin necesidad de ser artista profesional ni de haber estudiado arte. Cada persona presenta una sola obra y no se pide portafolio, currículum ni biografía, de acuerdo con las [bases oficiales](https://www.cognitoforms.com/ErmitaDeLaCaridad/BajoTuMantoHistoriasDeFeYExilio).",
           "La obra tiene que ser original y vertical, de 24 por 36 pulgadas, en óleo, acrílico, acuarela, dibujo o técnica mixta, seca y lista para colgar. Las bases no admiten copias ni imágenes hechas con inteligencia artificial, y piden que la Virgen y el Niño se reconozcan y se representen con respeto.",
@@ -914,7 +914,7 @@
         ],
         "cuerpo": [
           "The next image of Our Lady of Charity could come from anyone. The National Shrine of Our Lady of Charity, Miami's Ermita, has opened a painting contest whose winning work will be the official image of the 2027 celebrations in her honor. The theme is \"Our Lady of Charity in the Heart of Exile\": how the Virgin and her shrine have accompanied the faith, families and hopes of the Cuban people. With the contest, the Ermita marks 50 years of Teok Carrasco's mural, the one that covers the wall behind the altar.",
-          "::img mm-ermita-virgen-altar.jpg|The image of Our Lady of Charity on the Ermita's altar, before Teok Carrasco's mural. Photo: Miami Magic",
+          "::img mm-ermita-mural-completo.jpg|Teok Carrasco's full mural rises behind the altar to the Ermita's dome. Photo: Miami Magic|v",
           "## Who Can Enter",
           "Anyone 18 or older, from any country, with no need to be a professional artist or to have studied art. Each person submits one work, and no portfolio, résumé or biography is required, according to the [official rules](https://www.cognitoforms.com/ErmitaDeLaCaridad/BajoTuMantoHistoriasDeFeYExilio).",
           "The artwork must be original and vertical, 24 by 36 inches, in oil, acrylic, watercolor, drawing or mixed media, dry and ready to hang. The rules don't accept copies or AI-generated images, and ask that the Virgin and the Child be recognizable and depicted respectfully.",

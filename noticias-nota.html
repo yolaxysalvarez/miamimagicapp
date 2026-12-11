@@ -24,7 +24,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--dm);font-size:17px;
 a{color:var(--coral-d);text-decoration:none}
 a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px;text-decoration-color:rgba(201,150,60,.85)}
 img{display:block;max-width:100%}
-.gfx{margin:26px 0 30px}.gfx img{width:100%;height:auto;border-radius:14px;border:1px solid #E8E1D6}.gfx figcaption{font-size:13px;color:#5A6577;margin-top:8px;line-height:1.4}
+.gfx{margin:26px 0 30px}.gfx.vt{max-width:470px;margin-left:auto;margin-right:auto}.gfx.vt figcaption{text-align:center}.gfx img{width:100%;height:auto;border-radius:14px;border:1px solid #E8E1D6}.gfx figcaption{font-size:13px;color:#5A6577;margin-top:8px;line-height:1.4}
 
 button{font:inherit;cursor:pointer}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
@@ -269,7 +269,7 @@ function vok(id){return /^[A-Za-z0-9_-]{6,20}$/.test(id||'')}
 function vbtn(id,lab,img,pos){return '<button type="button" class="vbtn" data-v="'+id+'" aria-label="'+(L==='en'?'Play video':'Reproducir video')+(lab?': '+esc(lab):'')+'">'+(img?'<img src="'+esc(img)+'" alt=""'+(pos?' style="object-position:'+esc(pos)+'"':'')+'>':'<img src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg" alt="" loading="lazy">')+'<span class="vsc"></span><span class="vpl"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="vtx">'+(L==='en'?'WATCH THE VIDEO':'VER EL VIDEO')+'</span></button>'}
 function vfig(v){var a=v.split('|'),id=(a[0]||'').trim();if(!vok(id))return '';var vv=(a[2]||'').trim()==='v',po=(a[3]||'').trim();return '</div><figure class="gfx vd'+(vv?' vv':'')+'">'+vbtn(id,a[1],po?'/fotos/'+po:'')+(a[1]?'<figcaption>'+esc(a[1])+'</figcaption>':'')+'</figure><div class="body">'}
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.vbtn');if(!b)return;e.preventDefault();var id=b.getAttribute('data-v');if(!vok(id))return;var f=document.createElement('div');f.className='vfr';f.innerHTML='<iframe src="/video.html?v='+id+'&lang='+L+'&autoplay=1" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';b.replaceWith(f)});
-function gfx(v){var a=v.split('|'),src=/^https?:|^\//.test(a[0])?a[0]:'/fotos/'+a[0];return '</div><figure class="gfx"><img src="'+esc(src)+'" alt="'+esc(a[1]||'')+'" loading="lazy">'+(a[1]?'<figcaption>'+esc(a[1])+'</figcaption>':'')+'</figure><div class="body">'}
+function gfx(v){var a=v.split('|'),src=/^https?:|^\//.test(a[0])?a[0]:'/fotos/'+a[0];return '</div><figure class="gfx'+(a[2]==='v'?' vt':'')+'"><img src="'+esc(src)+'" alt="'+esc(a[1]||'')+'" loading="lazy">'+(a[1]?'<figcaption>'+esc(a[1])+'</figcaption>':'')+'</figure><div class="body">'}
 function img(){var f=(L==='en'&&N.foto_en)||N.foto||'';return f?(/^https?:|^\//.test(f)?f:'/fotos/'+f):''}
 function url(){return 'https://www.miamimagicapp.com'+(L==='en'?'/news/':'/noticias/')+encodeURIComponent(ID)}
 function meta(name,val,prop){var s=prop?'meta[property="'+name+'"]':'meta[name="'+name+'"]';var m=document.querySelector(s);if(!m){m=document.createElement('meta');m.setAttribute(prop?'property':'name',name);document.head.appendChild(m)}m.setAttribute('content',val)}
