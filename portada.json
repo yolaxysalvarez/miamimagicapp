@@ -775,6 +775,12 @@
   ],
   "historia": [
     {
+      "a": "1962",
+      "es": "Doris y Alfred Kaskel abren su campo de golf en un pantano al oeste de Miami y juntan sus nombres para bautizarlo: Doral.",
+      "en": "Doris and Alfred Kaskel open their golf course on swampland west of Miami and join their names to christen it: Doral.",
+      "id": "doral-historia-nombre-doris-alfred-kaskel"
+    },
+    {
       "a": "1902",
       "es": "Un 8 de diciembre nace Wifredo Lam en Sagua la Grande, el mismo día en que la villa cumplía 90 años de fundada.",
       "en": "On a December 8, Wifredo Lam is born in Sagua la Grande, on the very day the town turned 90.",
@@ -857,7 +863,7 @@
         "id": "g20-historia-como-nacio"
       },
       {
-        "id": "g20-doral-puerta-de-carga-de-las-americas"
+        "id": "doral-historia-nombre-doris-alfred-kaskel"
       }
     ]
   },
