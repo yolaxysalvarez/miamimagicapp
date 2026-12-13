@@ -19664,14 +19664,24 @@ document.addEventListener('keydown', function(e) {
     try{
       list=(list||[]).filter(function(f){return /^[\w\/.-]+\.(jpg|jpeg|png|webp)$/i.test(String(f))});
       var heroBg=document.querySelector('.hero-bg'); if(!list.length||!heroBg||!slides.length) return false;
-      slides.forEach(function(e){e.remove()}); slides=[];
-      var dotsEl=document.querySelector('.hero .hr-dots'); if(dotsEl) dotsEl.innerHTML=''; dots=[];
-      HERO_PHOTOS=list.map(function(f){return (base||'')+f});
-      curIdx=0;
-      HERO_PHOTOS.forEach(function(url,i){
-        var sd=document.createElement('div'); sd.className='hr-slide'+(i===0?' hr-active':''); if(i<2) sd.style.backgroundImage='url('+url+')'; else sd.setAttribute('data-hbg',url); heroBg.appendChild(sd); slides.push(sd);
-        if(dotsEl){var d=document.createElement('div'); d.className='hr-dot'+(i===0?' hr-on':''); dotsEl.appendChild(d); dots.push(d);}
-      });
+      var nuevas=list.map(function(f){return (base||'')+f});
+      /* sin pestañeo: si la lista es la misma que ya se ve, no se toca nada; si cambió,
+         la primera foto nueva se baja antes y solo entonces se cambia (nunca queda el fondo vacío) */
+      if(nuevas.join('|')===HERO_PHOTOS.join('|')) return true;
+      var hecho=false, cambia=function(){
+        if(hecho) return; hecho=true;
+        try{
+          slides.forEach(function(e){e.remove()}); slides=[];
+          var dotsEl=document.querySelector('.hero .hr-dots'); if(dotsEl) dotsEl.innerHTML=''; dots=[];
+          HERO_PHOTOS=nuevas;
+          curIdx=0;
+          HERO_PHOTOS.forEach(function(url,i){
+            var sd=document.createElement('div'); sd.className='hr-slide'+(i===0?' hr-active':''); if(i<2) sd.style.backgroundImage='url('+url+')'; else sd.setAttribute('data-hbg',url); heroBg.appendChild(sd); slides.push(sd);
+            if(dotsEl){var d=document.createElement('div'); d.className='hr-dot'+(i===0?' hr-on':''); dotsEl.appendChild(d); dots.push(d);}
+          });
+        }catch(e){}
+      };
+      var pre=new Image(); pre.onload=cambia; pre.onerror=function(){ hecho=true; }; pre.src=nuevas[0];
       return true;
     }catch(e){return false}
   };
