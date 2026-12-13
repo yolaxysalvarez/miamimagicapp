@@ -31,7 +31,7 @@ export default async function handler(req, res) {
       html = setTag(html, /<meta property="og:description"[^>]*>/i, '<meta property="og:description" content="Miami and Florida Keys news, told by how it touches you.">');
     }
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
-    res.setHeader('Cache-Control', 'public, s-maxage=120, stale-while-revalidate=600');
+    res.setHeader('Cache-Control', 'public, s-maxage=1800, stale-while-revalidate=86400');
     res.status(200).send(html);
   } catch (e) {
     res.setHeader('Cache-Control', 'no-store');

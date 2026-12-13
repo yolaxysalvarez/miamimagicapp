@@ -2,7 +2,7 @@
 // nombre del lugar, su descripción y su foto, para WhatsApp, Facebook, X y demás.
 // Antes salía siempre la foto general de la app, porque esas redes no ejecutan
 // el código de la página: solo leen las etiquetas og: del HTML que reciben.
-// La página que recibe la persona es la misma de siempre y abre la ficha.
+// La persona recibe una página mínima que la pasa enseguida a la app, que abre la ficha.
 const SITE = 'https://www.miamimagicapp.com';
 
 function esc(s) {
@@ -37,20 +37,50 @@ function override(sitios, id) {
   return null;
 }
 
+// Página mínima (1–2 KB) con las etiquetas de vista previa. Antes se devolvía la app
+// entera (casi 3 MB) por cada enlace compartido, y eso agotó el cupo de Vercel
+// ("Fast Origin Transfer"). Las redes solo leen estas etiquetas; a la persona se la
+// pasa enseguida a la app de siempre, que ya sabe abrir la ficha con ?item= / ?ev=.
+function minima(o) {
+  const m = (a, k, v) => '<meta ' + a + '="' + k + '" content="' + esc(v) + '">\n';
+  return '<!doctype html>\n<html lang="' + (o.lang || 'es') + '">\n<head>\n<meta charset="utf-8">\n'
+    + '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+    + '<title>' + esc(o.title) + '</title>\n'
+    + m('name', 'description', o.desc)
+    + m('property', 'og:site_name', 'Miami Magic') + m('property', 'og:type', 'website')
+    + m('property', 'og:title', o.ogt || o.title) + m('property', 'og:description', o.desc)
+    + m('property', 'og:image', o.img) + m('property', 'og:url', o.url)
+    + m('name', 'twitter:card', 'summary_large_image') + m('name', 'twitter:title', o.ogt || o.title)
+    + m('name', 'twitter:description', o.desc) + m('name', 'twitter:image', o.img)
+    + '<link rel="canonical" href="' + esc(o.url) + '">\n'
+    + '<link rel="icon" href="/miami-magic-icon-192.png">\n'
+    + '<script>location.replace(' + JSON.stringify(o.go).replace(/</g, '\\u003c') + ');</script>\n'
+    + '<style>body{margin:0;background:#0E1B30;color:#fff;font:16px/1.5 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;text-align:center}a{color:#FFD166}</style>\n'
+    + '</head>\n<body>\n<p><a href="' + esc(o.go) + '">' + esc(o.ogt || o.title) + '<br>Miami Magic →</a></p>\n</body>\n</html>\n';
+}
+// La dirección de la app con los mismos parámetros que traía el enlace (item, type, back, ev…)
+function conParametros(ruta, q, extra) {
+  const p = [];
+  for (const k of Object.keys(q || {})) {
+    if (k === 'page' || (extra && k in extra)) continue;
+    const v = Array.isArray(q[k]) ? q[k][0] : q[k];
+    p.push(encodeURIComponent(k.slice(0, 30)) + '=' + encodeURIComponent(String(v == null ? '' : v).slice(0, 120)));
+  }
+  for (const k of Object.keys(extra || {})) p.push(k + '=' + encodeURIComponent(extra[k]));
+  return ruta + (p.length ? '?' + p.join('&') : '');
+}
+
 export default async function handler(req, res) {
   const q = req.query || {};
   const id = String(q.item || '').slice(0, 80);
   const type = String(q.type || '').slice(0, 30);
   const base = 'https://' + (req.headers['x-forwarded-host'] || req.headers.host || 'www.miamimagicapp.com');
-  const vuelta = '/index.html?item=' + encodeURIComponent(id) + (type ? '&type=' + encodeURIComponent(type) : '');
+  const vuelta = conParametros('/index.html', q);
   try {
-    const [hr, fr, sr] = await Promise.all([
-      fetch(base + '/index.html'),
+    const [fr, sr] = await Promise.all([
       fetch(base + '/fichas-share.json'),
       fetch(base + '/sitios.json').catch(() => null)
     ]);
-    if (!hr.ok) throw new Error('html ' + hr.status);
-    let html = await hr.text();
     let f = null;
     if (fr.ok && id) {
       const d = await fr.json();
@@ -71,28 +101,17 @@ export default async function handler(req, res) {
         else if (Array.isArray(o.photos) && o.photos[0]) f.f = o.photos[0];
       }
     }
-    if (f && f.n) {
-      // La vista previa sale en español, que es el público principal; el nombre propio no cambia
-      const nm = f.ne || f.n;
-      const desc = corto(f.de || f.d || '', 190) || 'Miami Magic · Miami y los Cayos';
-      const img = abs(f.f) || SITE + '/og-share.jpg';
-      const url = SITE + '/?item=' + encodeURIComponent(id) + (type ? '&type=' + encodeURIComponent(type) : '');
-      html = html.replace(/<title>[^<]*<\/title>/i, '<title>' + esc(nm + ' · Miami Magic') + '</title>');
-      html = setMeta(html, 'name', 'description', desc);
-      html = setMeta(html, 'property', 'og:title', nm + ' · Miami Magic');
-      html = setMeta(html, 'property', 'og:description', desc);
-      html = setMeta(html, 'property', 'og:image', img);
-      html = html.replace(/<meta property="og:image:width"[^>]*>\s*/i, '').replace(/<meta property="og:image:height"[^>]*>\s*/i, '');
-      html = setMeta(html, 'property', 'og:url', url);
-      html = setMeta(html, 'property', 'og:type', 'website');
-      html = setMeta(html, 'name', 'twitter:card', 'summary_large_image');
-      html = setMeta(html, 'name', 'twitter:title', nm + ' · Miami Magic');
-      html = setMeta(html, 'name', 'twitter:description', desc);
-      html = setMeta(html, 'name', 'twitter:image', img);
-      html = html.replace(/<link rel="canonical" href="[^"]*"\s*\/?>/i, '<link rel="canonical" href="' + esc(url) + '">');
-    }
+    const url = SITE + '/?item=' + encodeURIComponent(id) + (type ? '&type=' + encodeURIComponent(type) : '');
+    // La vista previa sale en español, que es el público principal; el nombre propio no cambia
+    const nm = f && f.n ? (f.ne || f.n) : '';
+    const html = minima({
+      title: nm ? nm + ' · Miami Magic' : 'Miami Magic · Miami y los Cayos',
+      desc: (f && corto(f.de || f.d || '', 190)) || 'Miami Magic · Lo que mueve a Miami y los Cayos',
+      img: (f && abs(f.f)) || SITE + '/og-share.jpg',
+      url: nm ? url : SITE + '/', go: vuelta
+    });
     res.setHeader('Content-Type', 'text/html; charset=utf-8');
-    res.setHeader('Cache-Control', 'public, s-maxage=300, stale-while-revalidate=900');
+    res.setHeader('Cache-Control', 'public, s-maxage=3600, stale-while-revalidate=86400');
     res.status(200).send(html);
   } catch (err) {
     res.setHeader('Cache-Control', 'no-store');

@@ -115,7 +115,7 @@ export default async function handler(req, res) {
       res.status(404).send(html);
       return;
     }
-    res.setHeader('Cache-Control', 'public, s-maxage=120, stale-while-revalidate=600');
+    res.setHeader('Cache-Control', 'public, s-maxage=900, stale-while-revalidate=86400');
     res.status(200).send(html);
   } catch (e) {
     res.setHeader('Cache-Control', 'no-store');

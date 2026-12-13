@@ -7450,7 +7450,7 @@ function openFavById(id){
 // ── SHARE ──
 function mmShareUrl(id,type){
   /* En la app nativa location.origin es capacitor://localhost: se comparte siempre el dominio real. */
-  var base=(typeof MM_API!=='undefined'&&MM_API)?(MM_API+'/'):(location.origin+location.pathname);
+  var base=(typeof MM_API!=='undefined'&&MM_API)?(MM_API+'/'):(location.origin+location.pathname.replace(/index\.html$/,''));
   return base+'?item='+encodeURIComponent(id)+'&type='+encodeURIComponent(type||'');
 }
 function mmShare(opts){
