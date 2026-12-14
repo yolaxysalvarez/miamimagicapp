@@ -1164,6 +1164,8 @@ document.addEventListener('click',function(e){try{var a=e.target.closest&&e.targ
 function VIG(n){return !(n&&n.vence&&n.vence<HOYNY())}
 function AR(n){return (n&&n.arriba&&VIG(n))?n.arriba:99}
 function FK(n){var f=(n&&n.fecha)||'';return (n&&n.vence&&n.vence<HOYNY()?'0':'1')+f}
+/* 'portada_desde' (AAAA-MM-DD): la nota semanal preparada el domingo no toma su bloque del home (Eventos, Deportes, Cultura) hasta ese día */
+function PDOK(n){return !(n&&n.portada_desde&&n.portada_desde>HOYNY())}
 function HOYNY(){var h;try{h=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'})}catch(e){h=new Date().toISOString().slice(0,10)}return h}
 /* dentro de la app de iPhone: sin enlaces al directorio ni a descargar la app */try{if(/[?&]src=app\b/.test(location.search))sessionStorage.setItem('mm_inapp','1');if(sessionStorage.getItem('mm_inapp')==='1')document.documentElement.classList.add('in-app');if(/[?&]app=21\b/.test(location.search))sessionStorage.setItem('mm_app21','1');if(sessionStorage.getItem('mm_app21')==='1')document.documentElement.classList.add('app21')}catch(e){}
 /* app 2.1+: el botón de volver cierra News y regresa a la app */document.addEventListener('DOMContentLoaded',function(){if(!document.documentElement.classList.contains('app21'))return;['bkApp','bkApp2'].forEach(function(i){var a=document.getElementById(i);if(a)a.setAttribute('href','miamimagic://cerrar')})});</script>
@@ -1775,7 +1777,7 @@ function renderHome(lead,rest){
   var bk=[all.filter(function(n){return n.muelle}),all.filter(isCC),all.filter(function(n){return pl(n)&&n.scope!=='cayos'}),all.filter(function(n){return n.hamaca}),all.filter(function(n){return pl(n)&&n.scope==='cayos'})],ul=pk.slice();
   for(var i=0;ul.length<12&&i<12;i++)bk.forEach(function(b){if(b[i]&&ul.length<12)ul.push(b[i])});
   var vsL=function(f){return '/noticias?s='+f+(L==='en'?'&lang=en':'')},vsU={};ul.forEach(function(n){vsU[n.id]=1});vsU[lead&&lead.id]=1;
-  var byD=function(x,y){return String(y.publicada||y.fecha||'').localeCompare(String(x.publicada||x.fecha||''))},opn=SECN.filter(isOp).sort(byD)[0],dpn=SECN.filter(isDp).sort(byD)[0];
+  var byD=function(x,y){return String(y.publicada||y.fecha||'').localeCompare(String(x.publicada||x.fecha||''))},opn=SECN.filter(isOp).sort(byD)[0],dpn=SECN.filter(function(n){return isDp(n)&&PDOK(n)}).sort(byD)[0];
   if(opn)vsU[opn.id]=1;if(dpn)vsU[dpn.id]=1;
   var ed=(DATA.notas||[]).filter(function(n){return n.editor&&!vsU[n.id]})[0];
   if(!ed){var pool=(DATA.notas||[]).filter(function(n){return !vsU[n.id]&&!n.desarrollo&&img(n)&&!(n.vence&&n.vence<HOYNY())&&n.hamaca});ed=pool.length?pool[doy()%pool.length]:null}
@@ -1784,8 +1786,8 @@ function renderHome(lead,rest){
   var mun=(DATA.notas||[]).filter(function(n){return n.muelle&&!vsU[n.id]&&img(n)&&!(n.vence&&n.vence<HOYNY())}).sort(function(x,y){return (y.muelle_portada?1:0)-(x.muelle_portada?1:0)||byD(x,y)})[0];
   /* dic 2026: Cultura · Eventos · Deportes (Hamaca Mood y El Muelle siguen en cabecera y pie) */
   var okV=function(n){return !vsU[n.id]&&!(typeof used!=='undefined'&&used[n.id])&&img(n)&&!(n.vence&&n.vence<HOYNY())};
-  var evn=(DATA.notas||[]).filter(function(n){return n.serie==='cartelera'&&img(n)&&!(lead&&lead.id===n.id)&&!(n.vence&&n.vence<HOYNY())&&!(n.portada_desde&&n.portada_desde>HOYNY())}).sort(byD)[0];if(evn){vsU[evn.id]=1;ul=ul.filter(function(n){return n.id!==evn.id})}
-  var cun=(DATA.notas||[]).filter(function(n){return n.tema==='cultura'&&n.serie!=='cartelera'&&!n.hamaca&&!n.muelle&&okV(n)}).sort(byD)[0];
+  var evn=(DATA.notas||[]).filter(function(n){return n.serie==='cartelera'&&img(n)&&!(lead&&lead.id===n.id)&&!(n.vence&&n.vence<HOYNY())&&PDOK(n)}).sort(byD)[0];if(evn){vsU[evn.id]=1;ul=ul.filter(function(n){return n.id!==evn.id})}
+  var cun=(DATA.notas||[]).filter(function(n){return n.tema==='cultura'&&n.serie!=='cartelera'&&!n.hamaca&&!n.muelle&&okV(n)&&PDOK(n)}).sort(byD)[0];
   document.getElementById('vs').innerHTML=vsC('c','c',L==='en'?'CULTURE':'CULTURA',cun,'cultura')+vsC('v','v',L==='en'?'EVENTS':'EVENTOS',evn,'eventos')+vsC('d','d',L==='en'?'SPORTS':'DEPORTES',dpn,'deportes');
   var ob=document.getElementById('opB');if(ob){if(opn){var of=F(opn);ob.style.display='';ob.innerHTML='<div class="sh"><h3>'+(L==='en'?'OPINION':'OPINIÓN')+'</h3><button class="vt" type="button" id="opAll">'+(L==='en'?'SEE ALL →':'VER TODO →')+'</button></div><a class="op-c" href="'+href(opn)+'">'+ph(opn)+'<span><b class="hl">'+esc(of.titulo)+'</b><em>'+esc(of.bajada||'')+'</em>'+(opn.autor?'<i>'+(L==='en'?'By ':'Por ')+esc(opn.autor)+'</i>':'')+'</span></a>';document.getElementById('opAll').onclick=function(){goSec('op')}}else{ob.style.display='none';ob.innerHTML=''}}
   document.getElementById('pzU').innerHTML=ul.length?'<div class="sh"><h3>'+(L==='en'?'LATEST':'LO ÚLTIMO')+'</h3></div>'+ul.map(function(n,i){return '<a href="'+href(n)+'"><i>'+(i+1)+'</i><span><span class="eb">'+eb(n)+'</span><b class="hl">'+esc(F(n).titulo)+'</b></span></a>'}).join(''):'';
@@ -2044,7 +2046,7 @@ function vvStories(lead){
   var en=L==='en',seen={},inVs={};if(lead)seen[lead.id]=1;
   [].forEach.call(document.querySelectorAll('#vs a[href]'),function(a){inVs[a.getAttribute('href')]=1});
   var N=(DATA.notas||[]).filter(vvOk),byD=function(x,y){return vvD(y).localeCompare(vvD(x))},free=function(n){return !seen[n.id]&&!inVs[href(n)]};
-  var cu=N.filter(function(n){return free(n)&&(n.portada_cultura||(n.tema==='cultura'&&n.serie!=='cartelera'&&!n.hamaca&&!n.muelle))}).sort(function(x,y){return (y.portada_cultura?1:0)-(x.portada_cultura?1:0)||byD(x,y)});
+  var cu=N.filter(function(n){return free(n)&&PDOK(n)&&(n.portada_cultura||(n.tema==='cultura'&&n.serie!=='cartelera'&&!n.hamaca&&!n.muelle))}).sort(function(x,y){return (y.portada_cultura?1:0)-(x.portada_cultura?1:0)||byD(x,y)});
   if(cu[0])seen[cu[0].id]=1;
   var ky=N.filter(function(n){return free(n)&&n.scope==='cayos'&&!n.hamaca&&!isCC(n)}).sort(function(x,y){return ((x.arriba||99)-(y.arriba||99))||byD(x,y)});
   VV.cu=cu;VV.ky=ky;
