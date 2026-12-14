@@ -2283,6 +2283,16 @@ document.addEventListener('error',function(e){var im=e.target;if(!im||im.tagName
   if(/fotos\/[sm]\//.test(im.getAttribute('src')||''))return; /* la miniatura falló: mm-img.js pide la original */
   var t=im.closest('#vvtA');if(t){t.classList.remove('ft');c.innerHTML=VV.ev[VV.ei]?vvArt(VV.ev[VV.ei].e,VV.ei):''}else{var em=c.querySelector('em');if(em)em.style.zIndex='';c.classList.remove('hp');im.remove()}},true);
 
+/* agenda completa: cada fila lleva la misma ficha que los carteles de la portada (foto del evento o su arte) */
+function vvAgDeco(){var l=document.getElementById('agL');if(!l||typeof AGD==='undefined'||!AGD)return;var M={};(AGD.semana||[]).concat(AGD.proximos||[]).forEach(function(e){if(e&&e.id&&!M[e.id])M[e.id]=e});
+  [].forEach.call(l.querySelectorAll('.ag-r:not([data-vq])'),function(r,i){var e=M[r.getAttribute('data-ev')];if(!e)return;var d=r.querySelector('.ag-d');if(!d)return;
+    var p=vvLoc(e.photo),bi=d.querySelector('b'),n=(e.id||'').length+i;
+    var q=document.createElement('span');q.className='vvq p'+(n%4);q.setAttribute('aria-hidden','true');
+    q.innerHTML=vvArt(e,n)+(p?'<img src="'+esc(p)+'" alt="" loading="lazy">':'')+'<span class="vd"><small>'+esc(vvT(d,'i'))+'</small><b'+(bi&&bi.classList.contains('rg')?' class="rg"':'')+'>'+esc(vvT(bi))+'</b></span>';
+    r.insertBefore(q,r.firstChild);r.setAttribute('data-vq','1')})}
+document.addEventListener('error',function(e){var im=e.target;if(!im||im.tagName!=='IMG'||!im.closest||!im.closest('.vvq'))return;if(/fotos\/[sm]\//.test(im.getAttribute('src')||''))return;im.remove()},true);
+(function(){var l=document.getElementById('agL');if(l)new MutationObserver(vvAgDeco).observe(l,{childList:true});vvAgDeco()})();
+
 })();
 </script>
 <style id="mmPremiumDic26">
@@ -2673,6 +2683,35 @@ body.vivo .ms-f .adv.vv-ad{display:flex}
 @media(max-width:820px){.vvab-c .q b{font-size:34px}}
 .vvd{padding-bottom:104px}.vvd-wv{height:74px}.vvd-wv.b{height:70px;bottom:12px}.vvd-z{bottom:64px}
 @media(max-width:820px){.vvd{padding-bottom:84px}.vvd-z{bottom:56px}}
+/* ══ un solo sistema de fichas: portada y agenda completa ══ */
+/* portada: carteles más compactos */
+.vva-c{width:184px}
+.vva-c .vim{aspect-ratio:4/5;border-radius:12px}
+.vva-c .vd{left:12px;top:10px}.vva-c .vd small{font-size:14px}.vva-c .vd b{font-size:46px}
+.vva-c .vim.np em{font-size:21px;left:0}
+.vva-c .vim.np{padding:12px}
+.vva-c .vv-k{margin:11px 0 5px;font-size:14px}
+.vva-c b.h{font-size:16.5px;line-height:1.25}
+.vva-c p{font-size:14px;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vva-r{gap:16px}
+@media(max-width:820px){.vva-c{width:46vw;max-width:196px}}
+/* agenda completa: misma ficha a la izquierda de cada fila */
+#agCol{display:none!important}
+.ag-r[data-vq]{grid-template-columns:88px minmax(0,1fr)!important;gap:18px!important}
+.ag-r[data-vq] .ag-d{display:none}
+.ag-r.ky[data-vq]{padding-left:12px}
+.vvq{position:relative;width:88px;height:88px;border-radius:12px;overflow:hidden;color:#fff;isolation:isolate;background:linear-gradient(165deg,#16294B,#0E1B30);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.vvq.p1{background:linear-gradient(165deg,#C8412A,#9E2C1A)}.vvq.p2{background:linear-gradient(165deg,#B9872B,#8E6418)}.vvq.p3{background:linear-gradient(165deg,#1B3A5C,#122640)}
+.ag-r.ky .vvq{background:linear-gradient(165deg,#1D7E5E,#0F4F38)}
+.vvq img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.vvq:after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(8,17,32,.6) 0%,rgba(8,17,32,0) 62%)}
+.vvq .vv-art{z-index:0}
+.vvq .vd{position:absolute;left:8px;top:7px;z-index:3;line-height:.9}
+.vvq .vd small{display:block;font-family:var(--bb);font-size:13px;letter-spacing:.16em}
+.vvq .vd b{display:block;font-family:var(--bb);font-weight:400;font-size:32px;letter-spacing:0}
+.vvq .vd b.rg{font-size:21px;margin-top:3px}
+@media(hover:hover){.ag-r[data-vq]:hover .vvq{transform:rotate(-2deg) scale(1.04)}}
+@media(max-width:820px){.ag-r[data-vq]{grid-template-columns:76px minmax(0,1fr)!important;gap:14px!important}.vvq{width:76px;height:76px}.vvq .vd b{font-size:28px}}
 </style>
 </body>
 </html>
