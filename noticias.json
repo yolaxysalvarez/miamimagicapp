@@ -69,6 +69,306 @@
   "videos": [],
   "notas": [
     {
+      "id": "g20-putin-video-zelenski-no-invitado",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-14",
+      "publicada": "2026-12-14T12:15:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-g20-doral-resort-aereo.jpg",
+      "foto_mm": true,
+      "foto_alt": "Vista aérea del Trump National Doral, con sus techos de tejas y el campo de golf",
+      "foto_pie": "El Trump National Doral, sede de la cumbre. Foto: Miami Magic.",
+      "foto_pie_en": "Trump National Doral, the summit venue. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "The Washington Post · Putin por Zoom",
+          "u": "https://www.washingtonpost.com/politics/2026/12/13/putin-will-join-g-20-zoom-trump-says/"
+        },
+        {
+          "n": "Latin Times (AFP) · Lavrov al frente de Rusia",
+          "u": "https://www.latintimes.com/putin-skips-g20-summit-trump-miami-resort-602282"
+        },
+        {
+          "n": "NBC News · reacciones de los aliados",
+          "u": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467"
+        },
+        {
+          "n": "Meduza · el discurso por video",
+          "u": "https://meduza.io/en/feature/2026/12/14/trump-hosts-g20-leaders-at-his-miami-golf-resort-putin-to-address-the-summit-remotely-zelensky-wasn-t-invited"
+        }
+      ],
+      "es": {
+        "etiqueta": "G20 EN DORAL",
+        "titulo": "Putin entra al G20 por video; Zelenski no fue invitado",
+        "bajada": "Rusia manda a su canciller a Doral y Ucrania queda fuera de la lista.",
+        "toca": [
+          "Putin no viaja a Miami: se conecta a la cumbre a distancia desde Rusia.",
+          "En Doral, la delegación rusa la encabeza el canciller Serguéi Lavrov.",
+          "Zelenski no está entre los invitados, aunque sí lo están países que no son miembros del G20."
+        ],
+        "cuerpo": [
+          "Vladimir Putin participará en la cumbre del G20 sin poner un pie en Doral. «Putin va a estar trabajando, va a entrar por Zoom», dijo Donald Trump a los periodistas el sábado, y al día siguiente el portavoz del Kremlin, Dmitri Peskov, confirmó a la agencia estatal TASS que el líder ruso se conectaría a distancia, recogió [The Washington Post](https://www.washingtonpost.com/politics/2026/12/13/putin-will-join-g-20-zoom-trump-says/). Su discurso por video saldrá de su residencia de Valdái, de acuerdo con la agencia Bloomberg, citada por [Meduza](https://meduza.io/en/feature/2026/12/14/trump-hosts-g20-leaders-at-his-miami-golf-resort-putin-to-address-the-summit-remotely-zelensky-wasn-t-invited).",
+          "En el salón, Rusia estará representada por su canciller, Serguéi Lavrov, quien encabeza la delegación por instrucción de Putin, informó el Kremlin a comienzos de diciembre, según [AFP](https://www.latintimes.com/putin-skips-g20-summit-trump-miami-resort-602282). Putin no asiste en persona a una cumbre del G20 desde 2019.",
+          "Volodímir Zelenski no estará ni en persona ni por pantalla. Trump explicó que Ucrania no es miembro del G20 y Rusia sí, aunque al menos 17 países que no pertenecen al grupo recibieron invitación, señaló [The Washington Post](https://www.washingtonpost.com/politics/2026/12/13/putin-will-join-g-20-zoom-trump-says/). Aun así, se espera que la guerra en Ucrania domine las conversaciones: el primer ministro británico, Andy Burnham, adelantó que se quedará en la sala para condenar la invasión rusa en lugar de retirarse, contó [NBC News](https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467)."
+        ]
+      },
+      "en": {
+        "etiqueta": "G20 IN DORAL",
+        "titulo": "Putin Joins the G20 by Video; Zelensky Was Not Invited",
+        "bajada": "Russia sends its foreign minister to Doral, and Ukraine is left off the list.",
+        "toca": [
+          "Putin is not traveling to Miami: he joins the summit remotely from Russia.",
+          "In Doral, the Russian delegation is led by Foreign Minister Sergei Lavrov.",
+          "Zelensky is not among the guests, although countries that are not G20 members are."
+        ],
+        "cuerpo": [
+          "Vladimir Putin will take part in the G20 summit without setting foot in Doral. “Putin will be working, will be going through Zoom,” Donald Trump told reporters Saturday, and the next day Kremlin spokesman Dmitry Peskov told the state agency TASS that the Russian leader would join remotely, [The Washington Post](https://www.washingtonpost.com/politics/2026/12/13/putin-will-join-g-20-zoom-trump-says/) reported. His video address will come from his Valdai residence, according to Bloomberg, as cited by [Meduza](https://meduza.io/en/feature/2026/12/14/trump-hosts-g20-leaders-at-his-miami-golf-resort-putin-to-address-the-summit-remotely-zelensky-wasn-t-invited).",
+          "In the room, Russia will be represented by Foreign Minister Sergei Lavrov, who leads the delegation on Putin’s instructions, the Kremlin said in early December, according to [AFP](https://www.latintimes.com/putin-skips-g20-summit-trump-miami-resort-602282). Putin has not attended a G20 summit in person since 2019.",
+          "Volodymyr Zelensky will not be there in person or on screen. Trump said Ukraine is not a G20 member while Russia is, though at least 17 nonmember countries were invited, [The Washington Post](https://www.washingtonpost.com/politics/2026/12/13/putin-will-join-g-20-zoom-trump-says/) noted. Even so, the war in Ukraine is expected to dominate the talks: British Prime Minister Andy Burnham said he will stay in the room and condemn Russia’s invasion rather than walk out, [NBC News](https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467) reported."
+        ]
+      },
+      "foto_pos": "50% 55%",
+      "ultima": 1
+    },
+    {
+      "id": "portmiami-791-millones-seis-muelles-cruceros",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-14",
+      "publicada": "2026-12-14T12:15:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-macarthur-cruceros-02.jpg",
+      "foto_mm": true,
+      "foto_alt": "Un crucero atracado en PortMiami visto desde el MacArthur Causeway al atardecer, entre palmas",
+      "foto_pie": "Un crucero en PortMiami desde el MacArthur Causeway. Foto: Miami Magic.",
+      "foto_pie_en": "A cruise ship at PortMiami seen from the MacArthur Causeway. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Condado Miami-Dade · memorando del contrato",
+          "u": "https://www.miamidade.gov/Apps/BOCC/GovAction/legislativeitem/262112"
+        },
+        {
+          "n": "Seatrade Cruise News",
+          "u": "https://www.seatrade-cruise.com/ports-destinations/expanded-791m-six-berth-overhaul-approved-at-portmiami"
+        },
+        {
+          "n": "Baird Maritime",
+          "u": "https://www.bairdmaritime.com/shipping/ports/portmiami-cruise-berth-rebuild-approved"
+        }
+      ],
+      "es": {
+        "etiqueta": "PORTMIAMI",
+        "titulo": "PortMiami reconstruirá seis muelles de cruceros por $791 millones",
+        "bajada": "El muro de atraque tiene más de 50 años y la obra irá muelle por muelle hasta 2032.",
+        "toca": [
+          "Los cruceros siguen saliendo: se trabaja en un muelle por temporada baja.",
+          "El primero, el 1, debe quedar listo junto a la nueva Terminal G.",
+          "El dinero sale de fondos del puerto y bonos futuros, no del fondo general del condado."
+        ],
+        "cuerpo": [
+          "El puerto de cruceros con más pasajeros del mundo va a rehacer su frente de agua. La Comisión del condado Miami-Dade aprobó por unanimidad, el 8 de diciembre, un contrato de diseño y construcción de hasta $790.9 millones con OHLA USA para reconstruir y realinear seis muelles de cruceros del North Bulkhead, unos 7,168 pies de muro con más de medio siglo encima, según [Baird Maritime](https://www.bairdmaritime.com/shipping/ports/portmiami-cruise-berth-rebuild-approved).",
+          "La obra se hará un muelle por temporada baja, durante unos seis años y medio, para no frenar las salidas. El muelle 1 debe estar sustancialmente terminado en diciembre de 2027, a tiempo para la Terminal G de Royal Caribbean, y el final del proyecto está previsto para junio de 2032, detalló [Baird Maritime](https://www.bairdmaritime.com/shipping/ports/portmiami-cruise-berth-rebuild-approved).",
+          "El precio llegó a calcularse en unos $1,200 millones antes de la negociación, explica el [memorando del condado](https://www.miamidade.gov/Apps/BOCC/GovAction/legislativeitem/262112), que fija un precio máximo garantizado de $739.5 millones y una vida útil de unos 75 años para el nuevo muro. Once subcontratistas del sur de Florida tendrán cerca de $339.7 millones del trabajo. La urgencia, según el mismo documento, tiene cifra: PortMiami superó los 10 millones de pasajeros de crucero en el año fiscal 2026, el máximo de su historia."
+        ]
+      },
+      "en": {
+        "etiqueta": "PORTMIAMI",
+        "titulo": "PortMiami to Rebuild Six Cruise Berths for $791 Million",
+        "bajada": "The bulkhead is over 50 years old, and work will go berth by berth through 2032.",
+        "toca": [
+          "Cruises keep sailing: work happens on one berth per off-season.",
+          "Berth 1 comes first and must be ready alongside the new Terminal G.",
+          "The money comes from port funds and future bonds, not the county general fund."
+        ],
+        "cuerpo": [
+          "The world’s busiest cruise port is rebuilding its waterfront. The Miami-Dade County Commission unanimously approved, on Dec. 8, a design-build agreement worth up to $790.9 million with OHLA USA to rebuild and realign six cruise berths on the North Bulkhead, about 7,168 feet of wall more than half a century old, according to [Baird Maritime](https://www.bairdmaritime.com/shipping/ports/portmiami-cruise-berth-rebuild-approved).",
+          "Work will go one berth per off-season over about six and a half years, so sailings continue. Berth 1 is due for substantial completion in December 2027, in time for Royal Caribbean’s Terminal G, and the project is set to finish in June 2032, [Baird Maritime](https://www.bairdmaritime.com/shipping/ports/portmiami-cruise-berth-rebuild-approved) reported.",
+          "The price was once estimated at about $1.2 billion before negotiations, the [county memo](https://www.miamidade.gov/Apps/BOCC/GovAction/legislativeitem/262112) explains, setting a guaranteed maximum price of $739.5 million and a service life of about 75 years for the new wall. Eleven South Florida subcontractors will handle about $339.7 million of the work. The urgency, per the same document, has a number: PortMiami topped 10 million cruise passengers in fiscal 2026, its highest ever."
+        ]
+      },
+      "foto_pos": "50% 60%",
+      "ultima": 4
+    },
+    {
+      "id": "bomberos-miami-beach-transfusiones-de-sangre",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-14",
+      "publicada": "2026-12-14T12:15:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-mb-ocean-drive-parque.jpg",
+      "foto_mm": true,
+      "foto_alt": "Paseo de Lummus Park junto a Ocean Drive, con palmas y cielo azul",
+      "foto_pie": "Lummus Park, junto a Ocean Drive. Foto: Miami Magic.",
+      "foto_pie_en": "Lummus Park, by Ocean Drive. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Ciudad de Miami Beach · comunicado",
+          "u": "https://www.miamibeachfl.gov/es/miami-beach-authorizes-blood-transfusions-for-trauma-patients/"
+        },
+        {
+          "n": "NBC6 · la policía de Miami Beach",
+          "u": "https://www.nbcmiami.com/news/local/shooting-investigation-underway-in-miami-beach-police-say/3893594/"
+        }
+      ],
+      "es": {
+        "etiqueta": "MIAMI BEACH",
+        "titulo": "Bomberos de Miami Beach ya ponen sangre antes del hospital",
+        "bajada": "Son los primeros del condado con transfusiones en el lugar de la emergencia.",
+        "toca": [
+          "Los paramédicos llevan sangre completa y glóbulos rojos para heridos con hemorragias graves.",
+          "El programa funciona con OneBlood y el Centro de Trauma Ryder.",
+          "Donar sangre es lo que mantiene ese suministro."
+        ],
+        "cuerpo": [
+          "Una herida grave ya no tiene que esperar al hospital para recibir sangre en Miami Beach. El Departamento de Bomberos de la ciudad es la primera agencia de rescate del condado Miami-Dade que hace transfusiones en el lugar de la emergencia, anunció el municipio tras la aprobación unánime de la Comisión, en un [comunicado](https://www.miamibeachfl.gov/es/miami-beach-authorizes-blood-transfusions-for-trauma-patients/) del 10 de noviembre.",
+          "Los paramédicos pueden administrar sangre completa y concentrado de glóbulos rojos, que a diferencia de los sueros sí llevan oxígeno a los órganos. La sangre llega por un acuerdo con OneBlood y el Centro de Trauma Ryder del Jackson Memorial, y con ello el departamento se suma al 2% de los cuerpos de bomberos de Florida con esa capacidad, según la ciudad.",
+          "La prueba de fuego llegó el 28 de noviembre, cuando una mujer herida de bala en un condominio de Miami Beach recibió una transfusión de manos de un paramédico del equipo SWAT antes de ser trasladada a Ryder. «Le dimos otra oportunidad de vivir», dijo el portavoz policial Christopher Bess a [NBC6](https://www.nbcmiami.com/news/local/shooting-investigation-underway-in-miami-beach-police-say/3893594/)."
+        ]
+      },
+      "en": {
+        "etiqueta": "MIAMI BEACH",
+        "titulo": "Miami Beach Firefighters Now Give Blood Before the Hospital",
+        "bajada": "They are the first in the county to transfuse blood at the scene of an emergency.",
+        "toca": [
+          "Paramedics carry whole blood and red blood cells for patients with severe bleeding.",
+          "The program runs with OneBlood and Ryder Trauma Center.",
+          "Blood donations are what keep that supply going."
+        ],
+        "cuerpo": [
+          "A critical injury no longer has to wait for the hospital to get blood in Miami Beach. The city’s Fire Department is the first rescue agency in Miami-Dade County to give transfusions at the scene, the city announced after the Commission’s unanimous vote, in a [Nov. 10 release](https://www.miamibeachfl.gov/miami-beach-authorizes-blood-transfusions-for-trauma-patients/).",
+          "Paramedics can give whole blood and packed red blood cells, which, unlike IV fluids, carry oxygen to vital organs. The blood comes through an agreement with OneBlood and Jackson Memorial’s Ryder Trauma Center, placing the department among the 2% of Florida fire departments with that capability, according to the city.",
+          "The real test came on Nov. 28, when a woman shot inside a Miami Beach condo received a transfusion from a SWAT team paramedic before being taken to Ryder. “We gave her another shot at life,” police spokesman Christopher Bess told [NBC6](https://www.nbcmiami.com/news/local/shooting-investigation-underway-in-miami-beach-police-say/3893594/)."
+        ]
+      }
+    },
+    {
+      "id": "palma-north-beach-prestamo-60-millones",
+      "scope": "miami",
+      "tema": "casa",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-14",
+      "publicada": "2026-12-14T12:15:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-mb-playa-lincoln.jpg",
+      "foto_mm": true,
+      "foto_alt": "Playa de Miami Beach con una caseta de salvavidas y el mar al fondo",
+      "foto_pie": "La playa en Miami Beach. Foto: Miami Magic.",
+      "foto_pie_en": "The beach in Miami Beach. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Connect CRE",
+          "u": "https://www.connectcre.com/stories/miami-condo-developer-secures-60m-construction-loan/"
+        },
+        {
+          "n": "Traded",
+          "u": "https://traded.co/blog/lefferts-85-sold-palma-lands-60-million-construction-loan-from-bank-of-china/"
+        },
+        {
+          "n": "Florida YIMBY",
+          "u": "https://floridayimby.com/?p=37236"
+        }
+      ],
+      "es": {
+        "etiqueta": "NORTH BEACH",
+        "titulo": "PALMA consigue $60 millones para terminarse en North Beach",
+        "bajada": "El edificio de 14 pisos en la calle 71 se acerca a su entrega.",
+        "toca": [
+          "PALMA Miami Beach Residences está en el 600 de la calle 71, a cinco cuadras de la playa.",
+          "Son 121 residencias amuebladas de uno y dos cuartos, más penthouses.",
+          "Está pensado para alquileres de corta estancia."
+        ],
+        "cuerpo": [
+          "North Beach tendrá otra torre nueva. La desarrolladora Lefferts obtuvo un préstamo de construcción de $60 millones del Bank of China para terminar PALMA Miami Beach Residences, informó [Connect CRE](https://www.connectcre.com/stories/miami-condo-developer-secures-60m-construction-loan/); el proyecto ya está vendido en un 85%, según [Traded](https://traded.co/blog/lefferts-85-sold-palma-lands-60-million-construction-loan-from-bank-of-china/).",
+          "El edificio, de 14 pisos y diseñado por Built Form, tendrá 121 residencias amuebladas, cerca de 15,000 pies cuadrados de amenidades y 8,500 de locales comerciales en la planta baja, y busca la certificación LEED Gold, de acuerdo con [Florida YIMBY](https://floridayimby.com/?p=37236). Es el segundo condominio de Lefferts en el barrio, después de 72 Park, terminado en marzo de 2025."
+        ]
+      },
+      "en": {
+        "etiqueta": "NORTH BEACH",
+        "titulo": "PALMA Lands $60 Million to Finish in North Beach",
+        "bajada": "The 14-story building on 71st Street moves toward delivery.",
+        "toca": [
+          "PALMA Miami Beach Residences is at 600 71st Street, five blocks from the beach.",
+          "It has 121 furnished one- and two-bedroom residences, plus penthouses.",
+          "It is designed for short-term rentals."
+        ],
+        "cuerpo": [
+          "North Beach is getting another new tower. Developer Lefferts secured a $60 million construction loan from Bank of China to finish PALMA Miami Beach Residences, [Connect CRE](https://www.connectcre.com/stories/miami-condo-developer-secures-60m-construction-loan/) reported; the project is 85% sold, according to [Traded](https://traded.co/blog/lefferts-85-sold-palma-lands-60-million-construction-loan-from-bank-of-china/).",
+          "The 14-story building, designed by Built Form, will have 121 furnished residences, about 15,000 square feet of amenities and 8,500 of ground-floor retail, and is pursuing LEED Gold certification, per [Florida YIMBY](https://floridayimby.com/?p=37236). It is Lefferts’ second condo in the neighborhood, after 72 Park, completed in March 2025."
+        ]
+      }
+    },
+    {
+      "id": "miami-novena-ciudad-para-solteros-wallethub",
+      "scope": "miami",
+      "tema": "curioso",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-14",
+      "publicada": "2026-12-14T12:15:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-brickell-rio-noche.jpg",
+      "foto_mm": true,
+      "foto_alt": "Torres de Brickell iluminadas de noche vistas desde abajo",
+      "foto_pie": "Brickell de noche. Foto: Miami Magic.",
+      "foto_pie_en": "Brickell at night. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "WalletHub · el estudio",
+          "u": "https://wallethub.com/edu/best-and-worst-cities-for-singles/9257"
+        },
+        {
+          "n": "Newser · la lista completa",
+          "u": "https://www.newser.com/story/400881/best-us-cities-for-singles.html"
+        },
+        {
+          "n": "Time Out",
+          "u": "https://www.timeout.com/usa/news/here-are-the-worst-and-best-cities-for-singles-in-the-u-s-120325"
+        }
+      ],
+      "es": {
+        "etiqueta": "CURIOSO",
+        "titulo": "Miami, novena entre las ciudades para solteros de EE.UU.",
+        "bajada": "Un estudio de 182 ciudades pone a Miami en el top 10; Hialeah, casi al final.",
+        "toca": [
+          "Miami sacó 60.32 puntos de 100.",
+          "Las Vegas encabeza la lista, seguida de Atlanta y Tampa.",
+          "El estudio mide economía, diversión y oportunidades de conocer gente."
+        ],
+        "cuerpo": [
+          "Para buscar pareja, Miami sale bien parada. La ciudad quedó novena entre 182 en el [ranking de WalletHub](https://wallethub.com/edu/best-and-worst-cities-for-singles/9257) sobre los mejores lugares para solteros, con 60.32 puntos de 100, según la lista publicada por [Newser](https://www.newser.com/story/400881/best-us-cities-for-singles.html). Las Vegas, Atlanta y Tampa ocupan los tres primeros puestos.",
+          "El estudio compara 35 indicadores, desde el porcentaje de población soltera y el acceso a citas por internet hasta la vida nocturna y lo que cuesta una salida para dos, explicó [Time Out](https://www.timeout.com/usa/news/here-are-the-worst-and-best-cities-for-singles-in-the-u-s-120325). En el otro extremo, Hialeah quedó entre las cinco peores del país."
+        ]
+      },
+      "en": {
+        "etiqueta": "CURIOUS",
+        "titulo": "Miami Ranks Ninth Among U.S. Cities for Singles",
+        "bajada": "A study of 182 cities puts Miami in the top 10; Hialeah lands near the bottom.",
+        "toca": [
+          "Miami scored 60.32 out of 100.",
+          "Las Vegas tops the list, followed by Atlanta and Tampa.",
+          "The study weighs economics, fun and dating opportunities."
+        ],
+        "cuerpo": [
+          "For finding a partner, Miami does well. The city ranked ninth of 182 in [WalletHub’s ranking](https://wallethub.com/edu/best-and-worst-cities-for-singles/9257) of the best places for singles, with 60.32 points out of 100, according to the list published by [Newser](https://www.newser.com/story/400881/best-us-cities-for-singles.html). Las Vegas, Atlanta and Tampa take the top three spots.",
+          "The study compares 35 indicators, from the share of single people and access to online dating to nightlife and the cost of a night out for two, [Time Out](https://www.timeout.com/usa/news/here-are-the-worst-and-best-cities-for-singles-in-the-u-s-120325) explained. At the other end, Hialeah landed among the five worst in the country."
+        ]
+      }
+    },
+    {
       "id": "seguros-vivienda-florida-rebajas-diciembre-177000-polizas",
       "scope": "florida",
       "tema": "casa",
@@ -90,7 +390,6 @@
           "u": "https://themortgagereports.com/138189/florida-home-insurance-rate-decreases-december-2026"
         }
       ],
-      "ultima": 4,
       "es": {
         "etiqueta": "TU CASA",
         "titulo": "Bajan los seguros de casa para más de 177,000 pólizas en Florida",
@@ -136,7 +435,8 @@
           "Monarch National drops 2.1% for about 68,100 policies, and American Traditions 1.4% for about 38,800. Foremost Property and Casualty cuts 1.9% for about 6,300 customers, and Safe Harbor also cuts 4.1% on about 10,500 rental and vacation home policies.",
           "A rate cut doesn't mean every bill drops by the same amount: the final price depends on coverage, deductible and the home. The thing to do is check the renewal against last year's."
         ]
-      }
+      },
+      "ultima": 5
     },
     {
       "id": "cartelera-semana-15-21-diciembre-luces-botes-solsticio",
@@ -408,7 +708,6 @@
           "u": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt"
         }
       ],
-      "ultima": 1,
       "es": {
         "etiqueta": "EL TIEMPO",
         "titulo": "Martes de lluvia: llega otro frente frío",
@@ -452,7 +751,8 @@
           "## On the water",
           "If you're heading out by boat, wait. The same office expects hazardous conditions to return to Keys waters after the front passes, with a north wind on Wednesday."
         ]
-      }
+      },
+      "ultima": 3
     },
     {
       "id": "heat-knicks-104-98-bulls-chicago-lunes",
@@ -570,7 +870,7 @@
           "One signature is still missing. United Teachers of Dade is reviewing the proposal and waiting for answers before taking a position, and without its approval the agreement cannot move forward."
         ]
       },
-      "ultima": 5
+      "ultima": 6
     },
     {
       "id": "g20-servicio-secreto-drones-cielo-cerrado",
@@ -930,8 +1230,7 @@
           "Bagley-Sohn and her wife had sued the city over an order to repaint their fence pickets, which were painted in rainbow colors. The settlement of that case, which the commission took up the same day, totals $157,767.63 in damages and attorney's fees, a figure [first reported by the Keys Citizen](https://www.keysnews.com/news/local/commission-to-vote-on-hiring-linda-bagley-sohn-as-city-attorney/article_f1cefa41-0808-430f-a7e3-bce913089fcb.html)."
         ]
       },
-      "arriba": 1,
-      "ultima": 6
+      "arriba": 1
     },
     {
       "id": "miami-dade-desempleo-1-4-mas-bajo-divisiones-metropolitanas",
@@ -4302,8 +4601,7 @@
         ]
       },
       "foto_mm": false,
-      "actualizada": "2026-12-10T13:00:00-05:00",
-      "ultima": 3
+      "actualizada": "2026-12-10T13:00:00-05:00"
     },
     {
       "id": "g20-doral-puerta-de-carga-de-las-americas",
