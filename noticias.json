@@ -68,6 +68,127 @@
   "videos": [],
   "notas": [
     {
+      "id": "escuelas-miami-dade-retiro-anticipado-matricula",
+      "scope": "miami",
+      "tema": "bolsillo",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-14",
+      "publicada": "2026-12-14T08:20:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-downtown-desde-pamm-kaseya.jpg",
+      "foto_alt": "El downtown de Miami visto desde el Pérez Art Museum",
+      "foto_pie": "El downtown de Miami, donde tiene su sede la junta escolar.",
+      "foto_pie_en": "Downtown Miami, home of the school board.",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "Miami Herald (vía Yahoo) · el plan y sus números",
+          "u": "https://www.yahoo.com/news/us/articles/miami-dade-schools-consider-early-185903457.html"
+        },
+        {
+          "n": "CBS Miami · la reunión del comité",
+          "u": "https://www.cbsnews.com/miami/news/miami-dade-schools-early-retirement-buyout-proposal-declining-enrollment-villalobos-vote/"
+        }
+      ],
+      "es": {
+        "etiqueta": "ESCUELAS",
+        "titulo": "Escuelas de Miami-Dade pagarían a empleados de 62 a 65 años por retirarse",
+        "bajada": "Un plan voluntario para empleados de 62 a 65 años, con 88,000 alumnos menos desde 2010.",
+        "toca": [
+          "Es voluntario y para empleados a tiempo completo que cumplan 62 años antes del 31 de agosto de 2027.",
+          "La oferta: $12,720 al año, unos $1,060 al mes, además de la pensión, o el valor del seguro médico más barato del distrito hasta Medicare, a los 65.",
+          "Antes de aplicarse, el plan necesita el voto de la junta escolar y el visto bueno del sindicato United Teachers of Dade."
+        ],
+        "cuerpo": [
+          "Con menos alumnos cada año, las escuelas públicas de Miami-Dade buscan ahorrar por el lado de la nómina. El distrito propone pagar a sus empleados de 62 a 65 años para que se retiren antes, y la junta escolar tiene previsto votarlo el 16 de diciembre. «Tenemos que ajustar el tamaño del distrito», dijo el superintendente Rafael Villalobos en la reunión del comité donde se presentó, [según CBS Miami](https://www.cbsnews.com/miami/news/miami-dade-schools-early-retirement-buyout-proposal-declining-enrollment-villalobos-vote/).",
+          "El llamado Plan Avanzado de Incentivo al Retiro ofrece $12,720 al año sobre la pensión, o en su lugar el valor del seguro médico de menor costo hasta que el empleado llegue a Medicare, a los 65. Pueden pedirlo los empleados a tiempo completo, sin una recomendación de despido pendiente, que tengan 62 años antes del 31 de agosto de 2027. Son 1,288, y si todos aceptaran el ahorro llegaría a $30.6 millones, calculó la directora financiera Iraida Méndez-Cartaya, [citada por el Miami Herald](https://www.yahoo.com/news/us/articles/miami-dade-schools-consider-early-185903457.html). El distrito espera que acepte la mitad, unos $15.3 millones.",
+          "La raíz es la matrícula. Desde 2010 el distrito ha perdido 88,000 estudiantes por el costo de vida que empuja a las familias a mudarse, los vouchers que se llevan alumnos a otras escuelas y una natalidad que baja, de acuerdo con estimados del propio distrito recogidos por [CBS Miami](https://www.cbsnews.com/miami/news/miami-dade-schools-early-retirement-buyout-proposal-declining-enrollment-villalobos-vote/). En la reunión, la miembro de la junta Monica Colucci subrayó que entrar o no es completamente opcional.",
+          "Falta la otra firma. El sindicato United Teachers of Dade revisa la propuesta y espera respuestas antes de fijar posición, y sin su aprobación el acuerdo no sale adelante."
+        ]
+      },
+      "en": {
+        "etiqueta": "SCHOOLS",
+        "titulo": "Miami-Dade Schools Would Pay Employees 62 to 65 to Retire",
+        "bajada": "A voluntary plan for employees ages 62 to 65, with 88,000 fewer students since 2010.",
+        "toca": [
+          "It is voluntary, for full-time employees who turn 62 by Aug. 31, 2027.",
+          "The offer: $12,720 a year, about $1,060 a month, on top of the pension, or the value of the district’s cheapest health plan until Medicare at 65.",
+          "Before it takes effect, the plan needs a school board vote and the approval of the United Teachers of Dade union."
+        ],
+        "cuerpo": [
+          "With fewer students every year, Miami-Dade public schools are looking for savings on the payroll side. The district proposes paying employees ages 62 to 65 to retire early, and the school board is scheduled to vote on Dec. 16. “We need to right-size the district,” Superintendent Rafael Villalobos said at the committee meeting where it was presented, [according to CBS Miami](https://www.cbsnews.com/miami/news/miami-dade-schools-early-retirement-buyout-proposal-declining-enrollment-villalobos-vote/).",
+          "The Advanced Retirement Incentive Plan offers $12,720 a year on top of the pension, or instead the value of the lowest-cost health plan until the employee reaches Medicare at 65. Full-time employees with no pending termination recommendation who are 62 by Aug. 31, 2027, can apply. There are 1,288 of them, and if all accepted, savings would reach $30.6 million, Chief Financial Officer Iraida Mendez-Cartaya estimated, [as quoted by the Miami Herald](https://www.yahoo.com/news/us/articles/miami-dade-schools-consider-early-185903457.html). The district expects about half to accept, roughly $15.3 million.",
+          "The root is enrollment. Since 2010 the district has lost 88,000 students to a cost of living that pushes families out, vouchers that draw students to other schools and a falling birth rate, according to district estimates reported by [CBS Miami](https://www.cbsnews.com/miami/news/miami-dade-schools-early-retirement-buyout-proposal-declining-enrollment-villalobos-vote/). At the meeting, board member Monica Colucci stressed that opting in or out is entirely optional.",
+          "One signature is still missing. United Teachers of Dade is reviewing the proposal and waiting for answers before taking a position, and without its approval the agreement cannot move forward."
+        ]
+      },
+      "ultima": 3
+    },
+    {
+      "id": "g20-servicio-secreto-drones-cielo-cerrado",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-14",
+      "publicada": "2026-12-14T08:20:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-doral-avion-poste.jpg",
+      "foto_pos": "50% 40%",
+      "foto_alt": "Un avión comercial en aproximación sobre palmas de Doral, con el cielo nublado",
+      "foto_pie": "Un avión se acerca al aeropuerto sobre Doral. Foto: Miami Magic.",
+      "foto_pie_en": "A plane approaches the airport over Doral. Photo: Miami Magic.",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "FAA · restricciones temporales de vuelo (TFR)",
+          "u": "https://tfr.faa.gov/"
+        },
+        {
+          "n": "WSVN · el Servicio Secreto explica el uso de drones",
+          "u": "https://wsvn.com/news/local/miami-dade/secret-service-uses-drones-g20/"
+        },
+        {
+          "n": "DroneXL · los avisos de la FAA para el G20",
+          "u": "https://dronexl.co/2026/12/05/faa-g20-drone-ban-miami-doral-test-tfrs-start-sunday/"
+        }
+      ],
+      "es": {
+        "etiqueta": "G20 EN DORAL",
+        "titulo": "El Servicio Secreto vigila el G20 con drones",
+        "bajada": "Drones y aviones del Servicio Secreto vigilan la cumbre; los drones particulares, en tierra.",
+        "toca": [
+          "Si tienes dron, déjalo guardado: la FAA prohíbe volarlos en un radio de 9 millas náuticas, unos 17 kilómetros, hasta el miércoles 16 de diciembre.",
+          "Antes de volar en cualquier punto del sur de Florida, revisa el mapa de restricciones de la FAA o la app B4UFLY.",
+          "Los drones que veas sobre Doral son de seguridad."
+        ],
+        "cuerpo": [
+          "Los controles del G20 no se quedan en la calle. El Servicio Secreto vigila la cumbre también desde el aire, con drones que vuelan bajo y aviones tripulados a mayor altura, explicó la agente especial Jessica Casey a [WSVN](https://wsvn.com/news/local/miami-dade/secret-service-uses-drones-g20/). Esos drones, aseguró, no están para espiar: no se usarán para reconocer caras ni para leer placas, y también sirven para llegar antes a una emergencia médica.",
+          "Para los demás, el cielo está cerrado. Un aviso de la Administración Federal de Aviación prohíbe cualquier vuelo de drones en un radio de 9 millas náuticas alrededor del área de la cumbre, desde el suelo hasta 2,000 pies, hasta el 16 de diciembre, y otro cierra a casi todos los aviones un círculo de 2 millas náuticas sobre el Trump National Doral de 8:00 a.m. a 5:00 p.m., según el desglose de los avisos que hizo [DroneXL](https://dronexl.co/2026/12/05/faa-g20-drone-ban-miami-doral-test-tfrs-start-sunday/). Los detalles oficiales están en la [página de restricciones de la FAA](https://tfr.faa.gov/).",
+          "Quien se arriesgue tiene enfrente tecnología antidrones capaz de sacar del aire un aparato no autorizado; la agencia la mostró el viernes 11. La vigilancia se extiende a hoteles y otras sedes de la cumbre en Doral, el downtown y West Palm Beach, por donde pasan los líderes en distintos momentos."
+        ]
+      },
+      "en": {
+        "etiqueta": "G20 IN DORAL",
+        "titulo": "Secret Service Watches Over the G20 With Drones",
+        "bajada": "Secret Service drones and aircraft watch over the summit; private drones stay grounded.",
+        "toca": [
+          "If you own a drone, keep it at home: the FAA bans drone flights within 9 nautical miles, about 10 miles, through Wednesday, Dec. 16.",
+          "Before flying anywhere in South Florida, check the FAA restrictions map or the B4UFLY app.",
+          "The drones you see over Doral are part of the security operation."
+        ],
+        "cuerpo": [
+          "The G20 checkpoints do not stop at street level. The Secret Service is also watching the summit from the air, with drones flying low and crewed aircraft higher up, Special Agent Jessica Casey told [WSVN](https://wsvn.com/news/local/miami-dade/secret-service-uses-drones-g20/). Those drones are not there to spy, she said: they will not be used for facial recognition or to read license plates, and they also help responders reach a medical emergency faster.",
+          "For everyone else, the sky is closed. A Federal Aviation Administration notice bans all drone flights within 9 nautical miles of the summit area, from the ground up to 2,000 feet, through Dec. 16, and another closes a 2-nautical-mile circle over Trump National Doral to almost all aircraft from 8 a.m. to 5 p.m., according to a breakdown of the notices by [DroneXL](https://dronexl.co/2026/12/05/faa-g20-drone-ban-miami-doral-test-tfrs-start-sunday/). Official details are on the [FAA restrictions page](https://tfr.faa.gov/).",
+          "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
+        ]
+      },
+      "ultima": 1
+    },
+    {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
       "scope": "cayos",
       "tema": "historia",
@@ -147,7 +268,7 @@
           "Traces of that era are still in plain sight. The Oldest House, at 322 Duval Street, was home to wrecking captain Francis Watlington, and in Islamorada the Florida Keys History & Discovery Center, at 82100 Overseas Highway, has an exhibit on pirates, wreckers and salvagers, [according to the tourism council](https://fla-keys.com/keysvoices/?p=20225)."
         ]
       },
-      "ultima": 1
+      "ultima": 5
     },
     {
       "id": "doral-historia-nombre-doris-alfred-kaskel",
@@ -214,8 +335,7 @@
           "Residents organized to ask for services and a government of their own. The West Dade Federation of Homeowner Associations was formed in 1989, and later the group One Doral. In January 2003, 85% of voters approved forming a city; in June, 92% accepted its charter. The first mayor was Juan Carlos Bermudez.",
           "The resort changed owners several times. In 2012 Donald Trump bought it for $150 million and it became Trump National Doral. There, where the Kaskels joined their names, the G20 meets on December 14 and 15, 2026."
         ]
-      },
-      "ultima": 6
+      }
     },
     {
       "id": "heat-cavaliers-139-89-knicks-sabado-kaseya-g20",
@@ -364,8 +484,8 @@
           "Bagley-Sohn and her wife had sued the city over an order to repaint their fence pickets, which were painted in rainbow colors. The settlement of that case, which the commission took up the same day, totals $157,767.63 in damages and attorney's fees, a figure [first reported by the Keys Citizen](https://www.keysnews.com/news/local/commission-to-vote-on-hiring-linda-bagley-sohn-as-city-attorney/article_f1cefa41-0808-430f-a7e3-bce913089fcb.html)."
         ]
       },
-      "ultima": 2,
-      "arriba": 1
+      "arriba": 1,
+      "ultima": 4
     },
     {
       "id": "miami-dade-desempleo-1-4-mas-bajo-divisiones-metropolitanas",
@@ -426,7 +546,6 @@
           "The rate measures one thing: how many people looking for a job cannot get one. It does not say what those jobs pay or how many hours they offer, and it does not say what rent costs."
         ]
       },
-      "ultima": 7,
       "arriba": 3
     },
     {
@@ -484,7 +603,6 @@
           "The revenue figures come from the firm STR/CoStar and the tax figures from the county's own collections, the release notes. It is the tally of the office that promotes the destination: it says how much came in, not what it cost to serve those visitors."
         ]
       },
-      "ultima": 8,
       "arriba": 2
     },
     {
@@ -563,7 +681,6 @@
           "Court records show thousands of people sent to third countries since the second Trump administration began, Roll Call notes. A decision is expected before the Court's term ends in June."
         ]
       },
-      "ultima": 5,
       "arriba": 2
     },
     {
@@ -576,7 +693,6 @@
       "fecha": "2026-12-09",
       "publicada": "2026-12-09T22:54:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 12,
       "foto": "mm-g20-doral-entrada.jpg",
       "foto_alt": "La avenida de palmas que lleva a la entrada del Trump National Doral",
       "foto_pie": "La entrada del Trump National Doral, sede de la cumbre. Foto: Miami Magic.",
@@ -635,7 +751,6 @@
       "fecha": "2026-12-09",
       "publicada": "2026-12-09T22:52:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 13,
       "foto": "mm-keys-largo-angles-park.jpg",
       "foto_pos": "50% 72%",
       "foto_alt": "Una silla de playa frente a la bahía en calma al atardecer, bajo una palma, en Key Largo",
@@ -725,7 +840,6 @@
       "publicada": "2026-12-09T22:50:00-05:00",
       "autor": "Yolaxys Alvarez",
       "vence": "2026-12-15",
-      "ultima": 11,
       "foto": "mm-doral-avion-palmas.jpg",
       "foto_alt": "Un avión desciende hacia el Aeropuerto Internacional de Miami sobre las palmas de Doral",
       "foto_pie": "Un avión en aproximación al Aeropuerto Internacional de Miami, visto desde Doral.",
@@ -851,7 +965,6 @@
           "The idea behind it all is practical: more places to fish and dive, and less pressure on natural coral reefs, as the [county program explains](https://www.monroecounty-fl.gov/1325)."
         ]
       },
-      "ultima": 14,
       "arriba": 4
     },
     {
@@ -933,7 +1046,6 @@
           "Tesla isn't alone on Miami's streets: Waymo, Alphabet's self-driving company, opened its driverless rides to the public in the city in January, [the company announced](https://waymo.com/blog/2026/01/miami-your-waymo-ride-is-ready/)."
         ]
       },
-      "ultima": 4,
       "actualizada": "2026-12-11T08:45:00-05:00",
       "arriba": 1
     },
@@ -1008,7 +1120,6 @@
           "Questions go to Javier Fernández at jfernandez@ermita.org or (305) 854-2404, ext. 106, and the Ermita posts updates on its [Instagram](https://www.instagram.com/ermitadelacaridadmiami/)."
         ]
       },
-      "ultima": 19,
       "actualizada": "2026-12-08T20:58:00-05:00"
     },
     {
@@ -1090,7 +1201,6 @@
           "Winter is brief. Early next week the humidity returns with another front, and the forecast can still change."
         ]
       },
-      "ultima": 10,
       "actualizada": "2026-12-10T13:00:00-05:00"
     },
     {
@@ -1208,7 +1318,6 @@
           "Every plan, with its schedule and official link, in the [Agenda](https://miamimagicapp.com/events)."
         ]
       },
-      "ultima": 3,
       "actualizada": "2026-12-10T13:00:00-05:00"
     },
     {
@@ -1302,7 +1411,6 @@
           "All of it is free, on the same visit as [the record-setting Lam](/noticias/lam-ogue-orisa-wynwood). And about fifteen blocks north, the [Nader Sculpture Park](/lugar/nader-sculpture-park) takes the collection outdoors."
         ]
       },
-      "ultima": 17,
       "actualizada": "2026-12-08T19:20:00-05:00"
     },
     {
@@ -1461,7 +1569,6 @@
           "Happy birthday to Lam, to his Villa del Undoso and to every sagüero, wherever they may be. And thank you to Gary Nader for bringing to Miami, with open doors, a painting that also holds the memory of that town."
         ]
       },
-      "ultima": 15,
       "actualizada": "2026-12-09T00:01:00-05:00"
     },
     {
@@ -1536,8 +1643,7 @@
           "The point is to see them now, fresh. In this neighborhood no work lasts forever, as [Wynwood's history](/noticias/wynwood-historia-de-fabrica-a-murales) shows: one day another signature will paint over it, and the corner will start again.",
           "::img mm-wynwood-edificio-msg-plataformas.jpg|Artists on lifts, in front of a building painted top to bottom. Photo: Miami Magic"
         ]
-      },
-      "ultima": 21
+      }
     },
     {
       "id": "wynwood-historia-de-fabrica-a-murales",
@@ -1618,8 +1724,7 @@
           "::img mm-wynwood-pared-murales-sol.jpg|Any block in Wynwood, painted end to end. Photo: Miami Magic",
           "More than a century after that contest, the walls keep changing: every Art Week leaves [new signatures](/noticias/wynwood-firmas-nuevas-artistas-art-week) in the neighborhood."
         ]
-      },
-      "ultima": 23
+      }
     },
     {
       "id": "piloto-la-habana-mylrea-desaparecido-everglades",
@@ -1637,6 +1742,14 @@
       "foto_pie_en": "Aerial view of Everglades National Park. File image: Adobe Stock.",
       "foto_mm": false,
       "fuentes": [
+        {
+          "n": "Oficina del Sheriff del condado de Polk · registros de la cárcel",
+          "u": "https://www.polksheriff.org/"
+        },
+        {
+          "n": "NBC6 · declaración jurada del arresto",
+          "u": "https://www.nbcmiami.com/news/local/pilot-who-flew-over-cuba-arrested-in-florida-for-allegedly-assaulting-deputy-records-show/3900097/"
+        },
         {
           "n": "Keys Weekly · Dónde está el piloto y qué dicen las autoridades (10 de diciembre)",
           "u": "https://keysweekly.com/42/off-the-radar-pilot-who-made-havanna-airdrop-lands-plane-in-the-everglades/"
@@ -1668,59 +1781,45 @@
       ],
       "desarrollo": true,
       "es": {
-        "etiqueta": "EVERGLADES",
-        "titulo": "El piloto que voló sobre La Habana salió de los Everglades en un bote",
-        "bajada": "Un capitán de Everglades City lo llevó a tierra con su perro. Las autoridades, que lo buscan en el parque, no lo han localizado.",
+        "etiqueta": "EL PILOTO DE LA HABANA",
+        "titulo": "El piloto que voló sobre La Habana, arrestado en Polk",
+        "bajada": "Los cargos son por un altercado con un ayudante del sheriff, no por el vuelo a Cuba.",
         "toca": [
-          "Steven Mylrea salió del Parque Nacional Everglades el martes 8 de diciembre, en el bote de un guía de pesca.",
-          "Su paradero no se conoce; no se ha informado de cargos en su contra.",
-          "Cuba condenó el vuelo sobre La Habana y pidió que Estados Unidos y Canadá lo investiguen.",
-          "Esta nota se actualiza aquí mismo cuando hablen las autoridades."
+          "Steven Mylrea, de 37 años, fue arrestado el sábado 12 de diciembre en el condado de Polk, en el centro de Florida.",
+          "Enfrenta tres cargos: agresión a un agente del orden y resistencia a la autoridad, con violencia y sin ella.",
+          "Ninguno de los cargos tiene relación con el vuelo sobre La Habana.",
+          "Esta nota se actualiza aquí mismo cuando hablen las autoridades o el tribunal."
         ],
         "cuerpo": [
-          "Steven Mylrea ya no está en la isla donde lo encontraron. El martes 8 de diciembre, el capitán Mike Merritt, guía de pesca de Everglades City, le llevó combustible y una batería por el río, y esa tarde lo trajo a él y a su perro hasta su muelle. Allí los recogió un amigo, y salieron hacia un lugar a unas cuatro horas de camino para buscar una pieza de la avioneta, contó el propio Merritt a [WSVN](https://wsvn.com/news/local/miami-dade/fishing-boat-captain-shares-story-of-his-meeting-with-pilot-in-the-everglades-after-havana-flight-bringing-him-to-land/). El capitán dijo que avisó a la Guardia Costera y al parque, y que Mylrea pensaba volver para intentar despegar.",
-          "Las autoridades no lo han localizado. El Servicio de Parques Nacionales lo busca y lo supone escondido en los Everglades, mientras su cuenta de Facebook sigue transmitiendo desde la orilla de una isla, [reporta Keys Weekly](https://keysweekly.com/42/off-the-radar-pilot-who-made-havanna-airdrop-lands-plane-in-the-everglades/). No se ha informado de cargos. La oficina del sheriff de Monroe, que el lunes 7 lo daba por no localizado pero fuera de peligro, remite las preguntas sobre el vuelo a Cuba a la Oficina de Aduanas y Protección Fronteriza.",
-          "El caso ya es asunto de tres países. El Ministerio de Relaciones Exteriores de Cuba condenó el vuelo como una provocación y pidió que Estados Unidos y Canadá lo investiguen, y el gobierno canadiense dijo estar al tanto del incidente, que involucra a un ciudadano suyo y a una avioneta registrada en Canadá, según el mismo semanario.",
-          "## Cómo lo encontraron",
-          "Un grupo de pescadores encontró a Steven Mylrea, a su perro Mexicali y a su avioneta en una isla dentro del Parque Nacional Everglades, y él mismo lo transmitió en vivo por Facebook. Los hombres le dieron comida y agua, y avisaron a las autoridades por radio. «No están desaparecidos», le respondió Mylrea a la Guardia Costera, [según el Miami Herald](https://www.yahoo.com/news/us/articles/livestream-shows-boaters-pilot-went-181730214.html).",
-          "El canadiense, de 37 años, contó que la avioneta tiene daños en la puerta y en una ventana. No quiso decirle al parque dónde está porque, según él, eso lo pondría en peligro, y aseguró que ya buscó a alguien que se lleve a su perro. Durante la transmisión no dio su ubicación exacta: solo dijo que es un lugar seguro, [de acuerdo con CubaHeadlines](https://www.cubaheadlines.com/articles/347600).",
-          "## Lo que se sabía antes",
-          "El domingo, horas después de que lo dieran por desaparecido, la cuenta de Facebook que usa Steven Mylrea publicó un mensaje que empieza así: «Estamos vivos y bien». El texto pide que lo dejen en paz y que no se hagan reportes falsos, [según recoge Voz](https://voz.us/en/world/261207/1001187/steven-mylrea-the-pilot-who-flew-over-cuba-in-a-small-plane-with-his-dog-posts-on-facebook.html). Ninguna fuente oficial ha confirmado que el piloto haya sido localizado, ni que el mensaje lo haya escrito él.",
-          "Entonces, para las autoridades, seguía desaparecido. Su avioneta se estrelló en algún punto del Parque Nacional Everglades, informó el sheriff del condado de Monroe, Rick Ramsay, que citó a la Administración Federal de Aviación (FAA), [según el Miami Herald](https://www.yahoo.com/news/us/articles/pilot-flew-over-cuba-forced-181244886.html).",
-          "El lugar exacto se desconoce. Mylrea volaba por debajo del alcance de los radares, explicó Ramsay, y la búsqueda se complicó con la caída de la tarde. El operativo quedó a cargo del Servicio de Parques Nacionales, de acuerdo con la oficina del sheriff, [citada por la agencia EFE](https://www.infobae.com/america/agencias/2026/12/07/desaparece-tras-estrellarse-en-florida-el-piloto-que-lanzo-octavillas-sobre-la-habana/).",
-          "Horas antes la versión era otra: los primeros reportes hablaban de una pérdida de combustible y de un descenso de emergencia sobre el agua. El sheriff la corrigió después con el dato de la FAA.",
-          "Por la mañana, Mylrea había transmitido en vivo desde la cabina, volando bajo sobre el mar. En sus redes anunció que pensaba mudarse a Cuba para confrontar a Miguel Díaz-Canel. No se ha confirmado de dónde despegó, hacia dónde iba ni si viajaba con su perro, Mexicali.",
-          "El vuelo del viernes, en el que lanzó panfletos sobre La Habana, salió de Summerland Key, en los Cayos, y regresó a la misma pista. Mylrea fue interrogado por agentes federales y quedó libre, sin cargos. Ese primer viaje lo investiga la unidad de Investigaciones de Seguridad Nacional (HSI)."
+          "Nueve días después de sobrevolar La Habana, Steven Mylrea terminó en la cárcel del condado de Polk, entre Tampa y Orlando. Lo arrestaron el sábado 12 de diciembre y el domingo seguía detenido sin fianza, según los [registros de la cárcel de la Oficina del Sheriff de Polk](https://www.polksheriff.org/). Enfrenta tres cargos: agresión a un agente del orden, resistencia con violencia y resistencia sin violencia.",
+          "Nada de eso tiene que ver con Cuba. La declaración jurada del arresto, que [publicó NBC6](https://www.nbcmiami.com/news/local/pilot-who-flew-over-cuba-arrested-in-florida-for-allegedly-assaulting-deputy-records-show/3900097/), cuenta que un ayudante del sheriff vio a un hombre caminando con un perro junto a la US 27, cerca de una entrada a la I-4, donde los peatones no pueden andar. Siempre según ese documento, el hombre no quiso dar su nombre, se resistió a las esposas y agarró al agente por la cintura. Una licencia de conducir de Ontario, en Canadá, sirvió para identificarlo. Son acusaciones del agente; el canadiense no ha respondido en público y se presume inocente.",
+          "## Del vuelo a la cárcel",
+          "Todo empezó el viernes 4 de diciembre. Mylrea despegó de Summerland Key, en los Cayos, voló cerca de 40 minutos sobre La Habana con su perro, Mexicali, en una avioneta ultraligera con matrícula canadiense, lanzó panfletos y regresó a la misma pista. Agentes federales lo interrogaron y quedó libre. El Ministerio de Relaciones Exteriores de Cuba condenó el vuelo y pidió a Estados Unidos y a Canadá que lo investigaran, y el gobierno canadiense dijo estar al tanto, [reportó Keys Weekly](https://keysweekly.com/42/off-the-radar-pilot-who-made-havanna-airdrop-lands-plane-in-the-everglades/).",
+          "Dos días después la avioneta bajó de emergencia dentro del Parque Nacional Everglades, y durante horas se le dio por desaparecido. Lo encontró un grupo de pescadores en una isla, y él mismo lo transmitió en vivo. El martes 8, el capitán Mike Merritt, guía de pesca de Everglades City, lo sacó en bote junto a su perro, [contó el propio capitán a WSVN](https://wsvn.com/news/local/miami-dade/fishing-boat-captain-shares-story-of-his-meeting-with-pilot-in-the-everglades-after-havana-flight-bringing-him-to-land/).",
+          "Por ese aterrizaje en la zona del río Lostman recibió una citación federal, y agentes federales se quedaron con la avioneta, [de acuerdo con NBC6](https://www.nbcmiami.com/news/local/pilot-who-flew-over-cuba-arrested-in-florida-for-allegedly-assaulting-deputy-records-show/3900097/). Sobre el vuelo a Cuba no se han anunciado cargos."
         ]
       },
       "en": {
-        "etiqueta": "EVERGLADES",
-        "titulo": "The Pilot Who Flew Over Havana Left the Everglades by Boat",
-        "bajada": "A captain from Everglades City brought him and his dog ashore. Authorities, who are searching the park, have not located him.",
+        "etiqueta": "THE HAVANA PILOT",
+        "titulo": "Pilot Who Flew Over Havana Arrested in Polk County",
+        "bajada": "The charges stem from a run-in with a sheriff’s deputy, not from the flight to Cuba.",
         "toca": [
-          "Steven Mylrea left Everglades National Park on Tuesday, Dec. 8, on a fishing guide's boat.",
-          "His whereabouts are unknown; no charges have been reported.",
-          "Cuba condemned the flight over Havana and asked the United States and Canada to investigate.",
-          "This story is updated right here when authorities speak."
+          "Steven Mylrea, 37, was arrested Saturday, Dec. 12, in Polk County, in Central Florida.",
+          "He faces three charges: battery on a law enforcement officer and resisting an officer, with and without violence.",
+          "None of the charges is related to the flight over Havana.",
+          "This story is updated right here when authorities or the court speak."
         ],
         "cuerpo": [
-          "Steven Mylrea is no longer on the island where he was found. On Tuesday, Dec. 8, Capt. Mike Merritt, a fishing guide from Everglades City, brought him fuel and a battery by river, and that afternoon carried him and his dog back to his dock. A friend picked them up there, and they left for a place about four hours away to look for a part for the plane, Merritt himself told [WSVN](https://wsvn.com/news/local/miami-dade/fishing-boat-captain-shares-story-of-his-meeting-with-pilot-in-the-everglades-after-havana-flight-bringing-him-to-land/). The captain said he notified the Coast Guard and the park, and that Mylrea planned to return and try to take off.",
-          "Authorities have not located him. The National Park Service is searching and presumes he is hiding in the Everglades, while his Facebook account keeps livestreaming from the shore of an island, [Keys Weekly reports](https://keysweekly.com/42/off-the-radar-pilot-who-made-havanna-airdrop-lands-plane-in-the-everglades/). No charges have been reported. The Monroe County Sheriff's Office, which on Monday the 7th listed him as unaccounted for but not believed to be in harm's way, refers questions about the Cuba flight to U.S. Customs and Border Protection.",
-          "The case now involves three countries. Cuba's Foreign Ministry condemned the flight as a provocation and asked the United States and Canada to investigate, and the Canadian government said it was aware of the incident, which involves one of its citizens and a Canadian-registered aircraft, according to the same weekly.",
-          "## How He Was Found",
-          "A group of boaters found Steven Mylrea, his dog Mexicali and his plane on an island inside Everglades National Park, and he broadcast it live on Facebook. The men gave him food and water and alerted authorities by radio. \"They are not missing,\" Mylrea told the Coast Guard, [according to the Miami Herald](https://www.yahoo.com/news/us/articles/livestream-shows-boaters-pilot-went-181730214.html).",
-          "The 37-year-old Canadian said the plane's door and a window are damaged. He declined to tell park officials where he is, saying it would put him in danger, and said he has arranged for someone to take his dog. During the broadcast he gave no exact location, saying only that it is a safe place, [according to CubaHeadlines](https://www.cubaheadlines.com/articles/347600).",
-          "## What Was Known Before",
-          "On Sunday, hours after he was reported missing, the Facebook account Steven Mylrea uses published a message that begins: \"We're alive and well.\" The text asks that he be left alone and that no false reports be made, [as reported by Voz](https://voz.us/en/world/261207/1001187/steven-mylrea-the-pilot-who-flew-over-cuba-in-a-small-plane-with-his-dog-posts-on-facebook.html). No official source has confirmed that the pilot has been located, or that he wrote the message himself.",
-          "At the time, authorities still considered him missing. His plane crashed somewhere in Everglades National Park, said Monroe County Sheriff Rick Ramsay, citing the Federal Aviation Administration, [according to the Miami Herald](https://www.yahoo.com/news/us/articles/pilot-flew-over-cuba-forced-181244886.html).",
-          "The exact location is unknown. Mylrea was flying below radar coverage, Ramsay said, and fading daylight made the search harder. The National Park Service took charge of the operation, according to the sheriff's office, [cited by the EFE news agency](https://www.infobae.com/america/agencias/2026/12/07/desaparece-tras-estrellarse-en-florida-el-piloto-que-lanzo-octavillas-sobre-la-habana/).",
-          "Earlier in the day the account was different: first reports described a loss of fuel and an emergency landing on the water. The sheriff later corrected it with the FAA information.",
-          "That morning Mylrea had livestreamed from the cockpit, flying low over the sea. On social media he said he planned to move to Cuba to confront Miguel Díaz-Canel. Where he took off from, where he was headed and whether his dog, Mexicali, was with him have not been confirmed.",
-          "Friday's flight, in which he dropped leaflets over Havana, left from Summerland Key, in the Keys, and returned to the same airstrip. Mylrea was questioned by federal agents and released without charges. Homeland Security Investigations is looking into that first trip."
+          "Nine days after flying over Havana, Steven Mylrea ended up in the Polk County jail, between Tampa and Orlando. He was arrested Saturday, Dec. 12, and was still held without bond on Sunday, according to [Polk County Sheriff’s Office jail records](https://www.polksheriff.org/). He faces three charges: battery on a law enforcement officer, resisting with violence and resisting without violence.",
+          "None of it involves Cuba. The arrest affidavit, [published by NBC6](https://www.nbcmiami.com/news/local/pilot-who-flew-over-cuba-arrested-in-florida-for-allegedly-assaulting-deputy-records-show/3900097/), says a deputy saw a man walking a dog along US 27, near an Interstate 4 on-ramp, where pedestrians are not allowed. According to that document, the man refused to give his name, resisted handcuffs and grabbed the deputy around the waist. An Ontario, Canada, driver’s license identified him. These are the deputy’s allegations; the Canadian has not responded publicly and is presumed innocent.",
+          "## From the Flight to Jail",
+          "It began on Friday, Dec. 4. Mylrea took off from Summerland Key, in the Keys, flew about 40 minutes over Havana with his dog, Mexicali, in a Canadian-registered ultralight, dropped leaflets and returned to the same airstrip. Federal agents questioned him and released him. Cuba’s Foreign Ministry condemned the flight and asked the United States and Canada to investigate, and the Canadian government said it was aware, [Keys Weekly reported](https://keysweekly.com/42/off-the-radar-pilot-who-made-havanna-airdrop-lands-plane-in-the-everglades/).",
+          "Two days later the plane made an emergency landing inside Everglades National Park, and for hours he was considered missing. A group of boaters found him on an island, and he broadcast it live. On Tuesday, Dec. 8, Capt. Mike Merritt, a fishing guide from Everglades City, took him and his dog out by boat, [the captain told WSVN](https://wsvn.com/news/local/miami-dade/fishing-boat-captain-shares-story-of-his-meeting-with-pilot-in-the-everglades-after-havana-flight-bringing-him-to-land/).",
+          "For that landing in the Lostman’s River area he received a federal citation, and federal agents impounded the plane, [according to NBC6](https://www.nbcmiami.com/news/local/pilot-who-flew-over-cuba-arrested-in-florida-for-allegedly-assaulting-deputy-records-show/3900097/). No charges have been announced over the flight to Cuba."
         ]
       },
-      "ultima": 9,
-      "actualizada": "2026-12-10T13:00:00-05:00"
+      "actualizada": "2026-12-14T08:20:00-05:00",
+      "ultima": 6
     },
     {
       "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
@@ -1786,7 +1885,6 @@
           "The tiger sits on the sidewalk at NW 26th Street and N Miami Avenue, next to other pieces that several artists were painting at once on the same block."
         ]
       },
-      "ultima": 22,
       "actualizada": "2026-12-06T21:15:00-05:00",
       "serie": "artweek"
     },
@@ -1857,8 +1955,7 @@
           "With that in view, there are three things a buyer can ask for before signing. Whether every opening in the house is protected or only some. The manufacturer and model of the windows and doors, to look up their NOA. And whether the installation was done with a permit and passed final inspection, which is on record at the building department of the city where the house is.",
           "The answers about a particular home come from its permits and a licensed inspector."
         ]
-      },
-      "ultima": 25
+      }
     },
     {
       "id": "seguro-inundacion-nfip-privado-regla-50",
@@ -1937,8 +2034,7 @@
           "The decision is not made by FEMA but by local government. To work out the value, the [agency's guide](https://www.fema.gov/fact-sheet/substantial-damage-quick-guide) says, many communities start from the tax-assessed value, adjusted, or from the structure's actual cash value with depreciation. How that rule plays out in a house on stilts is in [the Keys story](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada).",
           "Every policy and every property is its own case. What a particular one covers is in its contract, and the agent or the insurer can clarify it."
         ]
-      },
-      "ultima": 29
+      }
     },
     {
       "id": "comprar-frente-a-un-canal-seawall-muelle-permisos",
@@ -2020,8 +2116,7 @@
           "A canal is water at the door in both senses. The base flood elevation for the address says how high the home must be and weighs on insurance; near open water, the zone may also be VE, [with rules of its own](https://miamimagicapp.com/noticias/zona-ve-comprar-costa-oleaje-cayos-miami).",
           "Every property is its own case. The answers about a particular one are in its permits and, if needed, with an engineer or an attorney."
         ]
-      },
-      "ultima": 30
+      }
     },
     {
       "id": "zona-ve-comprar-costa-oleaje-cayos-miami",
@@ -2107,8 +2202,7 @@
           "## Before you buy",
           "The zone is confirmed by address, not by neighborhood, because the line between AE and VE can run between two neighboring houses. And in an elevated home, anything enclosed or finished on the ground level deserves a separate look: in the Keys it can be [a problem you buy with the house](https://miamimagicapp.com/noticias/cayos-planta-baja-casa-elevada)."
         ]
-      },
-      "ultima": 31
+      }
     },
     {
       "id": "homestead-como-pedirlo-miami-dade-monroe",
@@ -2198,8 +2292,7 @@
           "You do not have to repeat the process every year: in Miami-Dade the Property Appraiser mails an automatic renewal receipt in January. What you do have to do is report any change. Monroe notes that if an owner stops qualifying and does not say so, the law allows up to 10 years of exempted taxes to be charged back, with 15% annual interest and a 50% penalty.",
           "Homestead also brings the cap on assessed value, explained in [the Save Our Homes story](https://miamimagicapp.com/noticias/save-our-homes-portabilidad). And how much the exemption is worth from 2027 is in [the Amendment 3 story](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto)."
         ]
-      },
-      "ultima": 32
+      }
     },
     {
       "id": "sirs-estudio-reservas-condominio-cuota",
@@ -2272,8 +2365,7 @@
           "It is signed by a licensed engineer or architect, or a certified reserve specialist. Associations that already existed on July 1, 2022 had to have it done by December 31, 2025, and the statute treats a board member who knowingly fails to complete it as breaching their duty to the owners.",
           "Every building has its own numbers. What a particular owner will owe is answered by their association's study and, if needed, a condominium attorney."
         ]
-      },
-      "ultima": 33
+      }
     },
     {
       "id": "fort-zachary-taylor-key-west-fuerte-playa",
@@ -2348,8 +2440,7 @@
           "## The beach",
           "The stone breakwaters draw tropical fish, so you can snorkel a few steps from shore, and gear is rented in the park. You can also fish from the jetty beside the shipping channel, with a license. There are tables and grills under the trees, showers, bike racks and an oceanfront café, the Cayo Hueso Café. Beach wheelchairs are lent free of charge, according to [the park's page](https://floridastateparks.org/parks-and-trails/fort-zachary-taylor-historic-state-park/experiences-amenities)."
         ]
-      },
-      "ultima": 27
+      }
     },
     {
       "id": "hemingway-casa-key-west-gatos",
@@ -2420,8 +2511,7 @@
           "Hemingway left Key West at the end of 1939, but the house stayed his until his death in 1961. It opened as a museum in 1964 and has been a National Historic Landmark since 1968.",
           "::img fk-hemingway-casa-jardin.jpg|The house among the garden trees. Photo: State Archives of Florida, Florida Memory."
         ]
-      },
-      "ultima": 34
+      }
     },
     {
       "id": "pigeon-key-cayo-obreros-ferrocarril",
@@ -2530,7 +2620,6 @@
         ]
       },
       "actualizada": "2026-12-02T13:25:00-05:00",
-      "ultima": 35,
       "arriba": 6
     },
     {
@@ -2740,8 +2829,7 @@
           "## The newcomer",
           "Miller, a longtime resident involved in village affairs since its founding, arrived with her own agenda: a special meeting to set the year's priorities, a finance committee for closer spending oversight, and she pulled six consent items totaling more than $4 million for public discussion. She said the eight candidates this year agreed on the essentials: the environment, spending and transparency."
         ]
-      },
-      "ultima": 41
+      }
     },
     {
       "hamaca": false,
@@ -2813,7 +2901,6 @@
           "Fully paid for by state and federal grants, the project is Islamorada's tenth major water-quality improvement, with more on the way."
         ]
       },
-      "ultima": 18,
       "actualizada": "2026-12-08T16:20:00-05:00"
     },
     {
@@ -2874,7 +2961,6 @@
           "None of it is immediate. The increase needs residents' votes, and the county plans to put it on the ballot in fall 2028. It will also ask state lawmakers to let the money pay for upkeep of boat ramps, mooring fields, parks, pools and reefs, plus tourism-related public safety and emergency costs."
         ]
       },
-      "ultima": 36,
       "arriba": 5
     },
     {
@@ -3083,8 +3169,7 @@
           "## What we see from here",
           "\"Nobody should risk their life trying to enter the United States illegally,\" said Lt. Cmdr. Jon Girot, the Coast Guard's liaison in Havana. He is right. But as long as the island lacks power, food and hope, someone will see an improvised sail as the only way out. From Miami, 90 miles away, we know that better than anyone."
         ]
-      },
-      "ultima": 37
+      }
     },
     {
       "hamaca": false,
@@ -3162,8 +3247,7 @@
           "The Dolphins, 1-10 after losing 23-12 to the Jets, visit the Broncos on Sunday the 6th at 4:05 p.m., according to their [schedule](https://www.miamidolphins.com/schedule/). On the 13th they return to Hard Rock Stadium against Chicago."
         ]
       },
-      "actualizada": "2026-12-05T17:25:00-05:00",
-      "ultima": 24
+      "actualizada": "2026-12-05T17:25:00-05:00"
     },
     {
       "hamaca": false,
@@ -3667,8 +3751,7 @@
       },
       "actualizada": "2026-12-14T07:50:00-05:00",
       "foto_pos": "50% 0%",
-      "foto_mm": true,
-      "ultima": 20
+      "foto_mm": true
     },
     {
       "id": "g20-doral-quien-viene-agenda",
@@ -3774,7 +3857,8 @@
         ]
       },
       "foto_mm": false,
-      "actualizada": "2026-12-10T13:00:00-05:00"
+      "actualizada": "2026-12-10T13:00:00-05:00",
+      "ultima": 2
     },
     {
       "id": "g20-doral-puerta-de-carga-de-las-americas",
@@ -3931,8 +4015,7 @@
         ]
       },
       "foto_pos": "50% 60%",
-      "actualizada": "2026-12-02T12:45:00-05:00",
-      "ultima": 28
+      "actualizada": "2026-12-02T12:45:00-05:00"
     },
     {
       "id": "key-west-quema-bandera-huracan",
@@ -4004,8 +4087,7 @@
           "The Marine Army was born of a hurricane, too. It formed after Irma in 2017, when dozens of volunteers took kayaks into the canals to pull out the debris the storm left behind, [as Keys Weekly reported](https://keysweekly.com/42/meet-the-conch-republic-marine-army/). Since then, the group says, it has removed more than 690,000 pounds of trash from Keys waters.",
           "The 2026 season closed with 10 named storms and a single hurricane, Isaias, which came ashore in northwest Florida, as we covered in [our season wrap-up](https://miamimagicapp.com/news/temporada-huracanes-2026-termina-un-solo-huracan)."
         ]
-      },
-      "ultima": 40
+      }
     },
     {
       "id": "freedom-tower-el-refugio-historia",
@@ -4099,8 +4181,7 @@
           "In 2001, Celia Cruz sang there, at an event to turn it into a museum. Two years later she came back to say goodbye: on July 19, 2003, with a huge [Cuban flag](https://artsandculture.google.com/asset/freedom-tower-salute-to-celia-cruz/8AEzTbG73W_BHQ) covering the facade, the tower held her wake. It was Emilio Estefan’s idea, and she had liked it, [he told Miami New Times](https://www.miaminewtimes.com/?p=40364389). The line wound through downtown under the sun, and inside, whenever the sadness grew too heavy, people broke into chants of \"Celia, Celia!\" and clapped along to her songs, [according to Billboard](https://www.billboard.com/?p=69896). Some 200,000 people filled downtown to say farewell, [the Miami Dade College museum estimates](https://moadmdc.org/freedom-tower/history-of-the-freedom-tower).",
           "In 2005 the tower was donated to the college, and in 2008 it was named a National Historic Landmark. [It reopened on September 16, 2025](https://www.wlrn.org/development/2025-09-16/miamis-freedom-tower-marks-its-centennial-with-its-the-re-opening), restored, as a museum of its own history. Its oral history archive holds more than 300 interviews with exiles, among them singer Gloria Estefan, [AP reported](https://www.yahoo.com/news/articles/miami-freedom-tower-reopens-trump-034850828.html)."
         ]
-      },
-      "ultima": 44
+      }
     },
     {
       "id": "regreso-a-clases-30-noviembre-miami-dade-broward-cayos",
@@ -9376,8 +9457,7 @@
         }
       ],
       "actualizada": "2026-12-08T22:25:00-05:00",
-      "desarrollo": false,
-      "ultima": 16
+      "desarrollo": false
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -11355,8 +11435,7 @@
           "u": "https://events.keysweekly.com/annual/key-west-new-years-eve"
         }
       ],
-      "actualizada": "2026-12-01T12:45:00-05:00",
-      "ultima": 43
+      "actualizada": "2026-12-01T12:45:00-05:00"
     },
     {
       "id": "seven-mile-bridge-rehabilitacion",
@@ -12966,7 +13045,6 @@
         }
       ],
       "actualizada": "2026-11-26T11:39:34-05:00",
-      "ultima": 39,
       "arriba": 4,
       "hm": 1
     },
@@ -13227,8 +13305,7 @@
           "u": "https://www.kcbca.org/general-clean"
         }
       ],
-      "actualizada": "2026-12-01T13:05:00-05:00",
-      "ultima": 42
+      "actualizada": "2026-12-01T13:05:00-05:00"
     },
     {
       "id": "cangrejo-moro-temporada-reglas",
@@ -14231,8 +14308,7 @@
           "u": "https://www.citizensfla.com/-/20230822-flood-insurance-requirements-for-coverage-limit"
         }
       ],
-      "actualizada": "2026-12-01T16:45:00-05:00",
-      "ultima": 38
+      "actualizada": "2026-12-01T16:45:00-05:00"
     },
     {
       "id": "mapa-inundacion-miami-dade-direccion",
@@ -14610,8 +14686,7 @@
           "The gym is the part that draws the most curiosity and the least information. Alo has not published how to get into the Miami Beach club, and the brand's original gym, in Beverly Hills, is invitation-only.",
           "What anyone can join are the free activities that start at the store: wellness walks and 5K runs with its runners club, led by the brand's own trainers."
         ]
-      },
-      "ultima": 26
+      }
     },
     {
       "id": "resaca-riesgo-alto-playas-miami-4-diciembre",
