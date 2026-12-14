@@ -76,7 +76,7 @@
       "hamaca": false,
       "destacada": false,
       "fecha": "2026-12-14",
-      "publicada": "2026-12-14T09:25:00-05:00",
+      "publicada": "2026-12-14T08:48:00-05:00",
       "autor": "Yolaxys Alvarez",
       "vence": "2026-12-21",
       "foto": "mm-keys-bote-iluminado-noche.jpg",
@@ -178,7 +178,7 @@
       "muelle": false,
       "destacada": false,
       "fecha": "2026-12-14",
-      "publicada": "2026-12-14T09:20:00-05:00",
+      "publicada": "2026-12-14T08:47:00-05:00",
       "autor": "Yolaxys Alvarez",
       "vence": "2026-12-19",
       "foto": "mm-kaseya-arsht-aereo-atardecer.jpg",
@@ -246,7 +246,7 @@
       "destacada": false,
       "portada_cultura": true,
       "fecha": "2026-12-14",
-      "publicada": "2026-12-14T09:15:00-05:00",
+      "publicada": "2026-12-14T08:46:00-05:00",
       "autor": "Yolaxys Alvarez",
       "vence": "2026-12-27",
       "foto": "mm-wonderland-cascanueces.jpg",
@@ -15128,7 +15128,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-14T09:25:00-05:00",
+  "updated_at": "2026-12-14T08:48:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
