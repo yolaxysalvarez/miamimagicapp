@@ -5697,20 +5697,20 @@
       "d2": "2026-12-19",
       "name": "Peter London Global Dance Company: MIAMI WILD FIRE",
       "name_es": "Peter London Global Dance Company: MIAMI WILD FIRE",
-      "venue": "Adrienne Arsht Center · 1300 Biscayne Blvd",
-      "venue_es": "Adrienne Arsht Center · 1300 Biscayne Blvd",
-      "time": "Dec 18–19 · showtimes on the official site",
-      "time_es": "18 y 19 de dic · funciones en el sitio oficial",
+      "venue": "Carnival Studio Theater · Adrienne Arsht Center · 1300 Biscayne Blvd",
+      "venue_es": "Carnival Studio Theater · Adrienne Arsht Center · 1300 Biscayne Blvd",
+      "time": "Fri & Sat · 7 PM",
+      "time_es": "Vie y sáb · 7 PM",
       "price": "$$",
       "price_es": "$$",
       "type": "Dance",
       "type_es": "Danza",
-      "desc": "The Miami company in its Arsht Center program.",
-      "desc_es": "La compañía de Miami en su programa del Arsht Center.",
+      "desc": "The company's 15th-anniversary program, with a world premiere by Miami-raised choreographer Jamar Roberts. Singer Nicole Henry performs Friday only.",
+      "desc_es": "El programa de los 15 años de la compañía, con un estreno mundial del coreógrafo Jamar Roberts, criado en Miami. La cantante Nicole Henry actúa solo el viernes.",
       "tags": [
         "Dance"
       ],
-      "link": "https://www.arshtcenter.org"
+      "link": "https://www.arshtcenter.org/tickets/2026-2027/dance-at-arsht/peter-london-global-dance-company/"
     },
     {
       "id": "nws-wallcast-1212",
@@ -6383,6 +6383,29 @@
         "Family"
       ],
       "link": "https://visitfloridakeys.com/plan-your-trip/plan-book/events/florida-keys-celtic-festival-0"
+    },
+    {
+      "id": "ermita-concurso27",
+      "scope": "local",
+      "d": "2026-12-14",
+      "d2": "2027-02-09",
+      "name": "Ermita de la Caridad painting contest: the 2027 image",
+      "name_es": "Concurso de pintura de la Ermita de la Caridad: la imagen de 2027",
+      "venue": "Ermita de la Caridad · 3609 S. Miami Ave",
+      "venue_es": "Ermita de la Caridad · 3609 S. Miami Ave",
+      "time": "Registration open through Feb 9",
+      "time_es": "Inscripción abierta hasta el 9 de feb",
+      "price": "Free to enter",
+      "price_es": "Inscripción gratis",
+      "free": true,
+      "type": "Culture · Contest",
+      "type_es": "Cultura · Concurso",
+      "desc": "Open to anyone 18 and older, from any country. The winning painting becomes the official image of the 2027 Our Lady of Charity celebrations, marking 50 years of Teok Carrasco's mural.",
+      "desc_es": "Abierto a cualquier persona de 18 años o más, de cualquier país. La obra ganadora será la imagen oficial de las celebraciones de la Caridad en 2027, por los 50 años del mural de Teok Carrasco.",
+      "tags": [
+        "Culture"
+      ],
+      "link": "https://www.cognitoforms.com/ErmitaDeLaCaridad/BajoTuMantoHistoriasDeFeYExilio"
     }
   ],
   "mes": [

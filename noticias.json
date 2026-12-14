@@ -25,9 +25,10 @@
       "k": "gas",
       "es": "Gasolina en Miami-Dade",
       "en": "Gas in Miami-Dade",
-      "v": "",
+      "v": "$3.35",
       "fuente": "AAA",
-      "fecha": ""
+      "fecha": "2026-12-13",
+      "u": "https://gasprices.aaa.com/?state=FL"
     },
     {
       "k": "hipoteca",
@@ -68,6 +69,245 @@
   "videos": [],
   "notas": [
     {
+      "id": "cartelera-semana-15-21-diciembre-luces-botes-solsticio",
+      "scope": "miami",
+      "tema": "cultura",
+      "serie": "cartelera",
+      "hamaca": false,
+      "destacada": false,
+      "fecha": "2026-12-14",
+      "publicada": "2026-12-14T09:25:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "vence": "2026-12-21",
+      "foto": "mm-keys-bote-iluminado-noche.jpg",
+      "foto_mm": true,
+      "foto_alt": "Un bote con luces moradas navega de noche y se refleja en el agua",
+      "foto_pie": "Un bote iluminado de noche frente a Key Largo.",
+      "foto_pie_en": "A lighted boat at night off Key Largo.",
+      "fuentes": [
+        {
+          "n": "Miami & Beaches · Holiday Festival of Lights",
+          "u": "https://www.miamiandbeaches.com/event/miami-beach-holiday-festival-of-lights/27923"
+        },
+        {
+          "n": "Bayfront Park · Desfile de botes del Miami Outboard Club",
+          "u": "https://www.bayfrontparkmiami.com/events"
+        },
+        {
+          "n": "Adrienne Arsht Center · Peter London Global Dance Company",
+          "u": "https://www.arshtcenter.org/tickets/2026-2027/dance-at-arsht/peter-london-global-dance-company/"
+        },
+        {
+          "n": "Visit Florida Keys · Eventos",
+          "u": "https://visitfloridakeys.com/plan-your-trip/plan-book/events"
+        },
+        {
+          "n": "Keys Weekly · Navidad en Marathon",
+          "u": "https://keysweekly.com/42/most-wonderful-tide-of-the-year-your-one-stop-rundown-for-marathon-holiday-events/"
+        },
+        {
+          "n": "Christmas in Key West · Eventos",
+          "u": "https://christmasinkeywest.com/holiday-events/"
+        },
+        {
+          "n": "Key West Citizen · Solsticio en Mallory Square",
+          "u": "https://www.keysnews.com/news/local/embracing-the-winter-solstice-at-mallory-square/article_a0bab769-0ed6-4aab-8375-49a88d78fa82.html"
+        },
+        {
+          "n": "Key West Citizen · Santa con los bomberos de Monroe",
+          "u": "https://www.keysnews.com/news/local/community-holiday-parades/article_f2e7aad7-2d0d-456c-bd07-a27280978552.html"
+        }
+      ],
+      "es": {
+        "etiqueta": "CARTELERA",
+        "titulo": "El sábado se encienden el agua y Ocean Drive",
+        "bajada": "Desfiles de botes de Bayfront a Little Torch Key, luces sobre las fachadas de South Beach y el atardecer más corto del año: la semana del 15 al 21 de diciembre en Miami y los Cayos.",
+        "toca": [
+          "El martes llega un frente frío con lluvia; los planes al aire libre lucen mejor del miércoles en adelante.",
+          "El Festival of Lights de Ocean Drive es gratis, sábado y domingo a las 6 y a las 7:30 p.m.",
+          "Santa pasa con los bomberos de Monroe por los barrios de los Cayos casi todos los días hasta el 24."
+        ],
+        "cuerpo": [
+          "El sábado 19 es la noche grande. En Miami, los botes iluminados pasan frente a Bayfront Park y las fachadas de Ocean Drive se llenan de luz con orquesta en vivo; en los Cayos hay desfiles en Islamorada y Little Torch Key, y fiesta navideña en Marathon. La semana empieza con lluvia, así que conviene mirar el pronóstico antes de salir el martes.",
+          "## En el agua",
+          "En Miami, el desfile navideño del Miami Outboard Club se ve gratis desde [Bayfront Park](https://www.bayfrontparkmiami.com/events), el sábado de 6 a 9 p.m. Esa misma noche, en Islamorada, Papa Joe's organiza Deck the Hulls de 6:30 a 9:30 p.m., con la banda de Coral Shores High School, y en Little Torch Key, Kiki's Sandbar suma un show de drones a su desfile por Newfound Harbor, de 6 a 10 p.m.",
+          "## Luces y escena",
+          "El [Holiday Festival of Lights](https://www.miamiandbeaches.com/event/miami-beach-holiday-festival-of-lights/27923) vuelve a The Betsy, en el 1440 de Ocean Drive, el sábado y el domingo a las 6 y a las 7:30 p.m.: una orquesta sinfónica toca mientras las fachadas se iluminan con proyecciones, y es gratis. El sábado a las 7:30 p.m., la New World Symphony pone «Sounds of the Season» en la pared del SoundScape Park, también sin costo.",
+          "En el Arsht, el Cascanueces de Miami City Ballet sigue toda la semana, y el viernes y el sábado a las 7 p.m. la Peter London Global Dance Company celebra 15 años con «Miami Wild Fire» y un estreno mundial de Jamar Roberts; las dos historias están en [Cultura](https://miamimagicapp.com/noticias/jamar-roberts-peter-london-miami-wild-fire-estreno). Siguen encendidos Christmas Wonderland, Zoo Lights, NightGarden en Fairchild y Nights of Lights en Pinecrest Gardens, en noches seleccionadas.",
+          "## En los Cayos",
+          "La Navidad recorre los Cayos esta semana. El coro y la orquesta de los Cayos dan su [concierto gratis](https://visitfloridakeys.com/plan-your-trip/plan-book/events/holiday-choir-symphony-concerts) a las 7:30 p.m. el martes en Big Pine Key, el miércoles en Cudjoe Key y el jueves en Marathon. El martes, además, Keys Choral Arts canta gratis a las 7 p.m. en la basílica de Key West.",
+          "El jueves 17 hay mercado navideño en Truman Waterfront Park, de 1 a 6 p.m.; paseo de luminarias en Bahia Honda State Park, de 5:30 a 7:30 p.m., y Art Walk en Morada Way, en Islamorada, de 6 a 9 p.m. El sábado, Marathon monta el Tropical Holiday Fun Fest, gratis, con pista de patinaje y película al aire libre, y en Key West las familias arman casitas de jengibre en la Truman Little White House de 11 a.m. a 2 p.m.",
+          "El domingo 20, Mallory Square despide el día más corto del año con el atardecer del solsticio, desde las 4:15 p.m., con Santa y los animales del Key West Wildlife Center.",
+          "## En casa",
+          "El HEAT recibe a los Clippers el viernes a las 7 p.m., a los Kings el domingo a las 6 p.m. y a los Bulls el lunes 21 a las 7:30 p.m., en el Kaseya Center. Los Panthers juegan en Sunrise el sábado a la 1 p.m. contra Calgary. En conciertos, el sábado cantan Ryan Castro en el Kaseya Center y Matisyahu en el Miami Beach Bandshell.",
+          "Cada plan, su horario y enlace oficial, en la [Agenda](https://miamimagicapp.com/eventos)."
+        ]
+      },
+      "en": {
+        "etiqueta": "WHAT'S ON",
+        "titulo": "Saturday Lights Up the Water and Ocean Drive",
+        "bajada": "Boat parades from Bayfront to Little Torch Key, lights on South Beach facades and the shortest sunset of the year: Dec. 15–21 in Miami and the Keys.",
+        "toca": [
+          "A cold front brings rain Tuesday; outdoor plans look better from Wednesday on.",
+          "Ocean Drive's Festival of Lights is free, Saturday and Sunday at 6 and 7:30 p.m.",
+          "Santa rides with Monroe County firefighters through Keys neighborhoods most days through the 24th."
+        ],
+        "cuerpo": [
+          "Saturday, Dec. 19, is the big night. In Miami, lighted boats pass Bayfront Park and the Ocean Drive facades fill with light and a live orchestra; in the Keys there are parades in Islamorada and Little Torch Key and a holiday party in Marathon. The week starts with rain, so check the forecast before heading out Tuesday.",
+          "## On the water",
+          "In Miami, the Miami Outboard Club's holiday boat parade can be watched free from [Bayfront Park](https://www.bayfrontparkmiami.com/events), Saturday 6–9 p.m. That same night, Papa Joe's in Islamorada hosts Deck the Hulls, 6:30–9:30 p.m., with the Coral Shores High School band, and in Little Torch Key, Kiki's Sandbar adds a drone show to its parade on Newfound Harbor, 6–10 p.m.",
+          "## Lights and stage",
+          "The [Holiday Festival of Lights](https://www.miamiandbeaches.com/event/miami-beach-holiday-festival-of-lights/27923) returns to The Betsy, 1440 Ocean Drive, Saturday and Sunday at 6 and 7:30 p.m.: a symphony orchestra plays while projections light up the facades, and it's free. Saturday at 7:30 p.m., the New World Symphony puts \"Sounds of the Season\" on the SoundScape Park wall, also free.",
+          "At the Arsht, Miami City Ballet's Nutcracker runs all week, and Friday and Saturday at 7 p.m. the Peter London Global Dance Company marks 15 years with \"Miami Wild Fire\" and a Jamar Roberts world premiere; both stories are in [Culture](https://miamimagicapp.com/news/jamar-roberts-peter-london-miami-wild-fire-estreno). Christmas Wonderland, Zoo Lights, NightGarden at Fairchild and Nights of Lights at Pinecrest Gardens stay lit on select nights.",
+          "## In the Keys",
+          "Christmas travels the Keys this week. The Keys community choir and orchestra give their [free concert](https://visitfloridakeys.com/plan-your-trip/plan-book/events/holiday-choir-symphony-concerts) at 7:30 p.m. Tuesday in Big Pine Key, Wednesday in Cudjoe Key and Thursday in Marathon. Also Tuesday, Keys Choral Arts sings for free at 7 p.m. at the Key West basilica.",
+          "Thursday, Dec. 17, brings a holiday market at Truman Waterfront Park, 1–6 p.m.; a luminary walk at Bahia Honda State Park, 5:30–7:30 p.m.; and the Morada Way Art Walk in Islamorada, 6–9 p.m. On Saturday, Marathon throws its free Tropical Holiday Fun Fest, with a skating rink and an outdoor movie, and in Key West families build gingerbread houses at the Truman Little White House, 11 a.m.–2 p.m.",
+          "On Sunday, Dec. 20, Mallory Square sees off the shortest day of the year with the solstice sunset celebration, from 4:15 p.m., with Santa and Key West Wildlife Center animals.",
+          "## At home",
+          "The HEAT host the Clippers Friday at 7 p.m., the Kings Sunday at 6 p.m. and the Bulls Monday, Dec. 21, at 7:30 p.m. at Kaseya Center. The Panthers play Calgary in Sunrise Saturday at 1 p.m. In concerts, Ryan Castro plays Kaseya Center and Matisyahu the Miami Beach Bandshell on Saturday.",
+          "Every plan, with its time and official link, is in the [Agenda](https://miamimagicapp.com/events)."
+        ]
+      }
+    },
+    {
+      "id": "jamar-roberts-peter-london-miami-wild-fire-estreno",
+      "scope": "miami",
+      "tema": "cultura",
+      "serie": "",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-14",
+      "publicada": "2026-12-14T09:20:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "vence": "2026-12-19",
+      "foto": "mm-kaseya-arsht-aereo-atardecer.jpg",
+      "foto_pos": "50% 55%",
+      "foto_mm": true,
+      "foto_alt": "Vista aérea al atardecer del Kaseya Center junto a la bahía, el Museo Pérez y el Adrienne Arsht Center, en el downtown de Miami",
+      "foto_pie": "El downtown al atardecer, con el Adrienne Arsht Center al fondo. Foto: Miami Magic.",
+      "foto_pie_en": "Downtown at sunset, with the Adrienne Arsht Center in the background. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "WLRN · Jamar Roberts vuelve a Miami con un estreno (11 de diciembre)",
+          "u": "https://www.wlrn.org/arts-culture/2026-12-11/a-miami-raised-choreographer-returns-to-the-city-with-a-world-premiere"
+        },
+        {
+          "n": "Adrienne Arsht Center · Peter London Global Dance Company",
+          "u": "https://www.arshtcenter.org/tickets/2026-2027/dance-at-arsht/peter-london-global-dance-company/"
+        }
+      ],
+      "es": {
+        "etiqueta": "CULTURA",
+        "titulo": "Jamar Roberts vuelve a Miami con un estreno mundial",
+        "bajada": "El coreógrafo, criado en Miami, estrena una obra para los 15 años de la Peter London Global Dance Company.",
+        "toca": [
+          "Viernes 18 y sábado 19 de diciembre, 7 p.m., en el Carnival Studio Theater del Arsht Center (1300 Biscayne Blvd).",
+          "La cantante Nicole Henry solo actúa el viernes.",
+          "El espectáculo dura 110 minutos con intermedio, y el Arsht lo recomienda a partir de 10 años."
+        ],
+        "cuerpo": [
+          "Jamar Roberts se fue de Miami porque aquí no encontraba formación en danza moderna. Ahora regresa con un estreno mundial. El coreógrafo, nacido y criado en la ciudad, firma la pieza central de «Miami Wild Fire», el programa con el que la Peter London Global Dance Company celebra sus 15 años, [cuenta WLRN](https://www.wlrn.org/arts-culture/2026-12-11/a-miami-raised-choreographer-returns-to-the-city-with-a-world-premiere).",
+          "Roberts estudió en New World School of the Arts, donde Peter London fue su maestro desde el penúltimo año y, después, su mentor. La compañía nació pocos años después de que él se mudara a Nueva York. Allá bailó con el Alvin Ailey American Dance Theater antes de dedicarse a la coreografía, y calcula que alrededor del 95 % de sus obras nunca se ha visto en Miami.",
+          "## Luz en la oscuridad",
+          "La idea que guía el estreno es encontrar luz en la oscuridad. Roberts dice que quiere que la danza haga algo más que descargar emociones: que levante a la gente, la conecte con la alegría y la ayude a encontrar luz en comunidad.",
+          "## El programa",
+          "La obra de Roberts lleva música de Jason Moran. El programa suma un solo de Lloyd Knight, DEEPLY ROOTED, con música de Etienne Charles; un segmento de jazz con la cantante Nicole Henry, que solo actúa el viernes; solos estrenados por Jesus Sandoval y Richard Villaverde; THE DIVINE ONES, la pieza de London de este año, y CARIBBEAN SUITE, también con música de Charles, según el [Arsht Center](https://www.arshtcenter.org/tickets/2026-2027/dance-at-arsht/peter-london-global-dance-company/).",
+          "Las funciones son el viernes 18 y el sábado 19 de diciembre a las 7 p.m., en el Carnival Studio Theater. El viernes aparece sin entradas disponibles en la web del Arsht; el sábado todavía tiene venta."
+        ]
+      },
+      "en": {
+        "etiqueta": "CULTURE",
+        "titulo": "Jamar Roberts Returns to Miami With a World Premiere",
+        "bajada": "The Miami-raised choreographer premieres a work for the Peter London Global Dance Company's 15th anniversary.",
+        "toca": [
+          "Friday, Dec. 18, and Saturday, Dec. 19, 7 p.m., at the Arsht Center's Carnival Studio Theater (1300 Biscayne Blvd).",
+          "Singer Nicole Henry performs on Friday only.",
+          "The show runs 110 minutes with an intermission; the Arsht recommends it for ages 10 and up."
+        ],
+        "cuerpo": [
+          "Jamar Roberts left Miami because he couldn't find modern dance training here. Now he's coming back with a world premiere. The choreographer, born and raised in the city, created the centerpiece of \"Miami Wild Fire,\" the program celebrating the Peter London Global Dance Company's 15 years, [WLRN reports](https://www.wlrn.org/arts-culture/2026-12-11/a-miami-raised-choreographer-returns-to-the-city-with-a-world-premiere).",
+          "Roberts studied at New World School of the Arts, where Peter London became his teacher in his junior year and, later, his mentor. The company was founded a few years after he moved to New York, where he danced with the Alvin Ailey American Dance Theater before turning to choreography. He estimates about 95% of his works have never been seen in Miami.",
+          "## Light in the dark",
+          "The idea guiding the premiere is finding light in the darkness. Roberts says he wants dance to do more than release emotion: to lift people up, connect them to joy and help them find light as a community.",
+          "## The program",
+          "Roberts' work has a score by Jason Moran. The program adds a Lloyd Knight solo, DEEPLY ROOTED, with music by Etienne Charles; a jazz segment with singer Nicole Henry, on Friday only; premiere solos by Jesus Sandoval and Richard Villaverde; THE DIVINE ONES, London's piece this year; and CARIBBEAN SUITE, also with music by Charles, according to the [Arsht Center](https://www.arshtcenter.org/tickets/2026-2027/dance-at-arsht/peter-london-global-dance-company/).",
+          "Performances are Friday, Dec. 18, and Saturday, Dec. 19, at 7 p.m. in the Carnival Studio Theater. Friday shows no tickets available on the Arsht website; Saturday is still on sale."
+        ]
+      }
+    },
+    {
+      "id": "cascanueces-miami-pina-balanchine-clara",
+      "scope": "miami",
+      "tema": "cultura",
+      "serie": "",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "portada_cultura": true,
+      "fecha": "2026-12-14",
+      "publicada": "2026-12-14T09:15:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "vence": "2026-12-27",
+      "foto": "mm-wonderland-cascanueces.jpg",
+      "foto_mm": true,
+      "foto_alt": "Fila de cascanueces gigantes iluminados de noche en Christmas Wonderland",
+      "foto_pie": "Cascanueces gigantes en Christmas Wonderland, Tropical Park. Foto: Miami Magic.",
+      "foto_pie_en": "Giant nutcrackers at Christmas Wonderland, Tropical Park. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "WLRN / Artburst Miami · Tres Cascanueces en el sur de Florida (8 de diciembre)",
+          "u": "https://www.wlrn.org/arts-culture/2026-12-08/three-south-florida-dance-companies-present-distinct-takes-on-the-nutcracker"
+        },
+        {
+          "n": "Adrienne Arsht Center",
+          "u": "https://www.arshtcenter.org"
+        },
+        {
+          "n": "Dance NOW! Miami",
+          "u": "https://dancenowmiami.org"
+        }
+      ],
+      "es": {
+        "etiqueta": "CULTURA",
+        "titulo": "En el Cascanueces de Miami hay una piña",
+        "bajada": "Miami City Ballet le dio un toque tropical al de Balanchine, y Dance NOW! cuenta la historia desde Clara, sin príncipe que la salve.",
+        "toca": [
+          "Miami City Ballet: hasta el 27 de diciembre en el Arsht Center, con funciones casi todos los días.",
+          "Dance NOW! Miami: «Clara», viernes 18 de diciembre a las 8 p.m., en el Sandrell Rivers Theater (6103 NW 7th Ave).",
+          "«Clara» es para adultos y no usa la música de Chaikovski."
+        ],
+        "cuerpo": [
+          "El Cascanueces de Miami tiene una piña. Aparece en el segundo acto, en la escena del País de los Dulces, y es uno de los toques locales que Miami City Ballet le sumó a la versión de George Balanchine, la única que la compañía ha bailado en sus 41 años, [cuenta Artburst Miami en WLRN](https://www.wlrn.org/arts-culture/2026-12-08/three-south-florida-dance-companies-present-distinct-takes-on-the-nutcracker).",
+          "La producción se renovó hace una década, con vestuario, escenografía y proyecciones nuevos y un aire tropical. Ahora la dirige Gonzalo Garcia, director artístico desde agosto de 2025. Va en el Arsht Center hasta el 27 de diciembre: a las 7 p.m. el 17, el 18 y el 22; a las 2 y a las 7 los sábados; a mediodía y a las 5 los domingos; a la 1 y a las 7 el 23, y a mediodía en Nochebuena.",
+          "## Clara no necesita al príncipe",
+          "Dance NOW! Miami lleva la historia a otro lado. «Clara», de sus fundadores Diego Salterini y Hannah Baumgarten, se centra en el viaje de la niña y no en el príncipe, con nueve bailarines, cajas de regalo que hacen de decorado y música original del compositor polaco Davidson Jaconello en lugar de la de Chaikovski. «Clara realmente no necesita al príncipe», dice Salterini. Baumgarten la describe como un viaje de autodescubrimiento a través de la danza moderna. Va el viernes 18 a las 8 p.m. en el Sandrell Rivers Theater.",
+          "## El de Aventura, que ya pasó",
+          "El tercero fue el de Arts Ballet Theatre of Florida, del 11 al 13 de diciembre en el Aventura Arts & Cultural Center: la versión de su cofundador, Vladimir Issaev, que lo bailó de niño en Rusia y que la compañía ha llevado a escena unas 200 veces en 30 años.",
+          "La historia viene de «El cascanueces y el rey de los ratones», de E.T.A. Hoffmann, y el ballet se estrenó en Rusia en 1892. Cada plan, su horario y enlace oficial, en la [Agenda](https://miamimagicapp.com/eventos)."
+        ]
+      },
+      "en": {
+        "etiqueta": "CULTURE",
+        "titulo": "Miami's Nutcracker Has a Pineapple",
+        "bajada": "Miami City Ballet gave Balanchine's version a tropical touch, and Dance NOW! tells the story through Clara, with no prince to save her.",
+        "toca": [
+          "Miami City Ballet: through Dec. 27 at the Arsht Center, with performances almost every day.",
+          "Dance NOW! Miami: \"Clara,\" Friday, Dec. 18, at 8 p.m., at the Sandrell Rivers Theater (6103 NW 7th Ave).",
+          "\"Clara\" is for adults and doesn't use Tchaikovsky's score."
+        ],
+        "cuerpo": [
+          "Miami's Nutcracker has a pineapple. It shows up in the second act, in the Land of Sweets, and it's one of the local touches Miami City Ballet added to George Balanchine's version, the only one the company has danced in its 41 years, [Artburst Miami reports on WLRN](https://www.wlrn.org/arts-culture/2026-12-08/three-south-florida-dance-companies-present-distinct-takes-on-the-nutcracker).",
+          "The production was refreshed a decade ago with new costumes, sets and projections and a tropical feel. It's now led by Gonzalo Garcia, artistic director since August 2025. It runs at the Arsht Center through Dec. 27: 7 p.m. on the 17th, 18th and 22nd; 2 and 7 p.m. Saturdays; noon and 5 p.m. Sundays; 1 and 7 p.m. on the 23rd; and noon on Christmas Eve.",
+          "## Clara doesn't need the prince",
+          "Dance NOW! Miami takes the story somewhere else. \"Clara,\" by founders Diego Salterini and Hannah Baumgarten, follows the girl's journey rather than the prince's, with nine dancers, gift boxes that double as the set, and original music by Polish composer Davidson Jaconello instead of Tchaikovsky. \"Clara doesn't really need the prince,\" Salterini says. Baumgarten calls it a journey of self-discovery through modern dance. It plays Friday, Dec. 18, at 8 p.m. at the Sandrell Rivers Theater.",
+          "## The one in Aventura, already over",
+          "The third was Arts Ballet Theatre of Florida's, Dec. 11–13 at the Aventura Arts & Cultural Center: the version by co-founder Vladimir Issaev, who first danced it as a boy in Russia and which the company has staged about 200 times in 30 years.",
+          "The story comes from E.T.A. Hoffmann's \"The Nutcracker and the Mouse King,\" and the ballet premiered in Russia in 1892. Every plan, with its time and official link, is in the [Agenda](https://miamimagicapp.com/events)."
+        ]
+      }
+    },
+    {
       "id": "frente-frio-martes-15-diciembre-lluvia-miami-cayos",
       "scope": "miami",
       "tema": "ciudad",
@@ -98,7 +338,7 @@
           "u": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt"
         }
       ],
-      "ultima": 1,
+      "ultima": 3,
       "es": {
         "etiqueta": "EL TIEMPO",
         "titulo": "Martes de lluvia: llega otro frente frío",
@@ -323,7 +563,7 @@
           "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
         ]
       },
-      "ultima": 2
+      "ultima": 1
     },
     {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
@@ -1552,7 +1792,6 @@
     },
     {
       "id": "lam-ogue-orisa-wynwood",
-      "portada_cultura": true,
       "scope": "miami",
       "tema": "cultura",
       "serie": "artweek",
@@ -3995,7 +4234,7 @@
       },
       "foto_mm": false,
       "actualizada": "2026-12-10T13:00:00-05:00",
-      "ultima": 3
+      "ultima": 2
     },
     {
       "id": "g20-doral-puerta-de-carga-de-las-americas",
@@ -14889,7 +15128,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-14T08:42:00-05:00",
+  "updated_at": "2026-12-14T09:25:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
