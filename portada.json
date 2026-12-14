@@ -905,5 +905,34 @@
         "en": "An art route through Miami Beach hotels, with no admission"
       }
     ]
-  }
+  },
+  "_abre_pronto": "Bloque 'Abre pronto' de La Mesa en la portada de News. Cada ficha: name, zona_es/zona_en, cuando_es/cuando_en (número o fecha grande | línea chica, separados por |), es/en (texto atribuido a quien lo anunció), fuente_n y fuente_u (el anuncio original), hasta (AAAA-MM-DD: último día que se muestra; después se retira sola, porque no se afirma que abrió sin verificarlo).",
+  "abre_pronto": [
+    {
+      "name": "Ristorante Caruso",
+      "zona_es": "HOLLYWOOD · GUITAR HOTEL",
+      "zona_en": "HOLLYWOOD · GUITAR HOTEL",
+      "cuando_es": "17|DIC",
+      "cuando_en": "17|DEC",
+      "hasta": "2026-12-16",
+      "es": "Italiano clásico de Major Food Group, el grupo de Carbone, dentro del Seminole Hard Rock. El hotel y el grupo anunciaron la apertura para el 17 de diciembre.",
+      "en": "Classic Italian from Major Food Group, the team behind Carbone, inside Seminole Hard Rock. The hotel and the group announced the opening for December 17.",
+      "fuente_n": "anuncio de Hard Rock",
+      "fuente_en": "Hard Rock announcement",
+      "fuente_u": "https://hotel.hardrock.com/news/major-food-group-unveils-ristorante-caruso-at-seminole-hard-rock-hotel-and-casino-hollywood/"
+    },
+    {
+      "name": "Ladygoat",
+      "zona_es": "WYNWOOD",
+      "zona_en": "WYNWOOD",
+      "cuando_es": "2027|A INICIOS DE AÑO",
+      "cuando_en": "2027|EARLY IN THE YEAR",
+      "hasta": "2027-02-28",
+      "es": "El primer restaurante de Stephanie Izard en Miami, junto a Grove Bay Hospitality Group. Según su anuncio, ocupará el local que fue de Rosemary's.",
+      "en": "Stephanie Izard's first Miami restaurant, with Grove Bay Hospitality Group. Their announcement places it in the former Rosemary's space.",
+      "fuente_n": "anuncio de Grove Bay y Stephanie Izard",
+      "fuente_en": "Grove Bay and Stephanie Izard announcement",
+      "fuente_u": "https://www.fsrmagazine.com/industry-news/top-chef-winner-stephanie-izard-to-open-new-restaurant-in-miami-with-grove-bay/"
+    }
+  ]
 }
