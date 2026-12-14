@@ -33,9 +33,9 @@
       "k": "hipoteca",
       "es": "Hipoteca a 30 años",
       "en": "30-year mortgage",
-      "v": "7.21%",
+      "v": "7.23%",
       "fuente": "Freddie Mac",
-      "fecha": "2026-12-03",
+      "fecha": "2026-12-10",
       "u": "https://www.freddiemac.com/pmms"
     },
     {
@@ -45,7 +45,7 @@
       "v": "$706K",
       "fuente": "Miami Realtors",
       "fecha": "2026-10",
-      "u": "https://www.webull.com/news/15935533282619392"
+      "u": "https://www.miamirealtors.com/2026/11/16/miami-dade-home-sales-continue-to-outpace-last-year/"
     },
     {
       "k": "renta",
@@ -67,6 +67,143 @@
   ],
   "videos": [],
   "notas": [
+    {
+      "id": "frente-frio-martes-15-diciembre-lluvia-miami-cayos",
+      "scope": "miami",
+      "tema": "ciudad",
+      "serie": "",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-14",
+      "publicada": "2026-12-14T08:40:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-keys-muelle-nubes.jpg",
+      "foto_pos": "50% 22%",
+      "foto_alt": "Nubes grises sobre un muelle de madera en los Cayos de Florida",
+      "foto_mm": true,
+      "foto_pie": "Nubes sobre un muelle en los Cayos de Florida.",
+      "foto_pie_en": "Clouds over a dock in the Florida Keys.",
+      "fuentes": [
+        {
+          "n": "Servicio Nacional de Meteorología · Pronóstico para Miami (14 dic, 3:31 a.m.)",
+          "u": "https://forecast.weather.gov/MapClick.php?lat=25.78&lon=-80.13&FcstType=text&TextType=2"
+        },
+        {
+          "n": "Servicio Nacional de Meteorología · Pronóstico para Key West (14 dic, 8:15 a.m.)",
+          "u": "https://forecast.weather.gov/MapClick.php?lat=24.5551&lon=-81.78&FcstType=text&TextType=2"
+        },
+        {
+          "n": "Servicio Nacional de Meteorología · Discusión del pronóstico de Key West (13 dic, 8:13 p.m.)",
+          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt"
+        }
+      ],
+      "ultima": 1,
+      "es": {
+        "etiqueta": "EL TIEMPO",
+        "titulo": "Martes de lluvia: llega otro frente frío",
+        "bajada": "Aguaceros y tormentas desde el mediodía del martes; detrás, una noche de 62 grados y un miércoles con viento del norte.",
+        "toca": [
+          "Martes: 70 % de lluvia en Miami, con tormentas posibles después de las 2 p.m. La máxima llega a 81 a media mañana y luego baja.",
+          "Martes por la noche: lluvia casi segura (100 %) y mínima de 62.",
+          "Miércoles: máxima de 73 y viento del norte de 17 a 22 mph, con ráfagas de hasta 26.",
+          "En los Cayos pueden caer de 2 a 2.5 pulgadas, y de 4 a 5 en algunos puntos; las calles bajas pueden inundarse."
+        ],
+        "cuerpo": [
+          "El frente que cruzó el jueves 10 ya pasó, y viene otro. El martes 15 llegan los aguaceros: la probabilidad de lluvia en Miami es del 70 %, entre las 10 a.m. y las 2 p.m. empiezan las lluvias y por la tarde pueden venir tormentas, según el [pronóstico del Servicio Nacional de Meteorología](https://forecast.weather.gov/MapClick.php?lat=25.78&lon=-80.13&FcstType=text&TextType=2). La máxima, cerca de 81 grados, llega a media mañana y después baja hasta unos 75. Pueden caer entre un cuarto y media pulgada.",
+          "La noche del martes es la del frente: lluvia con una probabilidad del 100 %, posibles tormentas y viento que gira al noroeste. La mínima baja a 62 grados.",
+          "## El miércoles, fresco y con viento",
+          "El miércoles 16 amanece nublado y con brisa del norte de 17 a 22 mph, con ráfagas de hasta 26. La máxima se queda en 73. El jueves vuelve la lluvia, con un 70 % de probabilidad, y el fin de semana sigue con brisa y máximas cerca de 75.",
+          "## En los Cayos",
+          "En los Cayos la lluvia pesa más. La línea de aguaceros y tormentas entra por las aguas del oeste en la madrugada del martes y avanza hacia el este; los totales más probables son de 2 a 2.5 pulgadas, con 4 o 5 en algunos puntos, lo que puede inundar las zonas bajas y las calles con mal drenaje, explica la [oficina de Key West](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). También hay un riesgo bajo de tormentas fuertes, sobre todo por ráfagas y trombas marinas.",
+          "En Key West, la probabilidad de lluvia es del 90 % el martes y el martes por la noche; la máxima de 84 baja el miércoles a 75, con brisa del norte, según el [pronóstico de Key West](https://forecast.weather.gov/MapClick.php?lat=24.5551&lon=-81.78&FcstType=text&TextType=2).",
+          "## En el agua",
+          "Para salir en bote, mejor esperar. La misma oficina prevé que las condiciones peligrosas vuelvan al agua de los Cayos después del paso del frente, con viento del norte el miércoles."
+        ]
+      },
+      "en": {
+        "etiqueta": "WEATHER",
+        "titulo": "Rainy Tuesday: Another Cold Front Arrives",
+        "bajada": "Showers and storms from midday Tuesday; behind them, a 62-degree night and a breezy north wind on Wednesday.",
+        "toca": [
+          "Tuesday: 70% chance of rain in Miami, with possible storms after 2 p.m. The high hits 81 by midmorning, then falls.",
+          "Tuesday night: rain is nearly certain (100%), with a low of 62.",
+          "Wednesday: high of 73 and a north wind of 17 to 22 mph, gusting to 26.",
+          "The Keys could get 2 to 2.5 inches, and 4 to 5 in spots; low-lying streets may flood."
+        ],
+        "cuerpo": [
+          "Thursday's front has come and gone, and another is on the way. Showers arrive Tuesday, Dec. 15: Miami has a 70% chance of rain, starting between 10 a.m. and 2 p.m., with possible storms in the afternoon, according to the [National Weather Service forecast](https://forecast.weather.gov/MapClick.php?lat=25.78&lon=-80.13&FcstType=text&TextType=2). The high, near 81, comes by midmorning and then drops to around 75. A quarter to half an inch of rain is possible.",
+          "Tuesday night is when the front comes through: a 100% chance of rain, possible thunderstorms and a wind shifting to the northwest. The low falls to 62.",
+          "## Wednesday: cool and breezy",
+          "Wednesday, Dec. 16, starts cloudy with a north wind of 17 to 22 mph, gusting to 26. The high stays at 73. Rain returns Thursday, with a 70% chance, and the weekend stays breezy with highs near 75.",
+          "## In the Keys",
+          "The Keys get more of it. The line of showers and storms reaches the western waters early Tuesday and moves east; the most likely totals are 2 to 2.5 inches, with 4 or 5 in spots, which could flood low-lying areas and poorly drained streets, the [Key West office explains](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). There is also a low risk of strong storms, mainly damaging gusts and waterspouts.",
+          "Key West has a 90% chance of rain Tuesday and Tuesday night; the high of 84 drops to 75 on Wednesday, with a north breeze, according to the [Key West forecast](https://forecast.weather.gov/MapClick.php?lat=24.5551&lon=-81.78&FcstType=text&TextType=2).",
+          "## On the water",
+          "If you're heading out by boat, wait. The same office expects hazardous conditions to return to Keys waters after the front passes, with a north wind on Wednesday."
+        ]
+      }
+    },
+    {
+      "id": "heat-knicks-104-98-bulls-chicago-lunes",
+      "scope": "miami",
+      "tema": "deporte",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-14",
+      "publicada": "2026-12-14T08:41:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "vence": "2026-12-14",
+      "foto": "mm-heat-kaseya-noche.jpg",
+      "foto_mm": true,
+      "foto_alt": "Vista aérea del downtown de Miami al anochecer, con el Kaseya Center a la izquierda junto a la bahía",
+      "foto_pie": "Kaseya Center, a la izquierda, al caer la noche sobre el downtown. Foto: Miami Magic.",
+      "foto_pie_en": "Kaseya Center, left, as night falls over downtown. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "ESPN · Crónica y marcador del HEAT–Knicks",
+          "u": "https://www.espn.com/nba/recap?gameId=401910094"
+        },
+        {
+          "n": "United Center · Bulls vs HEAT",
+          "u": "https://www.unitedcenter.com/events/2026/12/14/chicago-bulls-vs-miami-heat/"
+        },
+        {
+          "n": "Miami HEAT · Calendario",
+          "u": "https://www.nba.com/heat/schedule"
+        }
+      ],
+      "ultima": 4,
+      "es": {
+        "etiqueta": "DEPORTES",
+        "titulo": "El HEAT le ganó a los Knicks y esta noche juega en Chicago",
+        "bajada": "Miami venció 104-98 a Nueva York en el Kaseya y llega a 16-8. Hoy visita a los Bulls a las 8 p.m.",
+        "toca": [
+          "HEAT–Bulls: lunes 14 de diciembre, 8 p.m. hora de Miami (7 p.m. en Chicago), en el United Center.",
+          "El HEAT vuelve a casa el viernes 18 contra los Clippers."
+        ],
+        "cuerpo": [
+          "El HEAT le ganó a los Knicks 104-98 el sábado 12 de diciembre en el Kaseya Center. Giannis Antetokounmpo terminó con 23 puntos, 15 rebotes y 7 asistencias; por Nueva York, Jalen Brunson fue el máximo anotador del partido, con 24, [recoge ESPN](https://www.espn.com/nba/recap?gameId=401910094).",
+          "Con la victoria, la segunda seguida después de los 50 puntos de ventaja ante Cleveland, Miami queda 16-8. Los Knicks bajan a 13-12.",
+          "Esta noche el HEAT juega en Chicago contra los Bulls, a las 8 p.m. hora de Miami (7 p.m. en Chicago), en el [United Center](https://www.unitedcenter.com/events/2026/12/14/chicago-bulls-vs-miami-heat/). El viernes 18 regresa al Kaseya para recibir a los LA Clippers."
+        ]
+      },
+      "en": {
+        "etiqueta": "SPORTS",
+        "titulo": "The HEAT Beat the Knicks and Play in Chicago Tonight",
+        "bajada": "Miami beat New York 104-98 at Kaseya to reach 16-8. Tonight it visits the Bulls at 8 p.m.",
+        "toca": [
+          "HEAT–Bulls: Monday, Dec. 14, 8 p.m. Miami time (7 p.m. in Chicago), at the United Center.",
+          "The HEAT are back home Friday, Dec. 18, against the Clippers."
+        ],
+        "cuerpo": [
+          "The HEAT beat the Knicks 104-98 on Saturday, Dec. 12, at Kaseya Center. Giannis Antetokounmpo finished with 23 points, 15 rebounds and 7 assists; for New York, Jalen Brunson led all scorers with 24, [ESPN reports](https://www.espn.com/nba/recap?gameId=401910094).",
+          "The win, their second straight after the 50-point rout of Cleveland, puts Miami at 16-8. The Knicks fall to 13-12.",
+          "Tonight the HEAT play the Bulls in Chicago at 8 p.m. Miami time (7 p.m. in Chicago), at the [United Center](https://www.unitedcenter.com/events/2026/12/14/chicago-bulls-vs-miami-heat/). On Friday, Dec. 18, they return to Kaseya to host the LA Clippers."
+        ]
+      }
+    },
     {
       "id": "escuelas-miami-dade-retiro-anticipado-matricula",
       "scope": "miami",
@@ -124,7 +261,7 @@
           "One signature is still missing. United Teachers of Dade is reviewing the proposal and waiting for answers before taking a position, and without its approval the agreement cannot move forward."
         ]
       },
-      "ultima": 3
+      "ultima": 5
     },
     {
       "id": "g20-servicio-secreto-drones-cielo-cerrado",
@@ -186,7 +323,7 @@
           "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
         ]
       },
-      "ultima": 1
+      "ultima": 2
     },
     {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
@@ -268,7 +405,7 @@
           "Traces of that era are still in plain sight. The Oldest House, at 322 Duval Street, was home to wrecking captain Francis Watlington, and in Islamorada the Florida Keys History & Discovery Center, at 82100 Overseas Highway, has an exhibit on pirates, wreckers and salvagers, [according to the tourism council](https://fla-keys.com/keysvoices/?p=20225)."
         ]
       },
-      "ultima": 5
+      "ultima": 7
     },
     {
       "id": "doral-historia-nombre-doris-alfred-kaskel",
@@ -485,7 +622,7 @@
         ]
       },
       "arriba": 1,
-      "ultima": 4
+      "ultima": 6
     },
     {
       "id": "miami-dade-desempleo-1-4-mas-bajo-divisiones-metropolitanas",
@@ -1819,7 +1956,7 @@
         ]
       },
       "actualizada": "2026-12-14T08:20:00-05:00",
-      "ultima": 6
+      "ultima": 8
     },
     {
       "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
@@ -3858,7 +3995,7 @@
       },
       "foto_mm": false,
       "actualizada": "2026-12-10T13:00:00-05:00",
-      "ultima": 2
+      "ultima": 3
     },
     {
       "id": "g20-doral-puerta-de-carga-de-las-americas",
@@ -4738,6 +4875,10 @@
         {
           "n": "The Art Newspaper · La obra ganadora del Legacy Purchase Program, 3 de diciembre de 2026",
           "u": "https://www.theartnewspaper.com/2026/12/02/miami-beachs-new-threads"
+        },
+        {
+          "n": "Art Basel · Balance de la edición 2026",
+          "u": "https://www.artbasel.com/stories/art-basel-miami-beach-concludes-its-24th-edition-with-strong-sales-and-widespread-acclaim-for-its-reimagined-showfloor"
         }
       ],
       "desarrollo": false,
@@ -4766,6 +4907,8 @@
           "- Bony Ramirez, The Custodian (2026), con Bradley Ertaskiran: técnica mixta sobre madera, un homenaje a los artesanos dominicanos.",
           "- Sumakshi Singh, Pichla Darwaza II (2026), con 193 Gallery: una escultura de hilo y encaje que reconstruye a tamaño real la casa demolida de sus abuelos en Nueva Delhi.",
           "La obra se suma a una colección que ya tiene ocho piezas en el vestíbulo este del centro de convenciones, entre ellas la del año pasado: Modulations – Sequence XXIX, de Ximena Garrido-Lecca.",
+          "## Cómo terminó",
+          "La feria cerró el domingo 6 de diciembre con 76,000 visitantes y 272 expositores de más de 40 países y territorios, [según Art Basel](https://www.artbasel.com/stories/art-basel-miami-beach-concludes-its-24th-edition-with-strong-sales-and-widespread-acclaim-for-its-reimagined-showfloor). Galerías de Bahamas, Estonia, Georgia, Ghana y Hungría expusieron por primera vez, y llegaron representantes de más de 230 museos y fundaciones. La próxima edición será del 3 al 5 de diciembre de 2027.",
           "Las demás ferias de la semana están en [la guía de ferias](https://miamimagicapp.com/noticias/semana-del-arte-otras-ferias-guia), y lo que se ve sin boleto, en [la arena](https://miamimagicapp.com/noticias/art-basel-arte-gratis-playa)."
         ]
       },
@@ -4794,11 +4937,13 @@
           "- Bony Ramirez, The Custodian (2026), with Bradley Ertaskiran: mixed media on wood, a tribute to Dominican artisans.",
           "- Sumakshi Singh, Pichla Darwaza II (2026), with 193 Gallery: a thread-and-lace sculpture that rebuilds at full scale her grandparents’ demolished home in New Delhi.",
           "The work joins a collection that already has eight pieces in the convention center’s east lobby, among them last year’s: Modulations – Sequence XXIX, by Ximena Garrido-Lecca.",
+          "## How it ended",
+          "The fair closed Sunday, Dec. 6, with 76,000 visitors and 272 exhibitors from more than 40 countries and territories, [according to Art Basel](https://www.artbasel.com/stories/art-basel-miami-beach-concludes-its-24th-edition-with-strong-sales-and-widespread-acclaim-for-its-reimagined-showfloor). Galleries from The Bahamas, Estonia, Georgia, Ghana and Hungary showed for the first time, and representatives of more than 230 museums and foundations attended. The next edition runs Dec. 3–5, 2027.",
           "The week’s other fairs are in [the fair guide](https://miamimagicapp.com/news/semana-del-arte-otras-ferias-guia), and what can be seen without a ticket, in [the sand](https://miamimagicapp.com/news/art-basel-arte-gratis-playa)."
         ]
       },
       "foto_pos": "35% 42%",
-      "actualizada": "2026-12-05T15:26:00-05:00",
+      "actualizada": "2026-12-14T08:42:00-05:00",
       "aviso_vence": true
     },
     {
@@ -14744,7 +14889,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-14T07:38:00-05:00",
+  "updated_at": "2026-12-14T08:42:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
