@@ -69,6 +69,76 @@
   "videos": [],
   "notas": [
     {
+      "id": "seguros-vivienda-florida-rebajas-diciembre-177000-polizas",
+      "scope": "florida",
+      "tema": "casa",
+      "serie": "",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-14",
+      "publicada": "2026-12-14T08:50:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-sunny-isles-playa-torres.jpg",
+      "foto_mm": true,
+      "foto_alt": "Torres de condominios frente a la playa en Sunny Isles Beach, con sombrillas blancas en la arena",
+      "foto_pie": "Torres de condominios frente al mar en Sunny Isles Beach. Foto: Miami Magic.",
+      "foto_pie_en": "Condo towers on the oceanfront in Sunny Isles Beach. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "The Mortgage Reports · Las rebajas aprobadas por la Oficina de Regulación de Seguros (8 de diciembre)",
+          "u": "https://themortgagereports.com/138189/florida-home-insurance-rate-decreases-december-2026"
+        }
+      ],
+      "ultima": 4,
+      "es": {
+        "etiqueta": "TU CASA",
+        "titulo": "Bajan los seguros de casa para más de 177,000 pólizas en Florida",
+        "bajada": "Florida aprobó rebajas de hasta 11.6 %; en condominios, Kin baja un 10 %.",
+        "toca": [
+          "La rebaja se aplica al renovar la póliza, desde la fecha de vigencia de cada compañía.",
+          "Si tu aseguradora está en la lista, revisa la renovación: el descuento depende también de la cobertura y de la casa.",
+          "Las mayores: Safe Harbor (11.6 %), Manatee Insurance Exchange (10.1 %) y Kin en condominios (10 %)."
+        ],
+        "cuerpo": [
+          "Más de 177,100 pólizas de vivienda en Florida van a pagar menos. La Oficina de Regulación de Seguros del estado aprobó rebajas de tarifa para diez productos de varias aseguradoras, anunciadas el 7 de diciembre por el comisionado Mike Yaworsky y el jefe financiero del estado, Blaise Ingoglia, [recoge The Mortgage Reports](https://themortgagereports.com/138189/florida-home-insurance-rate-decreases-december-2026).",
+          "## Las rebajas más grandes",
+          "- Safe Harbor Insurance Company: 11.6 %, para unas 11,000 pólizas de casa, desde el 1 de diciembre.",
+          "- Manatee Insurance Exchange: 10.1 %, unas 8,000 pólizas, desde el 1 de noviembre.",
+          "- Kin Insurance: 10 %, para unos 9,600 dueños de condominio, desde el 26 de noviembre.",
+          "- Apex Star Reciprocal Exchange: 7.8 %, unas 200 pólizas.",
+          "- One Alliance North America: 5.6 %, unas 3,400 pólizas.",
+          "- Foremost Insurance Company Grand Rapids: 4.8 %, unas 21,200 pólizas.",
+          "## Las que bajan menos, pero a más gente",
+          "Monarch National baja un 2.1 % para unas 68,100 pólizas, y American Traditions un 1.4 % para unas 38,800. Foremost Property and Casualty rebaja un 1.9 % a unos 6,300 clientes, y Safe Harbor también un 4.1 % en sus pólizas para casas de alquiler y de vacaciones, unas 10,500.",
+          "La rebaja de tarifa no significa que cada factura baje lo mismo: el precio final depende de la cobertura, el deducible y la casa. Lo que conviene es mirar la renovación y compararla con la del año pasado."
+        ]
+      },
+      "en": {
+        "etiqueta": "YOUR HOME",
+        "titulo": "Home Insurance Drops for More Than 177,000 Florida Policies",
+        "bajada": "Florida approved cuts of up to 11.6%; for condos, Kin drops 10%.",
+        "toca": [
+          "The cut applies at renewal, from each company's effective date.",
+          "If your insurer is on the list, check your renewal: the discount also depends on your coverage and your home.",
+          "The biggest: Safe Harbor (11.6%), Manatee Insurance Exchange (10.1%) and Kin for condos (10%)."
+        ],
+        "cuerpo": [
+          "More than 177,100 Florida homeowners policies will cost less. The state Office of Insurance Regulation approved rate cuts for ten products from several insurers, announced Dec. 7 by Commissioner Mike Yaworsky and state Chief Financial Officer Blaise Ingoglia, [The Mortgage Reports notes](https://themortgagereports.com/138189/florida-home-insurance-rate-decreases-december-2026).",
+          "## The biggest cuts",
+          "- Safe Harbor Insurance Company: 11.6%, for about 11,000 homeowners policies, effective Dec. 1.",
+          "- Manatee Insurance Exchange: 10.1%, about 8,000 policies, effective Nov. 1.",
+          "- Kin Insurance: 10%, for about 9,600 condo unit owners, effective Nov. 26.",
+          "- Apex Star Reciprocal Exchange: 7.8%, about 200 policies.",
+          "- One Alliance North America: 5.6%, about 3,400 policies.",
+          "- Foremost Insurance Company Grand Rapids: 4.8%, about 21,200 policies.",
+          "## Smaller cuts, but for more people",
+          "Monarch National drops 2.1% for about 68,100 policies, and American Traditions 1.4% for about 38,800. Foremost Property and Casualty cuts 1.9% for about 6,300 customers, and Safe Harbor also cuts 4.1% on about 10,500 rental and vacation home policies.",
+          "A rate cut doesn't mean every bill drops by the same amount: the final price depends on coverage, deductible and the home. The thing to do is check the renewal against last year's."
+        ]
+      }
+    },
+    {
       "id": "cartelera-semana-15-21-diciembre-luces-botes-solsticio",
       "scope": "miami",
       "tema": "cultura",
@@ -338,7 +408,7 @@
           "u": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt"
         }
       ],
-      "ultima": 3,
+      "ultima": 1,
       "es": {
         "etiqueta": "EL TIEMPO",
         "titulo": "Martes de lluvia: llega otro frente frío",
@@ -414,7 +484,6 @@
           "u": "https://www.nba.com/heat/schedule"
         }
       ],
-      "ultima": 4,
       "es": {
         "etiqueta": "DEPORTES",
         "titulo": "El HEAT le ganó a los Knicks y esta noche juega en Chicago",
@@ -563,7 +632,7 @@
           "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
         ]
       },
-      "ultima": 1
+      "ultima": 2
     },
     {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
@@ -4234,7 +4303,7 @@
       },
       "foto_mm": false,
       "actualizada": "2026-12-10T13:00:00-05:00",
-      "ultima": 2
+      "ultima": 3
     },
     {
       "id": "g20-doral-puerta-de-carga-de-las-americas",
@@ -15128,7 +15197,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-14T08:48:00-05:00",
+  "updated_at": "2026-12-14T08:50:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
