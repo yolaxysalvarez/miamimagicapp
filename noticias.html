@@ -1157,7 +1157,7 @@ html.in-app.app21 .bk{display:inline-flex}
 .tv-l .th:after{content:"";position:absolute;right:6px;bottom:6px;width:22px;height:22px;border-radius:50%;background:rgba(10,17,32,.82) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M9 6.5l7 4.5-7 4.5z' fill='%23FFC24D'/%3E%3C/svg%3E") center/22px no-repeat}
 @media(max-width:1020px){.tv-l{border-left:0;border-top:1px solid rgba(14,27,48,.1)}}
 @media(max-width:760px){.tv{border-left:0;border-right:0}.tv-h{padding:20px 16px 16px}.tv-lg,.tv-lg img{width:72px;height:72px}.tv-b{gap:12px}.tv-tt .kk{font-size:14.5px;letter-spacing:.16em}.tv-p{border-radius:12px;box-shadow:0 0 0 1px rgba(14,27,48,.1),0 0 0 4px #fff,0 0 0 5px rgba(201,150,60,.55),0 30px 40px -30px rgba(14,27,48,.7)}.tv-n{margin-top:18px}}
-</style>
+.mm-vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>
 <script>
 /* 'vence': fecha del evento; pasada esa fecha la nota baja detrás de lo vigente (sigue en el archivo) */
 document.addEventListener('click',function(e){try{var a=e.target.closest&&e.target.closest('a[href^="/?item="]');if(a&&a.getAttribute('href').indexOf('back=')<0)a.setAttribute('href',a.getAttribute('href')+'&back=news')}catch(x){}},true);
@@ -1509,7 +1509,7 @@ function href(n){return (L==='en'?'/news/':'/noticias/')+encodeURIComponent(n.id
 function mins(n){var c=F(n).cuerpo||[];var w=c.join(' ').split(/\s+/).length;return Math.max(2,Math.round(w/200))}
 var SCL={miami:['MIAMI','MIAMI'],cayos:['LOS CAYOS','THE KEYS'],florida:['FLORIDA','FLORIDA'],usa:['EE. UU.','USA'],internacional:['INTERNACIONAL','INTERNATIONAL']};
 function hmw(){return '<span class="hmw">'+(L==='en'?'Hammock':'Hamaca')+' <em>M<span class="sol" role="img" aria-label="o"></span>od</em></span>'}
-function dkw(){return L==='en'?'<span class="dkw">The <em>D<span class="ringw"><span class="ring" role="img" aria-label="o"></span></span>ck</em></span>':'<span class="dkw">El <em>Mue<span class="pil" role="img" aria-label="l"></span><span class="pil" role="img" aria-label="l"></span>e</em></span>'}
+function dkw(){return L==='en'?'<span class="dkw"><span class="mm-vh">The Dock</span><span aria-hidden="true">The <em>D<span class="ringw"><span class="ring"></span></span>ck</em></span></span>':'<span class="dkw"><span class="mm-vh">El Muelle</span><span aria-hidden="true">El <em>Mue<span class="pil"></span><span class="pil"></span>e</em></span></span>'}
 function ccw(){return '<span class="ccw" role="img" aria-label="Casa &amp; Coast">Casa<svg class="em" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30 L32 10 L56 30" fill="none" stroke="#C9963C" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 42 q6 -6 12 0 t12 0 t12 0 t12 0" fill="none" stroke="#12806E" stroke-width="4.4" stroke-linecap="round"/><path d="M14 54 q6 -5 12 0 t12 0 t12 0" fill="none" stroke="#12806E" stroke-opacity=".45" stroke-width="3.4" stroke-linecap="round"/></svg>Coast</span>'}
 function eb(n){var x=eb0(n);return n.desarrollo?x+'<span class="dv"><i></i>'+(L==='en'?'DEVELOPING':'EN DESARROLLO')+'</span>':x}
 function eb0(n){var i=L==='en'?1:0;if(n.hamaca)return hmw();if(n.muelle)return dkw();if(isCC(n))return ccw();var sc=n.scope||'miami',te=(TEMA_EB[n.tema]||['',''])[i];return '<span class="lg'+(sc==='cayos'?' ky':'')+'">'+esc((SCL[sc]||SCL.miami)[i])+'</span>'+(te?' · '+esc(te):'')}
