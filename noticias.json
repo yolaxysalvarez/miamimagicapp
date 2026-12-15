@@ -71,9 +71,9 @@
     {
       "id": "velero-seven-mile-bridge-apagon-keys-energy",
       "scope": "cayos",
-      "tema": "ciudad",
+      "tema": "mar",
       "hamaca": false,
-      "muelle": false,
+      "muelle": true,
       "destacada": false,
       "fecha": "2026-12-15",
       "publicada": "2026-12-15T09:00:00-05:00",
@@ -85,44 +85,161 @@
       "foto_pie_en": "The Seven Mile Bridge, where the sailboat ended up, between Marathon and the Lower Keys. Photo: Miami Magic.",
       "fuentes": [
         {
-          "n": "Keys Energy Services · El velero fue retirado y la línea vuelve a tener corriente (14 dic)",
+          "n": "Keys Energy Services · La línea vuelve a tener corriente (14 dic)",
           "u": "https://x.com/KeysEnergy/status/2132566467178901963"
         },
         {
-          "n": "NBC 6 · Un velero a la deriva deja sin corriente a Key West (14 dic)",
+          "n": "Miami Herald · Lo que explicó Keys Energy sobre el apagón (vía NewsBreak)",
+          "u": "https://www.newsbreak.com/miami-herald-1592483/5069726589405-sailboat-hits-electric-line-knocking-out-power-in-the-florida-keys"
+        },
+        {
+          "n": "NBC 6 · El velero y el Seven Mile Bridge (14 dic)",
           "u": "https://www.nbcmiami.com/news/local/a-drifting-sailboat-knocks-out-power-across-key-west-as-crews-race-to-remove-it/3900460/"
         },
         {
-          "n": "Guardia Costera · Respuesta en el Seven Mile Bridge (14 dic)",
+          "n": "Guardia Costera · Respuesta en el Seven Mile Bridge",
           "u": "https://x.com/USCGSoutheast/status/2132594012531876183"
+        },
+        {
+          "n": "Leyes de Florida · Sección 327.4107 (botes en riesgo)",
+          "u": "https://www.flsenate.gov/Laws/Statutes/2026/0327.4107"
+        },
+        {
+          "n": "Leyes de Florida · Sección 327.73 (multas)",
+          "u": "https://www.flsenate.gov/Laws/Statutes/2026/0327.73"
+        },
+        {
+          "n": "Leyes de Florida · Sección 823.11 (botes abandonados)",
+          "u": "https://www.flsenate.gov/Laws/Statutes/2026/0823.11"
+        },
+        {
+          "n": "Condado de Monroe · Botes abandonados",
+          "u": "https://www.monroecounty-fl.gov/441/Derelict-and-Abandoned-Vessels"
+        },
+        {
+          "n": "Miami-Dade DERM · Botes abandonados, en riesgo y hundidos",
+          "u": "https://www.miamidade.gov/global/environment/code-compliance/derelict-vessels.page"
         }
       ],
       "es": {
-        "etiqueta": "LOS CAYOS",
-        "titulo": "Un velero a la deriva dejó sin corriente a los clientes de Keys Energy",
-        "bajada": "El mástil golpeó la línea eléctrica junto al Seven Mile Bridge. Ya retiraron el velero y la línea volvió a funcionar.",
-        "toca": [
-          "Keys Energy Services informa en su cuenta de X, @KeysEnergy, cómo avanza el servicio.",
-          "Parte de los clientes recuperó la corriente antes, con la generación local de la compañía, y se irá pasando a la línea principal."
-        ],
+        "etiqueta": "EL MUELLE",
+        "titulo": "El velero que dejó sin corriente a los Cayos, y lo que dice la ley de los botes que se sueltan",
+        "bajada": "La línea junto al Seven Mile Bridge ya volvió a tener corriente. Un bote suelto o abandonado, en cambio, puede costarle caro a su dueño.",
         "cuerpo": [
-          "Ya volvió a funcionar la línea de transmisión de Keys Energy Services. La compañía anunció que el velero que la tumbó fue retirado y que la línea quedó otra vez energizada, y que desde ahí empezaba a devolver el servicio a sus clientes, [según su aviso en X](https://x.com/KeysEnergy/status/2132566467178901963). Una buena parte ya la tenía desde antes, gracias a la generación local de la compañía, y se irá pasando a la línea principal.",
-          "Todo empezó el lunes 14 de diciembre, hacia las 12:11 p.m. Un velero a la deriva golpeó con el mástil la infraestructura eléctrica al sur de Marathon y después fue a dar contra el Seven Mile Bridge, explicó la Oficina del Sheriff de Monroe. El golpe provocó un apagón en todo el sistema, que afectó a unos 30,000 clientes, según la compañía eléctrica, [recoge NBC 6](https://www.nbcmiami.com/news/local/a-drifting-sailboat-knocks-out-power-across-key-west-as-crews-race-to-remove-it/3900460/).",
-          "Sacar el velero no fue fácil: el viento fuerte y las corrientes complicaron la operación, advirtió el Sheriff, y el servicio no podía volver del todo mientras el barco siguiera junto a los cables. Respondieron la Guardia Costera desde su estación de Marathon, la Comisión de Pesca y Vida Silvestre de Florida (FWC), que dirigió el trabajo en el lugar, y el Sheriff, [informó la Guardia Costera](https://x.com/USCGSoutheast/status/2132594012531876183)."
+          "Keys Energy Services ya tiene otra vez energizada la línea que un velero a la deriva tumbó el lunes 14 junto al Seven Mile Bridge, [informó la compañía en X](https://x.com/KeysEnergy/status/2132566467178901963). El golpe dejó sin corriente a sus 30,000 clientes, de Key West al Seven Mile Bridge. Y deja una lección: en Florida, un bote que se suelta puede salir caro.",
+          "## Lo que pasó el lunes",
+          "El velero se soltó hacia el mediodía cerca del puente, y su mástil golpeó la línea de transmisión al sur de Marathon; después, el viento y las corrientes lo dejaron atrapado contra el Seven Mile Bridge, según la Oficina del Sheriff de Monroe, [recoge NBC 6](https://www.nbcmiami.com/news/local/a-drifting-sailboat-knocks-out-power-across-key-west-as-crews-race-to-remove-it/3900460/). La compañía encendió sus generadores a la 1 p.m. y en la hora y media siguiente devolvió la corriente a hospitales, zonas comerciales y aeropuertos, explicó su portavoz, Julio Torrado, [al Miami Herald](https://www.newsbreak.com/miami-herald-1592483/5069726589405-sailboat-hits-electric-line-knocking-out-power-in-the-florida-keys). La línea principal, sin embargo, no podía volver a encenderse con el barco junto a los cables. La Guardia Costera respondió desde su estación de Marathon, y la FWC dirigió el trabajo en el lugar, [informó la propia Guardia Costera](https://x.com/USCGSoutheast/status/2132594012531876183).",
+          "## Qué dice la ley",
+          "Para la ley de Florida, un bote está «en riesgo» de quedar abandonado cuando, por ejemplo, se soltó o puede soltarse de su ancla, hace agua sin manera eficaz de sacarla o no tiene propulsión efectiva, [según la sección 327.4107](https://www.flsenate.gov/Laws/Statutes/2026/0327.4107). Tenerlo así en aguas del estado es una infracción no penal: $100 la primera vez, $250 la segunda y $500 a partir de la tercera, [fija la sección 327.73](https://www.flsenate.gov/Laws/Statutes/2026/0327.73). Con tres infracciones en 24 meses, el bote se declara estorbo público y las autoridades pueden retirarlo.",
+          "Un bote abandonado es otra cosa: uno naufragado, convertido en chatarra o muy desmantelado, entre otras condiciones que define la ley. Dejarlo más de 24 horas en aguas del estado es un delito menor de primer grado la primera vez, y el dueño paga lo que cueste retirarlo, [establece la sección 823.11](https://www.flsenate.gov/Laws/Statutes/2026/0823.11). Cuando quedó así por un accidente o un hecho repentino reportado a la policía, el dueño tiene 7 días para sacarlo o repararlo.",
+          "## Cómo reportar un bote suelto",
+          "En los Cayos, [el condado de Monroe](https://www.monroecounty-fl.gov/441/Derelict-and-Abandoned-Vessels) pide avisar de un posible bote abandonado al despacho de la FWC, al 888-404-3922. En Miami-Dade, [DERM](https://www.miamidade.gov/global/environment/code-compliance/derelict-vessels.page) recibe esos avisos en esa misma línea y en su mesa de quejas ambientales, al 305-372-6955. Una llamada a tiempo puede evitar el próximo apagón."
         ]
       },
       "en": {
-        "etiqueta": "THE KEYS",
-        "titulo": "A Drifting Sailboat Knocked Out Power for Keys Energy Customers",
-        "bajada": "Its mast struck the power line by the Seven Mile Bridge. The sailboat has been removed and the line is back in service.",
-        "toca": [
-          "Keys Energy Services posts service updates on its X account, @KeysEnergy.",
-          "Some customers got power back earlier on the utility's local generation and will be switched over to the main line."
-        ],
+        "etiqueta": "THE DOCK",
+        "titulo": "The Sailboat That Left the Keys Without Power, and What the Law Says About Boats That Break Loose",
+        "bajada": "The line by the Seven Mile Bridge has power again. A loose or abandoned boat, on the other hand, can cost its owner dearly.",
         "cuerpo": [
-          "Keys Energy Services' transmission line is working again. The utility said the sailboat that knocked it out had been removed and the line was re-energized, and that it was starting to restore service to customers, [according to its post on X](https://x.com/KeysEnergy/status/2132566467178901963). A good portion already had power on the utility's local generation and will be switched over to the main line.",
-          "It began Monday, Dec. 14, around 12:11 p.m. A drifting sailboat's mast struck electrical infrastructure south of Marathon before the vessel drifted into the Seven Mile Bridge, the Monroe County Sheriff's Office said. The strike caused a systemwide outage affecting about 30,000 customers, according to the utility, [NBC 6 reports](https://www.nbcmiami.com/news/local/a-drifting-sailboat-knocks-out-power-across-key-west-as-crews-race-to-remove-it/3900460/).",
-          "Removing the boat wasn't easy: strong winds and currents complicated the operation, the Sheriff's Office warned, and service couldn't be fully restored while the vessel stayed near the lines. The Coast Guard's Marathon station, the Florida Fish and Wildlife Conservation Commission (FWC), which led on scene, and the Sheriff's Office responded, [the Coast Guard said](https://x.com/USCGSoutheast/status/2132594012531876183)."
+          "Keys Energy Services has re-energized the line a drifting sailboat knocked out Monday, Dec. 14, by the Seven Mile Bridge, [the utility said on X](https://x.com/KeysEnergy/status/2132566467178901963). The strike cut power to all 30,000 of its customers, from Key West to the Seven Mile Bridge. And it leaves a lesson: in Florida, a boat that breaks loose can get expensive.",
+          "## What happened Monday",
+          "The sailboat broke loose around midday near the bridge, and its mast struck the transmission line south of Marathon; wind and currents then left it stuck against the Seven Mile Bridge, according to the Monroe County Sheriff's Office, [NBC 6 reports](https://www.nbcmiami.com/news/local/a-drifting-sailboat-knocks-out-power-across-key-west-as-crews-race-to-remove-it/3900460/). The utility fired up its generators at 1 p.m. and over the next hour and a half restored power to hospitals, business areas and airports, spokesman Julio Torrado [told the Miami Herald](https://www.newsbreak.com/miami-herald-1592483/5069726589405-sailboat-hits-electric-line-knocking-out-power-in-the-florida-keys). The main line, though, couldn't be re-energized with the boat next to the wires. The Coast Guard responded from its Marathon station, and the FWC led the work on scene, [the Coast Guard said](https://x.com/USCGSoutheast/status/2132594012531876183).",
+          "## What the law says",
+          "Under Florida law, a boat is \"at risk\" of becoming derelict when, for example, it has broken loose or is in danger of breaking loose from its anchor, is taking on water without an effective way to remove it, or has no effective means of propulsion, [according to section 327.4107](https://www.flsenate.gov/Laws/Statutes/2026/0327.4107). Keeping it that way on state waters is a noncriminal infraction: $100 the first time, $250 the second and $500 from the third on, [under section 327.73](https://www.flsenate.gov/Laws/Statutes/2026/0327.73). With three violations in 24 months, the boat is declared a public nuisance and authorities can remove it.",
+          "A derelict boat is something else: one that is wrecked, junked or substantially dismantled, among other conditions the law defines. Leaving it on state waters for more than 24 hours is a first-degree misdemeanor the first time, and the owner pays the cost of removing it, [section 823.11 sets out](https://www.flsenate.gov/Laws/Statutes/2026/0823.11). When it ended up that way because of an accident or sudden event reported to law enforcement, the owner has 7 days to remove or repair it.",
+          "## How to report a loose boat",
+          "In the Keys, [Monroe County](https://www.monroecounty-fl.gov/441/Derelict-and-Abandoned-Vessels) asks people to report a possible derelict boat to FWC dispatch at 888-404-3922. In Miami-Dade, [DERM](https://www.miamidade.gov/global/environment/code-compliance/derelict-vessels.page) takes those reports on that same line and at its environmental complaint desk, 305-372-6955. A timely call can prevent the next outage."
+        ]
+      },
+      "actualizada": "2026-12-15T09:30:00-05:00",
+      "ultima": 1
+    },
+    {
+      "id": "el-muelle-agua-despues-del-frente-desfiles-19-diciembre",
+      "scope": "miami",
+      "ambos": true,
+      "tema": "mar",
+      "hamaca": false,
+      "muelle": true,
+      "muelle_portada": true,
+      "destacada": false,
+      "fecha": "2026-12-15",
+      "publicada": "2026-12-15T09:20:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "vence": "2026-12-20",
+      "foto": "mm-keys-bote-iluminado-noche.jpg",
+      "foto_mm": true,
+      "foto_alt": "Un bote con luces moradas navega de noche y se refleja en el agua",
+      "foto_pie": "Un bote iluminado de noche frente a Key Largo.",
+      "foto_pie_en": "A lighted boat at night off Key Largo.",
+      "fuentes": [
+        {
+          "n": "NWS · Términos marinos",
+          "u": "https://www.weather.gov/marine/faq"
+        },
+        {
+          "n": "NWS Key West · Discusión del pronóstico (15 dic, 4:47 a.m.)",
+          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt"
+        },
+        {
+          "n": "NWS Miami · Pronóstico costero, Deerfield Beach a Ocean Reef (15 dic, 2:41 a.m.)",
+          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/marine/coastal/am/amz651.txt"
+        },
+        {
+          "n": "NWS Key West · Pronóstico de Hawk Channel (15 dic, 4:30 a.m.)",
+          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/marine/coastal/gm/gmz042.txt"
+        },
+        {
+          "n": "Waterway Guide · Ruta de adentro o de afuera en los Cayos",
+          "u": "https://www.waterwayguide.com/knowledge-center/news-post/12611/navigating-the-florida-keys-inside-or-outside-route"
+        },
+        {
+          "n": "Bayfront Park · Eventos",
+          "u": "https://www.bayfrontparkmiami.com/events"
+        },
+        {
+          "n": "Visit Florida Keys · Deck the Hulls",
+          "u": "https://visitfloridakeys.com/plan-your-trip/travel-tips/insiders-guide/deck-the-hulls"
+        },
+        {
+          "n": "Visit Florida Keys · Kiki's Lighted Boat Parade and Drone Show",
+          "u": "https://visitfloridakeys.com/plan-your-trip/plan-book/events/kikis-lighted-boat-parade-and-drone-show"
+        }
+      ],
+      "es": {
+        "etiqueta": "EL MUELLE",
+        "titulo": "Pasó el frente: cómo estará el agua este fin de semana",
+        "bajada": "El norte sopla fuerte el miércoles, pero el sábado 19, día de los desfiles de botes iluminados, el mar se calma.",
+        "cuerpo": [
+          "Detrás del frente frío llega el viento del norte, que manda en el agua buena parte de la semana. El sábado 19, en cambio, el pronóstico marino apunta a un mar mucho más tranquilo, justo el día de tres desfiles de botes iluminados.",
+          "## Qué es un aviso para embarcaciones pequeñas",
+          "En la región sur, que incluye Florida, el Servicio Nacional de Meteorología (NWS) lo emite cuando se esperan vientos sostenidos de 20 a 33 nudos, o mares de 7 pies o más durante más de dos horas, [explica el NWS](https://www.weather.gov/marine/faq).",
+          "## Cómo está el agua",
+          "Frente a Miami, de Deerfield Beach a Ocean Reef, el aviso sigue hasta el jueves por la tarde, según el [pronóstico costero de Miami](https://tgftp.ncep.noaa.gov/data/forecasts/marine/coastal/am/amz651.txt). El norte sopla con más fuerza el miércoles, de 20 a 25 nudos con ráfagas de 30, y los mares crecen hasta 6 a 9 pies por la tarde. En los Cayos, la oficina de Key West tuvo el martes por la mañana un aviso en las aguas del sureste del golfo, los estrechos de Florida del oeste y las aguas cercanas a los Cayos de abajo, y prevé extenderlo hacia el este, [según su discusión del pronóstico](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt).",
+          "## El fin de semana",
+          "El sábado mejora. Frente a Miami, el viento del noreste baja a 10 o 15 nudos y los mares quedan de 2 a 4 pies. En Hawk Channel, de Ocean Reef al Seven Mile Bridge, sopla del norte a 10 o 15 nudos, con olas de unos 2 pies, según el [pronóstico de Key West](https://tgftp.ncep.noaa.gov/data/forecasts/marine/coastal/gm/gmz042.txt). El pronóstico marino llega hasta la noche del sábado, así que el domingo todavía no tiene detalle en el agua.",
+          "Con viento del noroeste al nornoreste, la ruta de afuera, por Hawk Channel, suele ser la más cómoda, porque la curva de los Cayos protege el lado del océano, [explica Waterway Guide](https://www.waterwayguide.com/knowledge-center/news-post/12611/navigating-the-florida-keys-inside-or-outside-route).",
+          "## Los desfiles del sábado",
+          "Son tres. En Miami, el [MOC Holiday Boat Parade](https://www.bayfrontparkmiami.com/events), de 6 a 9 p.m., se ve desde Bayfront Park, en el 301 de Biscayne Blvd. En Islamorada, el [Deck the Hulls de Papa Joe's](https://visitfloridakeys.com/plan-your-trip/travel-tips/insiders-guide/deck-the-hulls) va de 6:30 a 9:30 p.m. Y en Little Torch Key, el [Kiki's Lighted Boat Parade and Drone Show](https://visitfloridakeys.com/plan-your-trip/plan-book/events/kikis-lighted-boat-parade-and-drone-show) llena Newfound Harbor de 6 a 10 p.m.",
+          "El pronóstico puede cambiar de un día a otro, así que conviene revisarlo antes de salir. Después del frente, las noches en el agua refrescan: el abrigo no sobra."
+        ]
+      },
+      "en": {
+        "etiqueta": "THE DOCK",
+        "titulo": "After the Front: What the Water Looks Like This Weekend",
+        "bajada": "The north wind blows hard Wednesday, but on Saturday the 19th, the day of the lighted boat parades, the sea calms down.",
+        "cuerpo": [
+          "Behind the cold front comes the north wind, which rules the water for much of the week. Saturday the 19th, though, the marine forecast points to a much calmer sea, right on the day of three lighted boat parades.",
+          "## What a small craft advisory is",
+          "In the Southern Region, which includes Florida, the National Weather Service (NWS) issues one when sustained winds of 20 to 33 knots, or seas of 7 feet or more for over two hours, are expected, [the NWS explains](https://www.weather.gov/marine/faq).",
+          "## How the water looks",
+          "Off Miami, from Deerfield Beach to Ocean Reef, the advisory runs through Thursday afternoon, according to the [Miami coastal forecast](https://tgftp.ncep.noaa.gov/data/forecasts/marine/coastal/am/amz651.txt). The north wind is strongest Wednesday, 20 to 25 knots with gusts to 30, and seas build to 6 to 9 feet in the afternoon. In the Keys, the Key West office had an advisory Tuesday morning for the southeast Gulf, the western Straits of Florida and the nearshore Lower Keys waters, and expects to extend it east, [according to its forecast discussion](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt).",
+          "## The weekend",
+          "Saturday improves. Off Miami, the northeast wind drops to 10 to 15 knots and seas settle at 2 to 4 feet. In Hawk Channel, from Ocean Reef to the Seven Mile Bridge, the wind blows from the north at 10 to 15 knots, with waves around 2 feet, according to the [Key West forecast](https://tgftp.ncep.noaa.gov/data/forecasts/marine/coastal/gm/gmz042.txt). The marine forecast runs through Saturday night, so Sunday has no detail on the water yet.",
+          "With northwest to north-northeast winds, the outside route through Hawk Channel is usually the more comfortable one, because the curve of the Keys shelters the ocean side, [Waterway Guide explains](https://www.waterwayguide.com/knowledge-center/news-post/12611/navigating-the-florida-keys-inside-or-outside-route).",
+          "## Saturday's parades",
+          "There are three. In Miami, the [MOC Holiday Boat Parade](https://www.bayfrontparkmiami.com/events), 6 to 9 p.m., can be seen from Bayfront Park, 301 Biscayne Blvd. In Islamorada, [Papa Joe's Deck the Hulls](https://visitfloridakeys.com/plan-your-trip/travel-tips/insiders-guide/deck-the-hulls) runs 6:30 to 9:30 p.m. And in Little Torch Key, [Kiki's Lighted Boat Parade and Drone Show](https://visitfloridakeys.com/plan-your-trip/plan-book/events/kikis-lighted-boat-parade-and-drone-show) fills Newfound Harbor from 6 to 10 p.m.",
+          "The forecast can change from day to day, so check it before heading out. After the front, nights on the water turn cool: bring a layer."
         ]
       }
     },
@@ -202,7 +319,7 @@
         ]
       },
       "foto_pos": "50% 55%",
-      "ultima": 1,
+      "ultima": 2,
       "actualizada": "2026-12-15T07:30:00-05:00"
     },
     {
@@ -265,7 +382,7 @@
         ]
       },
       "foto_pos": "50% 60%",
-      "ultima": 4
+      "ultima": 5
     },
     {
       "id": "bomberos-miami-beach-transfusiones-de-sangre",
@@ -507,7 +624,7 @@
           "A rate cut doesn't mean every bill drops by the same amount: the final price depends on coverage, deductible and the home. The thing to do is check the renewal against last year's."
         ]
       },
-      "ultima": 5
+      "ultima": 6
     },
     {
       "id": "cartelera-semana-15-21-diciembre-luces-botes-solsticio",
@@ -580,7 +697,7 @@
           "El jueves 17 hay mercado navideño en Truman Waterfront Park, de 1 a 6 p.m.; paseo de luminarias en Bahia Honda State Park, de 5:30 a 7:30 p.m., y Art Walk en Morada Way, en Islamorada, de 6 a 9 p.m. El sábado, Marathon monta el Tropical Holiday Fun Fest, gratis, con pista de patinaje y película al aire libre, y en Key West las familias arman casitas de jengibre en la Truman Little White House de 11 a.m. a 2 p.m.",
           "El domingo 20, Mallory Square despide el día más corto del año con el atardecer del solsticio, desde las 4:15 p.m., con Santa y los animales del Key West Wildlife Center.",
           "## En casa",
-          "El HEAT recibe a los Clippers el viernes a las 7 p.m., a los Kings el domingo a las 6 p.m. y a los Bulls el lunes 21 a las 7:30 p.m., en el Kaseya Center. Los Panthers juegan en Sunrise el sábado a la 1 p.m. contra Calgary. En conciertos, el sábado cantan Ryan Castro en el Kaseya Center y Matisyahu en el Miami Beach Bandshell.",
+          "El HEAT recibe a los Clippers el viernes a las 8 p.m., a los Kings el domingo a las 6 p.m. y a los Bulls el lunes 21 a las 7:30 p.m., en el Kaseya Center. Los Panthers juegan en Sunrise el sábado a la 1 p.m. contra Calgary. En conciertos, el sábado cantan Ryan Castro en el Kaseya Center y Matisyahu en el Miami Beach Bandshell.",
           "Cada plan, su horario y enlace oficial, en la [Agenda](https://miamimagicapp.com/eventos)."
         ]
       },
@@ -605,7 +722,7 @@
           "Thursday, Dec. 17, brings a holiday market at Truman Waterfront Park, 1–6 p.m.; a luminary walk at Bahia Honda State Park, 5:30–7:30 p.m.; and the Morada Way Art Walk in Islamorada, 6–9 p.m. On Saturday, Marathon throws its free Tropical Holiday Fun Fest, with a skating rink and an outdoor movie, and in Key West families build gingerbread houses at the Truman Little White House, 11 a.m.–2 p.m.",
           "On Sunday, Dec. 20, Mallory Square sees off the shortest day of the year with the solstice sunset celebration, from 4:15 p.m., with Santa and Key West Wildlife Center animals.",
           "## At home",
-          "The HEAT host the Clippers Friday at 7 p.m., the Kings Sunday at 6 p.m. and the Bulls Monday, Dec. 21, at 7:30 p.m. at Kaseya Center. The Panthers play Calgary in Sunrise Saturday at 1 p.m. In concerts, Ryan Castro plays Kaseya Center and Matisyahu the Miami Beach Bandshell on Saturday.",
+          "The HEAT host the Clippers Friday at 8 p.m., the Kings Sunday at 6 p.m. and the Bulls Monday, Dec. 21, at 7:30 p.m. at Kaseya Center. The Panthers play Calgary in Sunrise Saturday at 1 p.m. In concerts, Ryan Castro plays Kaseya Center and Matisyahu the Miami Beach Bandshell on Saturday.",
           "Every plan, with its time and official link, is in the [Agenda](https://miamimagicapp.com/events)."
         ]
       }
@@ -837,7 +954,7 @@
           "If you're heading out by boat, wait. The same office expects hazardous conditions to return to Keys waters after the front passes, with a north wind on Wednesday."
         ]
       },
-      "ultima": 3,
+      "ultima": 4,
       "actualizada": "2026-12-15T08:35:00-05:00"
     },
     {
@@ -961,7 +1078,7 @@
           "One signature is still missing. United Teachers of Dade is reviewing the proposal and waiting for answers before taking a position, and without its approval the agreement cannot move forward."
         ]
       },
-      "ultima": 6
+      "ultima": 7
     },
     {
       "id": "g20-servicio-secreto-drones-cielo-cerrado",
@@ -1023,7 +1140,7 @@
           "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
         ]
       },
-      "ultima": 2
+      "ultima": 3
     },
     {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
@@ -1105,7 +1222,7 @@
           "Traces of that era are still in plain sight. The Oldest House, at 322 Duval Street, was home to wrecking captain Francis Watlington, and in Islamorada the Florida Keys History & Discovery Center, at 82100 Overseas Highway, has an exhibit on pirates, wreckers and salvagers, [according to the tourism council](https://fla-keys.com/keysvoices/?p=20225)."
         ]
       },
-      "ultima": 7
+      "ultima": 8
     },
     {
       "id": "doral-historia-nombre-doris-alfred-kaskel",
@@ -2654,7 +2771,7 @@
         ]
       },
       "actualizada": "2026-12-14T08:20:00-05:00",
-      "ultima": 8
+      "ultima": 9
     },
     {
       "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
@@ -4212,8 +4329,7 @@
           "## If you go in your own boat",
           "You can also get there by water on your own: some people rent a boat, a personal watercraft or a kayak at Robbie's or other nearby businesses, [according to Keys Weekly](https://keysweekly.com/?p=90796). The island is surrounded by seagrass and shallows: go slow and don't anchor on the bottom."
         ]
-      },
-      "muelle_portada": true
+      }
     },
     {
       "hamaca": true,
