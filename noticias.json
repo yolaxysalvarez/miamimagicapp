@@ -69,12 +69,115 @@
   "videos": [],
   "notas": [
     {
+      "id": "g20-doral-declaracion-ruta-trump-caucaso-asia-central",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-15",
+      "publicada": "2026-12-15T14:00:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-g20-doral-entrada.jpg",
+      "foto_mm": false,
+      "foto_alt": "Entrada de Trump National Doral con su avenida de palmas y canteros de flores",
+      "foto_pie": "La entrada de Trump National Doral, sede de la cumbre. Foto: Miami Magic.",
+      "foto_pie_en": "The entrance to Trump National Doral, the summit venue. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Casa Blanca · Declaración de los acuerdos de la Ruta Trump (15 de diciembre de 2026)",
+          "u": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/"
+        },
+        {
+          "n": "ANI · La firma en Doral (15 de diciembre)",
+          "u": "https://www.aninews.in/news/world/us/trump-hosts-multilateral-signing-of-tripp-accords-welcomes-kazakhstan-uzbekistan-and-t252rkiye-into-regional-corridor-initiative20261215211834/"
+        },
+        {
+          "n": "France 24 / AFP · La cena de Trump y Xi en el G20 (12 de diciembre)",
+          "u": "https://www.france24.com/en/live-news/20261212-us-plays-down-expectations-for-trump-and-xi-s-g20-dinner"
+        }
+      ],
+      "es": {
+        "titulo": "Seis países firman en Doral la declaración de la Ruta Trump",
+        "bajada": "El acuerdo, firmado al margen del G20, busca un corredor de comercio entre el Cáucaso Sur y Asia Central.",
+        "cuerpo": [
+          "Doral ya tiene su firma internacional. Este martes 15, en el segundo y último día de la cumbre, Estados Unidos, Armenia, Azerbaiyán, Kazajistán, Uzbekistán y Turquía firmaron en Trump National Doral la declaración de los acuerdos de la Ruta Trump para la Paz y la Prosperidad Internacional, según el [texto publicado por la Casa Blanca](https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/). A la mesa se sentaron con Donald Trump los presidentes Ilham Aliyev, Kasim-Yomart Tokáyev, Shavkat Mirziyóyev y Recep Tayyip Erdoğan, y el primer ministro armenio, Nikol Pashinián, [informó la agencia ANI](https://www.aninews.in/news/world/us/trump-hosts-multilateral-signing-of-tripp-accords-welcomes-kazakhstan-uzbekistan-and-t252rkiye-into-regional-corridor-initiative20261215211834/).",
+          "## Qué firmaron",
+          "La Ruta Trump es un corredor de transporte y comercio que pasa por el Cáucaso Sur y une Asia Central con Europa. Nació en la cumbre de paz entre Armenia y Azerbaiyán que Trump organizó en la Casa Blanca en 2025. En la declaración, los seis gobiernos se comprometen a respetar la soberanía y las fronteras de cada país, a resolver sus diferencias de forma pacífica y a tratar la inversión y el comercio como base de la paz entre vecinos, y dejan la puerta abierta a que se sumen otras naciones.",
+          "## Lo que queda de la cumbre",
+          "Al G20 le quedan las sesiones de la tarde, una rueda de prensa de Trump y, por la noche, su cena con el presidente chino, Xi Jinping, en la que la Casa Blanca no espera grandes anuncios, [según AFP](https://www.france24.com/en/live-news/20261212-us-plays-down-expectations-for-trump-and-xi-s-g20-dinner). Los cambios en las calles de Doral siguen en [la guía de la cumbre](/noticias/g20-doral-lo-que-cambia-en-la-ciudad)."
+        ]
+      },
+      "en": {
+        "titulo": "Six countries sign the Trump Route declaration in Doral",
+        "bajada": "The accord, signed on the sidelines of the G20, seeks a trade corridor between the South Caucasus and Central Asia.",
+        "cuerpo": [
+          "Doral now has its international signature. On Tuesday, Dec. 15, the second and final day of the summit, the United States, Armenia, Azerbaijan, Kazakhstan, Uzbekistan and Türkiye signed the Trump Route for International Peace and Prosperity Accords Declaration at Trump National Doral, according to the [text released by the White House](https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/). Joining Donald Trump at the table were Presidents Ilham Aliyev, Kassym-Jomart Tokayev, Shavkat Mirziyoyev and Recep Tayyip Erdoğan, and Armenian Prime Minister Nikol Pashinyan, [ANI reported](https://www.aninews.in/news/world/us/trump-hosts-multilateral-signing-of-tripp-accords-welcomes-kazakhstan-uzbekistan-and-t252rkiye-into-regional-corridor-initiative20261215211834/).",
+          "## What they signed",
+          "The Trump Route is a transport and trade corridor running through the South Caucasus and linking Central Asia with Europe. It grew out of the Armenia-Azerbaijan peace summit Trump hosted at the White House in 2025. In the declaration, the six governments commit to respecting each country's sovereignty and borders, settling differences peacefully and treating investment and trade as the basis for peace between neighbors, and they leave the door open for other nations to join.",
+          "## What's left of the summit",
+          "The G20 still has its afternoon sessions, a Trump news conference and, in the evening, his dinner with Chinese President Xi Jinping, from which the White House does not expect major announcements, [according to AFP](https://www.france24.com/en/live-news/20261212-us-plays-down-expectations-for-trump-and-xi-s-g20-dinner). Street changes in Doral are in [the summit guide](/noticias/g20-doral-lo-que-cambia-en-la-ciudad)."
+        ]
+      },
+      "ultima": 2
+    },
+    {
+      "id": "g20-vizcaya-conyuges-lideres-almuerzo",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-15",
+      "publicada": "2026-12-15T14:00:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-vizcaya-jardin-formal.jpg",
+      "foto_mm": false,
+      "foto_alt": "Jardín formal de Vizcaya con setos bajos, palmas y un templete cubierto de enredaderas",
+      "foto_pie": "Los jardines de Vizcaya, en Coconut Grove. Foto: Miami Magic.",
+      "foto_pie_en": "The gardens at Vizcaya, in Coconut Grove. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "WSVN · Melania Trump recibe a los cónyuges de los líderes en Vizcaya (14 de diciembre)",
+          "u": "https://wsvn.com/news/local/miami-dade/melania-trump-vizcaya-event/"
+        },
+        {
+          "n": "CBS Miami · El almuerzo del G20 en Vizcaya y la iniciativa de educación nuclear (14 de diciembre)",
+          "u": "https://www.cbsnews.com/miami/news/melania-trump-hosts-g20-luncheon-at-vizcaya-announces-global-nuclear-education-initiative/"
+        },
+        {
+          "n": "Vizcaya Museum and Gardens · Instagram",
+          "u": "https://www.instagram.com/vizcaya_museum/"
+        }
+      ],
+      "es": {
+        "titulo": "Vizcaya recibió a los cónyuges de los líderes del G20",
+        "bajada": "Mientras la cumbre seguía en Doral, la villa de Coconut Grove fue la sede del programa paralelo.",
+        "cuerpo": [
+          "Lejos de Doral, Vizcaya Museum and Gardens fue el escenario del lado más tranquilo del G20. El lunes 14, la primera dama, Melania Trump, recibió allí a los cónyuges de los jefes de Estado y de Gobierno en un encuentro de varias horas sobre la educación de los niños, la tecnología y la inteligencia artificial, [informó WSVN](https://wsvn.com/news/local/miami-dade/melania-trump-vizcaya-event/).",
+          "Entre los invitados estuvieron Brigitte Macron, de Francia; Kim Hea Kyung, de Corea del Sur, y Marie France Van Heel, esposa del primer ministro británico, además de Sam Altman, de OpenAI; Marc Benioff, de Salesforce, y Karan Bhatia, de Google, [detalló CBS Miami](https://www.cbsnews.com/miami/news/melania-trump-hosts-g20-luncheon-at-vizcaya-announces-global-nuclear-education-initiative/). En el almuerzo se presentó «Atoms for the Next Generation», un programa educativo de tres años con el Organismo Internacional de Energía Atómica para enseñar a estudiantes los usos pacíficos de la energía nuclear, de la medicina a la agricultura. Su director general, Rafael Mariano Grossi, habló durante el encuentro.",
+          "Para Vizcaya fue un capítulo más en una lista larga. La propia villa [recordó en sus redes](https://www.instagram.com/vizcaya_museum/) que en 1987 recibió al presidente Ronald Reagan y al papa Juan Pablo II, en 1991 a la reina Isabel II y en 1994 a los líderes del hemisferio en la primera Cumbre de las Américas. La historia de la casa que James Deering levantó frente a la bahía está en [Vizcaya, la villa que Miami heredó](/noticias/vizcaya-villa-que-miami-heredo)."
+        ]
+      },
+      "en": {
+        "titulo": "Vizcaya hosted the spouses of G20 leaders",
+        "bajada": "While the summit went on in Doral, the Coconut Grove estate was home to the parallel program.",
+        "cuerpo": [
+          "Far from Doral, Vizcaya Museum and Gardens was the setting for the quieter side of the G20. On Monday, Dec. 14, first lady Melania Trump welcomed the spouses of heads of state and government there for a several-hour gathering on children's education, technology and artificial intelligence, [WSVN reported](https://wsvn.com/news/local/miami-dade/melania-trump-vizcaya-event/).",
+          "Guests included Brigitte Macron of France, Kim Hea Kyung of South Korea and Marie France Van Heel, wife of the British prime minister, along with OpenAI's Sam Altman, Salesforce's Marc Benioff and Google's Karan Bhatia, [CBS Miami detailed](https://www.cbsnews.com/miami/news/melania-trump-hosts-g20-luncheon-at-vizcaya-announces-global-nuclear-education-initiative/). The luncheon launched «Atoms for the Next Generation», a three-year education program with the International Atomic Energy Agency to teach students about peaceful uses of nuclear energy, from medicine to agriculture. Its director general, Rafael Mariano Grossi, spoke at the event.",
+          "For Vizcaya, it was one more chapter in a long list. The estate itself [recalled on social media](https://www.instagram.com/vizcaya_museum/) that it hosted President Ronald Reagan and Pope John Paul II in 1987, Queen Elizabeth II in 1991 and the hemisphere's leaders at the first Summit of the Americas in 1994. The story of the house James Deering built on the bay is in [Vizcaya, the villa Miami inherited](/noticias/vizcaya-villa-que-miami-heredo)."
+        ]
+      },
+      "ultima": 3,
+      "foto_pos": "50% 15%"
+    },
+    {
       "id": "fpl-isaias-cargo-aprobado-factura-enero",
       "scope": "florida",
       "tema": "bolsillo",
       "hamaca": false,
       "destacada": false,
-      "ultima": 4,
+      "ultima": 6,
       "fecha": "2026-12-15",
       "publicada": "2026-12-15T09:30:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -139,7 +242,7 @@
       "tema": "bolsillo",
       "hamaca": false,
       "destacada": false,
-      "ultima": 5,
+      "ultima": 7,
       "fecha": "2026-12-15",
       "publicada": "2026-12-15T09:30:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -279,7 +382,7 @@
           "After Monday, every day brings a bit more light. Miami's evenings, already stretching out, will keep adding minutes of sun until summer."
         ]
       },
-      "ultima": 6
+      "ultima": 8
     },
     {
       "id": "nochebuena-miami-lechon-caja-china-historia",
@@ -359,7 +462,7 @@
           "This year, December's full moon, a supermoon [according to Popular Science](https://www.popsci.com/science/skygazing-guide-december-2026/), arrives Wednesday the 23rd at 8:28 p.m. On the night of the 24th it rises at 6:27 p.m., still 99% lit, [according to the U.S. Naval Observatory](https://aa.usno.navy.mil/data/RS_OneDay), just as many families sit down to eat. A nearly full moon over the city to go with the smell of roast pork and conversations in no hurry to end."
         ]
       },
-      "ultima": 8
+      "ultima": 10
     },
     {
       "id": "conteo-navideno-aves-miami-cayos-christmas-bird-count",
@@ -458,7 +561,7 @@
           "With December's cool mornings, all it takes is heading out early and looking up to discover how many birds spend the winter with us."
         ]
       },
-      "ultima": 9
+      "ultima": 11
     },
     {
       "id": "velero-seven-mile-bridge-apagon-keys-energy",
@@ -544,7 +647,7 @@
         ]
       },
       "actualizada": "2026-12-15T09:05:00-05:00",
-      "ultima": 7
+      "ultima": 9
     },
     {
       "id": "el-muelle-agua-despues-del-frente-desfiles-19-diciembre",
@@ -716,7 +819,7 @@
         ]
       },
       "foto_pos": "50% 55%",
-      "ultima": 2,
+      "ultima": 4,
       "actualizada": "2026-12-15T07:30:00-05:00"
     },
     {
@@ -779,7 +882,7 @@
         ]
       },
       "foto_pos": "50% 60%",
-      "ultima": 10
+      "ultima": 12
     },
     {
       "id": "bomberos-miami-beach-transfusiones-de-sangre",
@@ -1021,7 +1124,7 @@
           "A rate cut doesn't mean every bill drops by the same amount: the final price depends on coverage, deductible and the home. The thing to do is check the renewal against last year's."
         ]
       },
-      "ultima": 11
+      "ultima": 13
     },
     {
       "id": "cartelera-semana-15-21-diciembre-luces-botes-solsticio",
@@ -1475,7 +1578,7 @@
           "One signature is still missing. United Teachers of Dade is reviewing the proposal and waiting for answers before taking a position, and without its approval the agreement cannot move forward."
         ]
       },
-      "ultima": 12
+      "ultima": 14
     },
     {
       "id": "g20-servicio-secreto-drones-cielo-cerrado",
@@ -1537,7 +1640,7 @@
           "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
         ]
       },
-      "ultima": 3
+      "ultima": 5
     },
     {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
@@ -1619,7 +1722,7 @@
           "Traces of that era are still in plain sight. The Oldest House, at 322 Duval Street, was home to wrecking captain Francis Watlington, and in Islamorada the Florida Keys History & Discovery Center, at 82100 Overseas Highway, has an exhibit on pirates, wreckers and salvagers, [according to the tourism council](https://fla-keys.com/keysvoices/?p=20225)."
         ]
       },
-      "ultima": 13
+      "ultima": 15
     },
     {
       "id": "doral-historia-nombre-doris-alfred-kaskel",
@@ -3168,7 +3271,7 @@
         ]
       },
       "actualizada": "2026-12-14T08:20:00-05:00",
-      "ultima": 14
+      "ultima": 16
     },
     {
       "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
