@@ -5085,29 +5085,6 @@
       "link": "https://visitfloridakeys.com/plan-your-trip/plan-book/events/key-west-holiday-fest"
     },
     {
-      "id": "ky-farmchristmas26",
-      "scope": "keys",
-      "d": "2026-12-13",
-      "name": "Christmas on the Farm",
-      "name_es": "Navidad en la granja del Sheriff",
-      "venue": "Monroe County Sheriff's Animal Farm · 5501 College Rd, Stock Island",
-      "venue_es": "Granja de animales del Sheriff · 5501 College Rd, Stock Island",
-      "time": "Sun · 1–3 PM",
-      "time_es": "Dom · 1–3 PM",
-      "price": "Free",
-      "price_es": "Gratis",
-      "free": true,
-      "type": "Holidays · Family",
-      "type_es": "Navidad · Familia",
-      "desc": "The Sheriff's Animal Farm opens in holiday dress. Free; donations welcome.",
-      "desc_es": "La granja de animales del Sheriff abre vestida de Navidad. Gratis; aceptan donaciones.",
-      "tags": [
-        "Holidays",
-        "Family"
-      ],
-      "link": "https://www.keysso.net"
-    },
-    {
       "id": "ky-choralarts26",
       "scope": "keys",
       "d": "2026-12-15",
@@ -5646,28 +5623,6 @@
       "link": "https://www.arshtcenter.org"
     },
     {
-      "id": "arsht-blacknativity26",
-      "scope": "local",
-      "d": "2026-12-11",
-      "d2": "2026-12-13",
-      "name": "Black Nativity",
-      "name_es": "Black Nativity",
-      "venue": "Adrienne Arsht Center · 1300 Biscayne Blvd",
-      "venue_es": "Adrienne Arsht Center · 1300 Biscayne Blvd",
-      "time": "Dec 11–13 · showtimes on the official site",
-      "time_es": "11 al 13 de dic · funciones en el sitio oficial",
-      "price": "$$",
-      "price_es": "$$",
-      "type": "Theater · Holidays",
-      "type_es": "Teatro · Navidad",
-      "desc": "The Christmas story told with gospel music and dance.",
-      "desc_es": "La historia de la Navidad contada con música gospel y danza.",
-      "tags": [
-        "Holidays"
-      ],
-      "link": "https://www.arshtcenter.org"
-    },
-    {
       "id": "arsht-soundsxmas26",
       "scope": "local",
       "d": "2026-12-12",
@@ -6055,8 +6010,8 @@
       "d": "2026-12-15",
       "name": "REEF's Ocean After Hours: lionfish ornaments",
       "name_es": "Ocean After Hours de REEF: adornos de pez león",
-      "venue": "REEF Ocean Exploration Center, 98300 Overseas Hwy · Key Largo",
-      "venue_es": "REEF Ocean Exploration Center, 98300 Overseas Hwy · Key Largo",
+      "venue": "REEF Ocean Exploration Center, 98380 Overseas Hwy · Key Largo",
+      "venue_es": "REEF Ocean Exploration Center, 98380 Overseas Hwy · Key Largo",
       "time": "Tue · 6–8 PM",
       "time_es": "Mar · 6–8 PM",
       "price": "$20, registration required",

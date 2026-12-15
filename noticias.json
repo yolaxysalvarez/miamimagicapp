@@ -69,6 +69,64 @@
   "videos": [],
   "notas": [
     {
+      "id": "velero-seven-mile-bridge-apagon-keys-energy",
+      "scope": "cayos",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-15",
+      "publicada": "2026-12-15T09:00:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-keys-seven-mile-bridge-aereo.jpg",
+      "foto_mm": true,
+      "foto_alt": "Vista aérea del Seven Mile Bridge sobre el agua turquesa de los Cayos, con el puente viejo al lado",
+      "foto_pie": "El Seven Mile Bridge, donde terminó el velero, entre Marathon y los Lower Keys. Foto: Miami Magic.",
+      "foto_pie_en": "The Seven Mile Bridge, where the sailboat ended up, between Marathon and the Lower Keys. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Keys Energy Services · El velero fue retirado y la línea vuelve a tener corriente (14 dic)",
+          "u": "https://x.com/KeysEnergy/status/2132566467178901963"
+        },
+        {
+          "n": "NBC 6 · Un velero a la deriva deja sin corriente a Key West (14 dic)",
+          "u": "https://www.nbcmiami.com/news/local/a-drifting-sailboat-knocks-out-power-across-key-west-as-crews-race-to-remove-it/3900460/"
+        },
+        {
+          "n": "Guardia Costera · Respuesta en el Seven Mile Bridge (14 dic)",
+          "u": "https://x.com/USCGSoutheast/status/2132594012531876183"
+        }
+      ],
+      "es": {
+        "etiqueta": "LOS CAYOS",
+        "titulo": "Un velero a la deriva dejó sin corriente a los clientes de Keys Energy",
+        "bajada": "El mástil golpeó la línea eléctrica junto al Seven Mile Bridge. Ya retiraron el velero y la línea volvió a funcionar.",
+        "toca": [
+          "Keys Energy Services informa en su cuenta de X, @KeysEnergy, cómo avanza el servicio.",
+          "Parte de los clientes recuperó la corriente antes, con la generación local de la compañía, y se irá pasando a la línea principal."
+        ],
+        "cuerpo": [
+          "Ya volvió a funcionar la línea de transmisión de Keys Energy Services. La compañía anunció que el velero que la tumbó fue retirado y que la línea quedó otra vez energizada, y que desde ahí empezaba a devolver el servicio a sus clientes, [según su aviso en X](https://x.com/KeysEnergy/status/2132566467178901963). Una buena parte ya la tenía desde antes, gracias a la generación local de la compañía, y se irá pasando a la línea principal.",
+          "Todo empezó el lunes 14 de diciembre, hacia las 12:11 p.m. Un velero a la deriva golpeó con el mástil la infraestructura eléctrica al sur de Marathon y después fue a dar contra el Seven Mile Bridge, explicó la Oficina del Sheriff de Monroe. El golpe provocó un apagón en todo el sistema, que afectó a unos 30,000 clientes, según la compañía eléctrica, [recoge NBC 6](https://www.nbcmiami.com/news/local/a-drifting-sailboat-knocks-out-power-across-key-west-as-crews-race-to-remove-it/3900460/).",
+          "Sacar el velero no fue fácil: el viento fuerte y las corrientes complicaron la operación, advirtió el Sheriff, y el servicio no podía volver del todo mientras el barco siguiera junto a los cables. Respondieron la Guardia Costera desde su estación de Marathon, la Comisión de Pesca y Vida Silvestre de Florida (FWC), que dirigió el trabajo en el lugar, y el Sheriff, [informó la Guardia Costera](https://x.com/USCGSoutheast/status/2132594012531876183)."
+        ]
+      },
+      "en": {
+        "etiqueta": "THE KEYS",
+        "titulo": "A Drifting Sailboat Knocked Out Power for Keys Energy Customers",
+        "bajada": "Its mast struck the power line by the Seven Mile Bridge. The sailboat has been removed and the line is back in service.",
+        "toca": [
+          "Keys Energy Services posts service updates on its X account, @KeysEnergy.",
+          "Some customers got power back earlier on the utility's local generation and will be switched over to the main line."
+        ],
+        "cuerpo": [
+          "Keys Energy Services' transmission line is working again. The utility said the sailboat that knocked it out had been removed and the line was re-energized, and that it was starting to restore service to customers, [according to its post on X](https://x.com/KeysEnergy/status/2132566467178901963). A good portion already had power on the utility's local generation and will be switched over to the main line.",
+          "It began Monday, Dec. 14, around 12:11 p.m. A drifting sailboat's mast struck electrical infrastructure south of Marathon before the vessel drifted into the Seven Mile Bridge, the Monroe County Sheriff's Office said. The strike caused a systemwide outage affecting about 30,000 customers, according to the utility, [NBC 6 reports](https://www.nbcmiami.com/news/local/a-drifting-sailboat-knocks-out-power-across-key-west-as-crews-race-to-remove-it/3900460/).",
+          "Removing the boat wasn't easy: strong winds and currents complicated the operation, the Sheriff's Office warned, and service couldn't be fully restored while the vessel stayed near the lines. The Coast Guard's Marathon station, the Florida Fish and Wildlife Conservation Commission (FWC), which led on scene, and the Sheriff's Office responded, [the Coast Guard said](https://x.com/USCGSoutheast/status/2132594012531876183)."
+        ]
+      }
+    },
+    {
       "id": "g20-putin-video-zelenski-no-invitado",
       "scope": "miami",
       "tema": "ciudad",
@@ -713,12 +771,12 @@
           "u": "https://www.nbcmiami.com/news/local/storms-are-headed-for-south-florida-this-tuesday/3900611/"
         },
         {
-          "n": "Servicio Nacional de Meteorología · Pronóstico para Miami (14 dic, 3:31 a.m.)",
-          "u": "https://forecast.weather.gov/MapClick.php?lat=25.78&lon=-80.13&FcstType=text&TextType=2"
+          "n": "Servicio Nacional de Meteorología · Discusión de Key West (15 dic, 4:47 a.m.)",
+          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt"
         },
         {
-          "n": "Servicio Nacional de Meteorología · Pronóstico para Key West (14 dic, 8:15 a.m.)",
-          "u": "https://forecast.weather.gov/MapClick.php?lat=24.5551&lon=-81.78&FcstType=text&TextType=2"
+          "n": "Servicio Nacional de Meteorología · Pronóstico por zonas, Miami-Dade costero (15 dic, 2:01 a.m.)",
+          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt"
         },
         {
           "n": "Servicio Nacional de Meteorología · Discusión del pronóstico de Key West (13 dic, 8:13 p.m.)",
@@ -732,24 +790,24 @@
       "es": {
         "etiqueta": "EL TIEMPO",
         "titulo": "Martes de lluvia: llega otro frente frío",
-        "bajada": "La línea de tormentas cruza hoy los Cayos por la mañana y Miami desde el mediodía; detrás, una noche de 62 grados y un miércoles con viento del norte.",
+        "bajada": "La línea de tormentas cruza hoy los Cayos por la tarde y Miami desde el mediodía; detrás, una noche cerca de 60 grados y un miércoles con viento del norte.",
         "toca": [
           "Miami: lo más fuerte llega después del mediodía, con ráfagas dañinas, lluvia intensa y muchos rayos; puede seguir lloviendo por la noche.",
-          "Key West: la línea entra entre las 9 y las 11 a.m.; Marathon, entre las 10 a.m. y el mediodía.",
-          "Martes por la noche: mínima de 62 en Miami. Miércoles: máxima de 73 y viento del norte con ráfagas de hasta 26 mph.",
+          "Los Cayos: la línea llega a los Cayos de abajo entre las 12 y las 2 p.m., a los del medio entre la 1 y las 3 p.m. y a los de arriba entre las 3 y las 5 p.m.",
+          "Martes por la noche: mínima cerca de 60 en Miami. Miércoles: máxima en la parte baja de los 70 y viento del norte de 15 a 25 mph.",
           "En los Cayos pueden caer de 1 a 3 pulgadas hasta el miércoles por la mañana, más en algunos puntos; en el agua, el aviso para botes se extiende hacia el este."
         ],
         "cuerpo": [
           "## Actualización del martes por la mañana",
           "La línea de tormentas que va delante del frente llega a Miami, Hialeah, Kendall y el resto del condado sobre todo después del mediodía, con posibles ráfagas dañinas, lluvia intensa, muchos rayos y, si las tormentas se fortalecen cerca de la costa, algún tornado aislado, [informa NBC 6](https://www.nbcmiami.com/news/local/storms-are-headed-for-south-florida-this-tuesday/3900611/). La lluvia puede seguir por la noche. El aviso de tornado que cubrió el sur de Florida en la madrugada vencía a las 3 a.m.",
-          "En los Cayos, la línea entra en Key West entre las 9 y las 11 a.m. y en Marathon entre las 10 a.m. y el mediodía, aunque la oficina de Key West advierte que esas horas pueden cambiar. Ahora calcula de 1 a 3 pulgadas hasta el miércoles por la mañana, con más en algunos puntos; la amenaza principal son las ráfagas dañinas, y no descarta un tornado breve, según su [discusión del pronóstico](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt) de la noche del lunes. El aviso para embarcaciones pequeñas probablemente se extienda hacia el este más tarde hoy o esta noche, con viento del norte detrás del frente.",
-          "El frente que cruzó el jueves 10 ya pasó, y viene otro. El martes 15 llegan los aguaceros: la probabilidad de lluvia en Miami es del 70 %, entre las 10 a.m. y las 2 p.m. empiezan las lluvias y por la tarde pueden venir tormentas, según el [pronóstico del Servicio Nacional de Meteorología](https://forecast.weather.gov/MapClick.php?lat=25.78&lon=-80.13&FcstType=text&TextType=2). La máxima, cerca de 81 grados, llega a media mañana y después baja hasta unos 75. Pueden caer entre un cuarto y media pulgada.",
-          "La noche del martes es la del frente: lluvia con una probabilidad del 100 %, posibles tormentas y viento que gira al noroeste. La mínima baja a 62 grados.",
+          "En los Cayos, la banda de aguaceros y tormentas que viene del golfo llega a los Cayos de abajo a primera hora de la tarde, entre las 12 y las 2 p.m.; a los del medio, entre la 1 y las 3 p.m., y a los de arriba, entre las 3 y las 5 p.m., según la [discusión del pronóstico](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt) de las 4:47 a.m. de la oficina de Key West. Llega con ráfagas fuertes y aguaceros breves; la amenaza principal son las ráfagas dañinas, y no se descarta un tornado breve. Por la tarde la temperatura baja a la mitad de los 70, el frente pasa por la noche con un aumento rápido del viento, y la lluvia puede seguir hasta el amanecer del miércoles. La oficina calcula de 1 a 3 pulgadas, con más en algunos puntos. En la madrugada, una primera banda ya había dejado de 1 a 1.5 pulgadas por hora entre Windley Key y Key Largo, y una ráfaga de 46 mph en Alligator Reef.",
+          "El frente que cruzó el jueves 10 ya pasó, y viene otro. En Miami la probabilidad de lluvia del martes es del 90 %: algún aguacero por la mañana y lluvia por la tarde, con posibles tormentas. La máxima, en la parte baja de los 80, llega temprano y por la tarde baja a la mitad de los 70, con viento del sur que gira al oeste, según el [pronóstico por zonas del Servicio Nacional de Meteorología](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt).",
+          "La noche del martes es la del frente: lluvia casi segura, posibles tormentas y viento del noroeste que sube a 20 a 25 mph después de la medianoche. La mínima baja a unos 60 grados.",
           "## El miércoles, fresco y con viento",
-          "El miércoles 16 amanece nublado y con brisa del norte de 17 a 22 mph, con ráfagas de hasta 26. La máxima se queda en 73. El jueves vuelve la lluvia, con un 70 % de probabilidad, y el fin de semana sigue con brisa y máximas cerca de 75.",
+          "El miércoles 16 amanece nublado, más fresco y menos húmedo, con viento del norte de 15 a 25 mph y máximas en la parte baja de los 70. El jueves vuelven los aguaceros, casi seguros, y el fin de semana sigue con brisa y máximas entre la parte baja y la mitad de los 70.",
           "## En los Cayos",
-          "En los Cayos la lluvia pesa más. La línea de aguaceros y tormentas entra por las aguas del oeste en la madrugada del martes y avanza hacia el este; el domingo calculaba de 2 a 2.5 pulgadas, con 4 o 5 en algunos puntos (el lunes por la noche lo bajó a 1 a 3), lo que puede inundar las zonas bajas y las calles con mal drenaje, explica la [oficina de Key West](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). También hay un riesgo bajo de tormentas fuertes, sobre todo por ráfagas y trombas marinas.",
-          "En Key West, la probabilidad de lluvia es del 90 % el martes y el martes por la noche; la máxima de 84 baja el miércoles a 75, con brisa del norte, según el [pronóstico de Key West](https://forecast.weather.gov/MapClick.php?lat=24.5551&lon=-81.78&FcstType=text&TextType=2).",
+          "En los Cayos la lluvia pesa más. La línea de aguaceros y tormentas entra por las aguas del oeste en la madrugada del martes y avanza hacia el este; el domingo calculaba de 2 a 2.5 pulgadas, con 4 o 5 en algunos puntos (después lo bajó a 1 a 3), lo que puede inundar las zonas bajas y las calles con mal drenaje, explica la [oficina de Key West](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). También hay un riesgo bajo de tormentas fuertes, sobre todo por ráfagas y trombas marinas.",
+          "En Key West, la probabilidad de lluvia es del 90 % el martes y del 100 % por la noche; la máxima de 82 baja a una mínima de 67 y el miércoles se queda en 70, según los datos de la [misma discusión](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt).",
           "## En el agua",
           "Para salir en bote, mejor esperar. La misma oficina prevé que las condiciones peligrosas vuelvan al agua de los Cayos después del paso del frente, con viento del norte el miércoles."
         ]
@@ -757,30 +815,30 @@
       "en": {
         "etiqueta": "WEATHER",
         "titulo": "Rainy Tuesday: Another Cold Front Arrives",
-        "bajada": "The storm line crosses the Keys this morning and Miami from midday; behind it, a 62-degree night and a breezy north wind on Wednesday.",
+        "bajada": "The storm line crosses the Keys this afternoon and Miami from midday; behind it, a night near 60 degrees and a breezy north wind on Wednesday.",
         "toca": [
           "Miami: the strongest part arrives after noon, with damaging gusts, heavy rain and frequent lightning; rain may continue into the night.",
-          "Key West: the line arrives between 9 and 11 a.m.; Marathon, between 10 a.m. and noon.",
-          "Tuesday night: a low of 62 in Miami. Wednesday: a high of 73 and a north wind gusting to 26 mph.",
+          "The Keys: the line reaches the Lower Keys between 12 and 2 p.m., the Middle Keys between 1 and 3 p.m. and the Upper Keys between 3 and 5 p.m.",
+          "Tuesday night: a low near 60 in Miami. Wednesday: highs in the low 70s and a north wind of 15 to 25 mph.",
           "The Keys could get 1 to 3 inches through Wednesday morning, more in spots; on the water, the small craft advisory is expanding east."
         ],
         "cuerpo": [
           "## Tuesday morning update",
           "The storm line ahead of the front reaches Miami, Hialeah, Kendall and the rest of the county mostly after noon, with possible damaging gusts, heavy rain, frequent lightning and, if storms strengthen near the coast, an isolated tornado, [NBC 6 reports](https://www.nbcmiami.com/news/local/storms-are-headed-for-south-florida-this-tuesday/3900611/). Rain may continue into the night. The tornado watch that covered South Florida overnight ran until 3 a.m.",
-          "In the Keys, the line reaches Key West between 9 and 11 a.m. and Marathon between 10 a.m. and noon, though the Key West office warns those times may shift. It now expects 1 to 3 inches through Wednesday morning, more in spots; damaging gusts are the main threat, and a brief tornado can't be ruled out, according to Monday night's [forecast discussion](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). The small craft advisory will likely expand east later today or tonight, with north winds behind the front.",
-          "Thursday's front has come and gone, and another is on the way. Showers arrive Tuesday, Dec. 15: Miami has a 70% chance of rain, starting between 10 a.m. and 2 p.m., with possible storms in the afternoon, according to the [National Weather Service forecast](https://forecast.weather.gov/MapClick.php?lat=25.78&lon=-80.13&FcstType=text&TextType=2). The high, near 81, comes by midmorning and then drops to around 75. A quarter to half an inch of rain is possible.",
-          "Tuesday night is when the front comes through: a 100% chance of rain, possible thunderstorms and a wind shifting to the northwest. The low falls to 62.",
+          "In the Keys, the band of showers and storms coming in from the Gulf reaches the Lower Keys early in the afternoon, between 12 and 2 p.m.; the Middle Keys between 1 and 3 p.m.; and the Upper Keys between 3 and 5 p.m., according to the Key West office's 4:47 a.m. [forecast discussion](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). It comes with strong gusts and brief downpours; damaging gusts are the main threat, and a brief tornado can't be ruled out. Temperatures drop into the mid 70s in the afternoon, the front passes in the evening with a quick jump in the wind, and rain may linger until daybreak Wednesday. The office expects 1 to 3 inches, more in spots. Overnight, a first band had already dropped 1 to 1.5 inches an hour between Windley Key and Key Largo, with a 46 mph gust at Alligator Reef.",
+          "Thursday's front has come and gone, and another is on the way. Miami has a 90% chance of rain Tuesday: a shower or two in the morning and rain in the afternoon, with possible storms. The high, in the low 80s, comes early and drops into the mid 70s in the afternoon, with a south wind turning west, according to the [National Weather Service zone forecast](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt).",
+          "Tuesday night is when the front comes through: rain is near certain, storms are possible and a northwest wind picks up to 20 to 25 mph after midnight. The low falls to around 60.",
           "## Wednesday: cool and breezy",
-          "Wednesday, Dec. 16, starts cloudy with a north wind of 17 to 22 mph, gusting to 26. The high stays at 73. Rain returns Thursday, with a 70% chance, and the weekend stays breezy with highs near 75.",
+          "Wednesday, Dec. 16, starts cloudy, cooler and less humid, with a north wind of 15 to 25 mph and highs in the low 70s. Showers return Thursday, near certain, and the weekend stays breezy with highs in the low to mid 70s.",
           "## In the Keys",
-          "The Keys get more of it. The line of showers and storms reaches the western waters early Tuesday and moves east; on Sunday it expected 2 to 2.5 inches, with 4 or 5 in spots (on Monday night it lowered that to 1 to 3), which could flood low-lying areas and poorly drained streets, the [Key West office explains](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). There is also a low risk of strong storms, mainly damaging gusts and waterspouts.",
-          "Key West has a 90% chance of rain Tuesday and Tuesday night; the high of 84 drops to 75 on Wednesday, with a north breeze, according to the [Key West forecast](https://forecast.weather.gov/MapClick.php?lat=24.5551&lon=-81.78&FcstType=text&TextType=2).",
+          "The Keys get more of it. The line of showers and storms reaches the western waters early Tuesday and moves east; on Sunday it expected 2 to 2.5 inches, with 4 or 5 in spots (it later lowered that to 1 to 3), which could flood low-lying areas and poorly drained streets, the [Key West office explains](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). There is also a low risk of strong storms, mainly damaging gusts and waterspouts.",
+          "Key West has a 90% chance of rain Tuesday and 100% at night; the high of 82 drops to a low of 67, and Wednesday stays at 70, according to the [same discussion](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt).",
           "## On the water",
           "If you're heading out by boat, wait. The same office expects hazardous conditions to return to Keys waters after the front passes, with a north wind on Wednesday."
         ]
       },
       "ultima": 3,
-      "actualizada": "2026-12-15T07:45:00-05:00"
+      "actualizada": "2026-12-15T08:35:00-05:00"
     },
     {
       "id": "heat-knicks-104-98-bulls-chicago-lunes",
@@ -792,7 +850,7 @@
       "fecha": "2026-12-14",
       "publicada": "2026-12-14T08:41:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "vence": "2026-12-14",
+      "vence": "2026-12-18",
       "foto": "mm-heat-kaseya-noche.jpg",
       "foto_mm": true,
       "foto_alt": "Vista aérea del downtown de Miami al anochecer, con el Kaseya Center a la izquierda junto a la bahía",
@@ -800,12 +858,12 @@
       "foto_pie_en": "Kaseya Center, left, as night falls over downtown. Photo: Miami Magic.",
       "fuentes": [
         {
-          "n": "ESPN · Crónica y marcador del HEAT–Knicks",
-          "u": "https://www.espn.com/nba/recap?gameId=401910094"
+          "n": "NBA · Crónica de AP y marcador del HEAT–Bulls (14 dic)",
+          "u": "https://www.nba.com/game/mia-vs-chi-0022600359"
         },
         {
-          "n": "United Center · Bulls vs HEAT",
-          "u": "https://www.unitedcenter.com/events/2026/12/14/chicago-bulls-vs-miami-heat/"
+          "n": "ESPN · Crónica y marcador del HEAT–Knicks",
+          "u": "https://www.espn.com/nba/recap?gameId=401910094"
         },
         {
           "n": "Miami HEAT · Calendario",
@@ -814,32 +872,37 @@
       ],
       "es": {
         "etiqueta": "DEPORTES",
-        "titulo": "El HEAT le ganó a los Knicks y esta noche juega en Chicago",
-        "bajada": "Miami venció 104-98 a Nueva York en el Kaseya y llega a 16-8. Hoy visita a los Bulls a las 8 p.m.",
+        "titulo": "El HEAT ganó en Chicago y llega a 17-8",
+        "bajada": "Adebayo anotó 30 y Antetokounmpo firmó un triple-doble ante los Bulls. Ahora viaja a Memphis y después vuelve a casa contra los Clippers.",
         "toca": [
-          "HEAT–Bulls: lunes 14 de diciembre, 8 p.m. hora de Miami (7 p.m. en Chicago), en el United Center.",
-          "El HEAT vuelve a casa el viernes 18 contra los Clippers."
+          "HEAT 125, Bulls 120, el lunes 14 en Chicago: tercera victoria seguida y marca de 17-8.",
+          "Próximo partido: miércoles 16 de diciembre en Memphis, a las 8 p.m.",
+          "De vuelta en casa: viernes 18 contra los LA Clippers, a las 8 p.m., en el Kaseya Center."
         ],
         "cuerpo": [
-          "El HEAT le ganó a los Knicks 104-98 el sábado 12 de diciembre en el Kaseya Center. Giannis Antetokounmpo terminó con 23 puntos, 15 rebotes y 7 asistencias; por Nueva York, Jalen Brunson fue el máximo anotador del partido, con 24, [recoge ESPN](https://www.espn.com/nba/recap?gameId=401910094).",
-          "Con la victoria, la segunda seguida después de los 50 puntos de ventaja ante Cleveland, Miami queda 16-8. Los Knicks bajan a 13-12.",
-          "Esta noche el HEAT juega en Chicago contra los Bulls, a las 8 p.m. hora de Miami (7 p.m. en Chicago), en el [United Center](https://www.unitedcenter.com/events/2026/12/14/chicago-bulls-vs-miami-heat/). El viernes 18 regresa al Kaseya para recibir a los LA Clippers."
+          "El HEAT le ganó 125-120 a los Bulls el lunes 14 de diciembre en el United Center de Chicago. Bam Adebayo anotó 30 puntos, su tercer partido de 30 en la temporada, y Giannis Antetokounmpo terminó con 28 puntos, 14 rebotes y 10 asistencias, su tercer triple-doble con Miami, según la [crónica de AP que publica la NBA](https://www.nba.com/game/mia-vs-chi-0022600359).",
+          "El partido se decidió en el segundo cuarto, que Miami ganó 47-24, con 11 de los 14 puntos de Klay Thompson. La ventaja llegó a 24, pero Chicago se acercó hasta 122-120 en el último cuarto, y un triple de Adebayo a 1:14 del final aseguró la victoria. Por los Bulls, Norman Powell anotó 34.",
+          "Con la tercera victoria seguida, después del 139-89 a Cleveland y el 104-98 a los Knicks, Miami queda 17-8. La misma crónica destaca que es el tercer equipo de la historia de la NBA que empieza la temporada 0-4 y llega al menos a 17-8, junto a los Mavericks de 2006-07 y el Thunder de 2018-19.",
+          "El miércoles 16 el HEAT juega en Memphis, a las 8 p.m. hora de Miami, y el viernes 18 regresa al Kaseya Center para recibir a los LA Clippers, también a las 8 p.m., según el [calendario del equipo](https://www.nba.com/heat/schedule)."
         ]
       },
       "en": {
         "etiqueta": "SPORTS",
-        "titulo": "The HEAT Beat the Knicks and Play in Chicago Tonight",
-        "bajada": "Miami beat New York 104-98 at Kaseya to reach 16-8. Tonight it visits the Bulls at 8 p.m.",
+        "titulo": "The HEAT Win in Chicago and Move to 17-8",
+        "bajada": "Adebayo scored 30 and Antetokounmpo posted a triple-double against the Bulls. Next stop is Memphis, then home against the Clippers.",
         "toca": [
-          "HEAT–Bulls: Monday, Dec. 14, 8 p.m. Miami time (7 p.m. in Chicago), at the United Center.",
-          "The HEAT are back home Friday, Dec. 18, against the Clippers."
+          "HEAT 125, Bulls 120, Monday the 14th in Chicago: a third straight win and a 17-8 record.",
+          "Next game: Wednesday, Dec. 16, in Memphis, at 8 p.m.",
+          "Back home: Friday, Dec. 18, against the LA Clippers, at 8 p.m., at Kaseya Center."
         ],
         "cuerpo": [
-          "The HEAT beat the Knicks 104-98 on Saturday, Dec. 12, at Kaseya Center. Giannis Antetokounmpo finished with 23 points, 15 rebounds and 7 assists; for New York, Jalen Brunson led all scorers with 24, [ESPN reports](https://www.espn.com/nba/recap?gameId=401910094).",
-          "The win, their second straight after the 50-point rout of Cleveland, puts Miami at 16-8. The Knicks fall to 13-12.",
-          "Tonight the HEAT play the Bulls in Chicago at 8 p.m. Miami time (7 p.m. in Chicago), at the [United Center](https://www.unitedcenter.com/events/2026/12/14/chicago-bulls-vs-miami-heat/). On Friday, Dec. 18, they return to Kaseya to host the LA Clippers."
+          "The HEAT beat the Bulls 125-120 on Monday, Dec. 14, at Chicago's United Center. Bam Adebayo scored 30 points, his third 30-point game of the season, and Giannis Antetokounmpo finished with 28 points, 14 rebounds and 10 assists, his third triple-double with Miami, according to the [AP recap published by the NBA](https://www.nba.com/game/mia-vs-chi-0022600359).",
+          "The game turned in the second quarter, which Miami won 47-24, with 11 of Klay Thompson's 14 points. The lead reached 24, but Chicago got within 122-120 in the fourth, and an Adebayo 3 with 1:14 left sealed it. Norman Powell scored 34 for the Bulls.",
+          "With a third straight win, after the 139-89 rout of Cleveland and the 104-98 win over the Knicks, Miami is 17-8. The same recap notes it is the third team in NBA history to start a season 0-4 and reach at least 17-8, along with the 2006-07 Mavericks and the 2018-19 Thunder.",
+          "On Wednesday, Dec. 16, the HEAT play in Memphis at 8 p.m. Miami time, and on Friday, Dec. 18, they return to Kaseya Center to host the LA Clippers, also at 8 p.m., according to the [team schedule](https://www.nba.com/heat/schedule)."
         ]
-      }
+      },
+      "actualizada": "2026-12-15T08:40:00-05:00"
     },
     {
       "id": "escuelas-miami-dade-retiro-anticipado-matricula",
@@ -4345,6 +4408,18 @@
           "u": "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/"
         },
         {
+          "n": "NBC 6 · Cinco agentes heridos en un choque durante una escolta del G20 (15 dic)",
+          "u": "https://www.nbcmiami.com/news/local/5-law-enforcement-officers-hurt-in-crash-during-g20-escort-on-floridas-turnpike/3900714/"
+        },
+        {
+          "n": "Gobernador de Florida · Orden ejecutiva 26-262 (estado de emergencia)",
+          "u": "https://www.flgov.com/eog/sites/default/files/executive-orders/2026/EO%2026-262.pdf"
+        },
+        {
+          "n": "ClickOrlando · Lo que permite la orden de emergencia",
+          "u": "https://www.clickorlando.com/news/local/2026/12/15/florida-gov-desantis-declares-state-of-emergency-amid-g20-summit/"
+        },
+        {
           "n": "Florida's Turnpike · Aviso de viaje del sur de Florida (actualizado el 13 de diciembre, 12 p.m.)",
           "u": "https://floridasturnpike.com/g20/"
         },
@@ -4446,6 +4521,7 @@
         "cuerpo": [
           "El martes 15, último día de la cumbre, siguen en pie los cierres más amplios de Doral: la NW 36/41 Street, cerrada desde la NW 79 Avenue hasta el Turnpike, y las salidas del Palmetto hacia la NW 36 Street, de 6:00 a.m. a 10:00 p.m. En la salida de quienes van hacia el norte, el aviso de Florida's Turnpike precisa que solo se prohíbe el giro a la izquierda, hacia el oeste. La ruta 95B de Metrobus sigue desviada por las avenidas NW 97 y NW 107, [según la página del condado](https://www.miamidade.gov/g20). Para esa jornada, los organizadores anunciaron más manifestaciones en la NW 58 Street y la NW 87 Avenue, [recoge CBS Miami](https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/).",
           "El lunes, el cierre del Turnpike se alargó más de lo previsto. Los carriles hacia el norte reabrieron a las 8:15 p.m., más de una hora tarde, y los del sur no cerraron hasta pasadas las 9:30 p.m., con la reapertura prevista para la 1:00 a.m. del martes, [informó la misma cadena](https://www.cbsnews.com/miami/news/turnpike-g20-closure-delays-northbound-southbound-confusion-palm-beach-motorcade-protest/), que describió a conductores varados y confundidos en el camino.",
+          "En la madrugada del martes, hacia la 1:30 a.m., cinco agentes que escoltaban a la cumbre resultaron heridos en un choque en los carriles hacia el sur del Turnpike, cerca de Hollywood Boulevard. Eran motoristas de la Oficina del Sheriff de Miami-Dade y los llevaron al hospital con heridas que no ponen en riesgo su vida, según la Florida Highway Patrol; en el choque no hubo civiles ni miembros de las delegaciones, precisó la sheriff Rosie Cordero-Stutz en un comunicado [que recoge NBC 6](https://www.nbcmiami.com/news/local/5-law-enforcement-officers-hurt-in-crash-during-g20-escort-on-floridas-turnpike/3900714/). El accidente se investiga. Para la cumbre rige además un estado de emergencia: el gobernador Ron DeSantis lo declaró en una [orden ejecutiva](https://www.flgov.com/eog/sites/default/files/executive-orders/2026/EO%2026-262.pdf) que, entre otras cosas, permite a las autoridades de transporte dirigir el tráfico y cerrar vías cuando haga falta, [detalla ClickOrlando](https://www.clickorlando.com/news/local/2026/12/15/florida-gov-desantis-declares-state-of-emergency-amid-g20-summit/).",
           "El condado sumó dos avisos a su lista de cierres. En Bal Harbour, Collins Avenue pierde un carril hacia el norte entre la calle 96 y la cuadra del 98, del domingo 13 al miércoles 16 de diciembre, y la ruta 100 de Metrobus irá con demoras, sin la parada de la calle 96. En Coconut Grove, el puente peatonal de la estación Vizcaya del Metrorail cerró el lunes 14 de diciembre, de 6:00 a.m. a 3:00 p.m.; para cruzar la US-1 a pie, la alternativa es la SW 17th Avenue, [indica la página del condado](https://www.miamidade.gov/g20).",
           "Los vuelos comerciales no se retrasarán por las restricciones aéreas de la cumbre. La aclaración es de la FAA y la transmitió un portavoz del departamento de aviación de Miami-Dade, [informa CBS Miami](https://www.cbsnews.com/miami/news/g20-summit-south-florida-miami-impacts-begin/), después de que el aeropuerto advirtiera de demoras «casi históricas». Lo difícil será el camino: el condado pide salir con tiempo de sobra hacia el aeropuerto entre el 10 y el 16 de diciembre.",
           "Las delegaciones empezaron a llegar el jueves 10 de diciembre al Aeropuerto Internacional de Miami. Son 34, algunas de más de 100 personas, en unos 80 aviones, [según la misma emisora](https://www.cbsnews.com/miami/news/g20-summit-delegations-arrive-miami-international-airport-delays-flight-restrictions-secret-service/). El aeropuerto solo tiene sitio en la rampa para 15 de esas naves: las demás dejan a sus pasajeros y se van a Homestead hasta que termine la cumbre, explicó su director, Ralph Cutié, que recomendó a los viajeros llegar al menos tres horas antes de la salida.",
@@ -4499,6 +4575,7 @@
         "cuerpo": [
           "On Tuesday the 15th, the summit's last day, Doral's widest closures remain in place: NW 36th/41st Street, closed from NW 79th Avenue to the Turnpike, and the Palmetto exits to NW 36th Street, from 6:00 a.m. to 10:00 p.m. At the northbound exit, Florida's Turnpike's advisory specifies that only the westbound left turn is barred. Metrobus Route 95B remains detoured along NW 97th and NW 107th avenues, [according to the county page](https://www.miamidade.gov/g20). For that day, organizers announced more demonstrations at NW 58th Street and NW 87th Avenue, [CBS Miami reports](https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/).",
           "On Monday, the Turnpike closure ran longer than planned. Northbound lanes reopened at 8:15 p.m., more than an hour late, and southbound lanes did not close until after 9:30 p.m., with reopening scheduled for 1:00 a.m. Tuesday, [the same station reported](https://www.cbsnews.com/miami/news/turnpike-g20-closure-delays-northbound-southbound-confusion-palm-beach-motorcade-protest/), describing drivers stranded and confused along the way.",
+          "Early Tuesday, around 1:30 a.m., five officers escorting the summit were hurt in a crash in the southbound lanes of the Turnpike near Hollywood Boulevard. They were Miami-Dade Sheriff's Office motor officers and were taken to the hospital with injuries that are not life-threatening, according to the Florida Highway Patrol; no civilians or delegation members were involved, Sheriff Rosie Cordero-Stutz said in a statement [cited by NBC 6](https://www.nbcmiami.com/news/local/5-law-enforcement-officers-hurt-in-crash-during-g20-escort-on-floridas-turnpike/3900714/). The crash is under investigation. A state of emergency is also in place for the summit: Gov. Ron DeSantis declared it in an [executive order](https://www.flgov.com/eog/sites/default/files/executive-orders/2026/EO%2026-262.pdf) that, among other things, lets transportation officials manage traffic and close roads as needed, [ClickOrlando reports](https://www.clickorlando.com/news/local/2026/12/15/florida-gov-desantis-declares-state-of-emergency-amid-g20-summit/).",
           "The county added two notices to its closure list. In Bal Harbour, Collins Avenue loses one northbound lane between 96th Street and the 98 block from Sunday, Dec. 13, through Wednesday, Dec. 16, and Metrobus route 100 will run with delays, without the 96th Street stop. In Coconut Grove, the pedestrian bridge at the Vizcaya Metrorail station closed on Monday, Dec. 14, from 6:00 a.m. to 3:00 p.m.; the alternate crossing over US-1 on foot is SW 17th Avenue, [according to the county page](https://www.miamidade.gov/g20).",
           "Commercial flights will not be delayed by the summit's airspace restrictions. The clarification comes from the FAA and was relayed by a spokesperson for Miami-Dade's aviation department, [CBS Miami reports](https://www.cbsnews.com/miami/news/g20-summit-south-florida-miami-impacts-begin/), after the airport had warned of \"near-historic\" delays. The hard part is the drive: the county asks travelers to leave plenty of extra time to reach the airport between Dec. 10 and 16.",
           "Delegations began landing at Miami International Airport on Thursday, Dec. 10. There are 34 of them, some with more than 100 people, on about 80 aircraft, [the same station reported](https://www.cbsnews.com/miami/news/g20-summit-delegations-arrive-miami-international-airport-delays-flight-restrictions-secret-service/). The airport has ramp space for only 15 of those planes: the rest drop off their passengers and move to Homestead until the summit ends, said its director, Ralph Cutié, who recommended that travelers arrive at least three hours before departure.",
@@ -4531,7 +4608,7 @@
           "The big week doesn't end with the summit, either. On Dec. 16 and 17, the America Business Forum [returns to the Kaseya Center](https://www.kaseyacenter.com/news/detail/america-business-forum-announces-return-to-kaseya-center), downtown, with figures from business, politics and sports. In Doral, the summit wraps up on the 15th. Downtown, the week goes on."
         ]
       },
-      "actualizada": "2026-12-15T07:10:00-05:00",
+      "actualizada": "2026-12-15T08:55:00-05:00",
       "foto_pos": "50% 0%",
       "foto_mm": true
     },
