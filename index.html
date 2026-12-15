@@ -19612,6 +19612,35 @@ document.addEventListener('keydown', function(e) {
   ];
   var curIdx = 0;
   var slides = [], dots = [];
+  /* cada foto se baja una sola vez; la portada solo pasa a una foto que ya terminó de bajar
+     (nunca se queda en blanco o a medio cargar esperando la red) */
+  function hrLoad(i, then){
+    var s=slides[i]; if(!s){ if(then) then(); return; }
+    if(s.getAttribute('data-ok')==='1'){ if(then) then(); return; }
+    if(s.__hrIm){ if(then) s.__hrThen=(s.__hrThen||[]).concat(then); return; }
+    var url=s.getAttribute('data-hbg'), im=new Image(); s.__hrIm=im; s.__hrThen=then?[then]:[];
+    im.onload=function(){ s.style.backgroundImage='url('+url+')'; s.setAttribute('data-ok','1'); s.removeAttribute('data-hbg'); (s.__hrThen||[]).forEach(function(f){try{f()}catch(e){}}); s.__hrThen=[]; };
+    im.onerror=function(){ s.setAttribute('data-bad','1'); (s.__hrThen||[]).forEach(function(f){try{f()}catch(e){}}); s.__hrThen=[]; };
+    im.src=url;
+  }
+  /* en reposo, baja el resto de las fotos una detrás de otra */
+  var hrGen=0;
+  function hrQueue(){
+    var g=++hrGen, i=1;
+    (function sig(){ if(g!==hrGen||i>=slides.length) return; hrLoad(i++, function(){ setTimeout(sig,150); }); })();
+  }
+  function hrMake(heroBg, list){
+    list.forEach(function(url, i){
+      var s = document.createElement('div');
+      s.className = 'hr-slide' + (i===0 ? ' hr-active' : '');
+      if(i===0){ s.style.backgroundImage = 'url(' + url + ')'; s.setAttribute('data-ok','1'); }
+      else s.setAttribute('data-hbg', url);
+      heroBg.appendChild(s);
+      slides.push(s);
+    });
+    hrLoad(1);
+    if(document.readyState==='complete') setTimeout(hrQueue,1200); else window.addEventListener('load',function(){ setTimeout(hrQueue,1200); });
+  }
 
   function buildRotator(){
     var heroBg = document.querySelector('.hero-bg');
@@ -19621,13 +19650,7 @@ document.addEventListener('keydown', function(e) {
     if(oldImg) oldImg.style.display='none';
 
     // Crear slides
-    HERO_PHOTOS.forEach(function(url, i){
-      var s = document.createElement('div');
-      s.className = 'hr-slide' + (i===0 ? ' hr-active' : '');
-      if(i<2) s.style.backgroundImage = 'url(' + url + ')'; else s.setAttribute('data-hbg', url);
-      heroBg.appendChild(s);
-      slides.push(s);
-    });
+    hrMake(heroBg, HERO_PHOTOS);
 
     // Crear dots
     var dotsEl = document.createElement('div');
@@ -19641,21 +19664,19 @@ document.addEventListener('keydown', function(e) {
     var hero = document.querySelector('.hero');
     if(hero) hero.appendChild(dotsEl);
 
-    // Preload primera foto siguiente
-    if(HERO_PHOTOS[1]){ var img=new Image(); img.src=HERO_PHOTOS[1]; }
-
-    // Iniciar rotación
+    // Iniciar rotación: solo avanza a una foto lista; si la siguiente aún baja, se queda en la actual
     setInterval(function(){
+      if(!slides.length) return;
+      var n=slides.length, next=(curIdx+1)%n, tries=0;
+      while(slides[next]&&slides[next].getAttribute('data-bad')==='1'&&tries<n){ next=(next+1)%n; tries++; }
+      if(!slides[next]||slides[next].getAttribute('data-ok')!=='1'){ hrLoad(next); return; }
       var prev = curIdx;
-      curIdx = (curIdx + 1) % slides.length;
+      curIdx = next;
       slides[prev].classList.remove('hr-active');
       slides[curIdx].classList.add('hr-active');
       if(dots[prev]) dots[prev].classList.remove('hr-on');
       if(dots[curIdx]) dots[curIdx].classList.add('hr-on');
-      // Preload siguiente
-      var next = (curIdx+1) % HERO_PHOTOS.length;
-      var img2=new Image(); img2.src=HERO_PHOTOS[next];
-      var ns=slides[next]; if(ns&&ns.getAttribute('data-hbg')){ ns.style.backgroundImage='url('+ns.getAttribute('data-hbg')+')'; ns.removeAttribute('data-hbg'); }
+      hrLoad((curIdx+1)%n);
     }, 5000);
   }
 
@@ -19675,10 +19696,8 @@ document.addEventListener('keydown', function(e) {
           var dotsEl=document.querySelector('.hero .hr-dots'); if(dotsEl) dotsEl.innerHTML=''; dots=[];
           HERO_PHOTOS=nuevas;
           curIdx=0;
-          HERO_PHOTOS.forEach(function(url,i){
-            var sd=document.createElement('div'); sd.className='hr-slide'+(i===0?' hr-active':''); if(i<2) sd.style.backgroundImage='url('+url+')'; else sd.setAttribute('data-hbg',url); heroBg.appendChild(sd); slides.push(sd);
-            if(dotsEl){var d=document.createElement('div'); d.className='hr-dot'+(i===0?' hr-on':''); dotsEl.appendChild(d); dots.push(d);}
-          });
+          hrMake(heroBg, HERO_PHOTOS);
+          if(dotsEl) HERO_PHOTOS.forEach(function(_,i){var d=document.createElement('div'); d.className='hr-dot'+(i===0?' hr-on':''); dotsEl.appendChild(d); dots.push(d);});
         }catch(e){}
       };
       var pre=new Image(); pre.onload=cambia; pre.onerror=function(){ hecho=true; }; pre.src=nuevas[0];
