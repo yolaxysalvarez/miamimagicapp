@@ -709,6 +709,10 @@
       "foto_pie_en": "Clouds over a dock in the Florida Keys.",
       "fuentes": [
         {
+          "n": "NBC 6 · Las tormentas del martes (15 dic)",
+          "u": "https://www.nbcmiami.com/news/local/storms-are-headed-for-south-florida-this-tuesday/3900611/"
+        },
+        {
           "n": "Servicio Nacional de Meteorología · Pronóstico para Miami (14 dic, 3:31 a.m.)",
           "u": "https://forecast.weather.gov/MapClick.php?lat=25.78&lon=-80.13&FcstType=text&TextType=2"
         },
@@ -719,25 +723,32 @@
         {
           "n": "Servicio Nacional de Meteorología · Discusión del pronóstico de Key West (13 dic, 8:13 p.m.)",
           "u": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt"
+        },
+        {
+          "n": "Servicio Nacional de Meteorología · Discusión de Key West (14 dic, 8:15 p.m.)",
+          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt"
         }
       ],
       "es": {
         "etiqueta": "EL TIEMPO",
         "titulo": "Martes de lluvia: llega otro frente frío",
-        "bajada": "Aguaceros y tormentas desde el mediodía del martes; detrás, una noche de 62 grados y un miércoles con viento del norte.",
+        "bajada": "La línea de tormentas cruza hoy los Cayos por la mañana y Miami desde el mediodía; detrás, una noche de 62 grados y un miércoles con viento del norte.",
         "toca": [
-          "Martes: 70 % de lluvia en Miami, con tormentas posibles después de las 2 p.m. La máxima llega a 81 a media mañana y luego baja.",
-          "Martes por la noche: lluvia casi segura (100 %) y mínima de 62.",
-          "Miércoles: máxima de 73 y viento del norte de 17 a 22 mph, con ráfagas de hasta 26.",
-          "En los Cayos pueden caer de 2 a 2.5 pulgadas, y de 4 a 5 en algunos puntos; las calles bajas pueden inundarse."
+          "Miami: lo más fuerte llega después del mediodía, con ráfagas dañinas, lluvia intensa y muchos rayos; puede seguir lloviendo por la noche.",
+          "Key West: la línea entra entre las 9 y las 11 a.m.; Marathon, entre las 10 a.m. y el mediodía.",
+          "Martes por la noche: mínima de 62 en Miami. Miércoles: máxima de 73 y viento del norte con ráfagas de hasta 26 mph.",
+          "En los Cayos pueden caer de 1 a 3 pulgadas hasta el miércoles por la mañana, más en algunos puntos; en el agua, el aviso para botes se extiende hacia el este."
         ],
         "cuerpo": [
+          "## Actualización del martes por la mañana",
+          "La línea de tormentas que va delante del frente llega a Miami, Hialeah, Kendall y el resto del condado sobre todo después del mediodía, con posibles ráfagas dañinas, lluvia intensa, muchos rayos y, si las tormentas se fortalecen cerca de la costa, algún tornado aislado, [informa NBC 6](https://www.nbcmiami.com/news/local/storms-are-headed-for-south-florida-this-tuesday/3900611/). La lluvia puede seguir por la noche. El aviso de tornado que cubrió el sur de Florida en la madrugada vencía a las 3 a.m.",
+          "En los Cayos, la línea entra en Key West entre las 9 y las 11 a.m. y en Marathon entre las 10 a.m. y el mediodía, aunque la oficina de Key West advierte que esas horas pueden cambiar. Ahora calcula de 1 a 3 pulgadas hasta el miércoles por la mañana, con más en algunos puntos; la amenaza principal son las ráfagas dañinas, y no descarta un tornado breve, según su [discusión del pronóstico](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt) de la noche del lunes. El aviso para embarcaciones pequeñas probablemente se extienda hacia el este más tarde hoy o esta noche, con viento del norte detrás del frente.",
           "El frente que cruzó el jueves 10 ya pasó, y viene otro. El martes 15 llegan los aguaceros: la probabilidad de lluvia en Miami es del 70 %, entre las 10 a.m. y las 2 p.m. empiezan las lluvias y por la tarde pueden venir tormentas, según el [pronóstico del Servicio Nacional de Meteorología](https://forecast.weather.gov/MapClick.php?lat=25.78&lon=-80.13&FcstType=text&TextType=2). La máxima, cerca de 81 grados, llega a media mañana y después baja hasta unos 75. Pueden caer entre un cuarto y media pulgada.",
           "La noche del martes es la del frente: lluvia con una probabilidad del 100 %, posibles tormentas y viento que gira al noroeste. La mínima baja a 62 grados.",
           "## El miércoles, fresco y con viento",
           "El miércoles 16 amanece nublado y con brisa del norte de 17 a 22 mph, con ráfagas de hasta 26. La máxima se queda en 73. El jueves vuelve la lluvia, con un 70 % de probabilidad, y el fin de semana sigue con brisa y máximas cerca de 75.",
           "## En los Cayos",
-          "En los Cayos la lluvia pesa más. La línea de aguaceros y tormentas entra por las aguas del oeste en la madrugada del martes y avanza hacia el este; los totales más probables son de 2 a 2.5 pulgadas, con 4 o 5 en algunos puntos, lo que puede inundar las zonas bajas y las calles con mal drenaje, explica la [oficina de Key West](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). También hay un riesgo bajo de tormentas fuertes, sobre todo por ráfagas y trombas marinas.",
+          "En los Cayos la lluvia pesa más. La línea de aguaceros y tormentas entra por las aguas del oeste en la madrugada del martes y avanza hacia el este; el domingo calculaba de 2 a 2.5 pulgadas, con 4 o 5 en algunos puntos (el lunes por la noche lo bajó a 1 a 3), lo que puede inundar las zonas bajas y las calles con mal drenaje, explica la [oficina de Key West](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). También hay un riesgo bajo de tormentas fuertes, sobre todo por ráfagas y trombas marinas.",
           "En Key West, la probabilidad de lluvia es del 90 % el martes y el martes por la noche; la máxima de 84 baja el miércoles a 75, con brisa del norte, según el [pronóstico de Key West](https://forecast.weather.gov/MapClick.php?lat=24.5551&lon=-81.78&FcstType=text&TextType=2).",
           "## En el agua",
           "Para salir en bote, mejor esperar. La misma oficina prevé que las condiciones peligrosas vuelvan al agua de los Cayos después del paso del frente, con viento del norte el miércoles."
@@ -746,26 +757,30 @@
       "en": {
         "etiqueta": "WEATHER",
         "titulo": "Rainy Tuesday: Another Cold Front Arrives",
-        "bajada": "Showers and storms from midday Tuesday; behind them, a 62-degree night and a breezy north wind on Wednesday.",
+        "bajada": "The storm line crosses the Keys this morning and Miami from midday; behind it, a 62-degree night and a breezy north wind on Wednesday.",
         "toca": [
-          "Tuesday: 70% chance of rain in Miami, with possible storms after 2 p.m. The high hits 81 by midmorning, then falls.",
-          "Tuesday night: rain is nearly certain (100%), with a low of 62.",
-          "Wednesday: high of 73 and a north wind of 17 to 22 mph, gusting to 26.",
-          "The Keys could get 2 to 2.5 inches, and 4 to 5 in spots; low-lying streets may flood."
+          "Miami: the strongest part arrives after noon, with damaging gusts, heavy rain and frequent lightning; rain may continue into the night.",
+          "Key West: the line arrives between 9 and 11 a.m.; Marathon, between 10 a.m. and noon.",
+          "Tuesday night: a low of 62 in Miami. Wednesday: a high of 73 and a north wind gusting to 26 mph.",
+          "The Keys could get 1 to 3 inches through Wednesday morning, more in spots; on the water, the small craft advisory is expanding east."
         ],
         "cuerpo": [
+          "## Tuesday morning update",
+          "The storm line ahead of the front reaches Miami, Hialeah, Kendall and the rest of the county mostly after noon, with possible damaging gusts, heavy rain, frequent lightning and, if storms strengthen near the coast, an isolated tornado, [NBC 6 reports](https://www.nbcmiami.com/news/local/storms-are-headed-for-south-florida-this-tuesday/3900611/). Rain may continue into the night. The tornado watch that covered South Florida overnight ran until 3 a.m.",
+          "In the Keys, the line reaches Key West between 9 and 11 a.m. and Marathon between 10 a.m. and noon, though the Key West office warns those times may shift. It now expects 1 to 3 inches through Wednesday morning, more in spots; damaging gusts are the main threat, and a brief tornado can't be ruled out, according to Monday night's [forecast discussion](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). The small craft advisory will likely expand east later today or tonight, with north winds behind the front.",
           "Thursday's front has come and gone, and another is on the way. Showers arrive Tuesday, Dec. 15: Miami has a 70% chance of rain, starting between 10 a.m. and 2 p.m., with possible storms in the afternoon, according to the [National Weather Service forecast](https://forecast.weather.gov/MapClick.php?lat=25.78&lon=-80.13&FcstType=text&TextType=2). The high, near 81, comes by midmorning and then drops to around 75. A quarter to half an inch of rain is possible.",
           "Tuesday night is when the front comes through: a 100% chance of rain, possible thunderstorms and a wind shifting to the northwest. The low falls to 62.",
           "## Wednesday: cool and breezy",
           "Wednesday, Dec. 16, starts cloudy with a north wind of 17 to 22 mph, gusting to 26. The high stays at 73. Rain returns Thursday, with a 70% chance, and the weekend stays breezy with highs near 75.",
           "## In the Keys",
-          "The Keys get more of it. The line of showers and storms reaches the western waters early Tuesday and moves east; the most likely totals are 2 to 2.5 inches, with 4 or 5 in spots, which could flood low-lying areas and poorly drained streets, the [Key West office explains](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). There is also a low risk of strong storms, mainly damaging gusts and waterspouts.",
+          "The Keys get more of it. The line of showers and storms reaches the western waters early Tuesday and moves east; on Sunday it expected 2 to 2.5 inches, with 4 or 5 in spots (on Monday night it lowered that to 1 to 3), which could flood low-lying areas and poorly drained streets, the [Key West office explains](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). There is also a low risk of strong storms, mainly damaging gusts and waterspouts.",
           "Key West has a 90% chance of rain Tuesday and Tuesday night; the high of 84 drops to 75 on Wednesday, with a north breeze, according to the [Key West forecast](https://forecast.weather.gov/MapClick.php?lat=24.5551&lon=-81.78&FcstType=text&TextType=2).",
           "## On the water",
           "If you're heading out by boat, wait. The same office expects hazardous conditions to return to Keys waters after the front passes, with a north wind on Wednesday."
         ]
       },
-      "ultima": 3
+      "ultima": 3,
+      "actualizada": "2026-12-15T07:45:00-05:00"
     },
     {
       "id": "heat-knicks-104-98-bulls-chicago-lunes",
@@ -15542,7 +15557,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-15T07:30:00-05:00",
+  "updated_at": "2026-12-15T07:45:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
