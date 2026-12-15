@@ -69,6 +69,152 @@
   "videos": [],
   "notas": [
     {
+      "id": "fpl-isaias-cargo-aprobado-factura-enero",
+      "scope": "florida",
+      "tema": "bolsillo",
+      "hamaca": false,
+      "destacada": false,
+      "ultima": 1,
+      "fecha": "2026-12-15",
+      "publicada": "2026-12-15T09:30:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-trafico-atardecer-sur.jpg",
+      "foto_alt": "Postes eléctricos y casas al atardecer en el sur de Miami-Dade",
+      "foto_pie": "Atardecer entre postes eléctricos en el sur de Miami-Dade.",
+      "foto_pie_en": "Sunset among power poles in South Miami-Dade.",
+      "foto_mm": true,
+      "vence": "2027-01-31",
+      "fuentes": [
+        {
+          "n": "Comisión de Servicio Público de Florida · Aprobación del cargo provisional de FPL (1 de diciembre de 2026)",
+          "u": "https://www.floridapsc.com/news-links/12363"
+        },
+        {
+          "n": "USA TODAY Network-Florida · FPL recibe el visto bueno al cargo por Isaías (1 de diciembre de 2026)",
+          "u": "https://www.yahoo.com/news/us/articles/fpl-gets-ok-isaias-recovery-130717782.html"
+        },
+        {
+          "n": "NBC Miami · Lo que FPL dice que pagarás en 2027 (30 de octubre de 2026)",
+          "u": "https://www.nbcmiami.com/news/local/fpl-says-what-customers-could-pay-for-electricity-in-2027-lower-rate-but-a-new-charge/"
+        }
+      ],
+      "es": {
+        "etiqueta": "CORRIENTE",
+        "titulo": "FPL ya tiene el sí: el cargo por el huracán Isaías llega en la factura de enero",
+        "bajada": "La Comisión de Servicio Público aprobó el cargo por 12 meses. Aun así, la factura típica de enero queda por debajo de lo que FPL había proyectado.",
+        "cuerpo": [
+          "El cargo de FPL por el huracán Isaías ya es oficial. El martes 1 de diciembre, la Comisión de Servicio Público de Florida aprobó que la empresa lo cobre durante 12 meses a partir del primer ciclo de facturación de enero de 2027, [anunció la propia Comisión](https://www.floridapsc.com/news-links/12363). En octubre era solo una petición; ahora aparecerá en la factura.",
+          "## Cuánto es el cargo",
+          "A los clientes residenciales les tocará pagar $3.48 al mes por cada 1,000 kilovatios hora (kWh). Con ese cobro, FPL recuperará unos $352.9 millones, de los cuales $75 millones son para reponer su reserva para tormentas. Isaías tocó tierra el 9 de octubre cerca de Destin, en el noroeste de Florida, y dejó sin corriente a unos 435,000 clientes de la empresa, el 84% de los que tiene en esa zona, [según cifras de FPL que recogió NBC Miami](https://www.nbcmiami.com/news/local/fpl-says-what-customers-could-pay-for-electricity-in-2027-lower-rate-but-a-new-charge/).",
+          "## Lo que verás en la factura",
+          "El total trae una sorpresa a favor. La factura típica de 1,000 kWh, con el cargo incluido, será de $141.87 a partir de enero de 2027, por debajo de los $143.05 que la empresa había proyectado para ese año, [dijo FPL en un comunicado](https://www.yahoo.com/news/us/articles/fpl-gets-ok-isaias-recovery-130717782.html). Después sube un poco: a $142.34 desde febrero y a $142.82 desde agosto. La compañía lo atribuye a sus inversiones y a un gas natural más barato de lo previsto.",
+          "## Todavía puede cambiar",
+          "El cobro es provisional. La Comisión aún revisará los costos reales de FPL para devolver el servicio tras Isaías, y cualquier diferencia, de más o de menos, se resolverá en otro proceso. Si la empresa cobró de más, ese dinero vuelve a los clientes.",
+          "## A quién le toca",
+          "El cargo aplica a todos los clientes de FPL en Florida. No llega a quienes reciben la corriente de otra compañía: en Miami-Dade quedan fuera, por ejemplo, los clientes de la ciudad de Homestead. En los Cayos, la corriente la dan Keys Energy Services y Florida Keys Electric Cooperative, no FPL.",
+          "Cuando llegue la primera factura del año, vale la pena ponerla al lado de la de diciembre: así se ve, línea por línea, cómo quedó la cuenta."
+        ]
+      },
+      "en": {
+        "etiqueta": "ELECTRICITY",
+        "titulo": "FPL gets the green light: the Hurricane Isaias charge arrives on January bills",
+        "bajada": "The Public Service Commission approved the charge for 12 months. Even so, the typical January bill comes in below what FPL had projected.",
+        "cuerpo": [
+          "FPL's Hurricane Isaias charge is now official. On Tuesday, Dec. 1, the Florida Public Service Commission approved letting the utility collect it for 12 months starting with the first billing cycle of January 2027, [the Commission announced](https://www.floridapsc.com/news-links/12363). In October it was only a request; now it will show up on the bill.",
+          "## How much the charge is",
+          "Residential customers will pay $3.48 a month per 1,000 kilowatt-hours (kWh). Through the charge, FPL will recover about $352.9 million, including $75 million to replenish its storm reserve. Isaias made landfall Oct. 9 near Destin, in Northwest Florida, and knocked out power to about 435,000 of the utility's customers, 84% of those it serves in that area, [according to FPL figures reported by NBC Miami](https://www.nbcmiami.com/news/local/fpl-says-what-customers-could-pay-for-electricity-in-2027-lower-rate-but-a-new-charge/).",
+          "## What you'll see on the bill",
+          "The total brings a pleasant surprise. The typical 1,000-kWh bill, charge included, will be $141.87 starting in January 2027, below the $143.05 the company had projected for that year, [FPL said in a release](https://www.yahoo.com/news/us/articles/fpl-gets-ok-isaias-recovery-130717782.html). After that it rises slightly: to $142.34 from February and to $142.82 from August. The company credits its investments and natural gas that came in cheaper than expected.",
+          "## It can still change",
+          "The charge is interim. The Commission will still review FPL's actual costs to restore service after Isaias, and any difference, over or under, will be settled in a separate proceeding. If the utility collected too much, that money goes back to customers.",
+          "## Who pays",
+          "The charge applies to every FPL customer in Florida. It doesn't reach people who get power from another provider: in Miami-Dade, for example, City of Homestead customers are left out. In the Keys, power comes from Keys Energy Services and the Florida Keys Electric Cooperative, not FPL.",
+          "When the first bill of the year arrives, it's worth setting it next to December's: that way you can see, line by line, how the account came out."
+        ]
+      }
+    },
+    {
+      "id": "devoluciones-regalos-navidad-plazos-estafas",
+      "scope": "florida",
+      "tema": "bolsillo",
+      "hamaca": false,
+      "destacada": false,
+      "ultima": 2,
+      "fecha": "2026-12-15",
+      "publicada": "2026-12-15T09:30:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "vence": "2027-01-31",
+      "foto": "mm-gta6-caja-frente.jpg",
+      "foto_alt": "Caja sellada de GTA VI para PS5",
+      "foto_pie": "Un regalo todavía sellado: la caja de GTA VI para PS5, comprada en Miami.",
+      "foto_pie_en": "A gift still sealed: the GTA VI box for PS5, bought in Miami.",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "Amazon · Política de devoluciones de temporada 2026",
+          "u": "https://www.aboutamazon.com/news/retail/amazon-holiday-return-policy"
+        },
+        {
+          "n": "Best Buy · Calendario de temporada 2026",
+          "u": "https://corporate.bestbuy.com/2026/holiday-calendar/"
+        },
+        {
+          "n": "Target · Información de compras de temporada 2026",
+          "u": "https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information"
+        },
+        {
+          "n": "ConsumerAffairs · Comprar en línea y devolver en la tienda",
+          "u": "https://www.consumeraffairs.com/news/buy-online-return-in-store-the-holiday-shopping-trick-thats-more-important-than-ever-110426.html"
+        },
+        {
+          "n": "Florida's Voice · La Florida Retail Federation alerta de estafas navideñas (11 de diciembre de 2026)",
+          "u": "https://flvoicenews.com/florida-retail-federation-warns-shoppers-of-holiday-scams-counterfeit-goods-and-gift-card-fraud/"
+        },
+        {
+          "n": "WCTV · Florida Retail Federation advierte de estafas con regalos (11 de diciembre de 2026)",
+          "u": "https://www.mysuncoast.com/2026/12/11/florida-retail-federation-warns-shoppers-holiday-scams/"
+        },
+        {
+          "n": "Fiscalía General de Florida · Protección al Consumidor",
+          "u": "https://www.myfloridalegal.com/"
+        }
+      ],
+      "es": {
+        "etiqueta": "COMPRAS",
+        "titulo": "El regalo que no encajó: hasta cuándo puedes devolverlo y cómo evitar las trampas",
+        "bajada": "Amazon, Best Buy y Target dan más tiempo para devolver lo de esta temporada, cada una con su fecha. Y la Florida Retail Federation alerta de anuncios falsos y tarjetas de regalo manipuladas.",
+        "cuerpo": [
+          "Después de abrir los regalos llega la segunda vuelta de las compras: devolver lo que no quedó bien. Las grandes cadenas alargan sus plazos esta temporada, pero cada una pone su propia fecha límite y sus excepciones, así que conviene tener el calendario a mano.",
+          "## Las fechas, tienda por tienda",
+          "- Amazon: la mayoría de lo comprado entre el 1 de noviembre y el 31 de diciembre de 2026 se puede devolver hasta el 31 de enero de 2027; los productos de marca Apple, solo hasta el 15 de enero, [según Amazon](https://www.aboutamazon.com/news/retail/amazon-holiday-return-policy).",
+          "- Best Buy: casi todo lo comprado del 30 de octubre al 31 de diciembre se acepta hasta el 15 de enero de 2027, y hasta el 31 de enero para los miembros My Best Buy Plus y Total, [precisa la cadena](https://corporate.bestbuy.com/2026/holiday-calendar/).",
+          "- Target: en compras del 1 de noviembre al 24 de diciembre, la electrónica y el entretenimiento (salvo Apple y Beats) y la mayoría de los artículos de Target Plus tienen hasta el 24 de enero de 2027; Apple, Beats y los teléfonos móviles, solo hasta el 8 de enero, [detalla Target](https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information).",
+          "## Lo que puede costarte",
+          "Devolver no siempre sale gratis. Macy's descuenta $9.99 del reembolso a quien manda la devolución por correo sin ser miembro de Star Rewards, y JCPenney cobra $8 por cada devolución enviada por correo, [recoge ConsumerAffairs](https://www.consumeraffairs.com/news/buy-online-return-in-store-the-holiday-shopping-trick-thats-more-important-than-ever-110426.html). En ambas, llevar el paquete a la tienda evita ese costo.",
+          "## Ojo con las trampas",
+          "El martes 8 de diciembre, la Florida Retail Federation advirtió de anuncios y tiendas en línea falsos hechos con inteligencia artificial, mercancía falsificada y tarjetas de regalo manipuladas, [informó Florida's Voice](https://flvoicenews.com/florida-retail-federation-warns-shoppers-of-holiday-scams-counterfeit-goods-and-gift-card-fraud/). La federación aconseja entrar directo a la dirección conocida de la tienda en vez de pulsar enlaces de anuncios, correos o mensajes; desconfiar de los precios demasiado bajos; revisar el empaque de las tarjetas de regalo antes de comprarlas y consultar su saldo solo por la web o el teléfono impresos en la tarjeta; evitar a los vendedores que piden transferencias, y guardar recibos y confirmaciones. Quien caiga en una estafa puede denunciarla ante la [Fiscalía General de Florida](https://www.myfloridalegal.com/), en el 1-866-966-7226.",
+          "El recibo, en papel o en el correo, sigue siendo el mejor aliado de enero. Guardado junto a la caja del regalo, la devolución se hace mucho más sencilla."
+        ]
+      },
+      "en": {
+        "etiqueta": "SHOPPING",
+        "titulo": "The gift that didn't fit: how long you have to return it, and how to dodge the scams",
+        "bajada": "Amazon, Best Buy and Target give extra time to return this season's purchases, each with its own date. And the Florida Retail Federation warns of fake ads and tampered gift cards.",
+        "cuerpo": [
+          "Once the gifts are unwrapped comes the second round of shopping: returning what didn't work out. Big chains stretch their windows this season, but each sets its own deadline and exceptions, so it pays to keep the calendar handy.",
+          "## The dates, store by store",
+          "- Amazon: most items bought between Nov. 1 and Dec. 31, 2026 can be returned until Jan. 31, 2027; Apple-branded products only until Jan. 15, [according to Amazon](https://www.aboutamazon.com/news/retail/amazon-holiday-return-policy).",
+          "- Best Buy: most purchases made Oct. 30 through Dec. 31 are accepted until Jan. 15, 2027, and until Jan. 31 for My Best Buy Plus and Total members, [the chain says](https://corporate.bestbuy.com/2026/holiday-calendar/).",
+          "- Target: for purchases from Nov. 1 to Dec. 24, electronics and entertainment (except Apple and Beats) and most Target Plus items have until Jan. 24, 2027; Apple, Beats and mobile phones only until Jan. 8, [Target details](https://corporate.target.com/press/fact-sheet/2026/11/holiday-shopping-information).",
+          "## What it can cost you",
+          "Returning isn't always free. Macy's deducts $9.99 from the refund for mailed returns by shoppers who aren't Star Rewards members, and JCPenney charges $8 per mailed return, [ConsumerAffairs reports](https://www.consumeraffairs.com/news/buy-online-return-in-store-the-holiday-shopping-trick-thats-more-important-than-ever-110426.html). At both, taking the package to a store avoids that cost.",
+          "## Watch out for scams",
+          "On Tuesday, Dec. 8, the Florida Retail Federation warned of fake AI-made ads and online stores, counterfeit merchandise and tampered gift cards, [Florida's Voice reported](https://flvoicenews.com/florida-retail-federation-warns-shoppers-of-holiday-scams-counterfeit-goods-and-gift-card-fraud/). The federation advises going straight to a store's known web address instead of clicking links in ads, emails or texts; being wary of prices that are too low; checking gift card packaging before buying and checking balances only through the website or phone number printed on the card; avoiding sellers who ask for wire transfers; and keeping receipts and confirmations. Anyone who falls for a scam can report it to the [Florida Attorney General's Office](https://www.myfloridalegal.com/) at 1-866-966-7226.",
+          "The receipt, on paper or in your inbox, is still January's best ally. Kept with the gift box, it makes the return much simpler."
+        ]
+      }
+    },
+    {
       "id": "velero-seven-mile-bridge-apagon-keys-energy",
       "scope": "cayos",
       "tema": "mar",
@@ -152,7 +298,7 @@
         ]
       },
       "actualizada": "2026-12-15T09:05:00-05:00",
-      "ultima": 1
+      "ultima": 3
     },
     {
       "id": "el-muelle-agua-despues-del-frente-desfiles-19-diciembre",
@@ -324,7 +470,7 @@
         ]
       },
       "foto_pos": "50% 55%",
-      "ultima": 2,
+      "ultima": 4,
       "actualizada": "2026-12-15T07:30:00-05:00"
     },
     {
@@ -387,7 +533,7 @@
         ]
       },
       "foto_pos": "50% 60%",
-      "ultima": 5
+      "ultima": 7
     },
     {
       "id": "bomberos-miami-beach-transfusiones-de-sangre",
@@ -629,7 +775,7 @@
           "A rate cut doesn't mean every bill drops by the same amount: the final price depends on coverage, deductible and the home. The thing to do is check the renewal against last year's."
         ]
       },
-      "ultima": 6
+      "ultima": 8
     },
     {
       "id": "cartelera-semana-15-21-diciembre-luces-botes-solsticio",
@@ -959,7 +1105,7 @@
           "If you're heading out by boat, wait. The same office expects hazardous conditions to return to Keys waters after the front passes, with a north wind on Wednesday."
         ]
       },
-      "ultima": 4,
+      "ultima": 6,
       "actualizada": "2026-12-15T08:35:00-05:00"
     },
     {
@@ -1083,7 +1229,7 @@
           "One signature is still missing. United Teachers of Dade is reviewing the proposal and waiting for answers before taking a position, and without its approval the agreement cannot move forward."
         ]
       },
-      "ultima": 7
+      "ultima": 9
     },
     {
       "id": "g20-servicio-secreto-drones-cielo-cerrado",
@@ -1145,7 +1291,7 @@
           "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
         ]
       },
-      "ultima": 3
+      "ultima": 5
     },
     {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
@@ -1227,7 +1373,7 @@
           "Traces of that era are still in plain sight. The Oldest House, at 322 Duval Street, was home to wrecking captain Francis Watlington, and in Islamorada the Florida Keys History & Discovery Center, at 82100 Overseas Highway, has an exhibit on pirates, wreckers and salvagers, [according to the tourism council](https://fla-keys.com/keysvoices/?p=20225)."
         ]
       },
-      "ultima": 8
+      "ultima": 10
     },
     {
       "id": "doral-historia-nombre-doris-alfred-kaskel",
@@ -2776,7 +2922,7 @@
         ]
       },
       "actualizada": "2026-12-14T08:20:00-05:00",
-      "ultima": 9
+      "ultima": 11
     },
     {
       "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
@@ -11238,30 +11384,30 @@
       "foto_pie": "Atardecer entre postes eléctricos en el sur de Miami-Dade.",
       "es": {
         "titulo": "La corriente en 2027: FPL quiere un cargo por huracán, pero te descuenta el combustible",
-        "bajada": "Un cargo nuevo por el huracán Isaías y un descuento en el combustible casi se anulan: la factura típica subiría 48 centavos al mes, si la Comisión de Servicio Público lo aprueba.",
+        "bajada": "Un cargo nuevo por el huracán Isaías y un descuento en el combustible casi se anulan, según FPL. La Comisión de Servicio Público aprobó el cargo el 1 de diciembre.",
         "toca": [
-          "Si lo aprueban, desde enero pagarías unos 48 centavos más al mes por cada 1,000 kWh.",
-          "La factura típica de 1,000 kWh quedaría en $141.87 en enero de 2027.",
-          "Puedes opinar: la Comisión de Servicio Público de Florida recibe comentarios del público en floridapsc.com antes de decidir."
+          "Aprobado el 1 de diciembre: desde enero, el cargo es de $3.48 por cada 1,000 kWh durante 12 meses.",
+          "La factura típica de 1,000 kWh queda en $141.87 en enero de 2027."
         ],
         "cuerpo": [
+          "**Actualización:** la Comisión de Servicio Público aprobó el cargo el 1 de diciembre. [Lo que queda en la factura de enero](/noticias/fpl-isaias-cargo-aprobado-factura-enero).",
           "FPL [pidió el 30 de octubre](https://www.nbcmiami.com/news/local/fpl-says-what-customers-could-pay-for-electricity-in-2027-lower-rate-but-a-new-charge/) a la Comisión de Servicio Público de Florida cobrar en 2027 un cargo de $3.48 al mes por los costos del huracán Isaías, compensado casi por completo con un descuento de unos $3.00 en el combustible. En una factura típica de 1,000 kWh, la diferencia sería de 48 centavos más al mes, y la factura de enero quedaría en $141.87, según las cifras de la empresa.",
           "FPL atribuye el descuento al gas natural con el que produce la mayor parte de su corriente, que le costó menos de lo previsto. El cambio aplica solo a sus clientes; en Miami-Dade quedan fuera, por ejemplo, quienes reciben la corriente de la ciudad de Homestead.",
-          "La Comisión todavía tiene que aprobarlo y no ha fijado fecha para decidir. Si lo aprueba, se verá en la factura de enero."
+          "La Comisión lo aprobó el 1 de diciembre, y el cargo aparecerá en las facturas a partir de enero."
         ]
       },
       "en": {
         "titulo": "Your power bill in 2027: FPL wants a hurricane charge, but cuts the fuel cost",
-        "bajada": "A new charge for Hurricane Isaias and a fuel credit nearly cancel each other out: the typical bill would rise 48 cents a month, if the Public Service Commission approves it.",
+        "bajada": "A new charge for Hurricane Isaias and a fuel credit nearly cancel each other out, according to FPL. The Public Service Commission approved the charge on Dec. 1.",
         "toca": [
-          "If approved, starting in January you'd pay about 48 cents more a month per 1,000 kWh.",
-          "The typical 1,000 kWh bill would be $141.87 in January 2027.",
-          "You can weigh in: the Florida Public Service Commission takes public comments at floridapsc.com before it decides."
+          "Approved Dec. 1: starting in January, the charge is $3.48 per 1,000 kWh for 12 months.",
+          "The typical 1,000 kWh bill comes to $141.87 in January 2027."
         ],
         "cuerpo": [
+          "**Update:** the Public Service Commission approved the charge on Dec. 1. [What it means for the January bill](/noticias/fpl-isaias-cargo-aprobado-factura-enero).",
           "On Oct. 30, FPL [asked](https://www.nbcmiami.com/news/local/fpl-says-what-customers-could-pay-for-electricity-in-2027-lower-rate-but-a-new-charge/) the Florida Public Service Commission to charge $3.48 a month in 2027 for Hurricane Isaias costs, almost entirely offset by a fuel credit of about $3.00. On a typical 1,000 kWh bill, the difference would be 48 cents more a month, and the January bill would come to $141.87, according to the company's figures.",
           "FPL attributes the credit to the natural gas it burns to make most of its electricity, which cost less than projected. The change applies only to its customers; in Miami-Dade, for example, those served by the City of Homestead's utility aren't included.",
-          "The Commission still has to approve it and hasn't set a date to decide. If it does, the change will show up on the January bill."
+          "The Commission approved it on Dec. 1, and the charge will appear on bills starting in January."
         ]
       },
       "fuentes": [
@@ -11279,7 +11425,8 @@
         }
       ],
       "foto_mm": true,
-      "foto_pie_en": "Sunset among power poles in South Miami-Dade."
+      "foto_pie_en": "Sunset among power poles in South Miami-Dade.",
+      "actualizada": "2026-12-15T09:30:00-05:00"
     },
     {
       "id": "mareas-reales-thanksgiving",
