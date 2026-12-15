@@ -2,6 +2,10 @@
   "version": 2,
   "builds": [
     {
+      "src": "api/noticias-lite.js",
+      "use": "@vercel/node"
+    },
+    {
       "src": "api/sugerencias.js",
       "use": "@vercel/node"
     },
@@ -121,6 +125,10 @@
         "Cache-Control": "public, max-age=2592000, stale-while-revalidate=31536000"
       },
       "continue": true
+    },
+    {
+      "src": "/noticias-lite\\.json",
+      "dest": "/api/noticias-lite.js"
     },
     {
       "src": "/api/sugerencias",
