@@ -74,7 +74,7 @@
       "tema": "ciudad",
       "hamaca": false,
       "muelle": false,
-      "destacada": false,
+      "destacada": true,
       "fecha": "2026-12-15",
       "publicada": "2026-12-15T14:00:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -382,7 +382,8 @@
           "After Monday, every day brings a bit more light. Miami's evenings, already stretching out, will keep adding minutes of sun until summer."
         ]
       },
-      "ultima": 8
+      "ultima": 8,
+      "hm": 1
     },
     {
       "id": "nochebuena-miami-lechon-caja-china-historia",
@@ -647,7 +648,8 @@
         ]
       },
       "actualizada": "2026-12-15T09:05:00-05:00",
-      "ultima": 9
+      "ultima": 9,
+      "arriba": 1
     },
     {
       "id": "el-muelle-agua-despues-del-frente-desfiles-19-diciembre",
@@ -1937,8 +1939,7 @@
           "At the same meeting, by a 4-3 vote, the commission decided to open contract negotiations with Linda Bagley-Sohn for the city attorney post, without waiting for the committee that was to vet applicants on Dec. 15. Outside counsel will negotiate the contract, which will return to the commission, and the resolution states that legal and ethical requirements must be addressed before she starts, [according to the same outlet](https://www.atfkw.com/p/breaking-key-west-commission-moves). Lee, Rossi and Commissioner Aaron Castillo voted no.",
           "Bagley-Sohn and her wife had sued the city over an order to repaint their fence pickets, which were painted in rainbow colors. The settlement of that case, which the commission took up the same day, totals $157,767.63 in damages and attorney's fees, a figure [first reported by the Keys Citizen](https://www.keysnews.com/news/local/commission-to-vote-on-hiring-linda-bagley-sohn-as-city-attorney/article_f1cefa41-0808-430f-a7e3-bce913089fcb.html)."
         ]
-      },
-      "arriba": 1
+      }
     },
     {
       "id": "miami-dade-desempleo-1-4-mas-bajo-divisiones-metropolitanas",
@@ -1998,8 +1999,7 @@
           "These are preliminary figures, not seasonally adjusted, meaning they do not strip out the swings typical of each time of year. And this time there is no comparison with October 2025: the household survey was not conducted that month because of the federal government shutdown, and the bureau notes those data were not collected afterward.",
           "The rate measures one thing: how many people looking for a job cannot get one. It does not say what those jobs pay or how many hours they offer, and it does not say what rent costs."
         ]
-      },
-      "arriba": 3
+      }
     },
     {
       "id": "cayos-turismo-ano-fiscal-2026-hoteles-1100-millones",
@@ -2055,8 +2055,7 @@
           "Collections are growing just as Monroe looks for a way to replace the money it will stop receiving under Amendment 3. One idea on the table is raising the lodging tax by 1%, as we reported in [this story](https://miamimagicapp.com/news/monroe-impuesto-hospedaje-enmienda-3). At these figures, each point of the tax is worth about $16 million a year.",
           "The revenue figures come from the firm STR/CoStar and the tax figures from the county's own collections, the release notes. It is the tally of the office that promotes the destination: it says how much came in, not what it cost to serve those visitors."
         ]
-      },
-      "arriba": 2
+      }
     },
     {
       "id": "corte-suprema-deportaciones-terceros-paises-demandante-cubano",
@@ -2133,8 +2132,7 @@
           "Among the stories surrounding the case is that of Yasmany Moreno de Armas, a Cuban who had been in custody for 15 months when he was put on a plane with other immigrants. He asked where he was going and no one answered until five hours into the flight; today he is in the Central African Republic, in a place he describes as a prison, [The Associated Press reports](https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump).",
           "Court records show thousands of people sent to third countries since the second Trump administration began, Roll Call notes. A decision is expected before the Court's term ends in June."
         ]
-      },
-      "arriba": 2
+      }
     },
     {
       "id": "g20-quince-maneras-de-decir-bienvenidos",
@@ -2279,8 +2277,7 @@
           "## Mile 0 · Key West",
           "The trip ends on a pier. Every evening, Key West gathers at [Mallory Square](https://www.miamimagicapp.com/place/sunset-celebration-at-mallory-square) to applaud the sunset, among musicians, artisans and street performers."
         ]
-      },
-      "arriba": 3
+      }
     },
     {
       "id": "g20-doral-donde-comer-cerca-de-la-cumbre",
@@ -2417,8 +2414,7 @@
           "The network keeps growing. In summer 2026 the county placed 156 structures of four designs across 12 patch reefs at the Gulfside 5, 8 and 9 Mile sites, and two months later sponges were already growing, with cobia and goliath grouper around. The first phase should wrap up in summer 2027 with two more sites, and a deepwater reef, about 600 feet down on the Atlantic side near the Seven Mile Bridge, is expected in 2027 or 2028.",
           "The idea behind it all is practical: more places to fish and dive, and less pressure on natural coral reefs, as the [county program explains](https://www.monroecounty-fl.gov/1325)."
         ]
-      },
-      "arriba": 4
+      }
     },
     {
       "id": "tesla-cybercab-miami-robotaxi-miami-beach",
@@ -2499,8 +2495,7 @@
           "Tesla isn't alone on Miami's streets: Waymo, Alphabet's self-driving company, opened its driverless rides to the public in the city in January, [the company announced](https://waymo.com/blog/2026/01/miami-your-waymo-ride-is-ready/)."
         ]
       },
-      "actualizada": "2026-12-11T08:45:00-05:00",
-      "arriba": 1
+      "actualizada": "2026-12-11T08:45:00-05:00"
     },
     {
       "id": "ermita-caridad-concurso-pintura-2027-mural-teok-carrasco",
@@ -4071,8 +4066,7 @@
           "::img fk-pigeon-key-trencito-puente-viejo.jpg|The visitor train on the old bridge, 2006. Photo: State Archives of Florida, Florida Memory."
         ]
       },
-      "actualizada": "2026-12-02T13:25:00-05:00",
-      "arriba": 6
+      "actualizada": "2026-12-02T13:25:00-05:00"
     },
     {
       "id": "vizcaya-villa-que-miami-heredo",
@@ -4412,8 +4406,7 @@
           "Today, every night in a Keys hotel or vacation rental carries 4% for TDC marketing and projects and another 1% to buy land and build affordable housing. The new point would bring it to 6%, the maximum Florida allows.",
           "None of it is immediate. The increase needs residents' votes, and the county plans to put it on the ballot in fall 2028. It will also ask state lawmakers to let the money pay for upkeep of boat ramps, mooring fields, parks, pools and reefs, plus tourism-related public safety and emergency costs."
         ]
-      },
-      "arriba": 5
+      }
     },
     {
       "hamaca": false,
@@ -5006,7 +4999,7 @@
       "tema": "calle",
       "hamaca": false,
       "muelle": false,
-      "destacada": true,
+      "destacada": false,
       "fecha": "2026-12-01",
       "publicada": "2026-12-01T10:10:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -8634,7 +8627,6 @@
         }
       ],
       "desarrollo": false,
-      "arriba": 23,
       "es": {
         "etiqueta": "LAS REGLAS",
         "titulo": "Key West tendrá 100 boyas de amarre nuevas, y con ellas llega el límite de 90 días para anclar",
@@ -14551,9 +14543,7 @@
           "u": "https://www.showpass.com/6th-annual-winter-festival-landing-page"
         }
       ],
-      "actualizada": "2026-11-26T11:39:34-05:00",
-      "arriba": 4,
-      "hm": 1
+      "actualizada": "2026-11-26T11:39:34-05:00"
     },
     {
       "id": "manaties-noviembre-botes-despacio",
@@ -16251,7 +16241,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-15T07:45:00-05:00",
+  "updated_at": "2026-12-15T14:00:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
