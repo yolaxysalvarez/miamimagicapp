@@ -69,6 +69,63 @@
   "videos": [],
   "notas": [
     {
+      "id": "g20-cena-trump-xi-doral-chips-china",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-16",
+      "publicada": "2026-12-16T09:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-g20-doral-letrero.jpg",
+      "foto_mm": false,
+      "foto_alt": "El letrero de Trump National Doral a la entrada del resort",
+      "foto_pie": "La entrada de Trump National Doral, donde cerró la cumbre. Foto: Miami Magic.",
+      "foto_pie_en": "The entrance to Trump National Doral, where the summit closed. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Ministerio de Exteriores de China · La cena de Xi Jinping con Donald Trump (16 de diciembre de 2026)",
+          "u": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html"
+        },
+        {
+          "n": "CNBC · Trump le dice a Xi que EE. UU. está dispuesto a exportar más chips, según Xinhua (16 de diciembre)",
+          "u": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+        },
+        {
+          "n": "SBS · La cena duró 2 horas y 36 minutos (16 de diciembre)",
+          "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008895830"
+        },
+        {
+          "n": "Reuters, vía Nacionale · Lo que dijo Jamieson Greer sobre la tregua (15 de diciembre)",
+          "u": "https://www.nacionale.com/en/articles/is-us-china-trade-truce-extended-trump-january-10-deadline-what-it-covers"
+        }
+      ],
+      "es": {
+        "titulo": "China cuenta la cena de Doral: Trump le ofreció más chips",
+        "bajada": "La versión de Pekín no menciona la tregua comercial, que sigue sin extenderse.",
+        "cuerpo": [
+          "La última cita del G20 duró más de dos horas y media. Donald Trump y Xi Jinping entraron a las 6:24 de la tarde del martes 15 al club de Trump National Doral y salieron a las 9:00, [según la cadena coreana SBS](https://news.sbs.co.kr/english/article.do?news_id=N1008895830). La primera versión de lo que hablaron la dio Pekín: en el [relato oficial del Ministerio de Exteriores chino](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html), Trump dijo que Estados Unidos está dispuesto a exportar más chips a China, y los dos acordaron trabajar juntos en ese tema.",
+          "El texto chino no precisa de qué chips se trata ni si Washington cambiará sus restricciones a la exportación, [apunta CNBC](https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html). Según la misma versión, Trump afirmó que la política de Estados Unidos sobre Taiwán no ha cambiado y que no apoya las posturas del líder taiwanés; Xi pidió mantener una relación de «estabilidad estratégica». También hablaron de Japón y de la península de Corea.",
+          "## Lo que no salió de la cena",
+          "La tregua comercial entre los dos países, que vence el 10 de enero, no aparece en el relato chino, y ninguno de los dos gobiernos anunció su extensión. Horas antes, el representante comercial de Estados Unidos, Jamieson Greer, había dicho que se puede extender si las cosas siguen por el mismo camino, [recogió Reuters](https://www.nacionale.com/en/articles/is-us-china-trade-truce-extended-trump-january-10-deadline-what-it-covers). Fue el cuarto encuentro de Trump y Xi este año.",
+          "Lo que dejó la cumbre está en [El G20 cierra en Doral con declaración, pero sin Brasil](/noticias/g20-doral-cierra-declaracion-sin-brasil)."
+        ]
+      },
+      "en": {
+        "titulo": "China tells its side of the Doral dinner: Trump offered more chips",
+        "bajada": "Beijing's account doesn't mention the trade truce, which still hasn't been extended.",
+        "cuerpo": [
+          "The G20's last meeting ran more than two and a half hours. Donald Trump and Xi Jinping entered the Trump National Doral clubhouse at 6:24 p.m. Tuesday the 15th and came out at 9:00, [according to Korean broadcaster SBS](https://news.sbs.co.kr/english/article.do?news_id=N1008895830). The first account of what they discussed came from Beijing: in the [Chinese Foreign Ministry's official readout](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html), Trump said the United States is willing to export more chips to China, and the two agreed to work together on the issue.",
+          "The Chinese text doesn't specify which chips or whether Washington will change its export restrictions, [CNBC notes](https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html). According to the same account, Trump said U.S. policy on Taiwan has not changed and that the U.S. does not support the views of Taiwan's leader; Xi called for a relationship of «strategic stability». They also discussed Japan and the Korean Peninsula.",
+          "## What didn't come out of the dinner",
+          "The trade truce between the two countries, which expires Jan. 10, doesn't appear in the Chinese readout, and neither government announced an extension. Hours earlier, U.S. Trade Representative Jamieson Greer had said it can be extended if things stay on the same path, [Reuters reported](https://www.nacionale.com/en/articles/is-us-china-trade-truce-extended-trump-january-10-deadline-what-it-covers). It was Trump and Xi's fourth meeting this year.",
+          "What the summit left behind is in [The G20 closes in Doral with a declaration, but without Brazil](/noticias/g20-doral-cierra-declaracion-sin-brasil)."
+        ]
+      },
+      "ultima": 1
+    },
+    {
       "id": "g20-doral-cierra-declaracion-sin-brasil",
       "scope": "miami",
       "tema": "ciudad",
@@ -179,7 +236,7 @@
           "The G20 still has its afternoon sessions, a Trump news conference and, in the evening, his dinner with Chinese President Xi Jinping, from which the White House does not expect major announcements, [according to AFP](https://www.france24.com/en/live-news/20261212-us-plays-down-expectations-for-trump-and-xi-s-g20-dinner). Street changes in Doral are in [the summit guide](/noticias/g20-doral-lo-que-cambia-en-la-ciudad)."
         ]
       },
-      "ultima": 2
+      "ultima": 3
     },
     {
       "id": "g20-vizcaya-conyuges-lideres-almuerzo",
@@ -228,7 +285,7 @@
           "For Vizcaya, it was one more chapter in a long list. The estate itself [recalled on social media](https://www.instagram.com/vizcaya_museum/) that it hosted President Ronald Reagan and Pope John Paul II in 1987, Queen Elizabeth II in 1991 and the hemisphere's leaders at the first Summit of the Americas in 1994. The story of the house James Deering built on the bay is in [Vizcaya, the villa Miami inherited](/noticias/vizcaya-villa-que-miami-heredo)."
         ]
       },
-      "ultima": 5,
+      "ultima": 6,
       "foto_pos": "50% 15%"
     },
     {
@@ -302,7 +359,7 @@
           "Thirty-two years later, the G20 came up the entrance drive again. Vizcaya itself, which opened as a public museum in 1953, [keeps each of those visits in its history](https://vizcaya.org/vizcaya-through-the-years/), and anyone who wants to tour it has the full guide in [Vizcaya, the villa Miami inherited](/noticias/vizcaya-villa-que-miami-heredo)."
         ]
       },
-      "ultima": 4
+      "ultima": 5
     },
     {
       "id": "fpl-isaias-cargo-aprobado-factura-enero",
@@ -310,7 +367,7 @@
       "tema": "bolsillo",
       "hamaca": false,
       "destacada": false,
-      "ultima": 8,
+      "ultima": 9,
       "fecha": "2026-12-15",
       "publicada": "2026-12-15T09:30:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -375,7 +432,7 @@
       "tema": "bolsillo",
       "hamaca": false,
       "destacada": false,
-      "ultima": 9,
+      "ultima": 10,
       "fecha": "2026-12-15",
       "publicada": "2026-12-15T09:30:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -515,7 +572,7 @@
           "After Monday, every day brings a bit more light. Miami's evenings, already stretching out, will keep adding minutes of sun until summer."
         ]
       },
-      "ultima": 10,
+      "ultima": 11,
       "hm": 1
     },
     {
@@ -596,7 +653,7 @@
           "This year, December's full moon, a supermoon [according to Popular Science](https://www.popsci.com/science/skygazing-guide-december-2026/), arrives Wednesday the 23rd at 8:28 p.m. On the night of the 24th it rises at 6:27 p.m., still 99% lit, [according to the U.S. Naval Observatory](https://aa.usno.navy.mil/data/RS_OneDay), just as many families sit down to eat. A nearly full moon over the city to go with the smell of roast pork and conversations in no hurry to end."
         ]
       },
-      "ultima": 12
+      "ultima": 13
     },
     {
       "id": "conteo-navideno-aves-miami-cayos-christmas-bird-count",
@@ -695,7 +752,7 @@
           "With December's cool mornings, all it takes is heading out early and looking up to discover how many birds spend the winter with us."
         ]
       },
-      "ultima": 13
+      "ultima": 14
     },
     {
       "id": "velero-seven-mile-bridge-apagon-keys-energy",
@@ -781,7 +838,7 @@
         ]
       },
       "actualizada": "2026-12-15T09:05:00-05:00",
-      "ultima": 11,
+      "ultima": 12,
       "arriba": 1
     },
     {
@@ -954,7 +1011,7 @@
         ]
       },
       "foto_pos": "50% 55%",
-      "ultima": 6,
+      "ultima": 7,
       "actualizada": "2026-12-15T07:30:00-05:00"
     },
     {
@@ -1017,7 +1074,7 @@
         ]
       },
       "foto_pos": "50% 60%",
-      "ultima": 14
+      "ultima": 15
     },
     {
       "id": "bomberos-miami-beach-transfusiones-de-sangre",
@@ -1259,7 +1316,7 @@
           "A rate cut doesn't mean every bill drops by the same amount: the final price depends on coverage, deductible and the home. The thing to do is check the renewal against last year's."
         ]
       },
-      "ultima": 15
+      "ultima": 16
     },
     {
       "id": "cartelera-semana-15-21-diciembre-luces-botes-solsticio",
@@ -1589,7 +1646,7 @@
           "If you're heading out by boat, wait. The same office expects hazardous conditions to return to Keys waters after the front passes, with a north wind on Wednesday."
         ]
       },
-      "ultima": 1,
+      "ultima": 2,
       "actualizada": "2026-12-15T08:35:00-05:00"
     },
     {
@@ -1713,7 +1770,7 @@
           "One signature is still missing. United Teachers of Dade is reviewing the proposal and waiting for answers before taking a position, and without its approval the agreement cannot move forward."
         ]
       },
-      "ultima": 16
+      "ultima": 17
     },
     {
       "id": "g20-servicio-secreto-drones-cielo-cerrado",
@@ -1775,7 +1832,7 @@
           "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
         ]
       },
-      "ultima": 7
+      "ultima": 8
     },
     {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
@@ -1857,7 +1914,7 @@
           "Traces of that era are still in plain sight. The Oldest House, at 322 Duval Street, was home to wrecking captain Francis Watlington, and in Islamorada the Florida Keys History & Discovery Center, at 82100 Overseas Highway, has an exhibit on pirates, wreckers and salvagers, [according to the tourism council](https://fla-keys.com/keysvoices/?p=20225)."
         ]
       },
-      "ultima": 17
+      "ultima": 18
     },
     {
       "id": "doral-historia-nombre-doris-alfred-kaskel",
@@ -3399,7 +3456,7 @@
         ]
       },
       "actualizada": "2026-12-14T08:20:00-05:00",
-      "ultima": 18
+      "ultima": 19
     },
     {
       "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
