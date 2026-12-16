@@ -89,7 +89,7 @@ export default async function handler(req, res) {
       // Al cargar, el JavaScript de siempre la redibuja con el diseño normal.
       const lk = s => {
         const K = [];
-        s = String(s || '').replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, (m, t, u) => { K.push([t, u]); return '\u0001' + (K.length - 1) + '\u0001'; });
+        s = String(s || '').replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g, (m, t, u) => { K.push([t, u]); return '\u0001' + (K.length - 1) + '\u0001'; });
         return esc(s).replace(/\u0001(\d+)\u0001/g, (m, i) => '<a href="' + esc(K[i][1]) + '" rel="noopener">' + esc(K[i][0]) + '</a>');
       };
       const cuerpo = (L.cuerpo || []).filter(p => typeof p === 'string' && p.slice(0, 2) !== '::')
