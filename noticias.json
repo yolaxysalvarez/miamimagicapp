@@ -74,7 +74,7 @@
       "tema": "ciudad",
       "hamaca": false,
       "muelle": false,
-      "destacada": false,
+      "destacada": true,
       "fecha": "2026-12-17",
       "publicada": "2026-12-17T08:45:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -126,8 +126,7 @@
           "Aviation Director Ralph Cutié had warned that more private jet traffic could delay passenger planes. The terminal resolution, from Commission Chair Keon Hardemon, allowed the lease to be signed within 90 days without another vote and gave up to 4 years rent-free, [The Floridian details](https://floridianpress.com/2026/12/levine-cava-vetoes-no-bid-mia-deals-standing-on-the-principle-of-her-first-veto/).",
           "The veto came a day after Florida Attorney General James Uthmeier announced an investigation with subpoenas into the terminal, [according to Florida Politics](https://floridapolitics.com/archives/837953-james-uthmeier-announces-investigation-of-no-bid-private-jet-terminal-deal-at-miami-airport/). Uthmeier welcomed the mayor's decision."
         ]
-      },
-      "ultima": 2
+      }
     },
     {
       "id": "doral-negocios-despues-del-g20-marfil-bistro",
@@ -176,7 +175,7 @@
           "Tuesday afternoon, Secret Service agents brought a van full of guests for lunch, and Barreat hopes they return. A few doors down, No Boundaries Sport did better: delegations rented bikes and shopped, according to owner Nicola Stasi."
         ]
       },
-      "ultima": 5
+      "ultima": 6
     },
     {
       "id": "card-sound-bridge-paradas-filmacion-jueves-17",
@@ -223,7 +222,7 @@
           "Anyone heading to Key Largo on Card Sound Road on Thursday the 17th will find 3- to 5-minute holds on the bridge between 3:00 and 6:30 p.m. while a crew films a TV commercial. The notice comes from the Monroe County Tourist Development Council, [the Keys Citizen reports](https://www.keysnews.com/flkeysfreepress/news/upper_keys/delays-on-card-sound-bridge-expected-thursday/article_d2e40389-2741-40ed-8c4e-b85a075b4544.html). The alternative between Florida City and Key Largo is U.S. 1."
         ]
       },
-      "ultima": 3,
+      "ultima": 4,
       "vence": "2026-12-18"
     },
     {
@@ -271,7 +270,7 @@
           "Santa arrives in Marathon by fire truck. Marathon Fire Rescue's annual caravan, which hands out candy to children, leaves Knights Key at 5:25 p.m. Thursday the 24th, tours that neighborhood and makes more than 10 stops to Grassy Key before returning to Station 14. This year the order of stops is reversed from last year, and there are other route changes, [Keys Weekly notes](https://keysweekly.com/42/check-the-schedule-santa-shakes-things-up-for-christmas-eve-trip-through-marathon/), with the full schedule."
         ]
       },
-      "ultima": 8,
+      "ultima": 9,
       "vence": "2026-12-25"
     },
     {
@@ -319,7 +318,7 @@
           "This year there are 39 names. Each December, at the winter solstice, Keys Health and Housing honors people in Monroe County who died homeless or without means for burial, and this time the ceremony is Friday the 18th at 3 p.m. at the Key West Cemetery. Neighbors, volunteers and loved ones will read the names aloud, and the group uses the day to call for action on housing and health, [Keys Weekly reports](https://keysweekly.com/42/city-of-key-west-to-honor-homeless-persons-memorial-day-on-dec-18/)."
         ]
       },
-      "ultima": 7,
+      "ultima": 8,
       "vence": "2026-12-19"
     },
     {
@@ -361,7 +360,7 @@
           "The allegations fall into 9 categories, including punishment in a cage-like structure known as «the box», physical and verbal abuse, denial of medical care, pressure to sign self-deportation papers and lack of clean water and food. The report says DHS and ICE did not respond to a March letter from the senator. Ossoff calls for further investigation and reforms in Congress."
         ]
       },
-      "ultima": 6
+      "ultima": 7
     },
     {
       "id": "heat-cae-memphis-113-106-clippers-viernes",
@@ -422,7 +421,7 @@
       "tema": "ciudad",
       "hamaca": false,
       "muelle": false,
-      "destacada": true,
+      "destacada": false,
       "fecha": "2026-12-16",
       "publicada": "2026-12-16T11:30:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -482,7 +481,8 @@
           "The announcement coincided with the close of the G20 in Doral. At his final news conference, Trump predicted that something will happen with Cuba over the next 2 years and that it will be very positive for the Cuban people, as the [transcript](https://singjupost.com/full-transcript-of-president-trumps-g20-closing-press-conference-in-doral/) shows. Secretary of State Marco Rubio said Cubans deserve to choose their own leaders, [NBC 6 reported](https://www.nbcmiami.com/news/local/g20-summit-ends-in-doral-as-trump-addresses-cuba-china-and-ukraine/3901154/).",
           "That same Tuesday, 2 U.S. officials confirmed to [CBS News](https://www.cbsnews.com/miami/news/u-s-troops-guantanamo-bay-training-cuba/) that the Pentagon plans to send hundreds of troops to train at the Guantánamo base in the coming weeks. According to those reports, no military operation has been ordered."
         ]
-      }
+      },
+      "ultima": 2
     },
     {
       "id": "bocelli-canta-lideres-g20-mar-a-lago",
@@ -550,7 +550,7 @@
       "foto_pie": "Andrea Bocelli en concierto en el sur de Florida, en el FLA Live Arena de Sunrise, el 14 de febrero de 2023. Foto: Miami Magic.",
       "foto_pie_en": "Andrea Bocelli in concert in South Florida, at FLA Live Arena in Sunrise, on Feb. 14, 2023. Photo: Miami Magic.",
       "foto_pos": "50% 45%",
-      "ultima": 11
+      "ultima": 12
     },
     {
       "id": "g20-cena-trump-xi-doral-chips-china",
@@ -607,7 +607,7 @@
           "What the summit left behind is in [The G20 closes in Doral with a declaration, but without Brazil](/noticias/g20-doral-cierra-declaracion-sin-brasil)."
         ]
       },
-      "ultima": 12
+      "ultima": 13
     },
     {
       "id": "g20-doral-cierra-declaracion-sin-brasil",
@@ -672,7 +672,7 @@
           "At his final news conference, Trump called it the most consequential G20 ever and announced that Russia and Ukraine agreed to extend the holiday truce to cover Christmas, according to the [transcript](https://singjupost.com/full-transcript-of-president-trumps-g20-closing-press-conference-in-doral/). He also said Venezuela's government will release all of its political prisoners, «more than 1,000 people», and predicted change in Cuba, as [this story](/noticias/cuba-indulto-709-presos-navidad-trump-g20) explains. That night he dined with Xi Jinping; China's account of the dinner is in [this one](/noticias/g20-cena-trump-xi-doral-chips-china), and street changes are in [the summit guide](/noticias/g20-doral-lo-que-cambia-en-la-ciudad)."
         ]
       },
-      "ultima": 13,
+      "ultima": 14,
       "actualizada": "2026-12-16T11:30"
     },
     {
@@ -726,7 +726,7 @@
           "That afternoon brought more sessions and Trump's final news conference, and in the evening his dinner with Chinese President Xi Jinping, told in [this story](/noticias/g20-cena-trump-xi-doral-chips-china). Street changes in Doral are in [the summit guide](/noticias/g20-doral-lo-que-cambia-en-la-ciudad)."
         ]
       },
-      "ultima": 15
+      "ultima": 16
     },
     {
       "id": "g20-vizcaya-conyuges-lideres-almuerzo",
@@ -775,7 +775,7 @@
           "For Vizcaya, it was one more chapter in a long list. The estate itself [recalled on social media](https://www.instagram.com/vizcaya_museum/) that it hosted President Ronald Reagan and Pope John Paul II in 1987, Queen Elizabeth II in 1991 and the hemisphere's leaders at the first Summit of the Americas in 1994. The story of the house James Deering built on the bay is in [Vizcaya, the villa Miami inherited](/noticias/vizcaya-villa-que-miami-heredo)."
         ]
       },
-      "ultima": 18,
+      "ultima": 19,
       "foto_pos": "50% 15%"
     },
     {
@@ -849,7 +849,7 @@
           "Thirty-two years later, the G20 came up the entrance drive again. Vizcaya itself, which opened as a public museum in 1953, [keeps each of those visits in its history](https://vizcaya.org/vizcaya-through-the-years/), and anyone who wants to tour it has the full guide in [Vizcaya, the villa Miami inherited](/noticias/vizcaya-villa-que-miami-heredo)."
         ]
       },
-      "ultima": 17
+      "ultima": 18
     },
     {
       "id": "fpl-isaias-cargo-aprobado-factura-enero",
@@ -857,7 +857,7 @@
       "tema": "bolsillo",
       "hamaca": false,
       "destacada": false,
-      "ultima": 21,
+      "ultima": 22,
       "fecha": "2026-12-15",
       "publicada": "2026-12-15T09:30:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -922,7 +922,7 @@
       "tema": "bolsillo",
       "hamaca": false,
       "destacada": false,
-      "ultima": 22,
+      "ultima": 23,
       "fecha": "2026-12-15",
       "publicada": "2026-12-15T09:30:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -1062,7 +1062,7 @@
           "After Monday, every day brings a bit more light. Miami's evenings, already stretching out, will keep adding minutes of sun until summer."
         ]
       },
-      "ultima": 23,
+      "ultima": 24,
       "hm": 1
     },
     {
@@ -1143,7 +1143,7 @@
           "This year, December's full moon, a supermoon [according to Popular Science](https://www.popsci.com/science/skygazing-guide-december-2026/), arrives Wednesday the 23rd at 8:28 p.m. On the night of the 24th it rises at 6:27 p.m., still 99% lit, [according to the U.S. Naval Observatory](https://aa.usno.navy.mil/data/RS_OneDay), just as many families sit down to eat. A nearly full moon over the city to go with the smell of roast pork and conversations in no hurry to end."
         ]
       },
-      "ultima": 25
+      "ultima": 26
     },
     {
       "id": "conteo-navideno-aves-miami-cayos-christmas-bird-count",
@@ -1242,7 +1242,7 @@
           "With December's cool mornings, all it takes is heading out early and looking up to discover how many birds spend the winter with us."
         ]
       },
-      "ultima": 26
+      "ultima": 27
     },
     {
       "id": "velero-seven-mile-bridge-apagon-keys-energy",
@@ -1328,7 +1328,7 @@
         ]
       },
       "actualizada": "2026-12-15T09:05:00-05:00",
-      "ultima": 24,
+      "ultima": 25,
       "arriba": 1
     },
     {
@@ -1501,7 +1501,7 @@
         ]
       },
       "foto_pos": "50% 55%",
-      "ultima": 19,
+      "ultima": 20,
       "actualizada": "2026-12-15T07:30:00-05:00"
     },
     {
@@ -1564,7 +1564,7 @@
         ]
       },
       "foto_pos": "50% 60%",
-      "ultima": 27
+      "ultima": 28
     },
     {
       "id": "bomberos-miami-beach-transfusiones-de-sangre",
@@ -1806,7 +1806,7 @@
           "A rate cut doesn't mean every bill drops by the same amount: the final price depends on coverage, deductible and the home. The thing to do is check the renewal against last year's."
         ]
       },
-      "ultima": 28
+      "ultima": 29
     },
     {
       "id": "cartelera-semana-15-21-diciembre-luces-botes-solsticio",
@@ -2237,7 +2237,7 @@
           "One signature is still missing. United Teachers of Dade is reviewing the proposal and waiting for answers before taking a position, and without its approval the agreement cannot move forward."
         ]
       },
-      "ultima": 4,
+      "ultima": 5,
       "actualizada": "2026-12-17T08:45"
     },
     {
@@ -2300,7 +2300,7 @@
           "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
         ]
       },
-      "ultima": 20
+      "ultima": 21
     },
     {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
@@ -2382,7 +2382,7 @@
           "Traces of that era are still in plain sight. The Oldest House, at 322 Duval Street, was home to wrecking captain Francis Watlington, and in Islamorada the Florida Keys History & Discovery Center, at 82100 Overseas Highway, has an exhibit on pirates, wreckers and salvagers, [according to the tourism council](https://fla-keys.com/keysvoices/?p=20225)."
         ]
       },
-      "ultima": 30
+      "ultima": 31
     },
     {
       "id": "doral-historia-nombre-doris-alfred-kaskel",
@@ -3924,7 +3924,7 @@
         ]
       },
       "actualizada": "2026-12-14T08:20:00-05:00",
-      "ultima": 31
+      "ultima": 32
     },
     {
       "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
