@@ -69,6 +69,354 @@
   "videos": [],
   "notas": [
     {
+      "id": "mia-veto-levine-cava-terminal-jets-privados-hotel",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-17",
+      "publicada": "2026-12-17T08:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-doral-avion-palmas.jpg",
+      "foto_mm": true,
+      "foto_alt": "Un avión se acerca al aeropuerto de Miami sobre las palmas",
+      "foto_pie": "Un avión llega al Aeropuerto Internacional de Miami. Foto: Miami Magic.",
+      "foto_pie_en": "A plane arrives at Miami International Airport. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Axios Miami · Levine Cava veta los acuerdos sin licitación en MIA (16 dic)",
+          "u": "https://www.axios.com/local/miami/2026/12/16/levine-cava-veto-miami-airport-terminal-hotel-mia"
+        },
+        {
+          "n": "The Floridian · Los detalles del veto (16 dic)",
+          "u": "https://floridianpress.com/2026/12/levine-cava-vetoes-no-bid-mia-deals-standing-on-the-principle-of-her-first-veto/"
+        },
+        {
+          "n": "Florida Politics · Uthmeier anuncia la investigación (15 dic)",
+          "u": "https://floridapolitics.com/archives/837953-james-uthmeier-announces-investigation-of-no-bid-private-jet-terminal-deal-at-miami-airport/"
+        }
+      ],
+      "es": {
+        "etiqueta": "MIA",
+        "titulo": "Levine Cava veta la terminal de jets privados y el tercer hotel de MIA",
+        "bajada": "Los dos acuerdos se aprobaron sin licitación; para revivirlos, la Comisión necesita 9 de 13 votos.",
+        "toca": [
+          "Lo vetado: un arrendamiento de 50 años para una segunda terminal de jets privados y la negociación de un tercer hotel en el aeropuerto.",
+          "Para anular el veto hacen falta 9 de los 13 comisionados; la terminal se aprobó con 7.",
+          "La próxima reunión de la Comisión es el 20 de enero, según Axios."
+        ],
+        "cuerpo": [
+          "La alcaldesa de Miami-Dade, Daniella Levine Cava, vetó el miércoles 16 los dos acuerdos sin licitación que la Comisión aprobó el 8 de diciembre para el Aeropuerto Internacional de Miami: un arrendamiento de 50 años con Royal Airport Concessions para una segunda terminal de jets privados y la negociación de un tercer hotel con PARMCO Airport Holdings. En su memorando, criticó que ambos saltaran la licitación y no tuvieran análisis de mercado ni el respaldo del Departamento de Aviación, [resume Axios](https://www.axios.com/local/miami/2026/12/16/levine-cava-veto-miami-airport-terminal-hotel-mia).",
+          "El director de Aviación, Ralph Cutié, había advertido que más tráfico de jets privados podía retrasar a los aviones de pasajeros. La resolución de la terminal, del presidente de la Comisión, Keon Hardemon, permitía firmar el contrato en 90 días sin otra votación y daba hasta 4 años sin renta, [detalla The Floridian](https://floridianpress.com/2026/12/levine-cava-vetoes-no-bid-mia-deals-standing-on-the-principle-of-her-first-veto/).",
+          "El veto llegó un día después de que el fiscal general de Florida, James Uthmeier, anunciara una investigación con citaciones sobre la terminal, [según Florida Politics](https://floridapolitics.com/archives/837953-james-uthmeier-announces-investigation-of-no-bid-private-jet-terminal-deal-at-miami-airport/). Uthmeier celebró la decisión de la alcaldesa."
+        ]
+      },
+      "en": {
+        "etiqueta": "MIA",
+        "titulo": "Levine Cava vetoes MIA's private jet terminal and third hotel",
+        "bajada": "Both deals were approved without bidding; reviving them takes 9 of 13 commission votes.",
+        "toca": [
+          "Vetoed: a 50-year lease for a second private jet terminal and talks for a third airport hotel.",
+          "Overriding the veto takes 9 of 13 commissioners; the terminal passed with 7.",
+          "The commission next meets Jan. 20, according to Axios."
+        ],
+        "cuerpo": [
+          "Miami-Dade Mayor Daniella Levine Cava on Wednesday, Dec. 16, vetoed the two no-bid deals the commission approved Dec. 8 for Miami International Airport: a 50-year lease with Royal Airport Concessions for a second private jet terminal, and talks with PARMCO Airport Holdings for a third hotel. In her memo, she faulted both for skipping bidding and lacking market analysis and Aviation Department support, [Axios summarizes](https://www.axios.com/local/miami/2026/12/16/levine-cava-veto-miami-airport-terminal-hotel-mia).",
+          "Aviation Director Ralph Cutié had warned that more private jet traffic could delay passenger planes. The terminal resolution, from Commission Chair Keon Hardemon, allowed the lease to be signed within 90 days without another vote and gave up to 4 years rent-free, [The Floridian details](https://floridianpress.com/2026/12/levine-cava-vetoes-no-bid-mia-deals-standing-on-the-principle-of-her-first-veto/).",
+          "The veto came a day after Florida Attorney General James Uthmeier announced an investigation with subpoenas into the terminal, [according to Florida Politics](https://floridapolitics.com/archives/837953-james-uthmeier-announces-investigation-of-no-bid-private-jet-terminal-deal-at-miami-airport/). Uthmeier welcomed the mayor's decision."
+        ]
+      },
+      "ultima": 2
+    },
+    {
+      "id": "doral-negocios-despues-del-g20-marfil-bistro",
+      "scope": "miami",
+      "tema": "bolsillo",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-17",
+      "publicada": "2026-12-17T08:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-g20-doral-entrada.jpg",
+      "foto_mm": false,
+      "foto_alt": "La entrada del Trump National Doral con palmas y flores",
+      "foto_pie": "La entrada del Trump National Doral, sede de la cumbre. Foto: Miami Magic.",
+      "foto_pie_en": "The entrance to Trump National Doral, the summit venue. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "CBS Miami · Los negocios de Doral tras el G20 (15 dic)",
+          "u": "https://www.cbsnews.com/miami/news/g20-summit-ends-doral-businesses-security-closures-marfil-bistro-barreat-delegations-depart/"
+        }
+      ],
+      "es": {
+        "etiqueta": "DORAL",
+        "titulo": "Doral tras el G20: un bistró pasó de $20,000 al día a $700",
+        "bajada": "Con las calles cerradas, a Marfil Bistro se le cancelaron todas las reservas; otros negocios cercanos sí vendieron.",
+        "toca": [
+          "Las calles alrededor del resort ya reabrieron.",
+          "Para apoyar a los negocios de la zona, la guía de dónde comer cerca está en [esta nota](/noticias/g20-doral-donde-comer-cerca-de-la-cumbre)."
+        ],
+        "cuerpo": [
+          "La cumbre se fue de Doral, y algunos negocios hacen cuentas. En Marfil Bistro, cerca del resort, se cancelaron las 62 reservas que tenían para esos días. Su dueño, Fidel Barreat, contó a [CBS Miami](https://www.cbsnews.com/miami/news/g20-summit-ends-doral-businesses-security-closures-marfil-bistro-barreat-delegations-depart/) que el día antes facturaron unos $20,000, al día siguiente $700, y el otro, un solo cliente. «¿Cómo nos van a ayudar?», preguntó, y pidió apoyo de la ciudad.",
+          "El martes por la tarde, agentes del Servicio Secreto le llevaron una camioneta llena de invitados a almorzar, y Barreat espera que vuelvan. A pocas puertas, a No Boundaries Sport le fue mejor: las delegaciones alquilaron bicicletas y compraron en la tienda, según su dueño, Nicola Stasi."
+        ]
+      },
+      "en": {
+        "etiqueta": "DORAL",
+        "titulo": "Doral after the G20: a bistro went from $20,000 a day to $700",
+        "bajada": "With streets closed, Marfil Bistro lost every reservation; other nearby businesses did sell.",
+        "toca": [
+          "Streets around the resort have reopened.",
+          "To support businesses in the area, the guide to eating nearby is in [this story](/noticias/g20-doral-donde-comer-cerca-de-la-cumbre)."
+        ],
+        "cuerpo": [
+          "The summit has left Doral, and some businesses are counting the cost. At Marfil Bistro, near the resort, all 62 reservations for those days were canceled. Owner Fidel Barreat told [CBS Miami](https://www.cbsnews.com/miami/news/g20-summit-ends-doral-businesses-security-closures-marfil-bistro-barreat-delegations-depart/) they took in about $20,000 the day before, $700 the next day and a single customer the day after. «How are they going to help us out?» he asked, calling for support from the city.",
+          "Tuesday afternoon, Secret Service agents brought a van full of guests for lunch, and Barreat hopes they return. A few doors down, No Boundaries Sport did better: delegations rented bikes and shopped, according to owner Nicola Stasi."
+        ]
+      },
+      "ultima": 5
+    },
+    {
+      "id": "card-sound-bridge-paradas-filmacion-jueves-17",
+      "scope": "cayos",
+      "tema": "ruta",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-17",
+      "publicada": "2026-12-17T08:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-keys-largo-carretera-agua.jpg",
+      "foto_mm": true,
+      "foto_alt": "Una carretera de dos carriles cruza el agua hacia Key Largo",
+      "foto_pie": "Una carretera sobre el agua en los Cayos de arriba. Foto: Miami Magic.",
+      "foto_pie_en": "A road over the water in the Upper Keys. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Keys Citizen · Demoras en el puente de Card Sound (16 dic)",
+          "u": "https://www.keysnews.com/flkeysfreepress/news/upper_keys/delays-on-card-sound-bridge-expected-thursday/article_d2e40389-2741-40ed-8c4e-b85a075b4544.html"
+        }
+      ],
+      "es": {
+        "etiqueta": "EN RUTA",
+        "titulo": "Paradas en el puente de Card Sound este jueves por una filmación",
+        "bajada": "Entre las 3 y las 6:30 p.m. del jueves 17, el tráfico se detiene de 3 a 5 minutos.",
+        "toca": [
+          "Jueves 17, de 3:00 a 6:30 p.m.: paradas de 3 a 5 minutos en el puente de Card Sound Road.",
+          "Para evitarlas entre Florida City y Key Largo, toma la US-1."
+        ],
+        "cuerpo": [
+          "Quien vaya a Key Largo por Card Sound Road el jueves 17 encontrará paradas de 3 a 5 minutos en el puente entre las 3:00 y las 6:30 p.m., mientras un equipo graba un comercial de televisión. El aviso es del Consejo de Desarrollo Turístico del condado de Monroe, [recoge el Keys Citizen](https://www.keysnews.com/flkeysfreepress/news/upper_keys/delays-on-card-sound-bridge-expected-thursday/article_d2e40389-2741-40ed-8c4e-b85a075b4544.html). La alternativa entre Florida City y Key Largo es la US-1."
+        ]
+      },
+      "en": {
+        "etiqueta": "ON THE ROAD",
+        "titulo": "Stops on the Card Sound bridge this Thursday for a film shoot",
+        "bajada": "Between 3 and 6:30 p.m. Thursday the 17th, traffic is held 3 to 5 minutes.",
+        "toca": [
+          "Thursday the 17th, 3:00 to 6:30 p.m.: 3- to 5-minute holds on the Card Sound Road bridge.",
+          "To avoid them between Florida City and Key Largo, take U.S. 1."
+        ],
+        "cuerpo": [
+          "Anyone heading to Key Largo on Card Sound Road on Thursday the 17th will find 3- to 5-minute holds on the bridge between 3:00 and 6:30 p.m. while a crew films a TV commercial. The notice comes from the Monroe County Tourist Development Council, [the Keys Citizen reports](https://www.keysnews.com/flkeysfreepress/news/upper_keys/delays-on-card-sound-bridge-expected-thursday/article_d2e40389-2741-40ed-8c4e-b85a075b4544.html). The alternative between Florida City and Key Largo is U.S. 1."
+        ]
+      },
+      "ultima": 3,
+      "vence": "2026-12-18"
+    },
+    {
+      "id": "marathon-santa-caravana-nochebuena-ruta-2026",
+      "scope": "cayos",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-17",
+      "publicada": "2026-12-17T08:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-keys-canal-casas-palmas.jpg",
+      "foto_mm": true,
+      "foto_alt": "Casas con palmas junto a un canal en los Cayos",
+      "foto_pie": "Casas junto a un canal en los Cayos. Foto: Miami Magic.",
+      "foto_pie_en": "Homes along a canal in the Keys. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Keys Weekly · Santa cambia su ruta de Nochebuena en Marathon (15 dic)",
+          "u": "https://keysweekly.com/42/check-the-schedule-santa-shakes-things-up-for-christmas-eve-trip-through-marathon/"
+        }
+      ],
+      "es": {
+        "etiqueta": "NAVIDAD",
+        "titulo": "Santa recorre Marathon en Nochebuena, con la ruta al revés",
+        "bajada": "La caravana de los bomberos sale a las 5:25 p.m. desde Knights Key y termina en Grassy Key.",
+        "toca": [
+          "Jueves 24, 5:25 p.m.: salida desde Knights Key, en un camión de bomberos decorado.",
+          "Más de 10 paradas hasta Grassy Key; las horas son aproximadas."
+        ],
+        "cuerpo": [
+          "Santa llega a Marathon en camión de bomberos. La caravana anual de Marathon Fire Rescue, que reparte caramelos a los niños, sale el jueves 24 a las 5:25 p.m. desde Knights Key, recorre ese barrio y hace más de 10 paradas hasta Grassy Key, antes de volver a la estación 14. Este año el orden de las paradas va al revés que el año pasado, y hay otros cambios en la ruta, avisa [Keys Weekly](https://keysweekly.com/42/check-the-schedule-santa-shakes-things-up-for-christmas-eve-trip-through-marathon/), que publica el horario completo."
+        ]
+      },
+      "en": {
+        "etiqueta": "CHRISTMAS",
+        "titulo": "Santa rolls through Marathon on Christmas Eve, with the route reversed",
+        "bajada": "The fire department's caravan leaves Knights Key at 5:25 p.m. and ends at Grassy Key.",
+        "toca": [
+          "Thursday the 24th, 5:25 p.m.: departs Knights Key on a decorated fire truck.",
+          "More than 10 stops to Grassy Key; times are approximate."
+        ],
+        "cuerpo": [
+          "Santa arrives in Marathon by fire truck. Marathon Fire Rescue's annual caravan, which hands out candy to children, leaves Knights Key at 5:25 p.m. Thursday the 24th, tours that neighborhood and makes more than 10 stops to Grassy Key before returning to Station 14. This year the order of stops is reversed from last year, and there are other route changes, [Keys Weekly notes](https://keysweekly.com/42/check-the-schedule-santa-shakes-things-up-for-christmas-eve-trip-through-marathon/), with the full schedule."
+        ]
+      },
+      "ultima": 8,
+      "vence": "2026-12-25"
+    },
+    {
+      "id": "key-west-dia-memoria-personas-sin-hogar-18-diciembre",
+      "scope": "cayos",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-17",
+      "publicada": "2026-12-17T08:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-keys-kw-old-town-aereo.jpg",
+      "foto_mm": true,
+      "foto_alt": "Vista aérea de las casas y calles arboladas del Old Town de Key West",
+      "foto_pie": "El Old Town de Key West desde el aire. Foto: Miami Magic.",
+      "foto_pie_en": "Key West's Old Town from the air. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Keys Weekly · Key West honra a las personas sin hogar el 18 de diciembre (15 dic)",
+          "u": "https://keysweekly.com/42/city-of-key-west-to-honor-homeless-persons-memorial-day-on-dec-18/"
+        }
+      ],
+      "es": {
+        "etiqueta": "KEY WEST",
+        "titulo": "Key West recordará el viernes a 39 personas que murieron sin hogar",
+        "bajada": "Sus nombres se leen en voz alta en el cementerio, en la ceremonia anual del solsticio de invierno.",
+        "toca": [
+          "Viernes 18, 3:00 p.m., en la bóveda de FKOC del cementerio de Key West; se entra por la puerta principal, junto a la oficina del sacristán.",
+          "Si llueve, la ceremonia pasa a la iglesia Peace Covenant Presbyterian, 2610 Flagler Ave."
+        ],
+        "cuerpo": [
+          "Este año son 39 los nombres. Keys Health and Housing celebra cada diciembre, con el solsticio de invierno, un homenaje a las personas del condado de Monroe que murieron sin hogar o sin medios para su entierro, y esta vez será el viernes 18 a las 3 p.m. en el cementerio de Key West. Vecinos, voluntarios y familiares leerán los nombres en voz alta, y la organización aprovecha para pedir acción en vivienda y salud, cuenta [Keys Weekly](https://keysweekly.com/42/city-of-key-west-to-honor-homeless-persons-memorial-day-on-dec-18/)."
+        ]
+      },
+      "en": {
+        "etiqueta": "KEY WEST",
+        "titulo": "Key West will remember 39 people who died homeless on Friday",
+        "bajada": "Their names are read aloud at the cemetery in the annual winter solstice ceremony.",
+        "toca": [
+          "Friday the 18th, 3:00 p.m., at the FKOC vault in the Key West Cemetery; enter at the main gate near the sexton's office.",
+          "If it rains, the ceremony moves to Peace Covenant Presbyterian Church, 2610 Flagler Ave."
+        ],
+        "cuerpo": [
+          "This year there are 39 names. Each December, at the winter solstice, Keys Health and Housing honors people in Monroe County who died homeless or without means for burial, and this time the ceremony is Friday the 18th at 3 p.m. at the Key West Cemetery. Neighbors, volunteers and loved ones will read the names aloud, and the group uses the day to call for action on housing and health, [Keys Weekly reports](https://keysweekly.com/42/city-of-key-west-to-honor-homeless-persons-memorial-day-on-dec-18/)."
+        ]
+      },
+      "ultima": 7,
+      "vence": "2026-12-19"
+    },
+    {
+      "id": "alligator-alcatraz-informe-ossoff-denuncias-abusos",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-17",
+      "publicada": "2026-12-17T08:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "everglades-parque-nacional-aerea.jpg",
+      "foto_mm": false,
+      "foto_alt": "Vista aérea de los manglares y canales de los Everglades",
+      "foto_pie": "Los Everglades, donde funcionó el centro de detención.",
+      "foto_pie_en": "The Everglades, where the detention center operated.",
+      "fuentes": [
+        {
+          "n": "Oficina del senador Jon Ossoff · Informe sobre Alligator Alcatraz (15 dic)",
+          "u": "https://www.ossoff.senate.gov/press-releases/sen-ossoffs-10-month-investigation-uncovers-credible-reports-of-torture-severe-human-rights-abuses-at-former-alligator-alcatraz-detention-facility/"
+        }
+      ],
+      "es": {
+        "etiqueta": "EVERGLADES",
+        "titulo": "Un informe del senador Ossoff recoge denuncias de abusos en Alligator Alcatraz",
+        "bajada": "Tras 10 meses de investigación, su oficina habla de decenas de denuncias creíbles en el centro de detención, que cerró en junio.",
+        "cuerpo": [
+          "El senador demócrata Jon Ossoff publicó el martes 15 un informe sobre Alligator Alcatraz, el centro de detención de inmigrantes que funcionó 11 meses en los Everglades y cerró en junio. Según [su oficina](https://www.ossoff.senate.gov/press-releases/sen-ossoffs-10-month-investigation-uncovers-credible-reports-of-torture-severe-human-rights-abuses-at-former-alligator-alcatraz-detention-facility/), la investigación de 10 meses reunió decenas de denuncias creíbles de tortura y abusos graves, a partir de entrevistas, grabaciones y reportajes publicados.",
+          "Las denuncias se agrupan en 9 tipos, entre ellos castigos en una estructura en forma de jaula conocida como «la caja», maltrato físico y verbal, falta de atención médica, presiones para firmar la autodeportación y falta de agua limpia y comida. El informe afirma que el Departamento de Seguridad Nacional y el ICE no respondieron a una carta del senador de marzo. Ossoff pide más investigación y reformas en el Congreso."
+        ]
+      },
+      "en": {
+        "etiqueta": "EVERGLADES",
+        "titulo": "Sen. Ossoff's report compiles abuse allegations at Alligator Alcatraz",
+        "bajada": "After a 10-month investigation, his office cites dozens of credible reports at the detention center, which closed in June.",
+        "cuerpo": [
+          "Democratic Sen. Jon Ossoff released a report Tuesday, Dec. 15, on Alligator Alcatraz, the immigrant detention center that operated for 11 months in the Everglades and closed in June. According to [his office](https://www.ossoff.senate.gov/press-releases/sen-ossoffs-10-month-investigation-uncovers-credible-reports-of-torture-severe-human-rights-abuses-at-former-alligator-alcatraz-detention-facility/), the 10-month investigation gathered dozens of credible reports of torture and severe abuse, based on interviews, recordings and published reporting.",
+          "The allegations fall into 9 categories, including punishment in a cage-like structure known as «the box», physical and verbal abuse, denial of medical care, pressure to sign self-deportation papers and lack of clean water and food. The report says DHS and ICE did not respond to a March letter from the senator. Ossoff calls for further investigation and reforms in Congress."
+        ]
+      },
+      "ultima": 6
+    },
+    {
+      "id": "heat-cae-memphis-113-106-clippers-viernes",
+      "scope": "miami",
+      "tema": "deporte",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-17",
+      "publicada": "2026-12-17T08:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-kaseya-center-desde-pamm.jpg",
+      "foto_mm": false,
+      "foto_alt": "El Kaseya Center con los rascacielos del downtown detrás",
+      "foto_pie": "El Kaseya Center, donde el HEAT recibe a los Clippers el viernes. Foto: Miami Magic.",
+      "foto_pie_en": "Kaseya Center, where the HEAT host the Clippers on Friday. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "NBA · Marcador del Grizzlies–HEAT (16 dic)",
+          "u": "https://www.nba.com/game/mia-vs-mem-0022600376"
+        },
+        {
+          "n": "Miami HEAT · Calendario",
+          "u": "https://www.nba.com/heat/schedule"
+        }
+      ],
+      "es": {
+        "etiqueta": "HEAT",
+        "titulo": "El HEAT cae en Memphis y queda 17-9; el viernes vuelve a casa",
+        "bajada": "Adebayo anotó 30 y Antetokounmpo atrapó 20 rebotes, pero los Grizzlies ganaron 113-106.",
+        "toca": [
+          "Grizzlies 113, HEAT 106, el miércoles 16 en Memphis: se corta la racha de 3 victorias.",
+          "Próximo partido: viernes 18 contra los LA Clippers, 8 p.m., en el Kaseya Center."
+        ],
+        "cuerpo": [
+          "La racha se cortó en Memphis. Los Grizzlies le ganaron 113-106 al HEAT el miércoles 16, después de que Miami terminara el primer cuarto arriba 36-29, según el [marcador de la NBA](https://www.nba.com/game/mia-vs-mem-0022600376). Memphis ganó los otros 3 cuartos, y Cedric Coward lo lideró con 27 puntos y 10 rebotes.",
+          "Por Miami, Bam Adebayo anotó 30 puntos, con 8 de 8 en tiros libres; Davion Mitchell sumó 16 puntos y 10 asistencias, y Giannis Antetokounmpo terminó con 12 puntos y 20 rebotes. El HEAT queda 17-9 y vuelve al Kaseya Center el viernes 18 para recibir a los LA Clippers a las 8 p.m., según el [calendario del equipo](https://www.nba.com/heat/schedule)."
+        ]
+      },
+      "en": {
+        "etiqueta": "HEAT",
+        "titulo": "The HEAT fall in Memphis to 17-9; home again Friday",
+        "bajada": "Adebayo scored 30 and Antetokounmpo grabbed 20 rebounds, but the Grizzlies won 113-106.",
+        "toca": [
+          "Grizzlies 113, HEAT 106, Wednesday the 16th in Memphis: the 3-game win streak ends.",
+          "Next: Friday the 18th vs. the LA Clippers, 8 p.m., at Kaseya Center."
+        ],
+        "cuerpo": [
+          "The streak ended in Memphis. The Grizzlies beat the HEAT 113-106 on Wednesday the 16th after Miami led 36-29 after the first quarter, according to the [NBA box score](https://www.nba.com/game/mia-vs-mem-0022600376). Memphis won the other 3 quarters, led by Cedric Coward's 27 points and 10 rebounds.",
+          "For Miami, Bam Adebayo scored 30 points, going 8 of 8 from the line; Davion Mitchell added 16 points and 10 assists, and Giannis Antetokounmpo finished with 12 points and 20 rebounds. The HEAT fall to 17-9 and return to Kaseya Center Friday the 18th to host the LA Clippers at 8 p.m., per the [team schedule](https://www.nba.com/heat/schedule)."
+        ]
+      },
+      "vence": "2026-12-19"
+    },
+    {
       "id": "cuba-indulto-709-presos-navidad-trump-g20",
       "scope": "miami",
       "tema": "ciudad",
@@ -202,7 +550,7 @@
       "foto_pie": "Andrea Bocelli en concierto en el sur de Florida, en el FLA Live Arena de Sunrise, el 14 de febrero de 2023. Foto: Miami Magic.",
       "foto_pie_en": "Andrea Bocelli in concert in South Florida, at FLA Live Arena in Sunrise, on Feb. 14, 2023. Photo: Miami Magic.",
       "foto_pos": "50% 45%",
-      "ultima": 2
+      "ultima": 11
     },
     {
       "id": "g20-cena-trump-xi-doral-chips-china",
@@ -259,7 +607,7 @@
           "What the summit left behind is in [The G20 closes in Doral with a declaration, but without Brazil](/noticias/g20-doral-cierra-declaracion-sin-brasil)."
         ]
       },
-      "ultima": 3
+      "ultima": 12
     },
     {
       "id": "g20-doral-cierra-declaracion-sin-brasil",
@@ -324,7 +672,7 @@
           "At his final news conference, Trump called it the most consequential G20 ever and announced that Russia and Ukraine agreed to extend the holiday truce to cover Christmas, according to the [transcript](https://singjupost.com/full-transcript-of-president-trumps-g20-closing-press-conference-in-doral/). He also said Venezuela's government will release all of its political prisoners, «more than 1,000 people», and predicted change in Cuba, as [this story](/noticias/cuba-indulto-709-presos-navidad-trump-g20) explains. That night he dined with Xi Jinping; China's account of the dinner is in [this one](/noticias/g20-cena-trump-xi-doral-chips-china), and street changes are in [the summit guide](/noticias/g20-doral-lo-que-cambia-en-la-ciudad)."
         ]
       },
-      "ultima": 4,
+      "ultima": 13,
       "actualizada": "2026-12-16T11:30"
     },
     {
@@ -378,7 +726,7 @@
           "That afternoon brought more sessions and Trump's final news conference, and in the evening his dinner with Chinese President Xi Jinping, told in [this story](/noticias/g20-cena-trump-xi-doral-chips-china). Street changes in Doral are in [the summit guide](/noticias/g20-doral-lo-que-cambia-en-la-ciudad)."
         ]
       },
-      "ultima": 6
+      "ultima": 15
     },
     {
       "id": "g20-vizcaya-conyuges-lideres-almuerzo",
@@ -427,7 +775,7 @@
           "For Vizcaya, it was one more chapter in a long list. The estate itself [recalled on social media](https://www.instagram.com/vizcaya_museum/) that it hosted President Ronald Reagan and Pope John Paul II in 1987, Queen Elizabeth II in 1991 and the hemisphere's leaders at the first Summit of the Americas in 1994. The story of the house James Deering built on the bay is in [Vizcaya, the villa Miami inherited](/noticias/vizcaya-villa-que-miami-heredo)."
         ]
       },
-      "ultima": 9,
+      "ultima": 18,
       "foto_pos": "50% 15%"
     },
     {
@@ -501,7 +849,7 @@
           "Thirty-two years later, the G20 came up the entrance drive again. Vizcaya itself, which opened as a public museum in 1953, [keeps each of those visits in its history](https://vizcaya.org/vizcaya-through-the-years/), and anyone who wants to tour it has the full guide in [Vizcaya, the villa Miami inherited](/noticias/vizcaya-villa-que-miami-heredo)."
         ]
       },
-      "ultima": 8
+      "ultima": 17
     },
     {
       "id": "fpl-isaias-cargo-aprobado-factura-enero",
@@ -509,7 +857,7 @@
       "tema": "bolsillo",
       "hamaca": false,
       "destacada": false,
-      "ultima": 12,
+      "ultima": 21,
       "fecha": "2026-12-15",
       "publicada": "2026-12-15T09:30:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -574,7 +922,7 @@
       "tema": "bolsillo",
       "hamaca": false,
       "destacada": false,
-      "ultima": 13,
+      "ultima": 22,
       "fecha": "2026-12-15",
       "publicada": "2026-12-15T09:30:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -714,7 +1062,7 @@
           "After Monday, every day brings a bit more light. Miami's evenings, already stretching out, will keep adding minutes of sun until summer."
         ]
       },
-      "ultima": 14,
+      "ultima": 23,
       "hm": 1
     },
     {
@@ -795,7 +1143,7 @@
           "This year, December's full moon, a supermoon [according to Popular Science](https://www.popsci.com/science/skygazing-guide-december-2026/), arrives Wednesday the 23rd at 8:28 p.m. On the night of the 24th it rises at 6:27 p.m., still 99% lit, [according to the U.S. Naval Observatory](https://aa.usno.navy.mil/data/RS_OneDay), just as many families sit down to eat. A nearly full moon over the city to go with the smell of roast pork and conversations in no hurry to end."
         ]
       },
-      "ultima": 16
+      "ultima": 25
     },
     {
       "id": "conteo-navideno-aves-miami-cayos-christmas-bird-count",
@@ -894,7 +1242,7 @@
           "With December's cool mornings, all it takes is heading out early and looking up to discover how many birds spend the winter with us."
         ]
       },
-      "ultima": 17
+      "ultima": 26
     },
     {
       "id": "velero-seven-mile-bridge-apagon-keys-energy",
@@ -980,7 +1328,7 @@
         ]
       },
       "actualizada": "2026-12-15T09:05:00-05:00",
-      "ultima": 15,
+      "ultima": 24,
       "arriba": 1
     },
     {
@@ -1153,7 +1501,7 @@
         ]
       },
       "foto_pos": "50% 55%",
-      "ultima": 10,
+      "ultima": 19,
       "actualizada": "2026-12-15T07:30:00-05:00"
     },
     {
@@ -1216,7 +1564,7 @@
         ]
       },
       "foto_pos": "50% 60%",
-      "ultima": 18
+      "ultima": 27
     },
     {
       "id": "bomberos-miami-beach-transfusiones-de-sangre",
@@ -1458,7 +1806,7 @@
           "A rate cut doesn't mean every bill drops by the same amount: the final price depends on coverage, deductible and the home. The thing to do is check the renewal against last year's."
         ]
       },
-      "ultima": 19
+      "ultima": 28
     },
     {
       "id": "cartelera-semana-15-21-diciembre-luces-botes-solsticio",
@@ -1849,19 +2197,24 @@
         {
           "n": "CBS Miami · la reunión del comité",
           "u": "https://www.cbsnews.com/miami/news/miami-dade-schools-early-retirement-buyout-proposal-declining-enrollment-villalobos-vote/"
+        },
+        {
+          "n": "NBC 6 · La junta aprueba el plan de retiro (16 dic)",
+          "u": "https://www.nbcmiami.com/news/local/breaking-news-live-updates-south-florida-miami-today-december-16-2026/3901226/"
         }
       ],
       "es": {
         "etiqueta": "ESCUELAS",
-        "titulo": "Escuelas de Miami-Dade pagarían a empleados de 62 a 65 años por retirarse",
-        "bajada": "Un plan voluntario para empleados de 62 a 65 años, con 88,000 alumnos menos desde 2010.",
+        "titulo": "La junta escolar aprueba pagar a empleados de 62 a 65 años por retirarse",
+        "bajada": "El plan voluntario busca ahorrar sin despidos, con 88,000 alumnos menos desde 2010.",
         "toca": [
           "Es voluntario y para empleados a tiempo completo que cumplan 62 años antes del 31 de agosto de 2027.",
           "La oferta: $12,720 al año, unos $1,060 al mes, además de la pensión, o el valor del seguro médico más barato del distrito hasta Medicare, a los 65.",
-          "Antes de aplicarse, el plan necesita el voto de la junta escolar y el visto bueno del sindicato United Teachers of Dade."
+          "La junta ya lo aprobó; el sindicato United Teachers of Dade todavía tiene que dar su visto bueno."
         ],
         "cuerpo": [
-          "Con menos alumnos cada año, las escuelas públicas de Miami-Dade buscan ahorrar por el lado de la nómina. El distrito propone pagar a sus empleados de 62 a 65 años para que se retiren antes, y la junta escolar tiene previsto votarlo el 16 de diciembre. «Tenemos que ajustar el tamaño del distrito», dijo el superintendente Rafael Villalobos en la reunión del comité donde se presentó, [según CBS Miami](https://www.cbsnews.com/miami/news/miami-dade-schools-early-retirement-buyout-proposal-declining-enrollment-villalobos-vote/).",
+          "La junta escolar de Miami-Dade aprobó por unanimidad el miércoles 16 el Plan Avanzado de Incentivo al Retiro, la compra voluntaria de jubilación para maestros y empleados veteranos, [informó NBC 6](https://www.nbcmiami.com/news/local/breaking-news-live-updates-south-florida-miami-today-december-16-2026/3901226/). Para el superintendente Rafael Villalobos, el plan da una salida a quienes quieren retirarse pero no pueden por lo caro de los beneficios.",
+          "Con menos alumnos cada año, las escuelas públicas de Miami-Dade buscan ahorrar por el lado de la nómina. El distrito propone pagar a sus empleados de 62 a 65 años para que se retiren antes. «Tenemos que ajustar el tamaño del distrito», dijo el superintendente Rafael Villalobos en la reunión del comité donde se presentó, [según CBS Miami](https://www.cbsnews.com/miami/news/miami-dade-schools-early-retirement-buyout-proposal-declining-enrollment-villalobos-vote/).",
           "El llamado Plan Avanzado de Incentivo al Retiro ofrece $12,720 al año sobre la pensión, o en su lugar el valor del seguro médico de menor costo hasta que el empleado llegue a Medicare, a los 65. Pueden pedirlo los empleados a tiempo completo, sin una recomendación de despido pendiente, que tengan 62 años antes del 31 de agosto de 2027. Son 1,288, y si todos aceptaran el ahorro llegaría a $30.6 millones, calculó la directora financiera Iraida Méndez-Cartaya, [citada por el Miami Herald](https://www.yahoo.com/news/us/articles/miami-dade-schools-consider-early-185903457.html). El distrito espera que acepte la mitad, unos $15.3 millones.",
           "La raíz es la matrícula. Desde 2010 el distrito ha perdido 88,000 estudiantes por el costo de vida que empuja a las familias a mudarse, los vouchers que se llevan alumnos a otras escuelas y una natalidad que baja, de acuerdo con estimados del propio distrito recogidos por [CBS Miami](https://www.cbsnews.com/miami/news/miami-dade-schools-early-retirement-buyout-proposal-declining-enrollment-villalobos-vote/). En la reunión, la miembro de la junta Monica Colucci subrayó que entrar o no es completamente opcional.",
           "Falta la otra firma. El sindicato United Teachers of Dade revisa la propuesta y espera respuestas antes de fijar posición, y sin su aprobación el acuerdo no sale adelante."
@@ -1869,21 +2222,23 @@
       },
       "en": {
         "etiqueta": "SCHOOLS",
-        "titulo": "Miami-Dade Schools Would Pay Employees 62 to 65 to Retire",
-        "bajada": "A voluntary plan for employees ages 62 to 65, with 88,000 fewer students since 2010.",
+        "titulo": "School board approves paying employees 62 to 65 to retire",
+        "bajada": "The voluntary plan aims to save without layoffs, with 88,000 fewer students since 2010.",
         "toca": [
           "It is voluntary, for full-time employees who turn 62 by Aug. 31, 2027.",
           "The offer: $12,720 a year, about $1,060 a month, on top of the pension, or the value of the district’s cheapest health plan until Medicare at 65.",
-          "Before it takes effect, the plan needs a school board vote and the approval of the United Teachers of Dade union."
+          "The board has approved it; the United Teachers of Dade union still has to sign off."
         ],
         "cuerpo": [
-          "With fewer students every year, Miami-Dade public schools are looking for savings on the payroll side. The district proposes paying employees ages 62 to 65 to retire early, and the school board is scheduled to vote on Dec. 16. “We need to right-size the district,” Superintendent Rafael Villalobos said at the committee meeting where it was presented, [according to CBS Miami](https://www.cbsnews.com/miami/news/miami-dade-schools-early-retirement-buyout-proposal-declining-enrollment-villalobos-vote/).",
+          "The Miami-Dade School Board unanimously approved the Advanced Retirement Incentive Plan, a voluntary buyout for veteran teachers and staff, on Wednesday, Dec. 16, [NBC 6 reported](https://www.nbcmiami.com/news/local/breaking-news-live-updates-south-florida-miami-today-december-16-2026/3901226/). Superintendent Rafael Villalobos said the plan gives an option to people who want to retire but cannot because benefits are so expensive.",
+          "With fewer students every year, Miami-Dade public schools are looking for savings on the payroll side. The district proposes paying employees ages 62 to 65 to retire early. “We need to right-size the district,” Superintendent Rafael Villalobos said at the committee meeting where it was presented, [according to CBS Miami](https://www.cbsnews.com/miami/news/miami-dade-schools-early-retirement-buyout-proposal-declining-enrollment-villalobos-vote/).",
           "The Advanced Retirement Incentive Plan offers $12,720 a year on top of the pension, or instead the value of the lowest-cost health plan until the employee reaches Medicare at 65. Full-time employees with no pending termination recommendation who are 62 by Aug. 31, 2027, can apply. There are 1,288 of them, and if all accepted, savings would reach $30.6 million, Chief Financial Officer Iraida Mendez-Cartaya estimated, [as quoted by the Miami Herald](https://www.yahoo.com/news/us/articles/miami-dade-schools-consider-early-185903457.html). The district expects about half to accept, roughly $15.3 million.",
           "The root is enrollment. Since 2010 the district has lost 88,000 students to a cost of living that pushes families out, vouchers that draw students to other schools and a falling birth rate, according to district estimates reported by [CBS Miami](https://www.cbsnews.com/miami/news/miami-dade-schools-early-retirement-buyout-proposal-declining-enrollment-villalobos-vote/). At the meeting, board member Monica Colucci stressed that opting in or out is entirely optional.",
           "One signature is still missing. United Teachers of Dade is reviewing the proposal and waiting for answers before taking a position, and without its approval the agreement cannot move forward."
         ]
       },
-      "ultima": 20
+      "ultima": 4,
+      "actualizada": "2026-12-17T08:45"
     },
     {
       "id": "g20-servicio-secreto-drones-cielo-cerrado",
@@ -1945,7 +2300,7 @@
           "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
         ]
       },
-      "ultima": 11
+      "ultima": 20
     },
     {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
@@ -2027,7 +2382,7 @@
           "Traces of that era are still in plain sight. The Oldest House, at 322 Duval Street, was home to wrecking captain Francis Watlington, and in Islamorada the Florida Keys History & Discovery Center, at 82100 Overseas Highway, has an exhibit on pirates, wreckers and salvagers, [according to the tourism council](https://fla-keys.com/keysvoices/?p=20225)."
         ]
       },
-      "ultima": 21
+      "ultima": 30
     },
     {
       "id": "doral-historia-nombre-doris-alfred-kaskel",
@@ -3569,7 +3924,7 @@
         ]
       },
       "actualizada": "2026-12-14T08:20:00-05:00",
-      "ultima": 22
+      "ultima": 31
     },
     {
       "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
