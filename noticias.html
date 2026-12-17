@@ -1770,6 +1770,9 @@ function renderHome(lead,rest){
   /* Las notas con 'arriba' abren su columna (Miami / Los Cayos) aunque ya salgan en Lo último, y sean de la sección que sean */
   var arr=function(c){return (DATA.notas||[]).filter(function(n){return n.arriba&&VIG(n)&&n!==lead&&(c?n.scope==='cayos':(n.scope||'miami')!=='cayos')}).sort(function(x,y){return x.arriba-y.arriba})},noA=function(n){return !(n.arriba&&VIG(n))};
   mi=arr(0).concat(mi.filter(noA));ky=arr(1).concat(ky.filter(noA));
+  /* La nota de Cultura más reciente se reserva para su tarjeta bajo la portada: no se repite en la columna */
+  var cuR=(DATA.notas||[]).filter(function(n){return n.tema==='cultura'&&n.serie!=='cartelera'&&!n.hamaca&&!n.muelle&&n!==lead&&!inU[n.id]&&img(n)&&!(n.vence&&n.vence<HOYNY())&&PDOK(n)}).sort(function(x,y){return String(y.publicada||y.fecha||'').localeCompare(String(x.publicada||x.fecha||''))})[0];
+  if(cuR){mi=mi.filter(function(n){return n!==cuR});ky=ky.filter(function(n){return n!==cuR})}
   [lead].concat(pk,mi.slice(0,4),ky.slice(0,4)).forEach(function(n){if(n)used[n.id]=1});
   var d=document.getElementById('duo');d.className='duo'+(mi.length&&ky.length?'':' one');
   d.innerHTML=colB('MIAMI','mi',mi,'all')+colB(L==='en'?'THE KEYS':'LOS CAYOS','ky',ky,'cayos');
