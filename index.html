@@ -11061,14 +11061,15 @@ function mmCloseAirport(){
 /* \u2550\u2550 TRANSPORTE \u2014 datos "de un vistazo" por gu\u00eda (sep 2026). Se
    fusionan por \u00edndice con D.transport.sections. Precios con ~ son
    estimados y conviene revisarlos cada temporada. */
+var MM_F27=Date.now()>=Date.parse('2027-02-01T00:00:00-05:00');
 var MM_TR_EXTRA=[
   { /* 0 Metromover */
-    price:{en:'Free \u00b7 Metrorail $2.25 a ride, capped at $5.65 a day when you pay by tapping a contactless card',es:'Gratis \u00b7 Metrorail $2.25 por viaje, con tope de $5.65 al d\u00eda si pagas con tarjeta sin contacto'},
+    price:MM_F27?{en:'Free \u00b7 Metrorail $2.75 a ride, capped at $6.90 a day when you pay by tapping a contactless card',es:'Gratis \u00b7 Metrorail $2.75 por viaje, con tope de $6.90 al d\u00eda si pagas con tarjeta sin contacto'}:{en:'Free \u00b7 Metrorail $2.25 a ride ($2.75 from Feb. 1), capped at $5.65 a day when you pay by tapping a contactless card',es:'Gratis \u00b7 Metrorail $2.25 por viaje ($2.75 desde el 1 de febrero), con tope de $5.65 al d\u00eda si pagas con tarjeta sin contacto'},
     hrs:{en:'Daily 5:30 AM \u2013 10 PM',es:'A diario 5:30 AM \u2013 10 PM'},
     where:{en:'Downtown, Brickell and Omni loops \u00b7 21 stations',es:'Circuitos de Downtown, Brickell y Omni \u00b7 21 estaciones'},
     pay:{en:'No ticket needed. Metrorail: EASY Card, GO Miami-Dade app or tap a contactless card',es:'Sin boleto. Metrorail: EASY Card, app GO Miami-Dade o tarjeta sin contacto'},
     tips:[
-      {en:'From the airport, Metrorail Orange Line to Government Center is the cheapest ride into the city: $2.25.',es:'Desde el aeropuerto, la l\u00ednea naranja del Metrorail a Government Center es el viaje m\u00e1s barato a la ciudad: $2.25.'},
+      {en:'From the airport, Metrorail Orange Line to Government Center is the cheapest ride into the city: '+(MM_F27?'$2.75.':'$2.25 ($2.75 from Feb. 1).'),es:'Desde el aeropuerto, la l\u00ednea naranja del Metrorail a Government Center es el viaje m\u00e1s barato a la ciudad: '+(MM_F27?'$2.75.':'$2.25 ($2.75 desde el 1 de febrero).')},
       {en:'The free trolleys (Miami Trolley app) cover Brickell, Wynwood, Little Havana and Coconut Grove \u2014 where the Metromover does not reach.',es:'Los trolleys gratis (app Miami Trolley) cubren Brickell, Wynwood, La Peque\u00f1a Habana y Coconut Grove, donde el Metromover no llega.'},
       {en:'The system is being upgraded and stations close at times for the work: check the county\u2019s Metromover page for notices before you go.',es:'El sistema est\u00e1 en obras de modernizaci\u00f3n y a veces cierra estaciones: revisa los avisos en la p\u00e1gina de Metromover del condado antes de salir.'}
     ]},
