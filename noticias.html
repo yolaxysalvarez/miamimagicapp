@@ -171,7 +171,7 @@ main.wrap{padding-top:4px;padding-bottom:40px}
 .card.wide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center}.card.wide .ph{aspect-ratio:16/10}.card.wide h4{font-size:32px;line-height:1.12;margin:10px 0}.card.wide p{font-size:18px;color:var(--ink2);margin-bottom:10px}.grid4.one{grid-template-columns:1fr}
 @media(max-width:760px){.card.wide{grid-template-columns:1fr;gap:12px}.card.wide h4{font-size:24px}}
 .eb{font-family:var(--bb);font-size:20px;letter-spacing:.18em;color:var(--teal)}
-.eb .lg{color:var(--coral-d)}.eb .lg.ky{color:var(--keys)}
+.eb .lg{color:var(--coral-d)}.eb .lg.ky{color:var(--keys)}.lg.y{margin:0}
 .lead h2{font-family:var(--pf);font-weight:900;font-size:42px;line-height:1.08;margin:12px 0}
 .lead p{font-size:19px;color:var(--ink2)}
 .nm{color:var(--coral-d);font-weight:700}
@@ -1512,7 +1512,7 @@ function hmw(){return '<span class="hmw">'+(L==='en'?'Hammock':'Hamaca')+' <em>M
 function dkw(){return L==='en'?'<span class="dkw"><span class="mm-vh">The Dock</span><span aria-hidden="true">The <em>D<span class="ringw"><span class="ring"></span></span>ck</em></span></span>':'<span class="dkw"><span class="mm-vh">El Muelle</span><span aria-hidden="true">El <em>Mue<span class="pil"></span><span class="pil"></span>e</em></span></span>'}
 function ccw(){return '<span class="ccw" role="img" aria-label="Casa &amp; Coast">Casa<svg class="em" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 30 L32 10 L56 30" fill="none" stroke="#C9963C" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 42 q6 -6 12 0 t12 0 t12 0 t12 0" fill="none" stroke="#12806E" stroke-width="4.4" stroke-linecap="round"/><path d="M14 54 q6 -5 12 0 t12 0 t12 0" fill="none" stroke="#12806E" stroke-opacity=".45" stroke-width="3.4" stroke-linecap="round"/></svg>Coast</span>'}
 function eb(n){var x=eb0(n);return n.desarrollo?x+'<span class="dv"><i></i>'+(L==='en'?'DEVELOPING':'EN DESARROLLO')+'</span>':x}
-function eb0(n){var i=L==='en'?1:0;if(n.hamaca)return hmw();if(n.muelle)return dkw();if(isCC(n))return ccw();var sc=n.scope||'miami',te=(TEMA_EB[n.tema]||['',''])[i];return '<span class="lg'+(sc==='cayos'?' ky':'')+'">'+esc((SCL[sc]||SCL.miami)[i])+'</span>'+(te?' · '+esc(te):'')}
+function eb0(n){var i=L==='en'?1:0;if(n.hamaca)return hmw();if(n.muelle)return dkw();if(isCC(n))return ccw();var sc=n.scope||'miami',te=(TEMA_EB[n.tema]||['',''])[i];var lb=(n.ambos&&sc!=='florida'&&sc!=='usa'&&sc!=='internacional')?'<span class="lg">MIAMI</span><span class="lg y">'+(i?' &amp; ':' Y ')+'</span><span class="lg ky">'+(i?'THE KEYS':'LOS CAYOS')+'</span>':'<span class="lg'+(sc==='cayos'?' ky':'')+'">'+esc((SCL[sc]||SCL.miami)[i])+'</span>';return lb+(te?' · '+esc(te):'')}
 function ph(n,cls){var s=img(n);return '<span class="ph '+(cls||'')+(n.foto_fit==='contain'?' fit':'')+'"'+(n.foto_bg?' style="background:'+esc(n.foto_bg)+'"':'')+'>'+(s&&n.foto_fit==='contain'?'<img class="fitbg" src="'+esc(s)+'" alt="" aria-hidden="true" loading="lazy">':'')+(s?'<img src="'+esc(s)+'" alt="'+esc(n.foto_alt||'')+'" loading="lazy"'+(n.foto_pos?' style="object-position:'+esc(n.foto_pos)+'"':'')+'>':'')+(n.foto_mm!==false&&s?'<span class="wm">MIAMI MAGIC</span>':'')+'</span>'}
 
 /* ── filtrar ── */
@@ -1581,7 +1581,7 @@ function render(){
     lb.innerHTML='<article class="lead'+(XB?' hb':'')+'"><a href="'+href(lead)+'">'+ph(lead)+'</a><div><span class="eb">'+eb(lead)+'</span><h2><a href="'+href(lead)+'">'+esc(f.titulo)+'</a></h2><p>'+esc(f.bajada||'')+'</p>'
      +((f.toca&&f.toca.length)?'<div class="toca"><b>'+(L==='en'?'TAKE NOTE':'TOMA NOTA')+'</b><ul>'+f.toca.slice(0,3).map(function(x,i){return '<li><i>'+(i+1)+'</i><span>'+hn(x)+'</span></li>'}).join('')+'</ul></div>':'')
      +'<a class="lkl rd" href="'+href(lead)+'">'+(L==='en'?'KEEP READING':'SEGUIR LEYENDO')+' →</a>'+'<span class="meta">'+mins(lead)+' '+t('min')+((lead.fuentes&&lead.fuentes.length>1)?' · '+lead.fuentes.length+(L==='en'?' sources':' fuentes'):(lead.fuentes&&lead.fuentes[0])?' · '+(L==='en'?'Source: ':'Fuente: ')+esc(lead.fuentes[0].n):'')+'</span></div></article>'
-     +(XB?'<a class="xb'+(xky?'':' mi')+'" href="'+href(XB)+'">'+ph(XB)+'<span><span class="eb"><span class="lg'+(xky?' ky':'')+'">'+(xky?(L==='en'?'THE KEYS':'LOS CAYOS'):'MIAMI')+'</span></span><b>'+esc(F(XB).titulo)+'</b></span><span class="go">'+(L==='en'?'READ →':'LEER →')+'</span></a>':'');
+     +(XB?'<a class="xb'+(xky?'':' mi')+'" href="'+href(XB)+'">'+ph(XB)+'<span><span class="eb">'+(XB.ambos?'<span class="lg">MIAMI</span><span class="lg y">'+(L==='en'?' &amp; ':' Y ')+'</span><span class="lg ky">'+(L==='en'?'THE KEYS':'LOS CAYOS')+'</span>':'<span class="lg'+(xky?' ky':'')+'">'+(xky?(L==='en'?'THE KEYS':'LOS CAYOS'):'MIAMI')+'</span>')+'</span><b>'+esc(F(XB).titulo)+'</b></span><span class="go">'+(L==='en'?'READ →':'LEER →')+'</span></a>':'');
   } else lb.innerHTML='<div class="lead" style="grid-template-columns:1fr">'+empty(ST.hamaca?t('vacioH'):ST.muelle?t('vacioM'):ST.casa?t('vacioC'):'')+'</div>';
   var vk=(ST.hamaca?'h':ST.muelle?'m':ST.casa?'c':ST.ky?'k':ST.hi?'hi':ST.op?'op':ST.dp?'dp':ST.scope)+'|'+ST.tema;if(ST._vk!==vk){ST._vk=vk;ST.masN=8}
   document.getElementById('mas').innerHTML=rest.length?rest.slice(0,ST.masN).map(function(n){var f=F(n);return '<article class="card"><a href="'+href(n)+'">'+ph(n)+'</a><span class="eb">'+eb(n)+'</span><h4><a class="hl" href="'+href(n)+'">'+esc(f.titulo)+'</a></h4><span class="meta">'+mins(n)+' '+t('min')+'</span></article>'}).join(''):'';
@@ -1973,7 +1973,7 @@ document.getElementById('agDays').addEventListener('click',function(e){var b=e.t
 /* ── buscador ── */
 function sxNorm(x){return String(x||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/\[([^\]]+)\]\([^)]+\)/g,'$1')}
 function sxStem(w){return w.length>4?w.replace(/(es|s)$/,''):w}
-function sxSec(n){if(n.hamaca)return 'HAMACA MOOD';if(n.muelle)return L==='en'?'THE DOCK':'EL MUELLE';if(isCC(n))return 'CASA & COAST';return n.scope==='cayos'?(L==='en'?'THE KEYS':'LOS CAYOS'):'MIAMI'}
+function sxSec(n){if(n.hamaca)return 'HAMACA MOOD';if(n.muelle)return L==='en'?'THE DOCK':'EL MUELLE';if(isCC(n))return 'CASA & COAST';return n.scope==='cayos'?(L==='en'?'THE KEYS':'LOS CAYOS'):n.ambos?(L==='en'?'MIAMI & THE KEYS':'MIAMI Y LOS CAYOS'):'MIAMI'}
 function sxMark(tx,toks){var out=esc(tx);toks.forEach(function(k){if(k.length<3)return;var m=sxNorm(tx),re=[],i=0;while((i=m.indexOf(k,i))>-1){re.push(i);i+=k.length}if(!re.length)return;var o='',p=0;re.forEach(function(a){var e=a+k.length;while(e<tx.length&&/[a-záéíóúñü]/i.test(tx.charAt(e)))e++;if(a<p)return;o+=esc(tx.slice(p,a))+'<mark>'+esc(tx.slice(a,e))+'</mark>';p=e});out=o+esc(tx.slice(p));tx=null});return out}
 function sxRow(n,toks){var f=F(n);return '<a href="'+href(n)+'">'+(img(n)?'<img src="'+esc(img(n))+'" alt="" loading="lazy">':'<span></span>')+'<span><span class="eb">'+esc(sxSec(n))+(f.etiqueta?' · '+esc(f.etiqueta):'')+'</span><b>'+(toks&&toks.length?sxMark(f.titulo||'',toks.slice(0,1)):esc(f.titulo||''))+'</b></span></a>'}
 function sxRun(){
