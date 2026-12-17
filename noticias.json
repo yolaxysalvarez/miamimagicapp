@@ -1717,53 +1717,49 @@
       "foto_pie_en": "Clouds over a dock in the Florida Keys.",
       "fuentes": [
         {
-          "n": "Servicio Nacional de Meteorología · Pronóstico por zonas, Miami-Dade costero (16 dic, 1:22 a.m.)",
+          "n": "Servicio Nacional de Meteorología · Pronóstico por zonas, Miami-Dade costero (17 dic, 1:21 a.m.)",
           "u": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt"
         },
         {
-          "n": "Servicio Nacional de Meteorología · Discusión de Key West (16 dic, 11:32 a.m.)",
+          "n": "Servicio Nacional de Meteorología · Discusión de Key West (17 dic, 4:25 a.m.)",
           "u": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt"
         },
         {
-          "n": "Servicio Nacional de Meteorología · Aguas costeras de Deerfield Beach a Ocean Reef (16 dic, 2:36 a.m.)",
+          "n": "Servicio Nacional de Meteorología · Aguas costeras de Deerfield Beach a Ocean Reef (17 dic, 2:36 a.m.)",
           "u": "https://tgftp.ncep.noaa.gov/data/forecasts/marine/coastal/am/amz651.txt"
-        },
-        {
-          "n": "WSVN · Blog del tiempo (16 dic)",
-          "u": "https://wsvn.com/weather-blog/cooler-but-still-cloudy/"
         }
       ],
       "es": {
         "etiqueta": "EL TIEMPO",
-        "titulo": "El jueves vuelve la lluvia: casi 100 % en Miami",
-        "bajada": "El frente pasó, pero se quedó cerca: la humedad regresa con aguaceros, mar picado y corrientes de resaca.",
+        "titulo": "Jueves de lluvia en Miami y los Cayos, y otro frente el sábado",
+        "bajada": "Aguaceros casi seguros hasta la tarde; el fin de semana trae viento del noroeste y noches más frescas.",
         "toca": [
-          "Playas de Miami-Dade: riesgo alto de corrientes de resaca desde la tarde del miércoles hasta el final de la noche del jueves.",
-          "En el mar: aviso para embarcaciones pequeñas de Deerfield Beach a Ocean Reef hasta el jueves por la noche; la noche del miércoles las olas llegan a 6 a 9 pies, a veces a 11.",
-          "El fresco de verdad llega el fin de semana: el sábado por la noche la mínima baja a la mitad de los 50."
+          "Playas de Miami-Dade: riesgo alto de corrientes de resaca hasta el viernes por la noche.",
+          "En el mar: aviso para embarcaciones pequeñas de Deerfield Beach a Ocean Reef hasta el viernes por la noche; el viernes las olas llegan a 5 a 8 pies, a veces a 10.",
+          "El sábado por la noche la mínima en Miami baja a la mitad de los 50."
         ],
         "cuerpo": [
-          "La lluvia vuelve el jueves. Para la costa de Miami-Dade, la probabilidad es de casi 100 %, con aguaceros, posibles tormentas y una temperatura casi fija en la mitad de los 70, según el [pronóstico por zonas](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt) que el Servicio Nacional de Meteorología emitió en la madrugada del miércoles. Los primeros aguaceros pueden llegar después de la medianoche, y el jueves por la noche la probabilidad baja a 50 %.",
-          "El frente que trajo las tormentas del martes cruzó en la madrugada del miércoles, pero quedó detenido al sur, sobre el estrecho de Florida. Una perturbación que se forma a lo largo de ese frente vuelve a traer humedad a la zona, explicó la meteoróloga Erika Delgado en el [blog del tiempo de WSVN](https://wsvn.com/weather-blog/cooler-but-still-cloudy/). Por eso el miércoles se queda nublado, con máxima en la parte baja de los 70 y viento del norte de 15 a 20 mph.",
-          "En los Cayos, la pausa dura hasta la noche del miércoles. Desde entonces, los aguaceros ligeros a moderados son muy probables hasta el jueves, con 90 % de probabilidad en Key West y Marathon y máximas de 77 grados, según la [discusión del pronóstico](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt) de la oficina de Key West. El viernes la probabilidad en Miami baja a 40 %, y el fin de semana llega más fresco."
+          "La lluvia volvió en la madrugada del jueves y se queda casi todo el día. En la costa de Miami-Dade la probabilidad es de casi 100 %, con aguaceros, posibles tormentas y una temperatura casi fija en la mitad de los 70, según el [pronóstico por zonas](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt) que el Servicio Nacional de Meteorología emitió a la 1:21 a.m. Por la noche baja a 40 %, y el viernes queda en 50 %, con máximas en la parte alta de los 70.",
+          "En los Cayos, el radar mostró aguaceros ligeros a moderados toda la noche, y la lluvia sigue hasta la puesta de sol, con alguna tormenta aislada, explica la [discusión del pronóstico](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt) de las 4:25 a.m. de la oficina de Key West. La probabilidad es de 90 % en Key West y Marathon, con máximas de 77 grados. El Centro de Predicción del Tiempo pone a los Cayos en riesgo marginal, 1 de 4, de lluvia excesiva hasta la mañana del viernes. Después llega aire más seco, y la probabilidad baja a 20 %.",
+          "El frente que cruzó el miércoles está regresando hacia el norte, y por eso volvió la humedad. El sábado otro frente trae viento del noroeste de 15 a 20 mph a Miami. En el Atlántico, el viento del noroeste sube a 25 a 30 nudos el sábado por la tarde, y el domingo las olas llegan a 6 a 9 pies, según el [pronóstico para aguas costeras](https://tgftp.ncep.noaa.gov/data/forecasts/marine/coastal/am/amz651.txt)."
         ]
       },
       "en": {
         "etiqueta": "WEATHER",
-        "titulo": "Rain returns Thursday: near 100% in Miami",
-        "bajada": "The front passed but stalled nearby: moisture returns with showers, rough seas and rip currents.",
+        "titulo": "A rainy Thursday in Miami and the Keys, and another front Saturday",
+        "bajada": "Near-certain showers into the afternoon; the weekend brings northwest winds and cooler nights.",
         "toca": [
-          "Miami-Dade beaches: high rip current risk from Wednesday afternoon through late Thursday night.",
-          "On the water: small craft advisory from Deerfield Beach to Ocean Reef through Thursday evening; Wednesday night seas reach 6 to 9 feet, occasionally 11.",
-          "The real cool-down comes this weekend: Saturday night lows drop to the mid 50s."
+          "Miami-Dade beaches: high rip current risk through Friday evening.",
+          "On the water: small craft advisory from Deerfield Beach to Ocean Reef through Friday evening; Friday seas reach 5 to 8 feet, occasionally 10.",
+          "Saturday night the low in Miami drops to the mid 50s."
         ],
         "cuerpo": [
-          "Rain returns Thursday. For coastal Miami-Dade the chance is near 100%, with showers, possible thunderstorms and a near-steady temperature in the mid 70s, according to the [zone forecast](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt) the National Weather Service issued early Wednesday. The first showers may arrive after midnight, and Thursday night the chance drops to 50%.",
-          "The front that brought Tuesday's storms crossed early Wednesday but stalled to the south, over the Florida Straits. A disturbance forming along that front is pulling moisture back into the area, meteorologist Erika Delgado explained on [WSVN's weather blog](https://wsvn.com/weather-blog/cooler-but-still-cloudy/). That keeps Wednesday cloudy, with highs in the low 70s and north winds of 15 to 20 mph.",
-          "In the Keys, the lull lasts through Wednesday evening. From then on, light to moderate showers are very likely through Thursday, with a 90% chance in Key West and Marathon and highs of 77 degrees, according to the Key West office's [forecast discussion](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). On Friday Miami's chance drops to 40%, and the weekend turns cooler."
+          "Rain returned early Thursday and stays most of the day. On the Miami-Dade coast the chance is near 100%, with showers, possible thunderstorms and a near-steady temperature in the mid 70s, according to the [zone forecast](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt) the National Weather Service issued at 1:21 a.m. Tonight it drops to 40%, and Friday sits at 50%, with highs in the upper 70s.",
+          "In the Keys, radar showed light to moderate showers all night, and the rain continues until around sunset, with an isolated thunderstorm possible, the Key West office explains in its 4:25 a.m. [forecast discussion](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). The chance is 90% in Key West and Marathon, with highs of 77 degrees. The Weather Prediction Center puts the Keys at a marginal risk, 1 of 4, of excessive rainfall through Friday morning. Drier air follows, and the chance drops to 20%.",
+          "The front that crossed Wednesday is lifting back north, which is why the moisture returned. On Saturday another front brings northwest winds of 15 to 20 mph to Miami. On the Atlantic, northwest winds climb to 25 to 30 knots Saturday afternoon, and Sunday seas reach 6 to 9 feet, according to the [coastal waters forecast](https://tgftp.ncep.noaa.gov/data/forecasts/marine/coastal/am/amz651.txt)."
         ]
       },
-      "actualizada": "2026-12-16T13:15",
+      "actualizada": "2026-12-17T08:15",
       "ultima": 1
     },
     {
