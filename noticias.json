@@ -69,6 +69,161 @@
   "videos": [],
   "notas": [
     {
+      "id": "mia-falla-red-maletas-filas-viajes-fin-de-ano",
+      "scope": "miami",
+      "tema": "ciudad",
+      "destacada": false,
+      "fecha": "2026-12-18",
+      "publicada": "2026-12-18T19:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-airport-mia.jpg",
+      "fuentes": [
+        {
+          "n": "Aeropuerto Internacional de Miami · aviso en X (18 de diciembre)",
+          "u": "https://x.com/iflymia"
+        },
+        {
+          "n": "NBC 6 · filas en el mostrador de American",
+          "u": "https://www.nbcmiami.com/news/local/apparent-issue-checking-in-bags-at-american-airlines-counter-at-mia-its-a-pain/3902270/"
+        },
+        {
+          "n": "WSVN · falla en el sistema de equipaje",
+          "u": "https://wsvn.com/news/local/miami-dade/miami-international-airport-experiences-baggage-check-in-claim-system-outage/"
+        }
+      ],
+      "es": {
+        "etiqueta": "TU CIUDAD",
+        "titulo": "Falla de red en MIA: filas largas para chequear maletas",
+        "bajada": "Al arrancar los viajes de fin de año, el aeropuerto pide llegar con tiempo extra.",
+        "toca": [
+          "Si vuelas por MIA estos días, llega con tiempo de más y revisa el estado de tu vuelo con la aerolínea antes de salir.",
+          "En el aviso del aeropuerto no se reportaron retrasos de vuelos por la falla."
+        ],
+        "cuerpo": [
+          "Una falla de red golpeó el viernes por la tarde las operaciones del Aeropuerto Internacional de Miami, incluido el sistema que mueve las maletas. «Nuestros equipos están trabajando para que todo vuelva a funcionar lo antes posible», escribió el aeropuerto en su [aviso en X](https://x.com/iflymia), en el que pidió a los viajeros llegar con tiempo extra por las filas largas.",
+          "Lo peor se vio en la terminal de American Airlines. Según viajeros citados por [NBC 6](https://www.nbcmiami.com/news/local/apparent-issue-checking-in-bags-at-american-airlines-counter-at-mia-its-a-pain/3902270/), la única cinta de equipaje que funcionaba con normalidad era la de la Zona 5, y empleados de la aerolínea llevaban maletas a mano hasta allí. El aeropuerto atribuyó el problema a una falla de comunicación, y no se reportaron retrasos de vuelos por esa causa, de acuerdo con [WSVN](https://wsvn.com/news/local/miami-dade/miami-international-airport-experiences-baggage-check-in-claim-system-outage/).",
+          "La falla llegó justo cuando empieza la temporada alta de viajes de fin de año, la más cargada del calendario en MIA."
+        ]
+      },
+      "en": {
+        "etiqueta": "YOUR CITY",
+        "titulo": "Network outage at MIA: long lines to check bags",
+        "bajada": "As year-end travel kicks off, the airport asks passengers to allow extra time.",
+        "toca": [
+          "If you’re flying out of MIA these days, arrive early and check your flight status with your airline before you leave home.",
+          "The airport’s advisory reported no flight delays from the outage."
+        ],
+        "cuerpo": [
+          "A network outage hit Miami International Airport’s operations Friday afternoon, including the system that moves checked bags. “Our teams are on it, working to get everything back up and running as quickly as possible,” the airport wrote in its [advisory on X](https://x.com/iflymia), asking travelers to allow extra time for long lines.",
+          "The worst of it was at the American Airlines terminal. According to travelers quoted by [NBC 6](https://www.nbcmiami.com/news/local/apparent-issue-checking-in-bags-at-american-airlines-counter-at-mia-its-a-pain/3902270/), the only baggage belt working normally was in Zone 5, and airline staff carried bags there by hand. The airport blamed a communication failure, and no flight delays were reported from it, according to [WSVN](https://wsvn.com/news/local/miami-dade/miami-international-airport-experiences-baggage-check-in-claim-system-outage/).",
+          "The outage came just as the year-end travel season begins, the busiest stretch of MIA’s calendar."
+        ]
+      },
+      "vence": "2026-12-21",
+      "ultima": 1
+    },
+    {
+      "id": "doral-287g-ice-concejo-no-actua",
+      "scope": "miami",
+      "tema": "ciudad",
+      "destacada": false,
+      "fecha": "2026-12-18",
+      "publicada": "2026-12-18T19:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-doral-avion-palmas.jpg",
+      "fuentes": [
+        {
+          "n": "WLRN · Doral aplaza la decisión (18 de diciembre)",
+          "u": "https://www.wlrn.org/government-politics/2026-12-18/doral-ice-immigration-287g-vote"
+        },
+        {
+          "n": "Miami New Times · la advertencia del fiscal general",
+          "u": "https://www.miaminewtimes.com/news/florida-law-doral-ice-deal-immigration-40598918/"
+        },
+        {
+          "n": "Florida Politics · protesta en Doral (17 de diciembre)",
+          "u": "https://floridapolitics.com/archives/838465-protesters-to-return-to-doral-city-hall-as-council-takes-up-ice-agreement/"
+        },
+        {
+          "n": "CiberCuba · ningún agente entrenado aún",
+          "u": "https://en.cibercuba.com/noticias/2026-11-19-u1-e135253-s27061-nid346163-fiscal-general-florida-responde-doral-romper-acuerdo"
+        }
+      ],
+      "es": {
+        "etiqueta": "DORAL",
+        "titulo": "Doral deja en pie, por ahora, su acuerdo con ICE",
+        "bajada": "El concejo votó 3 a 2 no tomar acción sobre el acuerdo 287(g), pese a meses de reclamos de vecinos.",
+        "toca": [
+          "El acuerdo 287(g) permite que agentes locales, entrenados por el gobierno federal, cumplan algunas funciones de inmigración.",
+          "Según CiberCuba, Doral reconoce que ninguno de sus agentes ha recibido aún ese entrenamiento."
+        ],
+        "cuerpo": [
+          "El concejo de Doral votó el viernes 3 a 2 no tomar ninguna acción sobre el acuerdo 287(g) que la ciudad tiene con ICE, así que el pacto sigue vigente, al menos por ahora, [informó WLRN](https://www.wlrn.org/government-politics/2026-12-18/doral-ice-immigration-287g-vote). Votaron en contra los concejales Maureen Porras y Rafael Pineyro. Antes de la sesión, vecinos y organizaciones como la Coalición de Inmigrantes de Florida volvieron a pedir en una rueda de prensa que la ciudad saliera del programa.",
+          "El debate llevaba meses frenado. En noviembre, la oficina del fiscal general de Florida advirtió a Doral que romper el acuerdo sin justificación suficiente podría verse como una política santuario prohibida por ley estatal, [según Miami New Times](https://www.miaminewtimes.com/news/florida-law-doral-ice-deal-immigration-40598918/). Más tarde, la misma oficina aclaró que la ley no obliga de forma explícita a las ciudades a firmar estos acuerdos, [recogió Florida Politics](https://floridapolitics.com/archives/838465-protesters-to-return-to-doral-city-hall-as-council-takes-up-ice-agreement/)."
+        ]
+      },
+      "en": {
+        "etiqueta": "DORAL",
+        "titulo": "Doral keeps its ICE agreement in place, for now",
+        "bajada": "The council voted 3-2 to take no action on the 287(g) agreement despite months of protests from residents.",
+        "toca": [
+          "A 287(g) agreement lets local officers, trained by the federal government, carry out some immigration functions.",
+          "According to CiberCuba, Doral acknowledges none of its officers has received that training yet."
+        ],
+        "cuerpo": [
+          "Doral’s council voted 3-2 Friday to take no action on the city’s 287(g) agreement with ICE, so the pact stays in force, at least for now, [WLRN reported](https://www.wlrn.org/government-politics/2026-12-18/doral-ice-immigration-287g-vote). Council members Maureen Porras and Rafael Pineyro voted no. Before the meeting, residents and groups such as the Florida Immigrant Coalition again called at a news conference for the city to leave the program.",
+          "The debate had been stalled for months. In November, the Florida attorney general’s office warned Doral that walking away from the agreement without sufficient justification could be seen as a sanctuary policy banned by state law, [according to Miami New Times](https://www.miaminewtimes.com/news/florida-law-doral-ice-deal-immigration-40598918/). The same office later clarified that the law does not explicitly require cities to sign these agreements, [Florida Politics reported](https://floridapolitics.com/archives/838465-protesters-to-return-to-doral-city-hall-as-council-takes-up-ice-agreement/)."
+        ]
+      },
+      "ultima": 4
+    },
+    {
+      "id": "seven-mile-bridge-run-2027-inscripciones",
+      "scope": "cayos",
+      "tema": "eventos",
+      "destacada": false,
+      "fecha": "2026-12-18",
+      "publicada": "2026-12-18T19:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-keys-seven-mile-bridge-aereo.jpg",
+      "fuentes": [
+        {
+          "n": "Keys Weekly · fechas de inscripción de la carrera (18 de diciembre)",
+          "u": "https://keysweekly.com/42/register-to-beat-the-bus-7-mile-bridge-run-signups-start-in-january/"
+        }
+      ],
+      "es": {
+        "etiqueta": "INSCRIPCIONES",
+        "titulo": "La carrera del Seven Mile Bridge ya tiene fecha: 3 de abril",
+        "bajada": "Las inscripciones abren en enero y febrero, y los 1,500 cupos suelen agotarse en minutos.",
+        "toca": [
+          "Residentes del condado Monroe: jueves 28 de enero, desde las 6 a.m.",
+          "Público general: martes 2 de febrero, desde las 6 a.m.",
+          "Solo en línea. Para recoger el número hay que mostrar una identificación con foto y la misma dirección del registro."
+        ],
+        "cuerpo": [
+          "La 46.ª carrera del Seven Mile Bridge será el sábado 3 de abril de 2027 y, como el año pasado, irá de oeste a este por el puente de Marathon, [anunció Keys Weekly](https://keysweekly.com/42/register-to-beat-the-bus-7-mile-bridge-run-signups-start-in-january/). El campo tiene 1,500 cupos y la inscripción es solo en línea.",
+          "Los vecinos de los Cayos tienen ventaja: pueden inscribirse antes, con una dirección del condado Monroe que coincida con su identificación. Si no consiguen cupo ese día, pueden intentarlo de nuevo cuando abra para todos."
+        ]
+      },
+      "en": {
+        "etiqueta": "REGISTRATION",
+        "titulo": "The Seven Mile Bridge Run has a date: April 3",
+        "bajada": "Registration opens in January and February, and the 1,500 spots usually sell out in minutes.",
+        "toca": [
+          "Monroe County residents: Thursday, January 28, from 6 a.m.",
+          "General public: Tuesday, February 2, from 6 a.m.",
+          "Online only. To pick up your bib you must show a photo ID with the same address you registered with."
+        ],
+        "cuerpo": [
+          "The 46th Seven Mile Bridge Run will be Saturday, April 3, 2027, and like last year it will run west to east across the Marathon bridge, [Keys Weekly announced](https://keysweekly.com/42/register-to-beat-the-bus-7-mile-bridge-run-signups-start-in-january/). The field is capped at 1,500 runners and registration is online only.",
+          "Keys residents get a head start: they can register early with a Monroe County address that matches their ID. If they miss out that day, they can try again when registration opens to everyone."
+        ]
+      },
+      "vence": "2027-02-03",
+      "ultima": 6
+    },
+    {
       "id": "helada-1894-azahares-tren-flagler-miami",
       "scope": "miami",
       "tema": "historia",
@@ -319,6 +474,54 @@
       }
     },
     {
+      "id": "kwanzaa-kinara-bayview-park-key-west-30-diciembre",
+      "scope": "cayos",
+      "tema": "eventos",
+      "destacada": false,
+      "fecha": "2026-12-18",
+      "publicada": "2026-12-18T20:05:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-keys-kw-atardecer-naranja.jpg",
+      "foto_alt": "Atardecer sobre el mar en Key West",
+      "foto_pie": "Atardecer en Key West.",
+      "foto_pie_en": "Sunset in Key West.",
+      "fuentes": [
+        {
+          "n": "Keys Weekly · Key West dedicará su kinara en Bayview Park (18 de diciembre)",
+          "u": "https://keysweekly.com/42/kwanzaa-in-key-west-community-to-dedicate-kinara-at-bayview-park-on-dec-30/"
+        }
+      ],
+      "es": {
+        "etiqueta": "KEY WEST",
+        "titulo": "Una kinara se suma al árbol y la menorá de Bayview Park",
+        "bajada": "Key West dedica el 30 de diciembre su nuevo candelabro de Kwanzaa, en el año en que la celebración cumple 60.",
+        "toca": [
+          "Miércoles 30 de diciembre, 6:00 p.m., en Bayview Park, Key West.",
+          "Entrada libre: es una ceremonia comunitaria."
+        ],
+        "cuerpo": [
+          "Bayview Park, donde cada diciembre se levantan el árbol de Navidad de la ciudad y la menorá, tendrá también una kinara, el candelabro de siete brazos que representa los siete principios de Kwanzaa. La dedicación será el miércoles 30 de diciembre a las 6 de la tarde, con el encendido de la quinta vela, la de Nia, que significa propósito, [anunció Keys Weekly](https://keysweekly.com/42/kwanzaa-in-key-west-community-to-dedicate-kinara-at-bayview-park-on-dec-30/) a partir de un comunicado del grupo R.O.S.E.",
+          "Kwanzaa se celebra del 26 de diciembre al 1 de enero, una vela por día, y este año cumple 60 años. Para los organizadores, la kinara completa la imagen de unas fiestas que en Key West ya se viven en plural."
+        ]
+      },
+      "en": {
+        "etiqueta": "KEY WEST",
+        "titulo": "A kinara joins the tree and menorah at Bayview Park",
+        "bajada": "Key West dedicates its new Kwanzaa candleholder on December 30, the year the celebration turns 60.",
+        "toca": [
+          "Wednesday, December 30, 6:00 p.m., at Bayview Park, Key West.",
+          "Free: it is a community ceremony."
+        ],
+        "cuerpo": [
+          "Bayview Park, where the city’s Christmas tree and menorah go up every December, will also have a kinara, the seven-branched candleholder that represents the seven principles of Kwanzaa. The dedication is Wednesday, December 30, at 6 p.m., with the lighting of the fifth candle, Nia, meaning purpose, [Keys Weekly announced](https://keysweekly.com/42/kwanzaa-in-key-west-community-to-dedicate-kinara-at-bayview-park-on-dec-30/), citing a press release from the group R.O.S.E.",
+          "Kwanzaa runs from December 26 to January 1, one candle a day, and turns 60 this year. For the organizers, the kinara completes the picture of a holiday season Key West already celebrates in the plural."
+        ]
+      },
+      "vence": "2026-12-31",
+      "ultima": 7,
+      "foto_pos": "50% 22%"
+    },
+    {
       "id": "erika-ender-aprender-el-exito-libro-miami",
       "scope": "miami",
       "tema": "cultura",
@@ -514,7 +717,7 @@
           "- Latitudes, Sunset Key: sea bass, grilled steak and scallops, 5 to 10 p.m."
         ]
       },
-      "ultima": 1,
+      "ultima": 8,
       "ambos": true
     },
     {
@@ -615,7 +818,7 @@
           "In Key West, the big holiday meal is served on Christmas Day. On the 25th, [Latitudes](https://www.opalcollection.com/christmas-new-years-in-key-west/) on Sunset Key opens noon to 9 p.m.; [Flagler's](https://casamarinaresort.com/event-calendar/christmas-in-key-west/) at Casa Marina sets out its oceanfront Christmas buffet from noon to 4 p.m., and The Capitana serves brunch 10 a.m. to 2 p.m."
         ]
       },
-      "ultima": 2,
+      "ultima": 9,
       "ambos": true
     },
     {
@@ -634,6 +837,10 @@
       "foto_pie": "La grada Leo Messi, en el estadio de Inter Miami. Foto: Miami Magic.",
       "foto_pie_en": "The Leo Messi stand at Inter Miami’s stadium. Photo: Miami Magic.",
       "fuentes": [
+        {
+          "n": "ESPN · La corte niega la apelación de la NCAA (18 de diciembre)",
+          "u": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing"
+        },
         {
           "n": "ESPN · Messi, MVP por tercer año",
           "u": "https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp"
@@ -659,6 +866,7 @@
         ],
         "cuerpo": [
           "Por primera vez, la Universidad de Miami juega en casa una primera ronda del College Football Playoff, según el propio programa, citado por [TicketNews](https://www.ticketnews.com/2026/12/miami-texas-tech-cfp-tickets-hard-rock-stadium-december-2026/). Los Hurricanes, séptimos de la llave con 11-2, reciben a Texas Tech, décimo, el sábado 19 a las 7:30 p.m. en el Hard Rock Stadium, con transmisión de TNT, [precisó Sports Illustrated](https://www.si.com/betting/texas-tech-vs-miami-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-2026). Llegan después de perder la final de la ACC por 34-31 ante Wake Forest.",
+          "Texas Tech llega con su quarterback Thomas Castellanos habilitado a última hora. Un juez de Lubbock le dio el jueves una orden temporal para jugar; la NCAA apeló de emergencia y el viernes la Corte de Apelaciones del Séptimo Distrito de Texas rechazó su pedido, [informó ESPN](https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing). El miércoles, el College Football Playoff había advertido que Texas Tech perdería el partido si alineaba a un jugador inelegible.",
           "Leo Messi, por su parte, ya no compite hasta febrero, pero sigue sumando. Ganó el premio al Jugador Más Valioso de la MLS por tercer año seguido, algo que nadie había logrado, con el 79.11% de los votos, tras 26 goles y 17 asistencias en 31 partidos, [informó ESPN](https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp). Inter Miami terminó segundo del Este, cayó en la primera ronda de los playoffs y jugará la Concacaf Champions Cup.",
           "Panthers y Dolphins necesitan buen fin de semana. Los Panthers perdieron 4-3 en Filadelfia y otra vez 4-3 en Boston, y reciben a Calgary el sábado a la 1:00 p.m. Los Dolphins cayeron 29-23 ante los Bears y visitan Green Bay el domingo. El HEAT, que perdió en Memphis, vuelve al Kaseya Center el viernes ante los Clippers."
         ]
@@ -675,11 +883,13 @@
         ],
         "cuerpo": [
           "For the first time, the University of Miami hosts a College Football Playoff first-round game, the program said, as cited by [TicketNews](https://www.ticketnews.com/2026/12/miami-texas-tech-cfp-tickets-hard-rock-stadium-december-2026/). The Hurricanes, the No. 7 seed at 11-2, host No. 10 Texas Tech on Saturday, Dec. 19, at 7:30 p.m. at Hard Rock Stadium, on TNT, [Sports Illustrated](https://www.si.com/betting/texas-tech-vs-miami-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-2026) noted. They come in after losing the ACC title game 34-31 to Wake Forest.",
+          "Texas Tech arrives with quarterback Thomas Castellanos cleared at the last minute. A Lubbock judge granted him a temporary restraining order Thursday; the NCAA filed an emergency appeal, and on Friday Texas’ Seventh Court of Appeals denied it, [ESPN reported](https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing). On Wednesday the College Football Playoff had warned that Texas Tech would forfeit if it played an ineligible player.",
           "Leo Messi, meanwhile, won’t play again until February, but keeps adding up. He won MLS Most Valuable Player for a third straight year, something no one had done, with 79.11% of the vote after 26 goals and 17 assists in 31 games, [ESPN reported](https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp). Inter Miami finished second in the East, fell in the first round of the playoffs and will play in the Concacaf Champions Cup.",
           "The Panthers and Dolphins need a good weekend. The Panthers lost 4-3 in Philadelphia and 4-3 again in Boston, and host Calgary on Saturday at 1 p.m. The Dolphins fell 29-23 to the Bears and visit Green Bay on Sunday. The HEAT, beaten in Memphis, returns to Kaseya Center on Friday against the Clippers."
         ]
       },
-      "vence": "2026-12-20"
+      "vence": "2026-12-20",
+      "actualizada": "2026-12-18T19:45:00-05:00"
     },
     {
       "id": "santuario-marino-cayos-consejo-asesor-convocatoria-2027",
@@ -737,7 +947,7 @@
         ]
       },
       "vence": "2027-01-29",
-      "ultima": 11
+      "ultima": 15
     },
     {
       "id": "g20-dron-doral-servicio-secreto-investiga",
@@ -790,7 +1000,7 @@
           "There is no word on who was flying it or whether charges will follow. The agency reminded drone operators and pilots that they must follow the FAA’s temporary flight restrictions, which were still in effect in Doral after the summit, according to [CBS News Miami](https://www.cbsnews.com/miami/news/secret-service-unauthorized-drone-trump-national-doral-g20-summit-investigation/)."
         ]
       },
-      "ultima": 5
+      "ultima": 10
     },
     {
       "id": "tesla-cybercab-beachwalk-miami-beach-geocerca",
@@ -839,7 +1049,7 @@
           "“This could’ve been tragic. Someone could’ve gotten struck by this vehicle,” police spokesman Christopher Bess said, adding that the city asked Tesla for a geofence so the car’s software excludes the Beachwalk. Tesla has been cooperative, according to Bess."
         ]
       },
-      "ultima": 10
+      "ultima": 14
     },
     {
       "id": "cuba-combustible-estados-unidos-mayor-proveedor",
@@ -892,7 +1102,7 @@
           "The opening is a blockade exemption that allows sales to the island’s private businesses. Through that channel, U.S. traders shipped more than $230 million in fuel through August, according to figures cited by [OilPrice.com](https://oilprice.com/Energy/Energy-General/Cubas-Energy-Crisis-Turns-Into-a-Goldmine-for-US-Fuel-Exporters.html), which also reports the objection of Cuba’s deputy foreign trade minister, Carlos Luis Méndez: for Havana, depending on that fuel is “completely unacceptable.”"
         ]
       },
-      "ultima": 12
+      "ultima": 16
     },
     {
       "id": "visit-florida-keys-kara-franker-visit-lauderdale",
@@ -941,7 +1151,7 @@
           "She leaves with numbers on the rise: about 3 million hotel room nights sold, up 4.4% from 2025, and about $1.1 billion in room revenue. “Most of all, I am proud of what tourism gives back,” she said. Board chair Diane Schmidt said a succession plan is in place and hopes to post the job before the holidays, with a national search."
         ]
       },
-      "ultima": 13
+      "ultima": 17
     },
     {
       "id": "camp-wesumkee-scout-key-parque-camping",
@@ -992,7 +1202,7 @@
           "The idea is to tear down what remains and build a park with a picnic area, playground, sand volleyball, a bunkhouse, showers and 16 RV sites, paid for with tourist tax money and keeping the name. The Girl Scouts would get some exclusive weekends each year. Commissioner Michelle Lincoln stressed this is not about taking the site away, and a resident asked that nothing be signed until the title history is cleared up. The work could take two to three years."
         ]
       },
-      "ultima": 18
+      "ultima": 22
     },
     {
       "id": "key-west-diesel-plant-bahama-village-museo",
@@ -1041,7 +1251,7 @@
           "It will not be cheap. Just stabilizing the building and making it watertight would cost $6 million to $7 million, and turning it into a working space, $10 million to $15 million, according to city estimates. “It’s a multi-million, multi-year project,” Kaufman said, hoping the matter returns to the commission in February."
         ]
       },
-      "ultima": 17
+      "ultima": 21
     },
     {
       "id": "monroe-prioridades-tallahassee-2027-agua-card-sound",
@@ -1092,7 +1302,7 @@
           "The list also reaches the wallets of people who live in the Keys: capping Citizens wind premium increases at 10% a year, raising its coverage limit and dropping mandatory flood insurance outside flood zones. The county also seeks money for affordable housing, local control over e-bike safety and protection of its growth rules as an Area of Critical State Concern."
         ]
       },
-      "ultima": 19
+      "ultima": 23
     },
     {
       "id": "mia-veto-levine-cava-terminal-jets-privados-hotel",
@@ -1201,7 +1411,7 @@
           "Tuesday afternoon, Secret Service agents brought a van full of guests for lunch, and Barreat hopes they return. A few doors down, No Boundaries Sport did better: delegations rented bikes and shopped, according to owner Nicola Stasi."
         ]
       },
-      "ultima": 8
+      "ultima": 12
     },
     {
       "id": "card-sound-bridge-paradas-filmacion-jueves-17",
@@ -1248,8 +1458,7 @@
           "Anyone heading to Key Largo on Card Sound Road on Thursday the 17th will find 3- to 5-minute holds on the bridge between 3:00 and 6:30 p.m. while a crew films a TV commercial. The notice comes from the Monroe County Tourist Development Council, [the Keys Citizen reports](https://www.keysnews.com/flkeysfreepress/news/upper_keys/delays-on-card-sound-bridge-expected-thursday/article_d2e40389-2741-40ed-8c4e-b85a075b4544.html). The alternative between Florida City and Key Largo is U.S. 1."
         ]
       },
-      "vence": "2026-12-18",
-      "ultima": 6
+      "vence": "2026-12-17"
     },
     {
       "id": "marathon-santa-caravana-nochebuena-ruta-2026",
@@ -1297,7 +1506,7 @@
         ]
       },
       "vence": "2026-12-25",
-      "ultima": 16
+      "ultima": 20
     },
     {
       "id": "key-west-dia-memoria-personas-sin-hogar-18-diciembre",
@@ -1345,7 +1554,7 @@
         ]
       },
       "vence": "2026-12-19",
-      "ultima": 15
+      "ultima": 19
     },
     {
       "id": "alligator-alcatraz-informe-ossoff-denuncias-abusos",
@@ -1386,7 +1595,7 @@
           "The allegations fall into 9 categories, including punishment in a cage-like structure known as «the box», physical and verbal abuse, denial of medical care, pressure to sign self-deportation papers and lack of clean water and food. The report says DHS and ICE did not respond to a March letter from the senator. Ossoff calls for further investigation and reforms in Congress."
         ]
       },
-      "ultima": 14
+      "ultima": 18
     },
     {
       "id": "heat-cae-memphis-113-106-clippers-viernes",
@@ -1458,6 +1667,10 @@
       "foto_pie_en": "«Libertad» (freedom), written on a street in Cuba in front of a colonial building. Photo: Miami Magic.",
       "fuentes": [
         {
+          "n": "Extra · Prisoners Defenders confirma 33 excarcelados (17 de diciembre)",
+          "u": "https://www.extra.ec/noticia/mundo/indulto-cuba-33-709-beneficiarios-han-sido-excarcelados-171211.html"
+        },
+        {
           "n": "14ymedio · las primeras excarcelaciones",
           "u": "https://www.14ymedio.com/cuba/regimen-cubano-anuncia-excarcelacion-709_1_1134551.html"
         },
@@ -1489,12 +1702,13 @@
       "es": {
         "etiqueta": "CUBA",
         "titulo": "Cuba empieza a soltar presos, y entre ellos hay manifestantes del 11J",
-        "bajada": "El gobierno sigue sin publicar la lista de los 709 indultados; las organizaciones van contando nombres.",
+        "bajada": "Prisoners Defenders confirma 33 presos políticos fuera de prisión; el gobierno sigue sin publicar la lista de los 709.",
         "toca": [
           "La lista oficial no existe: los nombres los confirman familias y organizaciones independientes.",
           "Es el 3.er indulto del año: 51 presos en marzo, 2,010 en abril y ahora 709, según el conteo de IPS Cuba."
         ],
         "cuerpo": [
+          "Para el jueves 17, la organización Prisoners Defenders confirmaba 33 presos políticos excarcelados gracias al indulto, aunque advertía que su situación penal todavía no se ha borrado y que siguen expuestos a restricciones, [recogió Extra](https://www.extra.ec/noticia/mundo/indulto-cuba-33-709-beneficiarios-han-sido-excarcelados-171211.html). Es una fracción pequeña de los 1,360 presos políticos que la misma organización contaba en Cuba al cierre de noviembre.",
           "Las puertas de las cárceles cubanas empezaron a abrirse la misma noche del anuncio. Radio Televisión Martí confirmó las primeras salidas de presos por motivos políticos, la organización Cubalex sumó otros nombres, y la mayoría de los primeros liberados habían sido condenados por las protestas del 11 de julio de 2021, [informó 14ymedio](https://www.14ymedio.com/cuba/regimen-cubano-anuncia-excarcelacion-709_1_1134551.html). Para el miércoles, una organización que monitorea las prisiones contaba al menos 11 presos por motivos políticos entre los indultados, aunque la mayoría cumplía condena por delitos comunes, [según AP](https://www.chron.com/news/world/article/organizaci-n-reporta-al-menos-11-presos-por-22584320.php).",
           "El gobierno había anunciado el indulto de 709 presos con motivo de la Navidad la noche del martes 15 en una nota oficial que, [según AP](https://www.chron.com/news/world/article/el-gobierno-cubano-informa-que-indultar-a-709-22583092.php), dice que la decisión se le comunicó a la Santa Sede, en el marco de su relación con el papa León XIV. El texto no dijo quiénes eran ni cuándo saldrían, y el gobierno, que no reconoce que haya presos políticos, sigue sin publicar la lista.",
           "Para escogerlos, el gobierno afirma que tuvo en cuenta la conducta en prisión, haber cumplido buena parte de la condena, el estado de salud y el tipo de delito. Es el tercer proceso de excarcelaciones del año, y con este suman 2,770 los indultados en 2026, [calcula IPS Cuba](https://www.ipscuba.net/archivo-ips-cuba/gobierno-cubano-anuncia-tercer-indulto-de-2026/).",
@@ -1505,12 +1719,13 @@
       "en": {
         "etiqueta": "CUBA",
         "titulo": "Cuba starts releasing prisoners, including July 11 protesters",
-        "bajada": "The government still has not published the list of 709 pardoned; groups are counting names.",
+        "bajada": "Prisoners Defenders confirms 33 political prisoners released; the government still has not published the list of 709.",
         "toca": [
           "There is no official list: names are being confirmed by families and independent groups.",
           "It is the year’s third pardon: 51 prisoners in March, 2,010 in April and now 709, by IPS Cuba’s count."
         ],
         "cuerpo": [
+          "By Thursday the 17th, the group Prisoners Defenders confirmed 33 political prisoners released under the pardon, while warning that their criminal records have not been cleared and they remain exposed to restrictions, [Extra reported](https://www.extra.ec/noticia/mundo/indulto-cuba-33-709-beneficiarios-han-sido-excarcelados-171211.html). That is a small fraction of the 1,360 political prisoners the same group counted in Cuba at the end of November.",
           "Cuban prison gates began opening the same night as the announcement. Radio Televisión Martí confirmed the first releases of prisoners held for political reasons, the group Cubalex added more names, and most of the first released had been convicted over the July 11, 2021, protests, [14ymedio reported](https://www.14ymedio.com/cuba/regimen-cubano-anuncia-excarcelacion-709_1_1134551.html). By Wednesday, a group that monitors prisons counted at least 11 prisoners held for political reasons among those pardoned, though most were serving time for common crimes, [according to AP](https://www.chron.com/news/world/article/organizaci-n-reporta-al-menos-11-presos-por-22584320.php).",
           "Cuba's government had announced the pardon of 709 prisoners for Christmas Tuesday night, Dec. 15, in an official note that, [according to AP](https://www.chron.com/news/world/article/el-gobierno-cubano-informa-que-indultar-a-709-22583092.php), says the decision was conveyed to the Holy See as part of its relationship with Pope Leo XIV. The text did not say who they were or when they would be released, and the government, which does not acknowledge holding political prisoners, has still not published a list.",
           "The government says it weighed conduct in prison, having served much of the sentence, health and the type of offense. It is the third release process of the year, bringing 2026 pardons to 2,770, [IPS Cuba calculates](https://www.ipscuba.net/archivo-ips-cuba/gobierno-cubano-anuncia-tercer-indulto-de-2026/).",
@@ -1518,8 +1733,8 @@
           "That same Tuesday, 2 U.S. officials confirmed to [CBS News](https://www.cbsnews.com/miami/news/u-s-troops-guantanamo-bay-training-cuba/) that the Pentagon plans to send hundreds of troops to train at the Guantánamo base in the coming weeks. According to those reports, no military operation has been ordered."
         ]
       },
-      "actualizada": "2026-12-17T11:30:00-05:00",
-      "ultima": 4
+      "actualizada": "2026-12-18T19:45:00-05:00",
+      "ultima": 5
     },
     {
       "id": "bocelli-canta-lideres-g20-mar-a-lago",
@@ -1587,7 +1802,7 @@
       "foto_pie": "Andrea Bocelli en concierto en el sur de Florida, en el FLA Live Arena de Sunrise, el 14 de febrero de 2023. Foto: Miami Magic.",
       "foto_pie_en": "Andrea Bocelli in concert in South Florida, at FLA Live Arena in Sunrise, on Feb. 14, 2023. Photo: Miami Magic.",
       "foto_pos": "50% 45%",
-      "ultima": 20
+      "ultima": 24
     },
     {
       "id": "g20-cena-trump-xi-doral-chips-china",
@@ -1644,7 +1859,7 @@
           "What the summit left behind is in [The G20 closes in Doral with a declaration, but without Brazil](/noticias/g20-doral-cierra-declaracion-sin-brasil)."
         ]
       },
-      "ultima": 21
+      "ultima": 25
     },
     {
       "id": "g20-doral-cierra-declaracion-sin-brasil",
@@ -1710,7 +1925,7 @@
         ]
       },
       "actualizada": "2026-12-16T11:30",
-      "ultima": 22
+      "ultima": 26
     },
     {
       "id": "g20-doral-declaracion-ruta-trump-caucaso-asia-central",
@@ -1763,7 +1978,7 @@
           "That afternoon brought more sessions and Trump's final news conference, and in the evening his dinner with Chinese President Xi Jinping, told in [this story](/noticias/g20-cena-trump-xi-doral-chips-china). Street changes in Doral are in [the summit guide](/noticias/g20-doral-lo-que-cambia-en-la-ciudad)."
         ]
       },
-      "ultima": 23
+      "ultima": 27
     },
     {
       "id": "g20-vizcaya-conyuges-lideres-almuerzo",
@@ -1813,7 +2028,7 @@
         ]
       },
       "foto_pos": "50% 15%",
-      "ultima": 25
+      "ultima": 29
     },
     {
       "id": "vizcaya-sede-de-lideres-reagan-papa-reina-cumbre-americas-g20",
@@ -1886,7 +2101,7 @@
           "Thirty-two years later, the G20 came up the entrance drive again. Vizcaya itself, which opened as a public museum in 1953, [keeps each of those visits in its history](https://vizcaya.org/vizcaya-through-the-years/), and anyone who wants to tour it has the full guide in [Vizcaya, the villa Miami inherited](/noticias/vizcaya-villa-que-miami-heredo)."
         ]
       },
-      "ultima": 24
+      "ultima": 28
     },
     {
       "id": "fpl-isaias-cargo-aprobado-factura-enero",
@@ -1951,7 +2166,7 @@
           "When the first bill of the year arrives, it's worth setting it next to December's: that way you can see, line by line, how the account came out."
         ]
       },
-      "ultima": 28
+      "ultima": 32
     },
     {
       "id": "devoluciones-regalos-navidad-plazos-estafas",
@@ -2032,7 +2247,7 @@
           "The receipt, on paper or in your inbox, is still January's best ally. Kept with the gift box, it makes the return much simpler."
         ]
       },
-      "ultima": 29
+      "ultima": 33
     },
     {
       "id": "solsticio-invierno-2026-miami-tardes-mas-largas",
@@ -2100,7 +2315,7 @@
         ]
       },
       "hm": 1,
-      "ultima": 30
+      "ultima": 34
     },
     {
       "id": "nochebuena-miami-lechon-caja-china-historia",
@@ -2180,7 +2395,7 @@
           "This year, December's full moon, a supermoon [according to Popular Science](https://www.popsci.com/science/skygazing-guide-december-2026/), arrives Wednesday the 23rd at 8:28 p.m. On the night of the 24th it rises at 6:27 p.m., still 99% lit, [according to the U.S. Naval Observatory](https://aa.usno.navy.mil/data/RS_OneDay), just as many families sit down to eat. A nearly full moon over the city to go with the smell of roast pork and conversations in no hurry to end."
         ]
       },
-      "ultima": 32
+      "ultima": 36
     },
     {
       "id": "conteo-navideno-aves-miami-cayos-christmas-bird-count",
@@ -2279,7 +2494,7 @@
           "With December's cool mornings, all it takes is heading out early and looking up to discover how many birds spend the winter with us."
         ]
       },
-      "ultima": 33
+      "ultima": 37
     },
     {
       "id": "velero-seven-mile-bridge-apagon-keys-energy",
@@ -2366,7 +2581,7 @@
       },
       "actualizada": "2026-12-15T09:05:00-05:00",
       "arriba": 1,
-      "ultima": 31
+      "ultima": 35
     },
     {
       "id": "el-muelle-agua-despues-del-frente-desfiles-19-diciembre",
@@ -2539,7 +2754,7 @@
       },
       "foto_pos": "50% 55%",
       "actualizada": "2026-12-15T07:30:00-05:00",
-      "ultima": 26
+      "ultima": 30
     },
     {
       "id": "portmiami-791-millones-seis-muelles-cruceros",
@@ -2601,7 +2816,7 @@
         ]
       },
       "foto_pos": "50% 60%",
-      "ultima": 34
+      "ultima": 38
     },
     {
       "id": "bomberos-miami-beach-transfusiones-de-sangre",
@@ -2843,7 +3058,7 @@
           "A rate cut doesn't mean every bill drops by the same amount: the final price depends on coverage, deductible and the home. The thing to do is check the renewal against last year's."
         ]
       },
-      "ultima": 35
+      "ultima": 39
     },
     {
       "id": "cartelera-semana-15-21-diciembre-luces-botes-solsticio",
@@ -3102,50 +3317,49 @@
       "foto_pie_en": "Clouds over a dock in the Florida Keys.",
       "fuentes": [
         {
-          "n": "Servicio Nacional de Meteorología · Pronóstico por zonas, Miami-Dade costero (17 dic, 1:21 a.m.)",
+          "n": "WSVN · el tiempo mejora el fin de semana (17 de diciembre)",
+          "u": "https://wsvn.com/weather-blog/wet-weather-to-improve-by-this-weekend/"
+        },
+        {
+          "n": "CBS Miami · pronóstico del 18 de diciembre",
+          "u": "https://www.cbsnews.com/miami/news/south-florida-weather-forecast-miami-fort-lauderdale-miami-dade-broward-december-18-2026/"
+        },
+        {
+          "n": "Servicio Nacional de Meteorología · Pronóstico por zonas, Miami-Dade costero",
           "u": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt"
-        },
-        {
-          "n": "Servicio Nacional de Meteorología · Discusión de Key West (17 dic, 4:25 a.m.)",
-          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt"
-        },
-        {
-          "n": "Servicio Nacional de Meteorología · Aguas costeras de Deerfield Beach a Ocean Reef (17 dic, 2:36 a.m.)",
-          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/marine/coastal/am/amz651.txt"
         }
       ],
       "es": {
         "etiqueta": "EL TIEMPO",
-        "titulo": "Jueves de lluvia en Miami y los Cayos, y otro frente el sábado",
-        "bajada": "Aguaceros casi seguros hasta la tarde; el fin de semana trae viento del noroeste y noches más frescas.",
+        "titulo": "Llega el frente: fin de semana seco y fresco en Miami y los Cayos",
+        "bajada": "Después de las inundaciones del jueves en Broward, el sábado entra aire más seco y las mañanas bajan a los 50.",
         "toca": [
-          "Playas de Miami-Dade: riesgo alto de corrientes de resaca hasta el viernes por la noche.",
-          "En el mar: aviso para embarcaciones pequeñas de Deerfield Beach a Ocean Reef hasta el viernes por la noche; el viernes las olas llegan a 5 a 8 pies, a veces a 10.",
-          "El sábado por la noche la mínima en Miami baja a la mitad de los 50."
+          "Para el juego de los Hurricanes, el sábado en la noche: seco, con viento del norte y temperatura bajando hacia los 50 y tantos.",
+          "En el mar, el viento del noroeste se refuerza el sábado; revisa el pronóstico marino antes de salir."
         ],
         "cuerpo": [
-          "La lluvia volvió en la madrugada del jueves y se queda casi todo el día. En la costa de Miami-Dade la probabilidad es de casi 100 %, con aguaceros, posibles tormentas y una temperatura casi fija en la mitad de los 70, según el [pronóstico por zonas](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt) que el Servicio Nacional de Meteorología emitió a la 1:21 a.m. Por la noche baja a 40 %, y el viernes queda en 50 %, con máximas en la parte alta de los 70.",
-          "En los Cayos, el radar mostró aguaceros ligeros a moderados toda la noche, y la lluvia sigue hasta la puesta de sol, con alguna tormenta aislada, explica la [discusión del pronóstico](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt) de las 4:25 a.m. de la oficina de Key West. La probabilidad es de 90 % en Key West y Marathon, con máximas de 77 grados. El Centro de Predicción del Tiempo pone a los Cayos en riesgo marginal, 1 de 4, de lluvia excesiva hasta la mañana del viernes. Después llega aire más seco, y la probabilidad baja a 20 %.",
-          "El frente que cruzó el miércoles está regresando hacia el norte, y por eso volvió la humedad. El sábado otro frente trae viento del noroeste de 15 a 20 mph a Miami. En el Atlántico, el viento del noroeste sube a 25 a 30 nudos el sábado por la tarde, y el domingo las olas llegan a 6 a 9 pies, según el [pronóstico para aguas costeras](https://tgftp.ncep.noaa.gov/data/forecasts/marine/coastal/am/amz651.txt)."
+          "El frente frío cruza el sur de Florida en la mañana del sábado y deja atrás la semana húmeda. Después llegan tiempo seco y temperaturas agradables, con máximas en los 70 bajos y medios, y mínimas que bajan de la mitad de los 60 el sábado a la mitad de los 50 el domingo por la mañana, según el [pronóstico de WSVN](https://wsvn.com/weather-blog/wet-weather-to-improve-by-this-weekend/). El sábado, el viento del noroeste sopla de 15 a 20 mph, con rachas de 25, recoge el [pronóstico por zonas](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt) del Servicio Nacional de Meteorología para la costa de Miami-Dade.",
+          "Antes, el jueves fue de agua. En partes de Broward cayó más de medio pie de lluvia y el Servicio Meteorológico emitió un aviso de inundación repentina, y en el aeropuerto de Fort Lauderdale hubo retrasos y cancelaciones que se arrastraron hasta el viernes. El viernes siguieron los aguaceros dispersos, aunque sin la fuerza del día anterior, [anticipó CBS Miami](https://www.cbsnews.com/miami/news/south-florida-weather-forecast-miami-fort-lauderdale-miami-dade-broward-december-18-2026/).",
+          "En los Cayos, el sábado puede empezar con algún chubasco antes del amanecer y después se abren los claros, con máxima cerca de 74 grados y viento del norte de 10 a 15 mph, de acuerdo con el pronóstico del Servicio Meteorológico para Key West. El calor vuelve poco a poco: el domingo y el lunes las máximas regresan a la mitad de los 70 en Miami, y el martes rondan los 80."
         ]
       },
       "en": {
         "etiqueta": "WEATHER",
-        "titulo": "A rainy Thursday in Miami and the Keys, and another front Saturday",
-        "bajada": "Near-certain showers into the afternoon; the weekend brings northwest winds and cooler nights.",
+        "titulo": "The front arrives: a dry, cool weekend in Miami and the Keys",
+        "bajada": "After Thursday’s flooding in Broward, drier air moves in Saturday and mornings drop into the 50s.",
         "toca": [
-          "Miami-Dade beaches: high rip current risk through Friday evening.",
-          "On the water: small craft advisory from Deerfield Beach to Ocean Reef through Friday evening; Friday seas reach 5 to 8 feet, occasionally 10.",
-          "Saturday night the low in Miami drops to the mid 50s."
+          "For the Hurricanes game Saturday night: dry, with a north wind and temperatures falling toward the upper 50s.",
+          "On the water, the northwest wind picks up Saturday; check the marine forecast before heading out."
         ],
         "cuerpo": [
-          "Rain returned early Thursday and stays most of the day. On the Miami-Dade coast the chance is near 100%, with showers, possible thunderstorms and a near-steady temperature in the mid 70s, according to the [zone forecast](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt) the National Weather Service issued at 1:21 a.m. Tonight it drops to 40%, and Friday sits at 50%, with highs in the upper 70s.",
-          "In the Keys, radar showed light to moderate showers all night, and the rain continues until around sunset, with an isolated thunderstorm possible, the Key West office explains in its 4:25 a.m. [forecast discussion](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). The chance is 90% in Key West and Marathon, with highs of 77 degrees. The Weather Prediction Center puts the Keys at a marginal risk, 1 of 4, of excessive rainfall through Friday morning. Drier air follows, and the chance drops to 20%.",
-          "The front that crossed Wednesday is lifting back north, which is why the moisture returned. On Saturday another front brings northwest winds of 15 to 20 mph to Miami. On the Atlantic, northwest winds climb to 25 to 30 knots Saturday afternoon, and Sunday seas reach 6 to 9 feet, according to the [coastal waters forecast](https://tgftp.ncep.noaa.gov/data/forecasts/marine/coastal/am/amz651.txt)."
+          "The cold front crosses South Florida Saturday morning and ends the wet week. Dry, pleasant weather follows, with highs in the low to mid 70s and lows dropping from the mid 60s Saturday to the mid 50s Sunday morning, according to [WSVN’s forecast](https://wsvn.com/weather-blog/wet-weather-to-improve-by-this-weekend/). On Saturday the northwest wind blows 15 to 20 mph with gusts to 25, the National Weather Service’s [zone forecast](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt) for coastal Miami-Dade shows.",
+          "Thursday was a washout first. Parts of Broward got more than half a foot of rain, the Weather Service issued a flash flood warning, and Fort Lauderdale’s airport saw delays and cancellations that carried into Friday. Scattered showers lingered Friday, though without Thursday’s punch, [CBS Miami forecast](https://www.cbsnews.com/miami/news/south-florida-weather-forecast-miami-fort-lauderdale-miami-dade-broward-december-18-2026/).",
+          "In the Keys, Saturday may open with a shower before dawn, then clouds break, with a high near 74 and a north wind of 10 to 15 mph, per the Weather Service forecast for Key West. The warmth returns slowly: Sunday and Monday highs climb back to the mid 70s in Miami, and Tuesday reaches about 80."
         ]
       },
-      "actualizada": "2026-12-17T08:15",
-      "ultima": 3
+      "actualizada": "2026-12-18T19:45:00-05:00",
+      "ultima": 3,
+      "vence": "2026-12-21"
     },
     {
       "id": "heat-knicks-104-98-bulls-chicago-lunes",
@@ -3283,7 +3497,7 @@
         ]
       },
       "actualizada": "2026-12-17T10:40:00-05:00",
-      "ultima": 7
+      "ultima": 11
     },
     {
       "id": "g20-servicio-secreto-drones-cielo-cerrado",
@@ -3345,7 +3559,7 @@
           "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
         ]
       },
-      "ultima": 27
+      "ultima": 31
     },
     {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
@@ -3427,7 +3641,7 @@
           "Traces of that era are still in plain sight. The Oldest House, at 322 Duval Street, was home to wrecking captain Francis Watlington, and in Islamorada the Florida Keys History & Discovery Center, at 82100 Overseas Highway, has an exhibit on pirates, wreckers and salvagers, [according to the tourism council](https://fla-keys.com/keysvoices/?p=20225)."
         ]
       },
-      "ultima": 36
+      "ultima": 40
     },
     {
       "id": "doral-historia-nombre-doris-alfred-kaskel",
@@ -4969,7 +5183,7 @@
         ]
       },
       "actualizada": "2026-12-14T08:20:00-05:00",
-      "ultima": 37
+      "ultima": 41
     },
     {
       "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
@@ -12517,15 +12731,16 @@
       "autor": "Yolaxys Alvarez",
       "es": {
         "etiqueta": "VIRGINIA KEY",
-        "titulo": "Más de 800 botes donde estuvo el Seaquarium",
-        "bajada": "Miami-Dade aprobó un arrendamiento de 99 años para convertir el parque en marina, acuario y centro de entretenimiento.",
+        "titulo": "Un juez deja seguir la marina del Seaquarium sin voto popular",
+        "bajada": "La marina de casi 60 acres en Virginia Key todavía necesita permisos, y el caso podría ir a apelación.",
         "toca": [
           "La Comisión aprobó el 8 de diciembre el arrendamiento de 99 años y los cambios de uso del suelo.",
-          "El juez vuelve a ver el 11 de diciembre la demanda que pide un referendo.",
+          "El juez Peter Lopez negó el 17 de diciembre la orden que pedía frenar el arrendamiento hasta un referendo.",
           "El plazo para cerrar la operación en la corte de quiebras vence el 30 de diciembre.",
           "El parque está cerrado al público desde octubre de 2025. Las fotos de esta nota son de noviembre de 2022, cuando todavía presentaba delfines."
         ],
         "cuerpo": [
+          "El jueves 17, el juez Peter Lopez, del Circuito de Miami-Dade, negó la orden temporal que pedían dos vecinos, los abogados Gregory Frankel y Aaron Stauber, para frenar el arrendamiento hasta que los votantes se pronunciaran. En su decisión, explica que la enmienda que en 1993 protegió los parques del condado dejó fuera al Seaquarium y a las marinas, y que él está atado a ese texto; el posible daño a la fauna, añadió, se verá en los permisos, [según WLRN](https://www.wlrn.org/environment/2026-12-17/seaquarium-marina-ruling-lawsuit-vote). La marina proyectada tendría 295 amarres, con espacio para casi 90 barcos de 80 pies o más, y el propio juez espera que su fallo se revise en apelación, [reportó The Real Deal](https://therealdeal.com/miami/2026/12/18/judge-says-terras-seaquarium-overhaul-doesnt-need-voters/).",
           "Después de más de cuatro horas de audiencia, la Comisión de Miami-Dade aprobó el 8 de diciembre el arrendamiento de 99 años y los cambios de uso del suelo que le permiten al desarrollador David Martin rehacer el antiguo Seaquarium de Virginia Key. Su plan de $100 millones gira en torno a un acuario nuevo, restaurantes, bares y una marina que ocuparía cerca de 60 acres de la bahía. El Seaquarium abrió en 1955 y le debe buena parte de su fama mundial a la serie «Flipper»; el plan conserva la cabaña donde se rodó.",
           "Fueron los nueve votos justos: por tratarse de terreno público frente al mar, el arrendamiento necesitaba nueve para aprobarse. Votaron en contra las comisionadas Danielle Cohen Higgins y Micky Steinberg, y no asistieron Marleine Bastien ni Anthony Rodríguez, [detalla El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html). La prisa tiene fecha: la empresa de Martin, Resilient Aquarium, acordó pagar $23 millones a los acreedores del Seaquarium, en bancarrota, por los derechos del arrendamiento, y ellos fijaron el 30 de diciembre como límite. Por eso la Comisión convocó una sesión especial en lugar de esperar al comité de enero, donde la propuesta se había atascado el mes pasado, [según El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
           "Antes de votar, la Comisión redujo los amarres en el agua de 325 a 267, a pedido de la comisionada Raquel Regalado, y el plan suma un almacén en seco de casi 700,000 pies cuadrados para más de 550 botes, [según WLRN](https://www.wlrn.org/environment/2026-12-08/miami-dade-approves-99-year-lease-for-seaquarium-clearing-the-way-for-mega-yachts-at-a-new-marina). En total, el complejo está pensado para más de 800 embarcaciones, de acuerdo con [El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html). «Este acuerdo nos abre un nuevo camino para el Seaquarium, uno que no implica la presencia de mamíferos marinos», dijo Regalado, cuyo distrito incluye el parque, según el mismo diario.",
@@ -12558,15 +12773,16 @@
       },
       "en": {
         "etiqueta": "VIRGINIA KEY",
-        "titulo": "Room for 800-plus boats where the Seaquarium stood",
-        "bajada": "Miami-Dade approved a 99-year lease to turn the park into a marina, aquarium and entertainment center.",
+        "titulo": "A judge lets the Seaquarium marina move ahead without a public vote",
+        "bajada": "The nearly 60-acre marina on Virginia Key still needs permits, and the case could go to appeal.",
         "toca": [
           "The Commission approved the 99-year lease and land-use changes on December 8.",
-          "The judge takes up the lawsuit seeking a referendum again on December 11.",
+          "On December 17, Judge Peter Lopez denied the order seeking to halt the lease until a referendum.",
           "The deadline to close the deal in bankruptcy court is December 30.",
           "The park has been closed to the public since October 2025. The photos in this story are from November 2022, when it still had dolphin shows."
         ],
         "cuerpo": [
+          "On Thursday the 17th, Miami-Dade Circuit Judge Peter Lopez denied the temporary injunction sought by two residents, attorneys Gregory Frankel and Aaron Stauber, to halt the lease until voters weighed in. In his ruling he explains that the 1993 amendment protecting county parks left out the Seaquarium and marinas, and that he is bound by that language; possible harm to wildlife, he added, will be handled in permitting, [WLRN reported](https://www.wlrn.org/environment/2026-12-17/seaquarium-marina-ruling-lawsuit-vote). The planned marina would have 295 slips, with room for nearly 90 boats of 80 feet or more, and the judge himself expects his ruling to be reviewed on appeal, [The Real Deal reported](https://therealdeal.com/miami/2026/12/18/judge-says-terras-seaquarium-overhaul-doesnt-need-voters/).",
           "After a hearing of more than four hours, the Miami-Dade Commission on December 8 approved the 99-year lease and land-use changes that let developer David Martin remake the former Seaquarium on Virginia Key. His $100 million plan centers on a new aquarium, restaurants, bars and a marina covering nearly 60 acres of the bay. The Seaquarium opened in 1955 and owes much of its worldwide fame to the TV series \"Flipper\"; the plan keeps the cabin where it was filmed.",
           "It got exactly the nine votes it needed: because the deal leases county-owned waterfront land, it required nine to pass. Commissioners Danielle Cohen Higgins and Micky Steinberg voted no, and Marleine Bastien and Anthony Rodríguez were absent, [El Nuevo Herald details](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html). The rush has a date: Martin's company, Resilient Aquarium, agreed to pay the bankrupt Seaquarium's creditors $23 million for the lease rights, and they set December 30 as the deadline. That is why the Commission called a special meeting instead of waiting for a January committee hearing, after the proposal stalled in committee last month, [El Nuevo Herald reports](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
           "Before the vote, the Commission cut the wet slips from 325 to 267 at Commissioner Raquel Regalado's request, and the plan adds a dry storage building of nearly 700,000 square feet for more than 550 boats, [according to WLRN](https://www.wlrn.org/environment/2026-12-08/miami-dade-approves-99-year-lease-for-seaquarium-clearing-the-way-for-mega-yachts-at-a-new-marina). In all, the complex is designed for more than 800 vessels, according to [El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html). \"This agreement opens a new path for the Seaquarium, one that doesn't involve marine mammals,\" said Regalado, whose district includes the park, the same paper reports.",
@@ -12598,6 +12814,14 @@
         ]
       },
       "fuentes": [
+        {
+          "n": "WLRN · No hace falta voto para la marina, dice el juez (17 de diciembre)",
+          "u": "https://www.wlrn.org/environment/2026-12-17/seaquarium-marina-ruling-lawsuit-vote"
+        },
+        {
+          "n": "The Real Deal · el fallo del juez Lopez (18 de diciembre)",
+          "u": "https://therealdeal.com/miami/2026/12/18/judge-says-terras-seaquarium-overhaul-doesnt-need-voters/"
+        },
         {
           "n": "Miami Herald · El juez no interviene por ahora",
           "u": "https://www.yahoo.com/news/politics/articles/miami-dade-judge-declines-intervene-160652813.html"
@@ -12664,8 +12888,9 @@
           "en": "The dolphin stadium, under its white canopies."
         }
       ],
-      "actualizada": "2026-12-08T22:25:00-05:00",
-      "desarrollo": false
+      "actualizada": "2026-12-18T19:45:00-05:00",
+      "desarrollo": false,
+      "ultima": 2
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -14135,7 +14360,7 @@
         }
       ],
       "actualizada": "2026-12-17T11:30:00-05:00",
-      "ultima": 9
+      "ultima": 13
     },
     {
       "id": "key-west-oyster-fest-ostras",
