@@ -131,8 +131,8 @@
       ],
       "es": {
         "etiqueta": "CUBA",
-        "titulo": "CNN: el Pentágono planifica una posible operación en Cuba",
-        "bajada": "Fuentes oficiales hablan de planes de alto nivel, sin objetivos ni fechas definidos.",
+        "titulo": "El Pentágono planifica una posible operación en Cuba, según fuentes oficiales",
+        "bajada": "Tres funcionarios actuales y uno anterior hablaron con CNN de planes de alto nivel, sin objetivos ni fechas definidos.",
         "toca": [
           "Ni el objetivo ni el momento de una posible operación están claros, según las mismas fuentes.",
           "La Habana repitió que está dispuesta a dialogar."
@@ -144,8 +144,8 @@
       },
       "en": {
         "etiqueta": "CUBA",
-        "titulo": "CNN: the Pentagon is planning a possible operation in Cuba",
-        "bajada": "Officials describe high-level planning, with no set goals or timing.",
+        "titulo": "The Pentagon is planning a possible operation in Cuba, officials say",
+        "bajada": "Three current officials and one former official told CNN of high-level planning, with no set targets or timing.",
         "toca": [
           "Neither the goal nor the timing of a possible operation is clear, according to the same sources.",
           "Havana repeated that it is open to talks."
@@ -288,38 +288,49 @@
         {
           "n": "WSVN · falla en el sistema de equipaje",
           "u": "https://wsvn.com/news/local/miami-dade/miami-international-airport-experiences-baggage-check-in-claim-system-outage/"
+        },
+        {
+          "n": "WSVN · Filas, retrasos y cancelaciones en MIA (19 dic)",
+          "u": "https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/"
+        },
+        {
+          "n": "CBS Miami · MIA resuelve la falla de red (18 dic)",
+          "u": "https://www.cbsnews.com/miami/news/miami-international-airport-network-outage-december-18-2026/"
         }
       ],
       "es": {
         "etiqueta": "TU CIUDAD",
-        "titulo": "Falla de red en MIA: filas largas para chequear maletas",
-        "bajada": "Al arrancar los viajes de fin de año, el aeropuerto pide llegar con tiempo extra.",
+        "titulo": "MIA resolvió la falla de red, pero sigue con vuelos cancelados",
+        "bajada": "Las filas siguieron el sábado, en el arranque de la temporada de viajes de fin de año.",
         "toca": [
-          "Si vuelas por MIA estos días, llega con tiempo de más y revisa el estado de tu vuelo con la aerolínea antes de salir.",
-          "En el aviso del aeropuerto no se reportaron retrasos de vuelos por la falla."
+          "Revisa el estado de tu vuelo con la aerolínea antes de salir hacia MIA, y llega con tiempo de más.",
+          "Las cancelaciones del sábado vienen del mal tiempo, no de la falla de red, que ya se resolvió."
         ],
         "cuerpo": [
-          "Una falla de red golpeó el viernes por la tarde las operaciones del Aeropuerto Internacional de Miami, incluido el sistema que mueve las maletas. «Nuestros equipos están trabajando para que todo vuelva a funcionar lo antes posible», escribió el aeropuerto en su [aviso en X](https://x.com/iflymia), en el que pidió a los viajeros llegar con tiempo extra por las filas largas.",
+          "La falla de red ya se resolvió, pero este sábado por la mañana seguían las filas en MIA. Hasta ese momento se habían cancelado 46 vuelos y demorado 162, según FlightAware, por la recuperación tras el mal tiempo del viernes en la costa este, que dejó en MIA más de 400 vuelos demorados y 17 cancelados, [informó WSVN](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). El aeropuerto recomienda revisar el estado del vuelo con la aerolínea antes de salir.",
+          "El viernes por la tarde, una falla de red golpeó las operaciones del Aeropuerto Internacional de Miami, incluido el sistema que mueve las maletas. «Nuestros equipos están trabajando para que todo vuelva a funcionar lo antes posible», escribió el aeropuerto en su [aviso en X](https://x.com/iflymia), en el que pidió a los viajeros llegar con tiempo extra por las filas largas.",
           "Lo peor se vio en la terminal de American Airlines. Según viajeros citados por [NBC 6](https://www.nbcmiami.com/news/local/apparent-issue-checking-in-bags-at-american-airlines-counter-at-mia-its-a-pain/3902270/), la única cinta de equipaje que funcionaba con normalidad era la de la Zona 5, y empleados de la aerolínea llevaban maletas a mano hasta allí. El aeropuerto atribuyó el problema a una falla de comunicación, y no se reportaron retrasos de vuelos por esa causa, de acuerdo con [WSVN](https://wsvn.com/news/local/miami-dade/miami-international-airport-experiences-baggage-check-in-claim-system-outage/).",
-          "La falla llegó justo cuando empieza la temporada alta de viajes de fin de año, la más cargada del calendario en MIA."
+          "Entre el viernes 18 y el 4 de enero, el aeropuerto espera más de 3 millones de viajeros, unos 180,000 al día, y este fin de semana está entre los más cargados de la temporada, según [CBS Miami](https://www.cbsnews.com/miami/news/miami-international-airport-network-outage-december-18-2026/)."
         ]
       },
       "en": {
         "etiqueta": "YOUR CITY",
-        "titulo": "Network outage at MIA: long lines to check bags",
-        "bajada": "As year-end travel kicks off, the airport asks passengers to allow extra time.",
+        "titulo": "MIA fixed its network outage, but flights are still being canceled",
+        "bajada": "Lines continued Saturday as the year-end travel season got underway.",
         "toca": [
-          "If you’re flying out of MIA these days, arrive early and check your flight status with your airline before you leave home.",
-          "The airport’s advisory reported no flight delays from the outage."
+          "Check your flight status with the airline before heading to MIA, and allow extra time.",
+          "Saturday's cancellations stem from the weather, not the network outage, which has been fixed."
         ],
         "cuerpo": [
+          "The network outage has been resolved, but lines continued at MIA on Saturday morning. By then 46 flights had been canceled and 162 delayed, according to FlightAware, as the airport recovered from Friday's bad weather along the East Coast, which left MIA with more than 400 delayed flights and 17 cancellations, [WSVN reported](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). The airport advises checking flight status with the airline before leaving.",
           "A network outage hit Miami International Airport’s operations Friday afternoon, including the system that moves checked bags. “Our teams are on it, working to get everything back up and running as quickly as possible,” the airport wrote in its [advisory on X](https://x.com/iflymia), asking travelers to allow extra time for long lines.",
           "The worst of it was at the American Airlines terminal. According to travelers quoted by [NBC 6](https://www.nbcmiami.com/news/local/apparent-issue-checking-in-bags-at-american-airlines-counter-at-mia-its-a-pain/3902270/), the only baggage belt working normally was in Zone 5, and airline staff carried bags there by hand. The airport blamed a communication failure, and no flight delays were reported from it, according to [WSVN](https://wsvn.com/news/local/miami-dade/miami-international-airport-experiences-baggage-check-in-claim-system-outage/).",
-          "The outage came just as the year-end travel season begins, the busiest stretch of MIA’s calendar."
+          "Between Friday the 18th and Jan. 4, the airport expects more than 3 million travelers, about 180,000 a day, and this weekend is among the busiest of the season, according to [CBS Miami](https://www.cbsnews.com/miami/news/miami-international-airport-network-outage-december-18-2026/)."
         ]
       },
       "vence": "2026-12-21",
-      "ultima": 2
+      "ultima": 1,
+      "actualizada": "2026-12-19T11:00"
     },
     {
       "id": "doral-287g-ice-concejo-no-actua",
@@ -1051,6 +1062,10 @@
         {
           "n": "Sports Illustrated · hora y televisión",
           "u": "https://www.si.com/betting/texas-tech-vs-miami-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-2026"
+        },
+        {
+          "n": "AP vía Courthouse News · Castellanos habilitado para jugar en Miami (18 dic)",
+          "u": "https://www.courthousenews.com/texas-tech-qb-castellanos-cleared-for-playoff-game-vs-miami-after-ncaa-is-denied-an-emergency-stay"
         }
       ],
       "es": {
@@ -1060,14 +1075,13 @@
         "toca": [
           "Hurricanes contra Texas Tech: sábado 19, 7:30 p.m., en el Hard Rock Stadium, por TNT.",
           "Panthers contra Calgary: sábado 19, 1:00 p.m., en casa.",
-          "Dolphins en Green Bay: domingo 20, 1:00 p.m.",
-          "HEAT contra los Clippers: viernes 18, 8:00 p.m., en el Kaseya Center."
+          "Dolphins en Green Bay: domingo 20, 1:00 p.m."
         ],
         "cuerpo": [
           "Por primera vez, la Universidad de Miami juega en casa una primera ronda del College Football Playoff, según el propio programa, citado por [TicketNews](https://www.ticketnews.com/2026/12/miami-texas-tech-cfp-tickets-hard-rock-stadium-december-2026/). Los Hurricanes, séptimos de la llave con 11-2, reciben a Texas Tech, décimo, el sábado 19 a las 7:30 p.m. en el Hard Rock Stadium, con transmisión de TNT, [precisó Sports Illustrated](https://www.si.com/betting/texas-tech-vs-miami-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-2026). Llegan después de perder la final de la ACC por 34-31 ante Wake Forest.",
-          "Texas Tech llega con su quarterback Thomas Castellanos habilitado a última hora. Un juez de Lubbock le dio el jueves una orden temporal para jugar; la NCAA apeló de emergencia y el viernes la Corte de Apelaciones del Séptimo Distrito de Texas rechazó su pedido, [informó ESPN](https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing). El miércoles, el College Football Playoff había advertido que Texas Tech perdería el partido si alineaba a un jugador inelegible.",
+          "Texas Tech llega con su quarterback Thomas Castellanos habilitado a última hora. Un juez de Lubbock le dio el jueves una orden temporal para jugar, y el viernes por la noche la Corte de Apelaciones del Séptimo Distrito de Texas rechazó el pedido de emergencia de la NCAA. La orden sigue vigente hasta una audiencia el 31 de diciembre, y el College Football Playoff lo considera elegible, así que Texas Tech no arriesga perder el partido si juega, [según AP](https://www.courthousenews.com/texas-tech-qb-castellanos-cleared-for-playoff-game-vs-miami-after-ncaa-is-denied-an-emergency-stay).",
           "Leo Messi, por su parte, ya no compite hasta febrero, pero sigue sumando. Ganó el premio al Jugador Más Valioso de la MLS por tercer año seguido, algo que nadie había logrado, con el 79.11% de los votos, tras 26 goles y 17 asistencias en 31 partidos, [informó ESPN](https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp). Inter Miami terminó segundo del Este, cayó en la primera ronda de los playoffs y jugará la Concacaf Champions Cup.",
-          "Panthers y Dolphins necesitan buen fin de semana. Los Panthers perdieron 4-3 en Filadelfia y otra vez 4-3 en Boston, y reciben a Calgary el sábado a la 1:00 p.m. Los Dolphins cayeron 29-23 ante los Bears y visitan Green Bay el domingo. El HEAT, que perdió en Memphis, vuelve al Kaseya Center el viernes ante los Clippers."
+          "Panthers y Dolphins necesitan buen fin de semana. Los Panthers perdieron 4-3 en Filadelfia y otra vez 4-3 en Boston, y reciben a Calgary el sábado a la 1:00 p.m. Los Dolphins cayeron 29-23 ante los Bears y visitan Green Bay el domingo. El HEAT, por su parte, ya le ganó a los Clippers, como se cuenta en [esta nota](/noticias/heat-clippers-117-106-kings-domingo)."
         ]
       },
       "en": {
@@ -1077,18 +1091,17 @@
         "toca": [
           "Hurricanes vs. Texas Tech: Saturday, Dec. 19, 7:30 p.m., at Hard Rock Stadium, on TNT.",
           "Panthers vs. Calgary: Saturday, Dec. 19, 1 p.m., at home.",
-          "Dolphins at Green Bay: Sunday, Dec. 20, 1 p.m.",
-          "HEAT vs. the Clippers: Friday, Dec. 18, 8 p.m., at Kaseya Center."
+          "Dolphins at Green Bay: Sunday, Dec. 20, 1 p.m."
         ],
         "cuerpo": [
           "For the first time, the University of Miami hosts a College Football Playoff first-round game, the program said, as cited by [TicketNews](https://www.ticketnews.com/2026/12/miami-texas-tech-cfp-tickets-hard-rock-stadium-december-2026/). The Hurricanes, the No. 7 seed at 11-2, host No. 10 Texas Tech on Saturday, Dec. 19, at 7:30 p.m. at Hard Rock Stadium, on TNT, [Sports Illustrated](https://www.si.com/betting/texas-tech-vs-miami-prediction-odds-and-best-prop-bet-for-college-football-playoff-first-round-2026) noted. They come in after losing the ACC title game 34-31 to Wake Forest.",
-          "Texas Tech arrives with quarterback Thomas Castellanos cleared at the last minute. A Lubbock judge granted him a temporary restraining order Thursday; the NCAA filed an emergency appeal, and on Friday Texas’ Seventh Court of Appeals denied it, [ESPN reported](https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing). On Wednesday the College Football Playoff had warned that Texas Tech would forfeit if it played an ineligible player.",
+          "Texas Tech arrives with quarterback Thomas Castellanos cleared at the last minute. A Lubbock judge granted him a temporary order to play Thursday, and Friday night the Seventh Court of Appeals of Texas denied the NCAA's emergency request. The order stays in effect until a Dec. 31 hearing, and the College Football Playoff considers him eligible, so Texas Tech does not risk forfeiting if he plays, [according to AP](https://www.courthousenews.com/texas-tech-qb-castellanos-cleared-for-playoff-game-vs-miami-after-ncaa-is-denied-an-emergency-stay).",
           "Leo Messi, meanwhile, won’t play again until February, but keeps adding up. He won MLS Most Valuable Player for a third straight year, something no one had done, with 79.11% of the vote after 26 goals and 17 assists in 31 games, [ESPN reported](https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp). Inter Miami finished second in the East, fell in the first round of the playoffs and will play in the Concacaf Champions Cup.",
-          "The Panthers and Dolphins need a good weekend. The Panthers lost 4-3 in Philadelphia and 4-3 again in Boston, and host Calgary on Saturday at 1 p.m. The Dolphins fell 29-23 to the Bears and visit Green Bay on Sunday. The HEAT, beaten in Memphis, returns to Kaseya Center on Friday against the Clippers."
+          "The Panthers and Dolphins need a good weekend. The Panthers lost 4-3 in Philadelphia and 4-3 again in Boston, and host Calgary on Saturday at 1 p.m. The Dolphins fell 29-23 to the Bears and visit Green Bay on Sunday. The HEAT, meanwhile, already beat the Clippers, as [this story](/noticias/heat-clippers-117-106-kings-domingo) tells."
         ]
       },
       "vence": "2026-12-20",
-      "actualizada": "2026-12-18T19:45:00-05:00"
+      "actualizada": "2026-12-19T11:00"
     },
     {
       "id": "santuario-marino-cayos-consejo-asesor-convocatoria-2027",
@@ -1509,7 +1522,7 @@
       "tema": "ciudad",
       "hamaca": false,
       "muelle": false,
-      "destacada": true,
+      "destacada": false,
       "fecha": "2026-12-17",
       "publicada": "2026-12-17T08:45:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -1752,8 +1765,7 @@
           "This year there are 39 names. Each December, at the winter solstice, Keys Health and Housing honors people in Monroe County who died homeless or without means for burial, and this time the ceremony is Friday the 18th at 3 p.m. at the Key West Cemetery. Neighbors, volunteers and loved ones will read the names aloud, and the group uses the day to call for action on housing and health, [Keys Weekly reports](https://keysweekly.com/42/city-of-key-west-to-honor-homeless-persons-memorial-day-on-dec-18/)."
         ]
       },
-      "vence": "2026-12-19",
-      "ultima": 23
+      "vence": "2026-12-18"
     },
     {
       "id": "alligator-alcatraz-informe-ossoff-denuncias-abusos",
@@ -1847,7 +1859,7 @@
           "For Miami, Bam Adebayo scored 30 points, going 8 of 8 from the line; Davion Mitchell added 16 points and 10 assists, and Giannis Antetokounmpo finished with 12 points and 20 rebounds. The HEAT fall to 17-9 and return to Kaseya Center Friday the 18th to host the LA Clippers at 8 p.m., per the [team schedule](https://www.nba.com/heat/schedule)."
         ]
       },
-      "vence": "2026-12-19"
+      "vence": "2026-12-18"
     },
     {
       "id": "cuba-indulto-709-presos-navidad-trump-g20",
@@ -3504,60 +3516,65 @@
       "serie": "",
       "hamaca": false,
       "muelle": false,
-      "destacada": false,
+      "destacada": true,
       "fecha": "2026-12-14",
       "publicada": "2026-12-14T08:40:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "foto": "mm-keys-muelle-nubes.jpg",
-      "foto_pos": "50% 22%",
-      "foto_alt": "Nubes grises sobre un muelle de madera en los Cayos de Florida",
-      "foto_mm": true,
-      "foto_pie": "Nubes sobre un muelle en los Cayos de Florida.",
-      "foto_pie_en": "Clouds over a dock in the Florida Keys.",
+      "foto": "mm-mb-ocean-drive-parque.jpg",
+      "foto_pos": "50% 45%",
+      "foto_alt": "El parque de Ocean Drive con palmas, cielo azul y la acera rosada",
+      "foto_mm": false,
+      "foto_pie": "Ocean Drive, en Miami Beach, una de las calles que se inundaron en la noche del viernes. Foto: Miami Magic.",
+      "foto_pie_en": "Ocean Drive in Miami Beach, one of the streets that flooded Friday night. Photo: Miami Magic.",
       "fuentes": [
         {
-          "n": "WSVN · el tiempo mejora el fin de semana (17 de diciembre)",
-          "u": "https://wsvn.com/weather-blog/wet-weather-to-improve-by-this-weekend/"
+          "n": "Servicio Nacional de Meteorología · Aviso de inundación repentina para Miami Beach (18 dic, 10:30 p.m.)",
+          "u": "https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930"
         },
         {
-          "n": "CBS Miami · pronóstico del 18 de diciembre",
-          "u": "https://www.cbsnews.com/miami/news/south-florida-weather-forecast-miami-fort-lauderdale-miami-dade-broward-december-18-2026/"
+          "n": "Local 10 · Inundaciones en Miami Beach (18 dic)",
+          "u": "https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/"
         },
         {
-          "n": "Servicio Nacional de Meteorología · Pronóstico por zonas, Miami-Dade costero",
+          "n": "Servicio Nacional de Meteorología · Pronóstico por zonas, Miami-Dade costero (19 dic, 8:37 a.m.)",
           "u": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt"
+        },
+        {
+          "n": "Servicio Nacional de Meteorología · Discusión de Key West (19 dic, 10:39 a.m.)",
+          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt"
         }
       ],
       "es": {
         "etiqueta": "EL TIEMPO",
-        "titulo": "Llega el frente: fin de semana seco y fresco en Miami y los Cayos",
-        "bajada": "Después de las inundaciones del jueves en Broward, el sábado entra aire más seco y las mañanas bajan a los 50.",
+        "titulo": "Tras el diluvio en Miami Beach, llega un fin de semana fresco y seco",
+        "bajada": "El frente ya pasó: viento del noroeste, máximas en los 70 y una noche que baja a la mitad de los 50.",
         "toca": [
-          "Para el juego de los Hurricanes, el sábado en la noche: seco, con viento del norte y temperatura bajando hacia los 50 y tantos.",
-          "En el mar, el viento del noroeste se refuerza el sábado; revisa el pronóstico marino antes de salir."
+          "Para el juego de los Hurricanes en el Hard Rock Stadium: noche seca y fresca, bajando hacia la mitad de los 50, con viento del norte de 15 a 20 mph.",
+          "En los Cayos, aviso para embarcaciones pequeñas hasta las 5 a.m. del domingo.",
+          "El calor regresa la semana próxima: alrededor de 80 el martes y en los 80 a mitad de semana."
         ],
         "cuerpo": [
-          "El frente frío cruza el sur de Florida en la mañana del sábado y deja atrás la semana húmeda. Después llegan tiempo seco y temperaturas agradables, con máximas en los 70 bajos y medios, y mínimas que bajan de la mitad de los 60 el sábado a la mitad de los 50 el domingo por la mañana, según el [pronóstico de WSVN](https://wsvn.com/weather-blog/wet-weather-to-improve-by-this-weekend/). El sábado, el viento del noroeste sopla de 15 a 20 mph, con rachas de 25, recoge el [pronóstico por zonas](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt) del Servicio Nacional de Meteorología para la costa de Miami-Dade.",
-          "Antes, el jueves fue de agua. En partes de Broward cayó más de medio pie de lluvia y el Servicio Meteorológico emitió un aviso de inundación repentina, y en el aeropuerto de Fort Lauderdale hubo retrasos y cancelaciones que se arrastraron hasta el viernes. El viernes siguieron los aguaceros dispersos, aunque sin la fuerza del día anterior, [anticipó CBS Miami](https://www.cbsnews.com/miami/news/south-florida-weather-forecast-miami-fort-lauderdale-miami-dade-broward-december-18-2026/).",
-          "En los Cayos, el sábado puede empezar con algún chubasco antes del amanecer y después se abren los claros, con máxima cerca de 74 grados y viento del norte de 10 a 15 mph, de acuerdo con el pronóstico del Servicio Meteorológico para Key West. El calor vuelve poco a poco: el domingo y el lunes las máximas regresan a la mitad de los 70 en Miami, y el martes rondan los 80."
+          "La noche del viernes cerró con agua en las calles de Miami Beach. El Servicio Nacional de Meteorología emitió a las 10:30 p.m. un aviso de inundación repentina para Miami Beach y Fisher Island, vigente hasta las 12:30 a.m., cuando el radar ya marcaba de 2 a 4 pulgadas caídas, según el [texto del aviso](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930). Hubo agua en Ocean Drive, cerca de la calle 5 y en Alton Road, y Virginia Key registró casi 9 pulgadas en el día, [informó Local 10](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/).",
+          "El frente ya pasó, y el sábado llega más fresco y seco. Para la costa de Miami-Dade, el [pronóstico por zonas](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt) del Servicio Meteorológico de las 8:37 a.m. da sol entre nubes, máximas en la parte baja de los 70 y viento del noroeste de 15 a 20 mph, con rachas de 25. Por la noche la temperatura baja a la mitad de los 50, y el domingo sube a la mitad de los 70.",
+          "En los Cayos, la oficina de Key West prevé un sábado ventoso y sin lluvia, con 75 grados en Key West y 73 en Marathon, y nada de lluvia hasta la noche del domingo, según su [discusión del pronóstico](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt) de las 10:39 a.m. La humedad vuelve a principios de semana."
         ]
       },
       "en": {
         "etiqueta": "WEATHER",
-        "titulo": "The front arrives: a dry, cool weekend in Miami and the Keys",
-        "bajada": "After Thursday’s flooding in Broward, drier air moves in Saturday and mornings drop into the 50s.",
+        "titulo": "After the downpour in Miami Beach, a cool, dry weekend",
+        "bajada": "The front has passed: northwest winds, highs in the 70s and a night dropping to the mid 50s.",
         "toca": [
-          "For the Hurricanes game Saturday night: dry, with a north wind and temperatures falling toward the upper 50s.",
-          "On the water, the northwest wind picks up Saturday; check the marine forecast before heading out."
+          "For the Hurricanes game at Hard Rock Stadium: a dry, cool night dropping toward the mid 50s, with north winds of 15 to 20 mph.",
+          "In the Keys, a small craft advisory runs until 5 a.m. Sunday.",
+          "The warmth returns next week: around 80 Tuesday and in the 80s by midweek."
         ],
         "cuerpo": [
-          "The cold front crosses South Florida Saturday morning and ends the wet week. Dry, pleasant weather follows, with highs in the low to mid 70s and lows dropping from the mid 60s Saturday to the mid 50s Sunday morning, according to [WSVN’s forecast](https://wsvn.com/weather-blog/wet-weather-to-improve-by-this-weekend/). On Saturday the northwest wind blows 15 to 20 mph with gusts to 25, the National Weather Service’s [zone forecast](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt) for coastal Miami-Dade shows.",
-          "Thursday was a washout first. Parts of Broward got more than half a foot of rain, the Weather Service issued a flash flood warning, and Fort Lauderdale’s airport saw delays and cancellations that carried into Friday. Scattered showers lingered Friday, though without Thursday’s punch, [CBS Miami forecast](https://www.cbsnews.com/miami/news/south-florida-weather-forecast-miami-fort-lauderdale-miami-dade-broward-december-18-2026/).",
-          "In the Keys, Saturday may open with a shower before dawn, then clouds break, with a high near 74 and a north wind of 10 to 15 mph, per the Weather Service forecast for Key West. The warmth returns slowly: Sunday and Monday highs climb back to the mid 70s in Miami, and Tuesday reaches about 80."
+          "Friday night ended with water in the streets of Miami Beach. The National Weather Service issued a flash flood warning at 10:30 p.m. for Miami Beach and Fisher Island, in effect until 12:30 a.m., when radar showed 2 to 4 inches already fallen, according to the [warning text](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930). Water covered Ocean Drive, near Fifth Street and Alton Road, and Virginia Key recorded nearly 9 inches for the day, [Local 10 reported](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/).",
+          "The front has passed, and Saturday turns cooler and drier. For coastal Miami-Dade, the Weather Service's 8:37 a.m. [zone forecast](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt) calls for partly sunny skies, highs in the low 70s and northwest winds of 15 to 20 mph, gusting to 25. Overnight the temperature drops to the mid 50s, and Sunday climbs to the mid 70s.",
+          "In the Keys, the Key West office expects a breezy, dry Saturday, with 75 degrees in Key West and 73 in Marathon, and no rain through Sunday night, according to its 10:39 a.m. [forecast discussion](https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt). Moisture returns early next week."
         ]
       },
-      "actualizada": "2026-12-18T19:45:00-05:00",
-      "ultima": 5,
+      "actualizada": "2026-12-19T11:00",
       "vence": "2026-12-21"
     },
     {
@@ -18385,7 +18402,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-17T10:40:00-05:00",
+  "updated_at": "2026-12-19T11:00:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."

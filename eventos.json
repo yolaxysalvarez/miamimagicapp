@@ -1,6 +1,6 @@
 {
   "_como_usar": "Este archivo manda sobre la cartelera de la app, sin pasar por Apple. Lo que pongas aquí se suma o corrige lo que ya trae la app; lo que no toques se queda igual. Sube el archivo a GitHub y lo ven iPhone, Android y web la próxima vez que se abra la app. Cambia \"updated\" cada vez.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "semana": [
     {
       "id": "realestate-semana",
@@ -6424,6 +6424,28 @@
         "Music"
       ],
       "link": "https://tickets-smdcac.miamidade.gov/TheatreManager/1/login?venue=1"
+    },
+    {
+      "id": "canes-cfp-texastech26",
+      "scope": "local",
+      "d": "2026-12-19",
+      "name": "Hurricanes vs Texas Tech · College Football Playoff",
+      "name_es": "Hurricanes vs Texas Tech · College Football Playoff",
+      "venue": "Hard Rock Stadium · Miami Gardens",
+      "venue_es": "Hard Rock Stadium · Miami Gardens",
+      "time": "Sat · 7:30 PM · TNT",
+      "time_es": "Sáb · 7:30 PM · TNT",
+      "price": "$$$",
+      "price_es": "$$$",
+      "type": "College Football · Playoff",
+      "type_es": "Fútbol Americano Universitario · Playoff",
+      "photo": "https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=900&q=60&auto=format",
+      "desc": "The 7th-seeded Hurricanes host No. 10 Texas Tech in a first-round College Football Playoff game.",
+      "desc_es": "Los Hurricanes, séptimos de la llave, reciben a Texas Tech, décimo, en la primera ronda del College Football Playoff.",
+      "tags": [
+        "Sports"
+      ],
+      "link": "https://miamihurricanes.com/"
     }
   ],
   "mes": [
@@ -7133,9 +7155,12 @@
   ],
   "quitar_semana": [
     "orgullo26",
-    "gems26"
+    "gems26",
+    "nfl-lac26"
   ],
-  "quitar_mes": [],
+  "quitar_mes": [
+    "nfl-lac26"
+  ],
   "_anuales": "Calendario anual, el de 'Eventos imperdibles'. Mismo criterio: por id (ae1, ae2...) reemplaza o agrega. Campos: id, d, d2, month, name, name_es, venue, venue_es, desc, desc_es.",
   "anuales": [],
   "quitar_anuales": [],
