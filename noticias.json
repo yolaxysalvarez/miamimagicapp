@@ -79,7 +79,7 @@
       "scope": "cayos",
       "tema": "ciudad",
       "vence": "2027-01-07",
-      "ultima": 2,
+      "ultima": 3,
       "arriba": 1,
       "foto": "mm-kw-gallo-casa-archivo.jpg",
       "foto_mm": false,
@@ -2878,40 +2878,99 @@
         {
           "n": "FOX 5 New York · Guía de lluvias de estrellas de diciembre (1 de diciembre de 2026)",
           "u": "https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more"
+        },
+        {
+          "n": "timeanddate.com · Perihelio de 2027",
+          "u": "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
+        },
+        {
+          "n": "Key West Citizen · La liberación de Charlie en Higgs Beach",
+          "u": "https://www.newsbreak.com/the-key-west-citizen-1591783/5076648523999-turtle-release-monday-at-higgs-beach"
+        },
+        {
+          "n": "Visit Florida Keys · Solstice in the Square y cruceros navideños",
+          "u": "https://visitfloridakeys.com/plan-your-trip/plan-book/events/solstice-in-the-square-a-holiday-celebration-at-isla-bella-beach"
+        },
+        {
+          "n": "NBA · Calendario del Miami HEAT",
+          "u": "https://www.nba.com/team/1610612748/schedule/"
+        },
+        {
+          "n": "EarthSky · Las Úrsidas de 2026",
+          "u": "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/"
+        },
+        {
+          "n": "Servicio de Parques Nacionales · Mirar las estrellas en Big Cypress",
+          "u": "https://www.nps.gov/thingstodo/stargazing-in-big-cypress.htm"
+        },
+        {
+          "n": "Servicio de Parques Nacionales · El cielo nocturno de los Everglades",
+          "u": "https://www.nps.gov/ever/planyourvisit/everglades-night-sky.htm"
         }
       ],
       "es": {
         "etiqueta": "CIELO",
-        "titulo": "El día más corto del año llega el 21, pero en Miami las tardes ya se alargan",
-        "bajada": "El solsticio de invierno trae la menor cantidad de luz del año. Los atardeceres, en cambio, llevan días retrasándose.",
+        "titulo": "La noche más larga del año llega el lunes 21: qué hacer y dónde ver las estrellas fugaces",
+        "bajada": "El solsticio de invierno deja a Miami con 13 horas y 28 minutos de noche. El día trae una tortuga que vuelve al mar, fiesta de atardecer en los Cayos y estrellas fugaces.",
         "cuerpo": [
-          "El lunes 21 de diciembre, a las 3:50 p.m., llega el solsticio de invierno, el comienzo del invierno y el día con menos horas de luz del año en el hemisferio norte, [según el Observatorio Naval de Estados Unidos](https://aa.usno.navy.mil/data/Earth_Seasons). En Miami, ese día el sol sale a las 7:03 a.m. y se pone a las 5:35 p.m.: 10 horas y 32 minutos de luz. En Key West amanece a las 7:07 a.m. y anochece a las 5:44 p.m.",
+          "El lunes 21 de diciembre, a las 3:50 p.m., llega el solsticio de invierno, el comienzo del invierno y el día con menos horas de luz del año en el hemisferio norte, [según el Observatorio Naval de Estados Unidos](https://aa.usno.navy.mil/data/Earth_Seasons). En Miami, ese día el sol sale a las 7:03 a.m. y se pone a las 5:35 p.m.: 10 horas y 32 minutos de luz. En Key West amanece a las 7:07 a.m. y anochece a las 5:44 p.m. Lo que queda es la noche más larga del año: 13 horas y 28 minutos de las 24.",
+          "## Un día para aprovechar",
+          "El lunes empieza en la arena de Key West. A las 9:45 a.m., en Higgs Beach, el Turtle Hospital devuelve al mar a Charlie, una tortuga verde juvenil que apareció enferma en junio frente a Geiger Key, [cuenta el Key West Citizen](https://www.newsbreak.com/the-key-west-citizen-1591783/5076648523999-turtle-release-monday-at-higgs-beach). La ambulancia llega a las 9:15 y verlo es gratis.",
+          "Por la tarde, Isla Bella Beach Resort, en Marathon, celebra el día con [Solstice in the Square](https://visitfloridakeys.com/plan-your-trip/plan-book/events/solstice-in-the-square-a-holiday-celebration-at-isla-bella-beach), de 4 a 7 p.m. En Key West, el sol se pone a las 5:44 p.m., y esa noche empiezan los cruceros de villancicos [Cocoa and Carols](https://media.visitfloridakeys.com/a-tropical-twist-on-tradition-florida-keys--key-west-crank-up-the-holiday-cheer) de la goleta America 2.0, que salen al anochecer hasta el jueves 24.",
+          "En Miami, la noche larga tiene con qué llenarse: el HEAT recibe a los Bulls a las 7:30 p.m. en el Kaseya Center y los Panthers a St. Louis a las 7 p.m. en Sunrise, y siguen encendidos Christmas Wonderland, Zoo Lights y NightGarden, en noches seleccionadas. El resto de la semana está en la [cartelera](https://miamimagicapp.com/noticias/cartelera-semana-21-27-diciembre-tortuga-cascanueces-kwanzaa) y en la [Agenda](https://miamimagicapp.com/eventos).",
+          "## La noche del solsticio",
+          "Esa misma noche, del lunes 21 al martes 22, llega a su máximo la lluvia de estrellas de las Úrsidas, una lluvia discreta de 5 a 10 meteoros por hora, [recuerda FOX 5](https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more). La luna, iluminada en un 92% el lunes, borrará los más débiles: lo mejor es buscar un lugar oscuro y darle la espalda.",
+          "## Dónde mirar",
+          "Las Úrsidas salen del norte, cerca de la Osa Menor, y se ven mejor de madrugada: desde la 1 a.m. hasta el amanecer del martes 22, con la luna fuera de la vista, detrás de un árbol o de un edificio, [aconseja EarthSky](https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/).",
+          "El cielo de Miami tiene demasiada luz para una lluvia tan discreta, así que conviene alejarse. El cielo más oscuro cerca de la ciudad está en Big Cypress National Preserve, por el Tamiami Trail: es Parque Internacional de Cielo Oscuro desde 2016, lo bastante lejos de Miami y de Naples para que sus luces no molesten, y se puede mirar las estrellas del atardecer al amanecer, sin reserva, [según el Servicio de Parques Nacionales](https://www.nps.gov/thingstodo/stargazing-in-big-cypress.htm). Más cerca, el Parque Nacional Everglades también invita a explorar su [cielo nocturno](https://www.nps.gov/ever/planyourvisit/everglades-night-sky.htm) por cuenta propia.",
+          "Para cualquiera de los dos: linterna con filtro rojo, repelente, una silla o una manta, y unos 30 minutos para que los ojos se acostumbren a la oscuridad.",
           "## La sorpresa de diciembre",
           "Lo lógico sería que el día más corto trajera también el atardecer más temprano, pero no es así. Los atardeceres más tempranos de Miami llegaron entre finales de noviembre y comienzos de diciembre, con el sol ocultándose a las 5:29 p.m., [de acuerdo con los datos del Observatorio Naval](https://aa.usno.navy.mil/data/RS_OneDay). Desde entonces las tardes ganan minutos poco a poco: el martes 15, el sol se puso a las 5:32 p.m. Lo que sigue encogiéndose son las mañanas. El amanecer más tardío del año llega a mediados de enero, a las 7:09 a.m.",
           "## Por qué pasa",
-          "La explicación está en cómo la Tierra se mueve alrededor del Sol. Su órbita no es un círculo perfecto y su eje está inclinado, así que el mediodía solar, el momento en que el Sol está más alto, no cae siempre a la misma hora del reloj. En diciembre ese mediodía se va retrasando, y con él se corren el amanecer y el atardecer. Por eso las tardes empiezan a alargarse antes del solsticio, aunque el día completo siga acortándose.",
-          "## La noche del solsticio",
-          "Esa misma noche, del lunes 21 al martes 22, llega a su máximo la lluvia de estrellas de las Úrsidas, una lluvia discreta de 5 a 10 meteoros por hora, [recuerda FOX 5](https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more). La luna, iluminada en un 92% el lunes, borrará los más débiles: lo mejor es buscar un lugar oscuro y darle la espalda.",
+          "La explicación está en cómo la Tierra se mueve alrededor del Sol. Su órbita no es un círculo perfecto y su eje está inclinado, así que el mediodía solar, el momento en que el Sol está más alto, no cae siempre a la misma hora del reloj. En diciembre ese mediodía se va retrasando, y con él se corren el amanecer y el atardecer. Por eso las tardes empiezan a alargarse antes del solsticio, aunque el día completo siga acortándose. La inclinación es de 23.4 grados, y por ella el Sol de mediodía apenas sube unos 41 grados sobre el horizonte de Miami en el solsticio.",
+          "Hay otra curiosidad: el invierno llega cuando la Tierra está casi en su punto más cercano al Sol, que alcanza el 2 de enero a las 9:38 p.m., a unos 147 millones de kilómetros, [según timeanddate.com](https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html). El frío no viene de la distancia. Viene de la inclinación.",
           "Después del lunes, cada día traerá un poco más de luz. Las tardes de Miami, que ya empezaron a estirarse, seguirán sumando minutos de sol hasta el verano."
+        ],
+        "toca": [
+          "El solsticio es el lunes 21 a las 3:50 p.m. En Miami el sol sale a las 7:03 a.m. y se pone a las 5:35 p.m.",
+          "Key West: Charlie, una tortuga rehabilitada, vuelve al mar a las 9:45 a.m. en Higgs Beach. Es gratis.",
+          "Marathon: Solstice in the Square, de 4 a 7 p.m., en Isla Bella Beach Resort.",
+          "De noche: las Úrsidas, con 5 a 10 meteoros por hora. El cielo más oscuro cerca de Miami está en Big Cypress."
         ]
       },
       "en": {
         "etiqueta": "SKY",
-        "titulo": "The year's shortest day arrives on the 21st, but Miami's evenings are already getting longer",
-        "bajada": "The winter solstice brings the least daylight of the year. Sunsets, on the other hand, have been getting later for days.",
+        "titulo": "The longest night of the year arrives Monday the 21st: what to do and where to see the shooting stars",
+        "bajada": "The winter solstice leaves Miami with 13 hours and 28 minutes of night. The day brings a turtle returning to the sea, a sunset party in the Keys and shooting stars.",
         "cuerpo": [
-          "On Monday, Dec. 21, at 3:50 p.m., the winter solstice arrives, marking the start of winter and the day with the fewest hours of daylight in the Northern Hemisphere, [according to the U.S. Naval Observatory](https://aa.usno.navy.mil/data/Earth_Seasons). In Miami, the sun rises at 7:03 a.m. that day and sets at 5:35 p.m.: 10 hours and 32 minutes of daylight. In Key West, sunrise is at 7:07 a.m. and sunset at 5:44 p.m.",
+          "On Monday, Dec. 21, at 3:50 p.m., the winter solstice arrives, marking the start of winter and the day with the fewest hours of daylight in the Northern Hemisphere, [according to the U.S. Naval Observatory](https://aa.usno.navy.mil/data/Earth_Seasons). In Miami, the sun rises at 7:03 a.m. that day and sets at 5:35 p.m.: 10 hours and 32 minutes of daylight. In Key West, sunrise is at 7:07 a.m. and sunset at 5:44 p.m. What's left is the longest night of the year: 13 hours and 28 minutes out of 24.",
+          "## A day to make the most of",
+          "Monday starts on the sand in Key West. At 9:45 a.m. at Higgs Beach, the Turtle Hospital returns Charlie to the sea, a juvenile green sea turtle found sick off Geiger Key in June, [the Key West Citizen reports](https://www.newsbreak.com/the-key-west-citizen-1591783/5076648523999-turtle-release-monday-at-higgs-beach). The ambulance arrives at 9:15, and watching is free.",
+          "In the afternoon, Isla Bella Beach Resort in Marathon marks the day with [Solstice in the Square](https://visitfloridakeys.com/plan-your-trip/plan-book/events/solstice-in-the-square-a-holiday-celebration-at-isla-bella-beach), 4–7 p.m. In Key West the sun sets at 5:44 p.m., and that night the schooner America 2.0 begins its [Cocoa and Carols](https://media.visitfloridakeys.com/a-tropical-twist-on-tradition-florida-keys--key-west-crank-up-the-holiday-cheer) caroling cruises, which sail at dusk through Thursday the 24th.",
+          "In Miami, the long night has plenty to fill it: the HEAT host the Bulls at 7:30 p.m. at Kaseya Center and the Panthers host St. Louis at 7 p.m. in Sunrise, and Christmas Wonderland, Zoo Lights and NightGarden stay lit on select nights. The rest of the week is in [What's On](https://miamimagicapp.com/news/cartelera-semana-21-27-diciembre-tortuga-cascanueces-kwanzaa) and the [Agenda](https://miamimagicapp.com/events).",
+          "## Solstice night",
+          "That same night, from Monday the 21st into Tuesday the 22nd, the Ursid meteor shower peaks, a modest shower of 5 to 10 meteors an hour, [FOX 5 notes](https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more). The moon, 92% lit on Monday, will wash out the faintest ones: find a dark spot and keep your back to it.",
+          "## Where to look",
+          "The Ursids radiate from the north, near the Little Dipper, and are best seen in the small hours: from 1 a.m. until dawn on Tuesday the 22nd, with the moon out of view behind a tree or a building, [EarthSky advises](https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/).",
+          "Miami's sky is too bright for such a modest shower, so it pays to get away. The darkest sky near the city is at Big Cypress National Preserve, along the Tamiami Trail: it has been an International Dark Sky Park since 2016, far enough from Miami and Naples that their lights don't interfere, and you can stargaze from sunset to sunrise with no reservation, [according to the National Park Service](https://www.nps.gov/thingstodo/stargazing-in-big-cypress.htm). Closer in, Everglades National Park also invites visitors to explore its [night sky](https://www.nps.gov/ever/planyourvisit/everglades-night-sky.htm) on their own.",
+          "For either one: a flashlight with a red filter, insect repellent, a chair or a blanket, and about 30 minutes for your eyes to adjust to the dark.",
           "## December's surprise",
           "You'd expect the shortest day to bring the earliest sunset too, but it doesn't. Miami's earliest sunsets came between late November and early December, with the sun going down at 5:29 p.m., [according to Naval Observatory data](https://aa.usno.navy.mil/data/RS_OneDay). Since then, evenings have been gaining minutes little by little: on Tuesday, Dec. 15, the sun set at 5:32 p.m. What keeps shrinking is the morning. The latest sunrise of the year comes in mid-January, at 7:09 a.m.",
           "## Why it happens",
-          "The explanation lies in how Earth moves around the Sun. Its orbit isn't a perfect circle and its axis is tilted, so solar noon, the moment the Sun is highest, doesn't always fall at the same clock time. In December, solar noon keeps drifting later, and sunrise and sunset shift with it. That's why evenings start getting longer before the solstice, even while the full day keeps shrinking.",
-          "## Solstice night",
-          "That same night, from Monday the 21st into Tuesday the 22nd, the Ursid meteor shower peaks, a modest shower of 5 to 10 meteors an hour, [FOX 5 notes](https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more). The moon, 92% lit on Monday, will wash out the faintest ones: find a dark spot and keep your back to it.",
+          "The explanation lies in how Earth moves around the Sun. Its orbit isn't a perfect circle and its axis is tilted, so solar noon, the moment the Sun is highest, doesn't always fall at the same clock time. In December, solar noon keeps drifting later, and sunrise and sunset shift with it. That's why evenings start getting longer before the solstice, even while the full day keeps shrinking. The tilt is 23.4 degrees, and because of it the midday Sun climbs only about 41 degrees above Miami's horizon on the solstice.",
+          "There's another curiosity: winter arrives when Earth is almost at its closest point to the Sun, which it reaches on Jan. 2 at 9:38 p.m., about 147 million kilometers (91.4 million miles) away, [according to timeanddate.com](https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html). The cold doesn't come from distance. It comes from the tilt.",
           "After Monday, every day brings a bit more light. Miami's evenings, already stretching out, will keep adding minutes of sun until summer."
+        ],
+        "toca": [
+          "The solstice is Monday, Dec. 21, at 3:50 p.m. In Miami the sun rises at 7:03 a.m. and sets at 5:35 p.m.",
+          "Key West: Charlie, a rehabilitated sea turtle, returns to the sea at 9:45 a.m. at Higgs Beach. It's free.",
+          "Marathon: Solstice in the Square, 4–7 p.m., at Isla Bella Beach Resort.",
+          "At night: the Ursids, with 5 to 10 meteors an hour. The darkest sky near Miami is at Big Cypress."
         ]
       },
       "hm": 1,
-      "ultima": 38
+      "ultima": 2,
+      "actualizada": "2026-12-20T19:18:00-05:00"
     },
     {
       "id": "nochebuena-miami-lechon-caja-china-historia",
@@ -18797,7 +18856,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-20T16:56:00-05:00",
+  "updated_at": "2026-12-20T19:18:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
