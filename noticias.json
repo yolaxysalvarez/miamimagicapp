@@ -69,6 +69,201 @@
   "videos": [],
   "notas": [
     {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-21",
+      "publicada": "2026-12-21T11:21:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "charlie-tortuga-verde-higgs-beach-turtle-hospital",
+      "scope": "cayos",
+      "tema": "mar",
+      "arriba": 1,
+      "foto": "mm-keys-tortuga-01.jpg",
+      "foto_mm": true,
+      "foto_alt": "Una tortuga marina nada en un tanque de agua clara en los Cayos",
+      "foto_pie": "Una tortuga marina en los Cayos. Foto de archivo: no es Charlie.",
+      "foto_pie_en": "A sea turtle in the Keys. File photo: this is not Charlie.",
+      "fuentes": [
+        {
+          "n": "Key West Citizen · La liberación de Charlie en Higgs Beach",
+          "u": "https://www.keysnews.com/news/local/turtle-release-monday-at-higgs-beach/article_cacc039a-969c-426a-a59e-93988b7ae922.html"
+        },
+        {
+          "n": "Visit Florida Keys · Calendario de eventos",
+          "u": "https://visitfloridakeys.com/plan-your-trip/plan-book/event-calendar"
+        }
+      ],
+      "es": {
+        "etiqueta": "LOS CAYOS",
+        "titulo": "Charlie no podía sumergirse; este lunes tenía cita con el mar",
+        "bajada": "La tortuga verde que apareció flotando frente a Geiger Key en junio, cubierta de tumores, terminó su tratamiento en el Turtle Hospital. Su regreso al océano estaba programado en Higgs Beach.",
+        "toca": [
+          "La liberación estaba programada para el lunes 21 a las 9:45 a.m. en Higgs Beach, Key West, detrás del restaurante Salute!.",
+          "Charlie pasó unos seis meses en el Turtle Hospital de Marathon.",
+          "Si ves una tortuga marina enferma o herida en los Cayos, no la toques: avisa al Turtle Hospital."
+        ],
+        "cuerpo": [
+          "Charlie llegó sin poder hacer lo más básico que hace una tortuga: sumergirse. En junio apareció flotando frente a Geiger Key, una tortuga verde juvenil con el cuerpo cargado de tumores de fibropapiloma, [cuenta el Key West Citizen](https://www.keysnews.com/news/local/turtle-release-monday-at-higgs-beach/article_cacc039a-969c-426a-a59e-93988b7ae922.html).",
+          "En el Turtle Hospital de Marathon le quitaron los tumores en varias cirugías y lo trataron con antibióticos, fluidos, vitaminas y una dieta de vegetales y mariscos. Unos seis meses después, el hospital lo dio por recuperado y listo para volver al mar, según Bette Zirkelbach, del Turtle Hospital.",
+          "## La cita en Higgs Beach",
+          "El regreso estaba programado para este lunes 21 en Higgs Beach, en Key West, detrás del restaurante Salute!: la ambulancia del hospital a las 9:15 a.m. y la liberación a las 9:45. La invitación era abierta. «Trae a tu familia y a tus amigos para animar a Charlie», pedía el anuncio.",
+          "El Turtle Hospital rescata, opera y devuelve al mar a las tortugas de los Cayos desde 1986, y se puede visitar; cómo es por dentro está en [esta nota](https://miamimagicapp.com/noticias/turtle-hospital-marathon-visita)."
+        ]
+      },
+      "en": {
+        "etiqueta": "THE KEYS",
+        "titulo": "Charlie couldn't dive; this Monday he had a date with the sea",
+        "bajada": "The green sea turtle found floating off Geiger Key in June, covered in tumors, finished his treatment at the Turtle Hospital. His return to the ocean was scheduled at Higgs Beach.",
+        "toca": [
+          "The release was scheduled for Monday, Dec. 21, at 9:45 a.m. at Higgs Beach, Key West, behind Salute! restaurant.",
+          "Charlie spent about six months at the Turtle Hospital in Marathon.",
+          "If you see a sick or injured sea turtle in the Keys, don't touch it: call the Turtle Hospital."
+        ],
+        "cuerpo": [
+          "Charlie arrived unable to do the most basic thing a turtle does: dive. In June he turned up floating off Geiger Key, a juvenile green sea turtle with a heavy load of fibropapilloma tumors, [the Key West Citizen reports](https://www.keysnews.com/news/local/turtle-release-monday-at-higgs-beach/article_cacc039a-969c-426a-a59e-93988b7ae922.html).",
+          "At the Turtle Hospital in Marathon, the tumors were removed in several surgeries and he was treated with antibiotics, fluids, vitamins and a diet of greens and seafood. About six months later, the hospital declared him recovered and ready to return to sea, according to Bette Zirkelbach of the Turtle Hospital.",
+          "## The date at Higgs Beach",
+          "The return was scheduled for this Monday, Dec. 21, at Higgs Beach in Key West, behind Salute! restaurant: the hospital's ambulance at 9:15 a.m. and the release at 9:45. The invitation was open. \"Bring your family and friends to help cheer for Charlie,\" the announcement said.",
+          "The Turtle Hospital has been rescuing, operating on and returning Keys turtles to the sea since 1986, and it can be visited; what it's like inside is in [this story](https://miamimagicapp.com/news/turtle-hospital-marathon-visita)."
+        ]
+      },
+      "ultima": 3
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-21",
+      "publicada": "2026-12-21T11:22:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "leyes-florida-1-enero-2027-homestead-voto-cripto",
+      "scope": "florida",
+      "tema": "bolsillo",
+      "vence": "2027-01-10",
+      "foto": "mm-mapa-florida-miami-dade.jpg",
+      "foto_alt": "Mapa de Florida con Miami señalado, sobre una foto de la bahía",
+      "foto_pie": "Florida, con Miami señalado. Ilustración: Miami Magic.",
+      "foto_pie_en": "Florida, with Miami marked. Illustration: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Tallahassee Democrat / USA TODAY Network vía Yahoo · Las leyes del 1 de enero (16 de diciembre)",
+          "u": "https://www.yahoo.com/news/politics/articles/amendment-3-florida-laws-effect-125820860.html"
+        },
+        {
+          "n": "News4Jax · Las leyes que entran en vigor el 1 de enero de 2027",
+          "u": "https://www.news4jax.com/news/2026/12/01/here-are-all-the-new-laws-that-take-effect-in-florida-on-jan-1-2027/"
+        }
+      ],
+      "es": {
+        "etiqueta": "FLORIDA",
+        "titulo": "Lo que cambia en Florida el 1 de enero: más exención de homestead y nuevas reglas para votar",
+        "bajada": "La Enmienda 3 sube la exención a $150,000, los cajeros de criptomonedas tendrán límites y registrarse para votar podrá exigir prueba de ciudadanía.",
+        "toca": [
+          "Homestead: la exención sube de $50,000 a $150,000 en 2027, y a $250,000 en 2028. Hay que tenerla pedida.",
+          "Votar: ya no valdrán como identificación las tarjetas de débito o crédito ni los carnés de estudiante, de asociación de vecinos o de asistencia pública.",
+          "Cajeros de criptomonedas: máximo de $2,000 al día para clientes nuevos."
+        ],
+        "cuerpo": [
+          "El año nuevo trae un puñado de leyes estatales nuevas, y una de ellas toca directamente la factura de impuestos de la casa. Estas son las que más se van a notar en Miami-Dade y en los Cayos, según el recuento del [Tallahassee Democrat](https://www.yahoo.com/news/politics/articles/amendment-3-florida-laws-effect-125820860.html) y de [News4Jax](https://www.news4jax.com/news/2026/12/01/here-are-all-the-new-laws-that-take-effect-in-florida-on-jan-1-2027/).",
+          "## Tu casa",
+          "La Enmienda 3 sube la exención de homestead de $50,000 a $150,000 en 2027 y a $250,000 en 2028, y baja de 10% a 5% el tope anual de aumento de la tasación de las propiedades que no son vivienda principal: negocios, apartamentos y segundas casas. El dueño paga menos; los gobiernos locales recaudan menos y pueden recortar servicios o subir tarifas. Lo que significa para el presupuesto del condado está en [esta nota](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto), y cómo pedir el homestead antes de marzo, en [esta otra](https://miamimagicapp.com/noticias/homestead-como-pedirlo-miami-dade-monroe).",
+          "## Tu voto",
+          "La HB 991 cambia el código electoral. Registrarse o actualizar el registro podrá requerir prueba de ciudadanía estadounidense: el estado cruzará los datos con Vehículos Motorizados y otras bases, y quien no quede verificado tendrá que demostrarla. Las licencias de conducir y las tarjetas de identificación mostrarán el estatus legal, y dejan de servir como identificación para votar las tarjetas de débito o crédito y los carnés de estudiante, de centro de retiro, de asociación de vecinos y de asistencia pública.",
+          "## Tu bolsillo",
+          "La HB 505 pone los cajeros de criptomonedas bajo la Oficina de Regulación Financiera: tendrán que mostrar advertencias de fraude, dar recibo y limitar a los clientes nuevos a $2,000 al día, y a $10,000 a los demás. La HB 967 obliga a los gobiernos locales a aceptar pagos con tarjeta de crédito o débito y por transferencia electrónica, aunque pueden cobrar el cargo de procesamiento.",
+          "## Tu ciudad",
+          "La HB 1329 exige a condados y ciudades publicar sus presupuestos en internet con seis años de datos, informar los salarios de sus empleados cada trimestre e identificar posibles recortes del 10% antes de aprobar el presupuesto final. La SB 1134 les prohíbe financiar o promover actividades de diversidad, equidad e inclusión, y permite a los ciudadanos demandar; varias ciudades ya cancelaron fondos para eventos culturales, señala el Tallahassee Democrat. Y con la HB 399, las tarifas de los permisos de construcción deberán reflejar lo que cuesta tramitarlos.",
+          "## Dos más",
+          "La SB 418 crea los «sobres azules» para conductores con autismo, que guardan la licencia y una tarjeta de comunicación para la policía. Y Citizens deberá abrir un sistema que busque ofertas privadas para sus pólizas comerciales, por la SB 1028."
+        ]
+      },
+      "en": {
+        "etiqueta": "FLORIDA",
+        "titulo": "What changes in Florida on Jan. 1: a bigger homestead exemption and new voting rules",
+        "bajada": "Amendment 3 raises the exemption to $150,000, crypto kiosks get limits and registering to vote may require proof of citizenship.",
+        "toca": [
+          "Homestead: the exemption rises from $50,000 to $150,000 in 2027, and to $250,000 in 2028. You must have filed for it.",
+          "Voting: debit or credit cards and student, HOA or public-assistance IDs will no longer count as voter ID.",
+          "Crypto kiosks: a $2,000 daily cap for new customers."
+        ],
+        "cuerpo": [
+          "The new year brings a handful of new state laws, and one of them goes straight to the property tax bill. These are the ones Miami-Dade and the Keys will notice most, according to rundowns by the [Tallahassee Democrat](https://www.yahoo.com/news/politics/articles/amendment-3-florida-laws-effect-125820860.html) and [News4Jax](https://www.news4jax.com/news/2026/12/01/here-are-all-the-new-laws-that-take-effect-in-florida-on-jan-1-2027/).",
+          "## Your home",
+          "Amendment 3 raises the homestead exemption from $50,000 to $150,000 in 2027 and to $250,000 in 2028, and lowers the annual assessment cap on non-homestead property, such as businesses, apartments and second homes, from 10% to 5%. Owners pay less; local governments collect less and may cut services or raise fees. What it means for the county budget is in [this story](https://miamimagicapp.com/news/enmienda-3-condado-presupuesto), and how to file for homestead before March is in [this one](https://miamimagicapp.com/news/homestead-como-pedirlo-miami-dade-monroe).",
+          "## Your vote",
+          "HB 991 revises the election code. Registering or updating a registration may require proof of U.S. citizenship: the state will check the data against the motor vehicle agency and other databases, and anyone not verified will have to prove it. Driver licenses and ID cards will show legal status, and debit or credit cards and student, retirement-center, HOA and public-assistance IDs will no longer be valid voter ID.",
+          "## Your wallet",
+          "HB 505 puts crypto kiosks under the Office of Financial Regulation: they must show fraud warnings, give receipts and cap new customers at $2,000 a day, and others at $10,000. HB 967 requires local governments to accept credit and debit cards and electronic transfers, though they may pass on processing fees.",
+          "## Your city",
+          "HB 1329 requires counties and cities to post their budgets online with six years of data, disclose employee salaries quarterly and identify potential 10% cuts before adopting a final budget. SB 1134 bars them from funding or promoting diversity, equity and inclusion activities and lets citizens sue; several cities have already canceled funding for cultural events, the Tallahassee Democrat notes. And under HB 399, development permit fees must reflect what it costs to process them.",
+          "## Two more",
+          "SB 418 creates \"blue envelopes\" for drivers with autism, holding the license and a communication card for police. And Citizens must launch a clearinghouse that seeks private offers for its commercial policies, under SB 1028."
+        ]
+      },
+      "ultima": 5
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-21",
+      "publicada": "2026-12-21T11:22:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "receso-invierno-escuelas-miami-dade-vuelta-4-enero",
+      "scope": "miami",
+      "tema": "ciudad",
+      "vence": "2027-01-04",
+      "foto": "mm-zoo-miami-entrada.jpg",
+      "foto_mm": true,
+      "foto_alt": "Familias en la entrada de Zoo Miami, junto a dos elefantes de colores y el letrero del zoológico",
+      "foto_pie": "La entrada de Zoo Miami. Foto: Miami Magic.",
+      "foto_pie_en": "The entrance to Zoo Miami. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Escuelas Públicas de Miami-Dade · Calendario 2026-2027",
+          "u": "https://api.dadeschools.net/WMSFiles/392/calendars/25-26/School-Calendars-2026-2027-Technical.pdf"
+        },
+        {
+          "n": "School Break Dates · Receso de invierno de M-DCPS",
+          "u": "https://schoolbreakdates.com/fl/miami-dade-county-public-schools/winter-break-2026"
+        }
+      ],
+      "es": {
+        "etiqueta": "MIAMI-DADE",
+        "titulo": "Dos semanas sin clases: las escuelas de Miami-Dade vuelven el lunes 4 de enero",
+        "bajada": "El receso de invierno va del 21 de diciembre al 1 de enero. Aquí, qué hacer con los niños mientras tanto.",
+        "toca": [
+          "Receso de invierno: del lunes 21 de diciembre al viernes 1 de enero.",
+          "Vuelta a clases: lunes 4 de enero de 2027.",
+          "Las escuelas privadas y chárter pueden tener otro calendario."
+        ],
+        "cuerpo": [
+          "Las escuelas públicas de Miami-Dade están de receso de invierno desde este lunes 21 de diciembre hasta el viernes 1 de enero, y las clases vuelven el lunes 4, según el [calendario del distrito](https://api.dadeschools.net/WMSFiles/392/calendars/25-26/School-Calendars-2026-2027-Technical.pdf). El último día de clases fue el jueves 17; el viernes 18 fue día de planificación para los maestros.",
+          "## Qué hacer con ellos",
+          "La semana trae planes para niños en Miami y en los Cayos: Zoo Lights y Christmas Wonderland siguen encendidos en noches seleccionadas, el Cascanueces de Miami City Ballet baila hasta el domingo 27 y la granja de animales del Sheriff abre gratis ese domingo en Stock Island. Están en la [cartelera de la semana](https://miamimagicapp.com/noticias/cartelera-semana-21-27-diciembre-tortuga-cascanueces-kwanzaa) y, con horario y enlace oficial, en la [Agenda](https://miamimagicapp.com/eventos).",
+          "Un aviso para los planes al aire libre: el tiempo cambia a mitad de semana, con lluvia en Nochebuena y una Navidad mucho más fresca; el pronóstico está en [esta nota](https://miamimagicapp.com/noticias/frente-frio-martes-15-diciembre-lluvia-miami-cayos)."
+        ]
+      },
+      "en": {
+        "etiqueta": "MIAMI-DADE",
+        "titulo": "Two weeks without school: Miami-Dade classes resume Monday, Jan. 4",
+        "bajada": "Winter recess runs Dec. 21 through Jan. 1. Here is what to do with the kids in the meantime.",
+        "toca": [
+          "Winter recess: Monday, Dec. 21, through Friday, Jan. 1.",
+          "Back to school: Monday, Jan. 4, 2027.",
+          "Private and charter schools may follow a different calendar."
+        ],
+        "cuerpo": [
+          "Miami-Dade public schools are on winter recess from this Monday, Dec. 21, through Friday, Jan. 1, and classes resume Monday the 4th, according to the [district calendar](https://api.dadeschools.net/WMSFiles/392/calendars/25-26/School-Calendars-2026-2027-Technical.pdf). The last day of school was Thursday the 17th; Friday the 18th was a teacher planning day.",
+          "## What to do with them",
+          "The week has plans for kids in Miami and the Keys: Zoo Lights and Christmas Wonderland stay lit on select nights, Miami City Ballet's Nutcracker dances through Sunday the 27th and the Sheriff's Animal Farm opens free that Sunday on Stock Island. They are in [this week's What's On](https://miamimagicapp.com/news/cartelera-semana-21-27-diciembre-tortuga-cascanueces-kwanzaa) and, with times and official links, in the [Agenda](https://miamimagicapp.com/events).",
+          "A heads-up for outdoor plans: the weather shifts midweek, with rain on Christmas Eve and a much cooler Christmas; the forecast is in [this story](https://miamimagicapp.com/news/frente-frio-martes-15-diciembre-lluvia-miami-cayos)."
+        ]
+      },
+      "ultima": 8
+    },
+    {
       "id": "alguacil-revisa-arresto-madre-bebe-hard-rock-hurricanes",
       "scope": "miami",
       "tema": "ciudad",
@@ -199,7 +394,7 @@
       "fecha": "2026-12-20",
       "publicada": "2026-12-20T22:06:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 9,
+      "ultima": 12,
       "foto": "mm-keys-kw-old-town-aereo.jpg",
       "foto_mm": true,
       "foto_alt": "El Old Town de Key West visto desde el aire, con sus techos entre árboles",
@@ -305,7 +500,7 @@
       "fecha": "2026-12-20",
       "publicada": "2026-12-20T20:18:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 8,
+      "ultima": 11,
       "foto": "mm-wynwood-pared-murales-sol.jpg",
       "foto_mm": true,
       "foto_alt": "Murales de colores en una pared de Wynwood, con un sol que hace de DJ",
@@ -397,8 +592,8 @@
       "scope": "cayos",
       "tema": "ciudad",
       "vence": "2027-01-07",
-      "ultima": 6,
-      "arriba": 1,
+      "ultima": 9,
+      "arriba": 2,
       "foto": "mm-kw-gallo-casa-archivo.jpg",
       "foto_mm": false,
       "foto_credito": "Dale McDonald Collection / Florida Keys History Center, Monroe County Public Library (CC BY 2.0)",
@@ -789,7 +984,7 @@
         ]
       },
       "vence": "2026-12-21",
-      "ultima": 47
+      "ultima": 50
     },
     {
       "id": "cnn-planificacion-militar-posible-operacion-cuba",
@@ -852,7 +1047,7 @@
       "foto_alt": "Una calle de La Habana con una bandera cubana en un balcón",
       "foto_pie": "Foto: JF Martin / Unsplash.",
       "foto_pie_en": "Photo: JF Martin / Unsplash.",
-      "ultima": 5,
+      "ultima": 7,
       "actualizada": "2026-12-21T11:05:00-05:00"
     },
     {
@@ -904,7 +1099,7 @@
       "foto_alt": "Graduados con toga y birrete azules en una ceremonia",
       "foto_pie": "Foto: Ethan Gowans / Unsplash.",
       "foto_pie_en": "Photo: Ethan Gowans / Unsplash.",
-      "ultima": 12
+      "ultima": 15
     },
     {
       "id": "aritzia-701-lincoln-road-edificio-saks-noli",
@@ -959,7 +1154,7 @@
       "foto_alt": "Lincoln Road, en Miami Beach, con palmas y tiendas",
       "foto_pie": "Foto: Zoshua Colah / Unsplash.",
       "foto_pie_en": "Photo: Zoshua Colah / Unsplash.",
-      "ultima": 14
+      "ultima": 17
     },
     {
       "id": "mia-falla-red-maletas-filas-viajes-fin-de-ano",
@@ -1093,7 +1288,7 @@
           "The debate had been stalled for months. In November, the Florida attorney general’s office warned Doral that walking away from the agreement without sufficient justification could be seen as a sanctuary policy banned by state law, [according to Miami New Times](https://www.miaminewtimes.com/news/florida-law-doral-ice-deal-immigration-40598918/). The same office later clarified that the law does not explicitly require cities to sign these agreements, [Florida Politics reported](https://floridapolitics.com/archives/838465-protesters-to-return-to-doral-city-hall-as-council-takes-up-ice-agreement/)."
         ]
       },
-      "ultima": 11
+      "ultima": 14
     },
     {
       "id": "seven-mile-bridge-run-2027-inscripciones",
@@ -1139,7 +1334,7 @@
         ]
       },
       "vence": "2027-02-03",
-      "ultima": 15
+      "ultima": 18
     },
     {
       "id": "helada-1894-azahares-tren-flagler-miami",
@@ -1436,7 +1631,7 @@
         ]
       },
       "vence": "2026-12-31",
-      "ultima": 16,
+      "ultima": 19,
       "foto_pos": "50% 22%"
     },
     {
@@ -1635,7 +1830,7 @@
           "- Latitudes, Sunset Key: sea bass, grilled steak and scallops, 5 to 10 p.m."
         ]
       },
-      "ultima": 17,
+      "ultima": 20,
       "ambos": true
     },
     {
@@ -1736,7 +1931,7 @@
           "In Key West, the big holiday meal is served on Christmas Day. On the 25th, [Latitudes](https://www.opalcollection.com/christmas-new-years-in-key-west/) on Sunset Key opens noon to 9 p.m.; [Flagler's](https://casamarinaresort.com/event-calendar/christmas-in-key-west/) at Casa Marina sets out its oceanfront Christmas buffet from noon to 4 p.m., and The Capitana serves brunch 10 a.m. to 2 p.m."
         ]
       },
-      "ultima": 7,
+      "ultima": 10,
       "ambos": true
     },
     {
@@ -1893,7 +2088,7 @@
         ]
       },
       "vence": "2027-01-29",
-      "ultima": 23
+      "ultima": 26
     },
     {
       "id": "g20-dron-doral-servicio-secreto-investiga",
@@ -1946,7 +2141,7 @@
           "There is no word on who was flying it or whether charges will follow. The agency reminded drone operators and pilots that they must follow the FAA’s temporary flight restrictions, which were still in effect in Doral after the summit, according to [CBS News Miami](https://www.cbsnews.com/miami/news/secret-service-unauthorized-drone-trump-national-doral-g20-summit-investigation/)."
         ]
       },
-      "ultima": 18
+      "ultima": 21
     },
     {
       "id": "tesla-cybercab-beachwalk-miami-beach-geocerca",
@@ -1995,7 +2190,7 @@
           "“This could’ve been tragic. Someone could’ve gotten struck by this vehicle,” police spokesman Christopher Bess said, adding that the city asked Tesla for a geofence so the car’s software excludes the Beachwalk. Tesla has been cooperative, according to Bess."
         ]
       },
-      "ultima": 22
+      "ultima": 25
     },
     {
       "id": "cuba-combustible-estados-unidos-mayor-proveedor",
@@ -2048,7 +2243,7 @@
           "The opening is a blockade exemption that allows sales to the island’s private businesses. Through that channel, U.S. traders shipped more than $230 million in fuel through August, according to figures cited by [OilPrice.com](https://oilprice.com/Energy/Energy-General/Cubas-Energy-Crisis-Turns-Into-a-Goldmine-for-US-Fuel-Exporters.html), which also reports the objection of Cuba’s deputy foreign trade minister, Carlos Luis Méndez: for Havana, depending on that fuel is “completely unacceptable.”"
         ]
       },
-      "ultima": 24
+      "ultima": 27
     },
     {
       "id": "visit-florida-keys-kara-franker-visit-lauderdale",
@@ -2097,7 +2292,7 @@
           "She leaves with numbers on the rise: about 3 million hotel room nights sold, up 4.4% from 2025, and about $1.1 billion in room revenue. “Most of all, I am proud of what tourism gives back,” she said. Board chair Diane Schmidt said a succession plan is in place and hopes to post the job before the holidays, with a national search."
         ]
       },
-      "ultima": 25
+      "ultima": 28
     },
     {
       "id": "camp-wesumkee-scout-key-parque-camping",
@@ -2148,7 +2343,7 @@
           "The idea is to tear down what remains and build a park with a picnic area, playground, sand volleyball, a bunkhouse, showers and 16 RV sites, paid for with tourist tax money and keeping the name. The Girl Scouts would get some exclusive weekends each year. Commissioner Michelle Lincoln stressed this is not about taking the site away, and a resident asked that nothing be signed until the title history is cleared up. The work could take two to three years."
         ]
       },
-      "ultima": 28
+      "ultima": 31
     },
     {
       "id": "key-west-diesel-plant-bahama-village-museo",
@@ -2197,7 +2392,7 @@
           "It will not be cheap. Just stabilizing the building and making it watertight would cost $6 million to $7 million, and turning it into a working space, $10 million to $15 million, according to city estimates. “It’s a multi-million, multi-year project,” Kaufman said, hoping the matter returns to the commission in February."
         ]
       },
-      "ultima": 27
+      "ultima": 30
     },
     {
       "id": "monroe-prioridades-tallahassee-2027-agua-card-sound",
@@ -2248,7 +2443,7 @@
           "The list also reaches the wallets of people who live in the Keys: capping Citizens wind premium increases at 10% a year, raising its coverage limit and dropping mandatory flood insurance outside flood zones. The county also seeks money for affordable housing, local control over e-bike safety and protection of its growth rules as an Area of Critical State Concern."
         ]
       },
-      "ultima": 29
+      "ultima": 32
     },
     {
       "id": "mia-veto-levine-cava-terminal-jets-privados-hotel",
@@ -2357,7 +2552,7 @@
           "Tuesday afternoon, Secret Service agents brought a van full of guests for lunch, and Barreat hopes they return. A few doors down, No Boundaries Sport did better: delegations rented bikes and shopped, according to owner Nicola Stasi."
         ]
       },
-      "ultima": 20
+      "ultima": 23
     },
     {
       "id": "card-sound-bridge-paradas-filmacion-jueves-17",
@@ -2452,8 +2647,8 @@
         ]
       },
       "vence": "2026-12-25",
-      "ultima": 10,
-      "arriba": 2
+      "ultima": 13,
+      "arriba": 3
     },
     {
       "id": "key-west-dia-memoria-personas-sin-hogar-18-diciembre",
@@ -2541,7 +2736,7 @@
           "The allegations fall into 9 categories, including punishment in a cage-like structure known as «the box», physical and verbal abuse, denial of medical care, pressure to sign self-deportation papers and lack of clean water and food. The report says DHS and ICE did not respond to a March letter from the senator. Ossoff calls for further investigation and reforms in Congress."
         ]
       },
-      "ultima": 26
+      "ultima": 29
     },
     {
       "id": "heat-cae-memphis-113-106-clippers-viernes",
@@ -2680,7 +2875,7 @@
         ]
       },
       "actualizada": "2026-12-18T19:45:00-05:00",
-      "ultima": 13
+      "ultima": 16
     },
     {
       "id": "bocelli-canta-lideres-g20-mar-a-lago",
@@ -2748,7 +2943,7 @@
       "foto_pie": "Andrea Bocelli en concierto en el sur de Florida, en el FLA Live Arena de Sunrise, el 14 de febrero de 2023. Foto: Miami Magic.",
       "foto_pie_en": "Andrea Bocelli in concert in South Florida, at FLA Live Arena in Sunrise, on Feb. 14, 2023. Photo: Miami Magic.",
       "foto_pos": "50% 45%",
-      "ultima": 30
+      "ultima": 33
     },
     {
       "id": "g20-cena-trump-xi-doral-chips-china",
@@ -2805,7 +3000,7 @@
           "What the summit left behind is in [The G20 closes in Doral with a declaration, but without Brazil](/noticias/g20-doral-cierra-declaracion-sin-brasil)."
         ]
       },
-      "ultima": 31
+      "ultima": 34
     },
     {
       "id": "g20-doral-cierra-declaracion-sin-brasil",
@@ -2871,7 +3066,7 @@
         ]
       },
       "actualizada": "2026-12-16T11:30",
-      "ultima": 32
+      "ultima": 35
     },
     {
       "id": "g20-doral-declaracion-ruta-trump-caucaso-asia-central",
@@ -2924,7 +3119,7 @@
           "That afternoon brought more sessions and Trump's final news conference, and in the evening his dinner with Chinese President Xi Jinping, told in [this story](/noticias/g20-cena-trump-xi-doral-chips-china). Street changes in Doral are in [the summit guide](/noticias/g20-doral-lo-que-cambia-en-la-ciudad)."
         ]
       },
-      "ultima": 33
+      "ultima": 36
     },
     {
       "id": "g20-vizcaya-conyuges-lideres-almuerzo",
@@ -2974,7 +3169,7 @@
         ]
       },
       "foto_pos": "50% 15%",
-      "ultima": 35
+      "ultima": 38
     },
     {
       "id": "vizcaya-sede-de-lideres-reagan-papa-reina-cumbre-americas-g20",
@@ -3047,7 +3242,7 @@
           "Thirty-two years later, the G20 came up the entrance drive again. Vizcaya itself, which opened as a public museum in 1953, [keeps each of those visits in its history](https://vizcaya.org/vizcaya-through-the-years/), and anyone who wants to tour it has the full guide in [Vizcaya, the villa Miami inherited](/noticias/vizcaya-villa-que-miami-heredo)."
         ]
       },
-      "ultima": 34
+      "ultima": 37
     },
     {
       "id": "fpl-isaias-cargo-aprobado-factura-enero",
@@ -3112,7 +3307,7 @@
           "When the first bill of the year arrives, it's worth setting it next to December's: that way you can see, line by line, how the account came out."
         ]
       },
-      "ultima": 38
+      "ultima": 41
     },
     {
       "id": "devoluciones-regalos-navidad-plazos-estafas",
@@ -3193,7 +3388,7 @@
           "The receipt, on paper or in your inbox, is still January's best ally. Kept with the gift box, it makes the return much simpler."
         ]
       },
-      "ultima": 39
+      "ultima": 42
     },
     {
       "id": "solsticio-invierno-2026-miami-tardes-mas-largas",
@@ -3319,7 +3514,7 @@
         ]
       },
       "hm": 1,
-      "ultima": 4,
+      "ultima": 6,
       "actualizada": "2026-12-20T19:18:00-05:00"
     },
     {
@@ -3400,7 +3595,7 @@
           "This year, December's full moon, a supermoon [according to Popular Science](https://www.popsci.com/science/skygazing-guide-december-2026/), arrives Wednesday the 23rd at 8:28 p.m. On the night of the 24th it rises at 6:27 p.m., still 99% lit, [according to the U.S. Naval Observatory](https://aa.usno.navy.mil/data/RS_OneDay), just as many families sit down to eat. A nearly full moon over the city to go with the smell of roast pork and conversations in no hurry to end."
         ]
       },
-      "ultima": 41
+      "ultima": 44
     },
     {
       "id": "conteo-navideno-aves-miami-cayos-christmas-bird-count",
@@ -3499,7 +3694,7 @@
           "With December's cool mornings, all it takes is heading out early and looking up to discover how many birds spend the winter with us."
         ]
       },
-      "ultima": 42
+      "ultima": 45
     },
     {
       "id": "velero-seven-mile-bridge-apagon-keys-energy",
@@ -3585,7 +3780,7 @@
         ]
       },
       "actualizada": "2026-12-15T09:05:00-05:00",
-      "ultima": 40
+      "ultima": 43
     },
     {
       "id": "el-muelle-agua-despues-del-frente-desfiles-19-diciembre",
@@ -3758,7 +3953,7 @@
       },
       "foto_pos": "50% 55%",
       "actualizada": "2026-12-15T07:30:00-05:00",
-      "ultima": 36
+      "ultima": 39
     },
     {
       "id": "portmiami-791-millones-seis-muelles-cruceros",
@@ -3820,7 +4015,7 @@
         ]
       },
       "foto_pos": "50% 60%",
-      "ultima": 43
+      "ultima": 46
     },
     {
       "id": "bomberos-miami-beach-transfusiones-de-sangre",
@@ -4062,7 +4257,7 @@
           "A rate cut doesn't mean every bill drops by the same amount: the final price depends on coverage, deductible and the home. The thing to do is check the renewal against last year's."
         ]
       },
-      "ultima": 44
+      "ultima": 47
     },
     {
       "id": "cartelera-semana-15-21-diciembre-luces-botes-solsticio",
@@ -4517,7 +4712,7 @@
         ]
       },
       "actualizada": "2026-12-17T10:40:00-05:00",
-      "ultima": 19
+      "ultima": 22
     },
     {
       "id": "g20-servicio-secreto-drones-cielo-cerrado",
@@ -4579,7 +4774,7 @@
           "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
         ]
       },
-      "ultima": 37
+      "ultima": 40
     },
     {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
@@ -4661,7 +4856,7 @@
           "Traces of that era are still in plain sight. The Oldest House, at 322 Duval Street, was home to wrecking captain Francis Watlington, and in Islamorada the Florida Keys History & Discovery Center, at 82100 Overseas Highway, has an exhibit on pirates, wreckers and salvagers, [according to the tourism council](https://fla-keys.com/keysvoices/?p=20225)."
         ]
       },
-      "ultima": 45
+      "ultima": 48
     },
     {
       "id": "doral-historia-nombre-doris-alfred-kaskel",
@@ -6203,7 +6398,7 @@
         ]
       },
       "actualizada": "2026-12-14T08:20:00-05:00",
-      "ultima": 46
+      "ultima": 49
     },
     {
       "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
@@ -13904,7 +14099,7 @@
       ],
       "actualizada": "2026-12-21T08:30:00-05:00",
       "desarrollo": false,
-      "ultima": 3
+      "ultima": 4
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -15370,7 +15565,7 @@
         }
       ],
       "actualizada": "2026-12-17T11:30:00-05:00",
-      "ultima": 21
+      "ultima": 24
     },
     {
       "id": "key-west-oyster-fest-ostras",
@@ -19196,7 +19391,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-21T11:05:00-05:00",
+  "updated_at": "2026-12-21T11:22:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
