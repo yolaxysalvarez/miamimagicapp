@@ -1,6 +1,6 @@
 {
   "_como_usar": "Extras de la portada de Miami Magic News. fechas: lo que vence (d = fecha AAAA-MM-DD, d2 = fin si es un rango, id = la nota que lo explica). videos: yid = el código del video de YouTube. mesa: restaurantes; patrocinado:true los pone primero con la etiqueta PATROCINADO. historia: Miami de antes (a = año), cada entrada enlazada a la nota donde se cuenta. hoteles: hoteles de la app con foto propia; rotan cada día. app: fichas de la app por categoría (rotan cada día); cada una lleva foto propia y un texto corto antes del enlace. rota_desde: día desde el que se cuenta la rotación; ese día cada sección abre con el primero de su lista, así que el orden de cada lista es el orden de prioridad. especial: bloque del evento grande en curso (id = nota de la tarjeta, d/d2 = fechas, notas = las del listado; cinta:false evita repetir la cuenta regresiva en la cinta). seguimiento: «Sigue en cartel», el evento que ya terminó y sigue dando contenido; va debajo de la Agenda, solo uno a la vez, y sale solo después de 'hasta'.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-20",
   "canal": "https://www.youtube.com/@MiamiMagicApp",
   "fechas": [
     {
@@ -986,6 +986,32 @@
       "fuente_n": "anuncio de Grove Bay y Stephanie Izard",
       "fuente_en": "Grove Bay and Stephanie Izard announcement",
       "fuente_u": "https://www.fsrmagazine.com/industry-news/top-chef-winner-stephanie-izard-to-open-new-restaurant-in-miami-with-grove-bay/"
+    },
+    {
+      "name": "The Vault · The Reserve",
+      "zona_es": "KEY WEST · SOUTHARD ST",
+      "zona_en": "KEY WEST · SOUTHARD ST",
+      "cuando_es": "24 DIC|ABRE",
+      "cuando_en": "DEC 24|OPENS",
+      "hasta": "2026-12-24",
+      "es": "Un lounge de cocteles de 34 asientos detrás de la puerta de la bóveda del antiguo banco de 1962, dentro de The Reserve Key West.",
+      "en": "A 34-seat cocktail lounge behind the vault door of the old 1962 bank, inside The Reserve Key West.",
+      "fuente_n": "The Reserve Key West",
+      "fuente_en": "The Reserve Key West",
+      "fuente_u": "https://www.thereservekeywest.com/"
+    },
+    {
+      "name": "Beer Church",
+      "zona_es": "KEY WEST · 135 DUVAL ST",
+      "zona_en": "KEY WEST · 135 DUVAL ST",
+      "cuando_es": "INVIERNO|ESTA TEMPORADA",
+      "cuando_en": "WINTER|THIS SEASON",
+      "hasta": "2027-03-19",
+      "es": "Una cervecería con pizzería napolitana y azotea sobre Duval y Greene, frente a Sloppy Joe's. Su sitio anuncia la apertura para este invierno; la original está en una iglesia de 1861 en Michigan.",
+      "en": "A brewery with a Neapolitan pizzeria and a rooftop over Duval and Greene, across from Sloppy Joe's. Its site announces the opening for this winter; the original is in an 1861 church in Michigan.",
+      "fuente_n": "Key West Tourist",
+      "fuente_en": "Key West Tourist",
+      "fuente_u": "https://www.keywesttourist.com/news/were-excited-for-this-seasons-new-openings-hogg-daddys-parties-in-on-new-years-eve-fn-nuts-is-ready-to-go-and-beer-church-is-putting-on-the-finishing-touches"
     }
   ]
 }
