@@ -34,19 +34,19 @@
       "k": "hipoteca",
       "es": "Hipoteca a 30 años",
       "en": "30-year mortgage",
-      "v": "7.23%",
+      "v": "7.15%",
       "fuente": "Freddie Mac",
-      "fecha": "2026-12-10",
+      "fecha": "2026-12-17",
       "u": "https://www.freddiemac.com/pmms"
     },
     {
       "k": "casa",
       "es": "Casa unifamiliar, mediana",
       "en": "Single-family home, median",
-      "v": "$706K",
+      "v": "$700K",
       "fuente": "Miami Realtors",
-      "fecha": "2026-10",
-      "u": "https://www.miamirealtors.com/2026/11/16/miami-dade-home-sales-continue-to-outpace-last-year/"
+      "fecha": "2026-11",
+      "u": "https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html"
     },
     {
       "k": "renta",
@@ -831,6 +831,10 @@
       "foto": "mm-airport-mia.jpg",
       "fuentes": [
         {
+          "n": "Aeropuerto Internacional de Miami · Consejos para la temporada de invierno (18 de diciembre)",
+          "u": "https://news.miami-airport.com/mia-travel-tips-for-the-winter-holiday-season-release/"
+        },
+        {
           "n": "Aeropuerto Internacional de Miami · aviso en X (18 de diciembre)",
           "u": "https://x.com/iflymia"
         },
@@ -853,41 +857,41 @@
       ],
       "es": {
         "etiqueta": "TU CIUDAD",
-        "titulo": "MIA se va normalizando; el día más cargado será el miércoles 23",
+        "titulo": "MIA se va normalizando; sus días más cargados llegan después de Navidad",
         "bajada": "El domingo amaneció con 45 vuelos demorados y 11 cancelados, muchos menos que el viernes.",
         "toca": [
-          "Revisa el estado de tu vuelo con la aerolínea antes de salir hacia MIA, y llega con tiempo de más.",
-          "El miércoles 23 se espera el día de más viajeros de la temporada.",
+          "Revisa el estado del vuelo con la aerolínea antes de salir. El aeropuerto pide llegar al menos dos horas antes.",
+          "Los días de más pasajeros que quedan en MIA: del 26 al 29 de diciembre y del 1 al 4 de enero.",
           "Si tu vuelo se cancela o se demora mucho y decides no viajar, tienes derecho al reembolso completo."
         ],
         "cuerpo": [
-          "El Aeropuerto Internacional de Miami amaneció el domingo 20 con 45 vuelos demorados y 11 cancelados, y Fort Lauderdale con 27 demorados y 6 cancelados, mientras las aerolíneas terminan de recuperarse del mal tiempo del viernes en la costa este, [según WSVN](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). La falla de red del viernes ya está resuelta. El día de más viajeros de la temporada será el miércoles 23, y el consejo es reservar los primeros vuelos de la mañana y, si se puede, directos.",
+          "El Aeropuerto Internacional de Miami amaneció el domingo 20 con 45 vuelos demorados y 11 cancelados, y Fort Lauderdale con 27 demorados y 6 cancelados, mientras las aerolíneas terminan de recuperarse del mal tiempo del viernes en la costa este, [según WSVN](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). La falla de red del viernes ya está resuelta. El miércoles 23 sería el día de más vuelos en todo el país, según el secretario de Transporte, Sean Duffy; en MIA, en cambio, el aeropuerto [proyecta sus picos](https://news.miami-airport.com/mia-travel-tips-for-the-winter-holiday-season-release/) del 26 al 29 de diciembre y del 1 al 4 de enero, con más de 180,000 pasajeros diarios. El consejo es reservar los primeros vuelos de la mañana y, si se puede, directos.",
           "El sábado 19 por la mañana seguían las filas en MIA. Hasta ese momento se habían cancelado 46 vuelos y demorado 162, según FlightAware, por la recuperación tras el mal tiempo del viernes en la costa este, que dejó en MIA más de 400 vuelos demorados y 17 cancelados, [informó WSVN](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). El aeropuerto recomienda revisar el estado del vuelo con la aerolínea antes de salir.",
           "El viernes por la tarde, una falla de red golpeó las operaciones del Aeropuerto Internacional de Miami, incluido el sistema que mueve las maletas. «Nuestros equipos están trabajando para que todo vuelva a funcionar lo antes posible», escribió el aeropuerto en su [aviso en X](https://x.com/iflymia), en el que pidió a los viajeros llegar con tiempo extra por las filas largas.",
           "Lo peor se vio en la terminal de American Airlines. Según viajeros citados por [NBC 6](https://www.nbcmiami.com/news/local/apparent-issue-checking-in-bags-at-american-airlines-counter-at-mia-its-a-pain/3902270/), la única cinta de equipaje que funcionaba con normalidad era la de la Zona 5, y empleados de la aerolínea llevaban maletas a mano hasta allí. El aeropuerto atribuyó el problema a una falla de comunicación, y no se reportaron retrasos de vuelos por esa causa, de acuerdo con [WSVN](https://wsvn.com/news/local/miami-dade/miami-international-airport-experiences-baggage-check-in-claim-system-outage/).",
-          "Entre el viernes 18 y el 4 de enero, el aeropuerto espera más de 3 millones de viajeros, unos 180,000 al día, y este fin de semana está entre los más cargados de la temporada, según [CBS Miami](https://www.cbsnews.com/miami/news/miami-international-airport-network-outage-december-18-2026/)."
+          "Entre el 18 de diciembre y el 4 de enero, el aeropuerto espera unos 3.25 millones de pasajeros, un promedio de 180,000 al día. El parqueo se puede reservar y pagar por adelantado en los garajes Flamingo y Dolphin, y quien va a recoger a alguien puede esperar gratis en el Cell Phone Waiting Lot, de 60 espacios, junto a LeJeune Road y la NW 31st Street, [explica MIA](https://news.miami-airport.com/mia-travel-tips-for-the-winter-holiday-season-release/)."
         ]
       },
       "en": {
         "etiqueta": "YOUR CITY",
-        "titulo": "MIA is getting back to normal; the busiest day will be Wednesday the 23rd",
+        "titulo": "MIA is getting back to normal; its busiest days come after Christmas",
         "bajada": "Sunday began with 45 delayed flights and 11 cancellations, far fewer than Friday.",
         "toca": [
-          "Check your flight status with the airline before heading to MIA, and allow extra time.",
-          "Wednesday the 23rd is expected to be the busiest travel day of the season.",
+          "Check your flight status with the airline before leaving. The airport asks travelers to arrive at least two hours early.",
+          "The busiest days still ahead at MIA: Dec. 26–29 and Jan. 1–4.",
           "If your flight is canceled or significantly delayed and you choose not to travel, you are entitled to a full refund."
         ],
         "cuerpo": [
-          "Miami International Airport started Sunday the 20th with 45 delayed flights and 11 cancellations, and Fort Lauderdale with 27 delays and 6 cancellations, as airlines finish recovering from Friday's severe weather on the East Coast, [according to WSVN](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). Friday's network outage has been resolved. The busiest travel day of the season will be Wednesday the 23rd, and the advice is to book the earliest morning flights and fly direct when possible.",
+          "Miami International Airport started Sunday the 20th with 45 delayed flights and 11 cancellations, and Fort Lauderdale with 27 delays and 6 cancellations, as airlines finish recovering from Friday's severe weather on the East Coast, [according to WSVN](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). Friday's network outage has been resolved. Wednesday the 23rd is expected to be the busiest day for flights nationwide, according to Transportation Secretary Sean Duffy; at MIA, however, the airport [projects its peaks](https://news.miami-airport.com/mia-travel-tips-for-the-winter-holiday-season-release/) for Dec. 26–29 and Jan. 1–4, with more than 180,000 passengers a day. The advice is to book the earliest morning flights and fly direct when possible.",
           "Lines continued at MIA on Saturday morning, Dec. 19. By then 46 flights had been canceled and 162 delayed, according to FlightAware, as the airport recovered from Friday's bad weather along the East Coast, which left MIA with more than 400 delayed flights and 17 cancellations, [WSVN reported](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). The airport advises checking flight status with the airline before leaving.",
           "A network outage hit Miami International Airport’s operations Friday afternoon, including the system that moves checked bags. “Our teams are on it, working to get everything back up and running as quickly as possible,” the airport wrote in its [advisory on X](https://x.com/iflymia), asking travelers to allow extra time for long lines.",
           "The worst of it was at the American Airlines terminal. According to travelers quoted by [NBC 6](https://www.nbcmiami.com/news/local/apparent-issue-checking-in-bags-at-american-airlines-counter-at-mia-its-a-pain/3902270/), the only baggage belt working normally was in Zone 5, and airline staff carried bags there by hand. The airport blamed a communication failure, and no flight delays were reported from it, according to [WSVN](https://wsvn.com/news/local/miami-dade/miami-international-airport-experiences-baggage-check-in-claim-system-outage/).",
-          "Between Friday the 18th and Jan. 4, the airport expects more than 3 million travelers, about 180,000 a day, and this weekend is among the busiest of the season, according to [CBS Miami](https://www.cbsnews.com/miami/news/miami-international-airport-network-outage-december-18-2026/)."
+          "Between Dec. 18 and Jan. 4, the airport expects about 3.25 million passengers, an average of 180,000 a day. Parking can be reserved and prepaid in the Flamingo and Dolphin garages, and anyone picking up a traveler can wait for free at the 60-space Cell Phone Waiting Lot, off LeJeune Road and NW 31st Street, [MIA explains](https://news.miami-airport.com/mia-travel-tips-for-the-winter-holiday-season-release/)."
         ]
       },
-      "vence": "2026-12-23",
+      "vence": "2027-01-04",
       "ultima": 1,
-      "actualizada": "2026-12-20T16:56:00-05:00"
+      "actualizada": "2026-12-21T08:30:00-05:00"
     },
     {
       "id": "doral-287g-ice-concejo-no-actua",
@@ -4168,8 +4172,16 @@
       "foto_pie_en": "Ocean Drive in Miami Beach, one of the streets that flooded Friday night. Photo: Miami Magic.",
       "fuentes": [
         {
-          "n": "WSVN 7News · Pronóstico de la semana de Navidad (19 de diciembre)",
-          "u": "https://wsvn.com/weather-blog/pleasant-and-dry-final-weekend-before-christmas/"
+          "n": "Servicio Nacional de Meteorología · Pronóstico por zonas, Miami-Dade costero (21 dic, 1:22 a.m.)",
+          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt"
+        },
+        {
+          "n": "CBS Miami · Pronóstico de la semana de Navidad (21 de diciembre)",
+          "u": "https://www.cbsnews.com/miami/news/south-florida-weather-miami-broward-christmas-eve-rain-temperature-drop/"
+        },
+        {
+          "n": "WSVN 7News · Calor y viento hasta Navidad (21 de diciembre)",
+          "u": "https://wsvn.com/uncategorized/warming-and-windy-ramp-up-leading-to-christmas/"
         },
         {
           "n": "Servicio Nacional de Meteorología · Aviso de inundación repentina para Miami Beach (18 dic, 10:30 p.m.)",
@@ -4178,55 +4190,45 @@
         {
           "n": "Local 10 · Inundaciones en Miami Beach (18 dic)",
           "u": "https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/"
-        },
-        {
-          "n": "Servicio Nacional de Meteorología · Pronóstico por zonas, Miami-Dade costero (19 dic, 8:37 a.m.)",
-          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt"
-        },
-        {
-          "n": "Servicio Nacional de Meteorología · Discusión de Key West (19 dic, 10:39 a.m.)",
-          "u": "https://tgftp.ncep.noaa.gov/data/forecasts/discussion/key_west.txt"
         }
       ],
       "es": {
         "etiqueta": "EL TIEMPO",
-        "titulo": "Navidad con calor: 80 y tantos hasta el jueves, y un frente para la mañana del 25",
-        "bajada": "Tras un domingo fresco y seco, la semana se calienta y se pone húmeda. El próximo frente trae lluvia en Nochebuena y aire más fresco el día de Navidad.",
+        "titulo": "Nochebuena con calor y lluvia al caer la noche; Navidad, mucho más fresca",
+        "bajada": "El frente llega entre la noche del 24 y la mañana del 25. Antes, un martes mojado y un miércoles de sol y viento.",
         "toca": [
-          "De lunes a miércoles: más calor y más humedad cada día, con algún chubasco. El miércoles será el día de más viento.",
-          "Nochebuena: máximas por encima de los 85 grados, con chubascos y alguna tormenta de día y de noche.",
-          "Navidad: el frente pasaría por la mañana, con cielo despejando y más fresco. La hora todavía puede cambiar."
+          "Martes 22: chubascos probables y brisa fuerte; máximas en los 70 altos.",
+          "Nochebuena: sol y calor de día, con lluvia y alguna tormenta hacia la noche. Conviene tener un plan bajo techo.",
+          "Navidad: algún chubasco temprano y luego máximas en los 60."
         ],
         "cuerpo": [
-          "El fresco dura poco. Después de un domingo seco, con 75 grados de máxima y mínimas en la mitad de los 50 en tierra firme, el sur de Florida entra en una semana de Navidad cálida: las temperaturas suben desde el lunes hasta pasar de los 85 grados el jueves, según el [pronóstico de WSVN 7News](https://wsvn.com/weather-blog/pleasant-and-dry-final-weekend-before-christmas/).",
-          "La humedad sube con el calor. Entre el lunes y el miércoles pueden caer chubascos sueltos, y el miércoles será el día de más viento de la semana.",
-          "## Nochebuena y Navidad",
-          "El jueves 24, con un frente frío acercándose, se esperan chubascos y alguna tormenta, tanto de día como de noche. El frente pasaría en la mañana del viernes 25, y para entonces el cielo ya estaría despejando, con aire más fresco para el día de Navidad. El mismo pronóstico advierte que esa hora todavía puede moverse.",
-          "En los Cayos, las mínimas del domingo se quedaron entre la parte alta de los 50 y la baja de los 60.",
+          "La cena de Nochebuena en el patio necesita un plan B. El jueves 24 empieza con sol y máximas en los 80, pero la lluvia se vuelve probable por la noche, con posibles tormentas, [según el Servicio Nacional de Meteorología](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt).",
+          "El primer turno de agua llega antes. Los chubascos entran por los Cayos bajos el lunes 21, suben hacia Miami-Dade y Broward de noche y dejan un martes mojado, [adelanta CBS Miami](https://www.cbsnews.com/miami/news/south-florida-weather-miami-broward-christmas-eve-rain-temperature-drop/). El riesgo de inundación es bajo, aunque no se descarta algún aguacero cerca de la costa, y el miércoles 23 vuelve el sol, con viento fuerte del sureste y máximas a mitad de los 80, de acuerdo con [WSVN 7News](https://wsvn.com/uncategorized/warming-and-windy-ramp-up-leading-to-christmas/).",
+          "## Una Navidad de abrigo ligero",
+          "El frente frío cambia el día. En la mañana del viernes 25 todavía puede caer algún chubasco; después abre el cielo, sopla la brisa y la temperatura se queda en los 60, casi 20 grados por debajo de la víspera, [calcula CBS Miami](https://www.cbsnews.com/miami/news/south-florida-weather-miami-broward-christmas-eve-rain-temperature-drop/). El sábado 26 sube a los 70 bajos y el domingo 27 ronda los 75, con más sol.",
           "## Lo que dejó el frente anterior",
           "La noche del viernes 18 terminó con agua en las calles de Miami Beach: el Servicio Nacional de Meteorología emitió un [aviso de inundación repentina](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930) para Miami Beach y Fisher Island, con 2 a 4 pulgadas caídas, y Virginia Key registró casi 9 pulgadas en el día, [informó Local 10](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/)."
         ]
       },
       "en": {
         "etiqueta": "WEATHER",
-        "titulo": "A warm Christmas week: mid-80s through Thursday, then a front on the morning of the 25th",
-        "bajada": "After a cool, dry Sunday, the week turns warm and humid. The next front brings rain on Christmas Eve and cooler air on Christmas Day.",
+        "titulo": "A warm Christmas Eve with rain by night, then a much cooler Christmas Day",
+        "bajada": "The front arrives between the night of the 24th and the morning of the 25th. Before that, a wet Tuesday and a sunny, windy Wednesday.",
         "toca": [
-          "Monday to Wednesday: warmer and more humid each day, with a passing shower. Wednesday will be the windiest day.",
-          "Christmas Eve: highs above the mid-80s, with showers and a few storms day and night.",
-          "Christmas Day: the front is expected to pass in the morning, with clearing skies and cooler air. The timing could still shift."
+          "Tuesday the 22nd: showers likely and breezy, with highs in the upper 70s.",
+          "Christmas Eve: sunny and warm by day, with rain and a few storms toward night. An indoor plan is a good idea.",
+          "Christmas Day: a possible early shower, then highs in the 60s."
         ],
         "cuerpo": [
-          "The cool air won't last. After a dry Sunday with a high of 75 and lows in the mid-50s on the mainland, South Florida heads into a warm Christmas week: temperatures climb from Monday until they top the mid-80s on Thursday, according to the [WSVN 7News forecast](https://wsvn.com/weather-blog/pleasant-and-dry-final-weekend-before-christmas/).",
-          "Humidity rises with the heat. Scattered showers are possible Monday through Wednesday, and Wednesday will be the windiest day of the week.",
-          "## Christmas Eve and Christmas Day",
-          "On Thursday the 24th, with a cold front approaching, showers and a few storms are expected both day and night. The front is projected to pass on the morning of Friday the 25th, with skies already clearing by then and cooler air for Christmas Day. The same forecast warns that the timing could still move.",
-          "In the Keys, Sunday's lows stayed between the upper 50s and low 60s.",
+          "Christmas Eve dinner on the patio needs a plan B. Thursday the 24th starts sunny with highs in the 80s, but rain becomes likely at night, with possible thunderstorms, [according to the National Weather Service](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt).",
+          "The first round of rain comes sooner. Showers move in over the Lower Keys on Monday the 21st, reach Miami-Dade and Broward at night and leave a wet Tuesday, [CBS Miami forecasts](https://www.cbsnews.com/miami/news/south-florida-weather-miami-broward-christmas-eve-rain-temperature-drop/). The flooding threat is low, though a downpour near the coast can't be ruled out, and the sun returns on Wednesday the 23rd with strong southeast winds and highs in the mid-80s, per [WSVN 7News](https://wsvn.com/uncategorized/warming-and-windy-ramp-up-leading-to-christmas/).",
+          "## A light-jacket Christmas",
+          "The cold front changes the day. A shower is still possible on the morning of Friday the 25th; then skies open up, the breeze picks up and temperatures stay in the 60s, nearly 20 degrees below the day before, [CBS Miami estimates](https://www.cbsnews.com/miami/news/south-florida-weather-miami-broward-christmas-eve-rain-temperature-drop/). Saturday the 26th climbs to the low 70s and Sunday the 27th to around 75, with more sun.",
           "## What the last front left behind",
           "Friday night, Dec. 18, ended with water in the streets of Miami Beach: the National Weather Service issued a [flash flood warning](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930) for Miami Beach and Fisher Island, with 2 to 4 inches fallen, and Virginia Key recorded nearly 9 inches for the day, [Local 10 reported](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/)."
         ]
       },
-      "actualizada": "2026-12-20T16:56:00-05:00",
+      "actualizada": "2026-12-21T08:30:00-05:00",
       "vence": "2026-12-25"
     },
     {
@@ -13599,35 +13601,30 @@
       "autor": "Yolaxys Alvarez",
       "es": {
         "etiqueta": "VIRGINIA KEY",
-        "titulo": "Un juez deja seguir la marina del Seaquarium sin voto popular",
-        "bajada": "La marina de casi 60 acres en Virginia Key todavía necesita permisos, y el caso podría ir a apelación.",
+        "titulo": "Firmado: el Seaquarium pasa a manos de un desarrollador por 99 años",
+        "bajada": "La alcaldesa firmó el arrendamiento después de que un juez se negara a frenarlo. La marina todavía necesita permisos, y los demandantes esperan una apelación.",
         "toca": [
-          "La Comisión aprobó el 8 de diciembre el arrendamiento de 99 años y los cambios de uso del suelo.",
+          "La alcaldesa Daniella Levine Cava anunció la firma el sábado 19 de diciembre. La Comisión lo había aprobado el 8.",
           "El juez Peter Lopez negó el 17 de diciembre la orden que pedía frenar el arrendamiento hasta un referendo.",
           "El plazo para cerrar la operación en la corte de quiebras vence el 30 de diciembre.",
           "El parque está cerrado al público desde octubre de 2025. Las fotos de esta nota son de noviembre de 2022, cuando todavía presentaba delfines."
         ],
         "cuerpo": [
-          "El jueves 17, el juez Peter Lopez, del Circuito de Miami-Dade, negó la orden temporal que pedían dos vecinos, los abogados Gregory Frankel y Aaron Stauber, para frenar el arrendamiento hasta que los votantes se pronunciaran. En su decisión, explica que la enmienda que en 1993 protegió los parques del condado dejó fuera al Seaquarium y a las marinas, y que él está atado a ese texto; el posible daño a la fauna, añadió, se verá en los permisos, [según WLRN](https://www.wlrn.org/environment/2026-12-17/seaquarium-marina-ruling-lawsuit-vote). La marina proyectada tendría 295 amarres, con espacio para casi 90 barcos de 80 pies o más, y el propio juez espera que su fallo se revise en apelación, [reportó The Real Deal](https://therealdeal.com/miami/2026/12/18/judge-says-terras-seaquarium-overhaul-doesnt-need-voters/).",
+          "El arrendamiento del Seaquarium ya tiene firma. La alcaldesa Daniella Levine Cava anunció el sábado 19 de diciembre que su administración firmó el contrato de 99 años con el desarrollador David Martin; lo defendió como una salida con certeza para una propiedad en bancarrota, con ingresos para los parques y sin mamíferos marinos, [informó WLRN](https://www.wlrn.org/environment/2026-12-19/miami-dade-mayor-daniella-levine-cava-signs-miami-seaquarium-lease-after-judge-denies-injunction). Las obras aún deben pasar por revisiones ambientales y permisos del estado y del condado.",
+          "El camino se abrió dos días antes. El jueves 17, el juez Peter Lopez, del Circuito de Miami-Dade, negó la orden temporal que pedían dos vecinos, los abogados Gregory Frankel y Aaron Stauber, para frenar el arrendamiento hasta que los votantes se pronunciaran. En su decisión, explica que la enmienda que en 1993 protegió los parques del condado dejó fuera al Seaquarium y a las marinas, y que él está atado a ese texto; el posible daño a la fauna, añadió, se verá en los permisos, [según WLRN](https://www.wlrn.org/environment/2026-12-17/seaquarium-marina-ruling-lawsuit-vote). El propio juez espera que su fallo se revise en apelación, [reportó The Real Deal](https://therealdeal.com/miami/2026/12/18/judge-says-terras-seaquarium-overhaul-doesnt-need-voters/). Frankel dijo que la firma no cierra el asunto y espera que lo revise el Tercer Distrito de Apelaciones, de acuerdo con [WLRN](https://www.wlrn.org/environment/2026-12-19/miami-dade-mayor-daniella-levine-cava-signs-miami-seaquarium-lease-after-judge-denies-injunction).",
           "Después de más de cuatro horas de audiencia, la Comisión de Miami-Dade aprobó el 8 de diciembre el arrendamiento de 99 años y los cambios de uso del suelo que le permiten al desarrollador David Martin rehacer el antiguo Seaquarium de Virginia Key. Su plan de $100 millones gira en torno a un acuario nuevo, restaurantes, bares y una marina que ocuparía cerca de 60 acres de la bahía. El Seaquarium abrió en 1955 y le debe buena parte de su fama mundial a la serie «Flipper»; el plan conserva la cabaña donde se rodó.",
           "Fueron los nueve votos justos: por tratarse de terreno público frente al mar, el arrendamiento necesitaba nueve para aprobarse. Votaron en contra las comisionadas Danielle Cohen Higgins y Micky Steinberg, y no asistieron Marleine Bastien ni Anthony Rodríguez, [detalla El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html). La prisa tiene fecha: la empresa de Martin, Resilient Aquarium, acordó pagar $23 millones a los acreedores del Seaquarium, en bancarrota, por los derechos del arrendamiento, y ellos fijaron el 30 de diciembre como límite. Por eso la Comisión convocó una sesión especial en lugar de esperar al comité de enero, donde la propuesta se había atascado el mes pasado, [según El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
-          "Antes de votar, la Comisión redujo los amarres en el agua de 325 a 267, a pedido de la comisionada Raquel Regalado, y el plan suma un almacén en seco de casi 700,000 pies cuadrados para más de 550 botes, [según WLRN](https://www.wlrn.org/environment/2026-12-08/miami-dade-approves-99-year-lease-for-seaquarium-clearing-the-way-for-mega-yachts-at-a-new-marina). En total, el complejo está pensado para más de 800 embarcaciones, de acuerdo con [El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html). «Este acuerdo nos abre un nuevo camino para el Seaquarium, uno que no implica la presencia de mamíferos marinos», dijo Regalado, cuyo distrito incluye el parque, según el mismo diario.",
+          "Antes de votar, la Comisión redujo los amarres en el agua de 325 a 267, a pedido de la comisionada Raquel Regalado; la cifra más reciente es de 262, casi 90 de ellos para yates, [según WLRN](https://www.wlrn.org/environment/2026-12-19/miami-dade-mayor-daniella-levine-cava-signs-miami-seaquarium-lease-after-judge-denies-injunction). Además, el plan suma un almacén en seco de casi 700,000 pies cuadrados para más de 550 botes, [según WLRN](https://www.wlrn.org/environment/2026-12-08/miami-dade-approves-99-year-lease-for-seaquarium-clearing-the-way-for-mega-yachts-at-a-new-marina). En total, el complejo está pensado para más de 800 embarcaciones, de acuerdo con [El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html). «Este acuerdo nos abre un nuevo camino para el Seaquarium, uno que no implica la presencia de mamíferos marinos», dijo Regalado, cuyo distrito incluye el parque, según el mismo diario.",
           "## Las dos posturas",
           "La mayoría de los 80 oradores se opuso. Friends of Biscayne Bay, Miami Waterkeeper y Tropical Audubon pidieron frenar el proceso, y el Save the Manatee Club advirtió que el proyecto podría violar la Ley de Especies en Peligro; el biólogo Phil Stoddard, profesor emérito de FIU, sostuvo que el canal se estrecharía y aumentarían los choques con manatíes, reporta [WLRN](https://www.wlrn.org/environment/2026-12-08/miami-dade-approves-99-year-lease-for-seaquarium-clearing-the-way-for-mega-yachts-at-a-new-marina). Para los ambientalistas, el plan llevaría demasiadas embarcaciones a la zona de Bear Cut, que describen como hábitat importante de manatíes, y Peter Kellogg, vecino de Key Biscayne que trabaja en sostenibilidad corporativa, acusó al proyecto de ser puro lavado de imagen ecológico.",
           "Para aprobar el trato, la Comisión eximió la regla del condado que exige tasar un terreno público antes de arrendarlo. La comisionada Danielle Cohen Higgins pidió al personal que explicara por qué no se hicieron tasaciones, en lo que llamó «posiblemente, uno de los terrenos más valiosos» del condado. El vicealcalde Roy Coley le respondió que el acuerdo va más allá del valor del suelo: la marina es la principal fuente de ingresos del proyecto, y el 5% de eso sería, a su juicio, una suma razonable por la propiedad, [según El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
           "Del otro lado, el comisionado Oliver Gilbert dijo preferir la certeza de este acuerdo a la incertidumbre de la corte de quiebras, y el vicealcalde Roy Coley explicó que el acreedor tendría que decidir entre cerrar el trato o retirarse. Martin también llevó a la audiencia vecinos a favor, con camisetas turquesa de «Living Bayfront»; uno de ellos, Jonathan Suarez, dijo que el plan preserva una parte de la historia del condado y a la vez replantea lo que ese espacio puede ser. A diferencia del viejo parque, cuya gran atracción era una orca en cautiverio, el nuevo acuario no tendría mamíferos marinos y sumaría programas de educación sobre conservación y un paseo gratis junto a la bahía. Martin también presenta la marina como respetuosa con el ambiente: sin dragado del fondo, con bancos de ostras flotantes, un muro costero «vivo» para limpiar el agua y muelles dispuestos para proteger las praderas de pastos marinos.",
-          "La pelea no termina aquí. La Carta del condado exige un referendo para los arrendamientos comerciales en terrenos de parques, pero exime al Seaquarium, y el equipo de Martin sostiene que el proyecto, con un almacén en seco de hasta 100 pies de alto, cabe en esa excepción. Los demandantes, los abogados Gregory Frankel y Aaron Stauber, alegan que la exención no cubre el fondo marino frente al Seaquarium y piden que se vote; el juez tiene audiencia el 11 de diciembre, [detalla El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
+          "La pelea no termina aquí. La Carta del condado exige un referendo para los arrendamientos comerciales en terrenos de parques, pero exime al Seaquarium, y el equipo de Martin sostiene que el proyecto, con un almacén en seco de hasta 100 pies de alto, cabe en esa excepción. Los demandantes, los abogados Gregory Frankel y Aaron Stauber, alegan que la exención no cubre el fondo marino frente al Seaquarium y pedían que se votara, [detalla El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
           "## Lo que falta",
-          "La votación no es todavía permiso para construir. Martin tiene que conseguir los permisos estatales y locales para la marina y otras autorizaciones. A cambio del terreno, pagará al sistema de parques de Miami-Dade, dueño de Virginia Key, hasta el 5% de los ingresos del proyecto, con un mínimo de $1 millón al año, y deberá construir un paseo público junto a la costa; el acuario y las demás atracciones del complejo de 38 acres cobrarán entrada, [explica El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
-          "## Antes de la votación",
-          "El juez Peter Lopez no quiso intervenir todavía: el miércoles 2 de diciembre rechazó prohibirle de antemano a la alcaldesa Daniella Levine Cava firmar el arrendamiento, porque la Comisión aún no ha votado y hacerlo ahora sería prematuro, [informó el Miami Herald](https://www.yahoo.com/news/politics/articles/miami-dade-judge-declines-intervene-160652813.html). Los comisionados votan el 8 de diciembre, y el juez volverá a ver el caso el 11, a las 9:00 a.m., para decidir si frena el contrato en caso de que se apruebe.",
-          "Dos residentes de Miami-Dade, Aaron Stauber y Gregory Frankel, pidieron a un juez del Undécimo Circuito Judicial que impida al condado y a Resilient Aquarium LLC firmar el arrendamiento de 99 años del Miami Seaquarium mientras no se decida si hace falta un referendo. La moción se presentó la noche del miércoles 25 de noviembre, [informó el Miami Herald](https://www.yahoo.com/news/politics/articles/lawsuit-tries-block-mayor-signing-230038046.html).",
-          "Los demandantes, abogados y defensores ambientales, sostienen que la Carta del condado obliga a consultar a los votantes porque el parque ocupa terreno público. Los abogados del condado y los del desarrollador David Martin lo rechazan: afirman que la excepción que la Carta ya le da al Seaquarium cubre también el nuevo proyecto, recoge el mismo diario. Gene Stearns, abogado de Martin, calificó el argumento de frívolo.",
-          "## El calendario",
-          "La Comisión tiene previsto votar el arrendamiento en una reunión especial el 8 de diciembre. El plazo siguiente es el 30 de diciembre: para esa fecha Martin debe comprar los derechos del contrato al operador en quiebra, The Dolphin Company, en una venta de $23 millones que un juez federal de quiebras en Delaware aprobó de forma provisional, según el Herald. El equipo del desarrollador sostiene que, si ese plazo se incumple, la operación probablemente se cae.",
-          "## Qué se negocia",
+          "La firma no es todavía un permiso para construir. Antes, la compra de los derechos del contrato en la corte de quiebras debe cerrarse a más tardar el 30 de diciembre. Martin tiene que conseguir los permisos estatales y locales para la marina y otras autorizaciones. A cambio del terreno, pagará al sistema de parques de Miami-Dade, dueño de Virginia Key, hasta el 5% de los ingresos del proyecto, con un mínimo de $1 millón al año, y deberá construir un paseo público junto a la costa; el acuario y las demás atracciones del complejo de 38 acres cobrarán entrada, [explica El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
+          "## Qué se negoció",
           "La Comisión [autorizó en diciembre de 2025](https://www.miamidade.gov/govaction/legistarfiles/Matters/Y2025/252179.pdf) traspasar el arrendamiento a Resilient Aquarium LLC, una empresa de David Martin afiliada a Terra, y negociar uno nuevo. Esa resolución describe un acuario acreditado sin mamíferos marinos, una marina con villa de pescadores, un paseo público junto a la bahía y la conservación de la cúpula de Buckminster Fuller, con una inversión mínima de $100 millones y al menos $10 millones en obras de uso público.",
-          "El contrato vigente vence en 2044. La propuesta lo llevaría a 99 años, con una renta garantizada de $1.1 millones al año, más un porcentaje de los ingresos. El plan que irá a votación incluye una marina de 295 amarres, de acuerdo con [Miami Today](https://miamitodaynews.com/breaking/seaquarium-revamp-faces-a-special-city-vote).",
+          "El contrato anterior vencía en 2044. El nuevo lo lleva a 99 años.",
           "## Cómo llegó hasta aquí",
           "Un comité de cuatro comisionados [aplazó el contrato el 10 de noviembre](https://www.wlrn.org/environment/2026-11-10/miami-dade-puts-the-brakes-on-seaquarium-makeover-deal-commissioners-agreed-to-defer-it) por tres votos contra uno, después de que el documento de 249 páginas se hiciera público la noche antes de la audiencia. El 16 de noviembre, la junta de planificación del condado recomendó por 9 votos a 0 crear un distrito especial para la propiedad, con acceso público a la orilla, según el [Key Biscayne Independent](https://kbindependent.org/2026/11/16/county-panel-advances-seaquarium-deal-moves-to-county-commission/).",
           "## Mientras tanto",
@@ -13641,35 +13638,30 @@
       },
       "en": {
         "etiqueta": "VIRGINIA KEY",
-        "titulo": "A judge lets the Seaquarium marina move ahead without a public vote",
-        "bajada": "The nearly 60-acre marina on Virginia Key still needs permits, and the case could go to appeal.",
+        "titulo": "Signed: the Seaquarium goes to a developer for 99 years",
+        "bajada": "The mayor signed the lease after a judge declined to block it. The marina still needs permits, and the plaintiffs expect an appeal.",
         "toca": [
-          "The Commission approved the 99-year lease and land-use changes on December 8.",
+          "Mayor Daniella Levine Cava announced the signing on Saturday, December 19. The Commission had approved it on the 8th.",
           "On December 17, Judge Peter Lopez denied the order seeking to halt the lease until a referendum.",
           "The deadline to close the deal in bankruptcy court is December 30.",
           "The park has been closed to the public since October 2025. The photos in this story are from November 2022, when it still had dolphin shows."
         ],
         "cuerpo": [
-          "On Thursday the 17th, Miami-Dade Circuit Judge Peter Lopez denied the temporary injunction sought by two residents, attorneys Gregory Frankel and Aaron Stauber, to halt the lease until voters weighed in. In his ruling he explains that the 1993 amendment protecting county parks left out the Seaquarium and marinas, and that he is bound by that language; possible harm to wildlife, he added, will be handled in permitting, [WLRN reported](https://www.wlrn.org/environment/2026-12-17/seaquarium-marina-ruling-lawsuit-vote). The planned marina would have 295 slips, with room for nearly 90 boats of 80 feet or more, and the judge himself expects his ruling to be reviewed on appeal, [The Real Deal reported](https://therealdeal.com/miami/2026/12/18/judge-says-terras-seaquarium-overhaul-doesnt-need-voters/).",
+          "The Seaquarium lease is signed. Mayor Daniella Levine Cava announced on Saturday, December 19, that her administration had signed the 99-year agreement with developer David Martin; she defended it as a certain outcome for a property in bankruptcy, with revenue for parks and no marine mammals, [WLRN reported](https://www.wlrn.org/environment/2026-12-19/miami-dade-mayor-daniella-levine-cava-signs-miami-seaquarium-lease-after-judge-denies-injunction). The work still has to clear state and county environmental reviews and permits.",
+          "The way had opened two days earlier. On Thursday the 17th, Miami-Dade Circuit Judge Peter Lopez denied the temporary injunction sought by two residents, attorneys Gregory Frankel and Aaron Stauber, to halt the lease until voters weighed in. In his ruling he explains that the 1993 amendment protecting county parks left out the Seaquarium and marinas, and that he is bound by that language; possible harm to wildlife, he added, will be handled in permitting, [WLRN reported](https://www.wlrn.org/environment/2026-12-17/seaquarium-marina-ruling-lawsuit-vote). The judge himself expects his ruling to be reviewed on appeal, [The Real Deal reported](https://therealdeal.com/miami/2026/12/18/judge-says-terras-seaquarium-overhaul-doesnt-need-voters/). Frankel said the signing doesn't settle the matter and expects the Third District Court of Appeal to review it, according to [WLRN](https://www.wlrn.org/environment/2026-12-19/miami-dade-mayor-daniella-levine-cava-signs-miami-seaquarium-lease-after-judge-denies-injunction).",
           "After a hearing of more than four hours, the Miami-Dade Commission on December 8 approved the 99-year lease and land-use changes that let developer David Martin remake the former Seaquarium on Virginia Key. His $100 million plan centers on a new aquarium, restaurants, bars and a marina covering nearly 60 acres of the bay. The Seaquarium opened in 1955 and owes much of its worldwide fame to the TV series \"Flipper\"; the plan keeps the cabin where it was filmed.",
           "It got exactly the nine votes it needed: because the deal leases county-owned waterfront land, it required nine to pass. Commissioners Danielle Cohen Higgins and Micky Steinberg voted no, and Marleine Bastien and Anthony Rodríguez were absent, [El Nuevo Herald details](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html). The rush has a date: Martin's company, Resilient Aquarium, agreed to pay the bankrupt Seaquarium's creditors $23 million for the lease rights, and they set December 30 as the deadline. That is why the Commission called a special meeting instead of waiting for a January committee hearing, after the proposal stalled in committee last month, [El Nuevo Herald reports](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
-          "Before the vote, the Commission cut the wet slips from 325 to 267 at Commissioner Raquel Regalado's request, and the plan adds a dry storage building of nearly 700,000 square feet for more than 550 boats, [according to WLRN](https://www.wlrn.org/environment/2026-12-08/miami-dade-approves-99-year-lease-for-seaquarium-clearing-the-way-for-mega-yachts-at-a-new-marina). In all, the complex is designed for more than 800 vessels, according to [El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html). \"This agreement opens a new path for the Seaquarium, one that doesn't involve marine mammals,\" said Regalado, whose district includes the park, the same paper reports.",
+          "Before the vote, the Commission cut the wet slips from 325 to 267 at Commissioner Raquel Regalado's request; the most recent figure is 262, nearly 90 of them for yachts, [per WLRN](https://www.wlrn.org/environment/2026-12-19/miami-dade-mayor-daniella-levine-cava-signs-miami-seaquarium-lease-after-judge-denies-injunction). The plan also adds a dry storage building of nearly 700,000 square feet for more than 550 boats, [according to WLRN](https://www.wlrn.org/environment/2026-12-08/miami-dade-approves-99-year-lease-for-seaquarium-clearing-the-way-for-mega-yachts-at-a-new-marina). In all, the complex is designed for more than 800 vessels, according to [El Nuevo Herald](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html). \"This agreement opens a new path for the Seaquarium, one that doesn't involve marine mammals,\" said Regalado, whose district includes the park, the same paper reports.",
           "## Both Sides",
           "Most of the 80 speakers were opposed. Friends of Biscayne Bay, Miami Waterkeeper and Tropical Audubon asked to slow the process, and the Save the Manatee Club warned the project could violate the Endangered Species Act; biologist Phil Stoddard, an FIU professor emeritus, argued the channel would narrow and manatee collisions would rise, [WLRN reports](https://www.wlrn.org/environment/2026-12-08/miami-dade-approves-99-year-lease-for-seaquarium-clearing-the-way-for-mega-yachts-at-a-new-marina). Environmental advocates said the plan would draw too many boats to the Bear Cut area, which they described as important manatee habitat, and Peter Kellogg, a Key Biscayne resident who works in corporate sustainability, called the project greenwashing.",
           "To approve the deal, the Commission waived the county rule requiring public land to be appraised before it is leased. Commissioner Danielle Cohen Higgins asked staff to explain why no appraisals were done on what she called possibly one of the most valuable parcels in the county. Deputy Mayor Roy Coley answered that the deal goes beyond the land's value: the marina is the project's main source of revenue, and 5% of that would be, in his view, a reasonable sum for the property, [El Nuevo Herald reports](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
           "On the other side, Commissioner Oliver Gilbert said he preferred the certainty of this agreement over the uncertainty of bankruptcy court, and Deputy Mayor Roy Coley said the creditor would have to decide whether to close the deal or walk away. Martin also brought supporters to the hearing, in turquoise \"Living Bayfront\" T-shirts; one of them, Jonathan Suarez, said the plan preserves a piece of county history while rethinking what the space can become. Unlike the old park, whose main attraction was a captive orca, the new aquarium would have no marine mammals and would add conservation education programs and a free bayfront walk. Martin also pitches the marina as environmentally careful: no dredging of the seabed, floating oyster beds, a \"living\" seawall to help clean the water and docks laid out to protect the seagrass beds.",
-          "The fight isn't over. The county charter requires a referendum for commercial leases on park land but exempts the Seaquarium, and Martin's team argues the project, with a dry storage building up to 100 feet tall, falls under that exemption. The plaintiffs, attorneys Gregory Frankel and Aaron Stauber, contend the exemption doesn't cover the seabed off the Seaquarium and want a public vote; the judge has a hearing on December 11, [El Nuevo Herald details](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
+          "The fight isn't over. The county charter requires a referendum for commercial leases on park land but exempts the Seaquarium, and Martin's team argues the project, with a dry storage building up to 100 feet tall, falls under that exemption. The plaintiffs, attorneys Gregory Frankel and Aaron Stauber, contend the exemption doesn't cover the seabed off the Seaquarium and had asked for a public vote, [El Nuevo Herald details](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
           "## What's Still Needed",
-          "The vote is not yet a permit to build. Martin still needs state and local permits for the marina and other approvals. In exchange for the land, he will pay Miami-Dade's parks system, which owns Virginia Key, up to 5% of the project's revenue, with a minimum of $1 million a year, and must build a public baywalk along the shore; the aquarium and other attractions in the 38-acre complex will charge admission, [El Nuevo Herald explains](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
-          "## Before the Vote",
-          "Judge Peter Lopez declined to step in for now: on Wednesday, Dec. 2, he refused to bar Mayor Daniella Levine Cava in advance from signing the lease, because the Commission has not voted yet and ruling now would be premature, [the Miami Herald reported](https://www.yahoo.com/news/politics/articles/miami-dade-judge-declines-intervene-160652813.html). Commissioners vote on Dec. 8, and the judge will take the case up again on Dec. 11 at 9:00 a.m. to decide whether to block the lease if it is approved.",
-          "Two Miami-Dade residents, Aaron Stauber and Gregory Frankel, asked an Eleventh Judicial Circuit judge to bar the county and Resilient Aquarium LLC from signing the 99-year lease for the Miami Seaquarium until it is decided whether a referendum is required. The motion was filed late on Wednesday, Nov. 25, the [Miami Herald reported](https://www.yahoo.com/news/politics/articles/lawsuit-tries-block-mayor-signing-230038046.html).",
-          "The plaintiffs, attorneys and environmental advocates, argue that the county charter requires a public vote because the park sits on public land. Lawyers for the county and for developer David Martin reject that: they say the exemption the charter already gives the Seaquarium also covers the new project, the newspaper reported. Gene Stearns, Martin's attorney, called the argument frivolous.",
-          "## The calendar",
-          "The Commission is scheduled to vote on the lease at a special meeting on Dec. 8. The next deadline is Dec. 30: by then Martin must buy the lease rights from the bankrupt operator, The Dolphin Company, in a $23 million sale that a federal bankruptcy judge in Delaware provisionally approved, according to the Herald. The developer's team says that if the deadline is missed, the deal will likely fall apart.",
-          "## What is being negotiated",
+          "The signature is not yet a permit to build. Before that, the purchase of the lease rights in bankruptcy court must close by December 30. Martin still needs state and local permits for the marina and other approvals. In exchange for the land, he will pay Miami-Dade's parks system, which owns Virginia Key, up to 5% of the project's revenue, with a minimum of $1 million a year, and must build a public baywalk along the shore; the aquarium and other attractions in the 38-acre complex will charge admission, [El Nuevo Herald explains](https://www.elnuevoherald.com/noticias/florida/sur-de-la-florida/article318462904.html).",
+          "## What was negotiated",
           "The Commission [authorized in December 2025](https://www.miamidade.gov/govaction/legistarfiles/Matters/Y2025/252179.pdf) the transfer of the lease to Resilient Aquarium LLC, a David Martin company affiliated with Terra, and the negotiation of a new one. That resolution describes an accredited aquarium with no marine mammals, a marina with a fisherman's village, a public baywalk and the preservation of the Buckminster Fuller dome, with a minimum investment of $100 million and at least $10 million in public-use improvements.",
-          "The current lease expires in 2044. The proposal would stretch it to 99 years, with guaranteed rent of $1.1 million a year plus a percentage of revenue. The plan going to a vote includes a 295-slip marina, according to [Miami Today](https://miamitodaynews.com/breaking/seaquarium-revamp-faces-a-special-city-vote).",
+          "The previous lease ran until 2044. The new one stretches it to 99 years.",
           "## How it got here",
           "A committee of four commissioners [deferred the lease on Nov. 10](https://www.wlrn.org/environment/2026-11-10/miami-dade-puts-the-brakes-on-seaquarium-makeover-deal-commissioners-agreed-to-defer-it) by a 3-1 vote, after the 249-page document was made public the night before the hearing. On Nov. 16, the county planning board voted 9-0 to recommend creating a special district for the property, with public access to the shoreline, according to the [Key Biscayne Independent](https://kbindependent.org/2026/11/16/county-panel-advances-seaquarium-deal-moves-to-county-commission/).",
           "## In the meantime",
@@ -13682,6 +13674,10 @@
         ]
       },
       "fuentes": [
+        {
+          "n": "WLRN · La alcaldesa firma el arrendamiento (19 de diciembre)",
+          "u": "https://www.wlrn.org/environment/2026-12-19/miami-dade-mayor-daniella-levine-cava-signs-miami-seaquarium-lease-after-judge-denies-injunction"
+        },
         {
           "n": "WLRN · No hace falta voto para la marina, dice el juez (17 de diciembre)",
           "u": "https://www.wlrn.org/environment/2026-12-17/seaquarium-marina-ruling-lawsuit-vote"
@@ -13756,7 +13752,7 @@
           "en": "The dolphin stadium, under its white canopies."
         }
       ],
-      "actualizada": "2026-12-18T19:45:00-05:00",
+      "actualizada": "2026-12-21T08:30:00-05:00",
       "desarrollo": false,
       "ultima": 4
     },
@@ -14937,66 +14933,62 @@
       "es": {
         "etiqueta": "EL MERCADO",
         "titulo": "En Miami-Dade, quien vende una casa pone las condiciones; quien compra un condominio, también",
-        "bajada": "El mismo condado, dos mercados: 5.4 meses de casas en venta contra 12.7 de condominios, según las cifras de octubre.",
+        "bajada": "El mismo condado, dos mercados: 5.5 meses de casas en venta contra 13.1 de condominios, según las cifras de noviembre.",
         "toca": [
-          "Con 12.7 meses de inventario, quien compra un condominio tiene de dónde elegir y margen para negociar.",
+          "Con 13.1 meses de inventario, quien compra un condominio tiene de dónde elegir y margen para negociar.",
           "Son medianas de todo el condado. Cada barrio y cada edificio tienen su propio número.",
-          "Las cifras son de octubre; las de noviembre salen a mediados de diciembre."
+          "Las cifras son de noviembre, publicadas el 16 de diciembre."
         ],
         "cuerpo": [
           "Dos carteles de «Se vende» en la misma avenida de Miami-Dade pueden contar historias opuestas. El de la casa con patio no dura: hay pocas y el dueño escoge entre ofertas. El del apartamento del piso 14 lleva meses ahí, y el que llega a verlo se da el lujo de regatear.",
-          "Así sale retratado el condado en las [cifras de octubre de MIAMI REALTORS® + RWorld](https://www.webull.com/news/15935533282619392), publicadas el 16 de noviembre.",
+          "Así sale retratado el condado en las [cifras de noviembre de MIAMI REALTORS® + RWorld](https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html), publicadas el 16 de diciembre.",
           "## La casa: poca oferta, precio arriba",
-          "La mediana de venta de una casa unifamiliar llegó a $706,000, un 3.52% más que un año antes. Quedan 5.4 meses de inventario, es decir, lo que tardaría en venderse todo lo que hay en el mercado si no entrara una casa más. Se cerraron 782 ventas, un 11.8% menos.",
+          "La mediana de venta de una casa unifamiliar fue de $700,000, un 4.3% más que un año antes. Quedan 5.5 meses de inventario, es decir, lo que tardaría en venderse todo lo que hay en el mercado si no entrara una casa más. Se cerraron 664 ventas, un 11.9% menos.",
           "## El condominio: de sobra para escoger",
-          "Aquí la cuenta se da vuelta: 12.7 meses de inventario, más del doble que en las casas, y una mediana de $397,500, un 0.63% por debajo de la de hace un año. Se vendieron 907 unidades, un 9.6% menos.",
+          "Aquí la cuenta se da vuelta: 13.1 meses de inventario, más del doble que en las casas, y una mediana de $397,490, apenas un 0.63% por encima de la de hace un año. La novedad está en las ventas: 788 unidades, un 3% más.",
           "La vara de la asociación es sencilla: entre seis y nueve meses de oferta el mercado está equilibrado; por debajo manda quien vende y por encima, quien compra.",
-          "## Un octubre más flojo, un año más fuerte",
-          "En total cambiaron de dueño 1,689 viviendas en octubre, un 10.6% menos que un año antes. Pero el año sigue por delante: en diez meses se cerraron 18,494 ventas, un 4% más que en el mismo tramo de 2025. Al terminar el mes quedaban 16,728 propiedades en venta, un 7.8% menos.",
+          "## Un noviembre más flojo, un año más fuerte",
+          "En total cambiaron de dueño 1,452 viviendas en noviembre, un 4.3% menos que un año antes. Pero el año sigue por delante: en once meses se cerraron 19,946 ventas, un 3.3% más que en el mismo tramo de 2025. Al terminar el mes quedaban 17,198 propiedades en venta, un 5.9% menos.",
           "## Con qué se paga",
-          "El 37.9% de las ventas de octubre se cerró al contado, sin hipoteca. En los condominios fue casi la mitad: el 48.4%. Para quien sí necesita préstamo, la tasa media a 30 años estaba en 7.21% al 3 de diciembre, [según Freddie Mac](https://www.freddiemac.com/pmms).",
-          "Arriba del todo, el lujo va por su carril: hasta septiembre el condado ya había roto su récord anual de ventas de más de $30 millones, con 24 contra las 21 de todo 2025, [según la asociación](https://www.miamirealtors.com/2026/10/16/miami-dade-breaks-annual-record-for-30-million-plus-home-sales-in-just-nine-months/)."
+          "El 37.3% de las ventas de noviembre se cerró al contado, sin hipoteca. En los condominios fue casi la mitad: el 46.8%. Para quien sí necesita préstamo, la tasa media a 30 años bajó a 7.15% al 17 de diciembre, [según Freddie Mac](https://www.freddiemac.com/pmms).",
+          "Arriba del todo, el lujo va por su carril: hasta el 15 de diciembre se habían vendido 27 propiedades de más de $30 millones, contra las 21 de todo 2025, que era el récord, [según la asociación](https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html)."
         ]
       },
       "en": {
         "etiqueta": "THE MARKET",
         "titulo": "In Miami-Dade, the house seller sets the terms. So does the condo buyer",
-        "bajada": "One county, two markets: 5.4 months of houses for sale against 12.7 of condos, according to October figures.",
+        "bajada": "One county, two markets: 5.5 months of houses for sale against 13.1 of condos, according to November figures.",
         "toca": [
-          "With 12.7 months of inventory, condo buyers have options and room to negotiate.",
+          "With 13.1 months of inventory, condo buyers have options and room to negotiate.",
           "These are countywide medians. Every neighborhood and building has its own number.",
-          "Figures are for October; November's come out in mid-December."
+          "Figures are for November, released Dec. 16."
         ],
         "cuerpo": [
           "Two \"For Sale\" signs on the same Miami-Dade avenue can tell opposite stories. The one in front of the house with a yard doesn't last: there are few of them, and the owner picks among offers. The one for the 14th-floor apartment has been up for months, and whoever comes to see it can afford to haggle.",
-          "That is how the county looks in [MIAMI REALTORS® + RWorld's October figures](https://www.webull.com/news/15935533282619392), released Nov. 16.",
+          "That is how the county looks in [MIAMI REALTORS® + RWorld's November figures](https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html), released Dec. 16.",
           "## Houses: little supply, prices up",
-          "The median single-family sale price reached $706,000, up 3.52% from a year earlier. There are 5.4 months of inventory, meaning how long it would take to sell everything on the market if no new house were listed. Sales totaled 782, down 11.8%.",
+          "The median single-family sale price was $700,000, up 4.3% from a year earlier. There are 5.5 months of inventory, meaning how long it would take to sell everything on the market if no new house were listed. Sales totaled 664, down 11.9%.",
           "## Condos: plenty to choose from",
-          "Here the math flips: 12.7 months of inventory, more than double that of houses, and a median of $397,500, 0.63% below a year ago. Sales totaled 907 units, down 9.6%.",
+          "Here the math flips: 13.1 months of inventory, more than double that of houses, and a median of $397,490, just 0.63% above a year ago. What changed is sales: 788 units, up 3%.",
           "The association's yardstick is simple: six to nine months of supply is a balanced market; below that sellers rule, above it buyers do.",
-          "## A softer October, a stronger year",
-          "In all, 1,689 homes changed hands in October, 10.6% fewer than a year earlier. But the year is still ahead: 18,494 sales closed in ten months, up 4% from the same stretch of 2025. At month's end there were 16,728 properties for sale, down 7.8%.",
+          "## A softer November, a stronger year",
+          "In all, 1,452 homes changed hands in November, 4.3% fewer than a year earlier. But the year is still ahead: 19,946 sales closed in eleven months, up 3.3% from the same stretch of 2025. At month's end there were 17,198 properties for sale, down 5.9%.",
           "## How buyers pay",
-          "37.9% of October sales closed in cash, with no mortgage. For condos it was almost half: 48.4%. For those who need a loan, the 30-year average stood at 7.21% as of Dec. 3, [according to Freddie Mac](https://www.freddiemac.com/pmms).",
-          "At the very top, luxury runs on its own track: through September the county had already broken its annual record for $30 million-plus sales, with 24 against 21 in all of 2025, [the association reported](https://www.miamirealtors.com/2026/10/16/miami-dade-breaks-annual-record-for-30-million-plus-home-sales-in-just-nine-months/)."
+          "37.3% of November sales closed in cash, with no mortgage. For condos it was almost half: 46.8%. For those who need a loan, the 30-year average fell to 7.15% as of Dec. 17, [according to Freddie Mac](https://www.freddiemac.com/pmms).",
+          "At the very top, luxury runs on its own track: through Dec. 15, 27 properties had sold for more than $30 million, against 21 in all of 2025, the previous record, [the association reported](https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html)."
         ]
       },
       "fuentes": [
         {
-          "n": "MIAMI REALTORS® + RWorld · Comunicado del 16 de noviembre de 2026 (cifras de octubre)",
-          "u": "https://www.webull.com/news/15935533282619392"
+          "n": "MIAMI REALTORS® + RWorld · Comunicado del 16 de diciembre de 2026 (cifras de noviembre)",
+          "u": "https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html"
         },
         {
-          "n": "Freddie Mac · Primary Mortgage Market Survey, 3 de diciembre de 2026",
+          "n": "Freddie Mac · Primary Mortgage Market Survey, 17 de diciembre de 2026",
           "u": "https://www.freddiemac.com/pmms"
-        },
-        {
-          "n": "MIAMI REALTORS® · Informe del 16 de octubre de 2026 (cifras de septiembre)",
-          "u": "https://www.miamirealtors.com/2026/10/16/miami-dade-breaks-annual-record-for-30-million-plus-home-sales-in-just-nine-months/"
         }
       ],
-      "actualizada": "2026-12-04T10:50:00-05:00"
+      "actualizada": "2026-12-21T08:30:00-05:00"
     },
     {
       "id": "recertificacion-edificios-condos-2026",
@@ -19054,7 +19046,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-20T22:06:00-05:00",
+  "updated_at": "2026-12-21T08:30:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
