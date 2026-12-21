@@ -7523,7 +7523,10 @@ document.addEventListener('DOMContentLoaded',function(){
   setTimeout(function(){
     try{
       if(/^tr\d+$/.test(id)&&typeof trOpen==='function'){ trOpen(parseInt(id.slice(2),10)); }
-      else { var obj=mmFindItem(id); if(obj) openItemModal(obj,type||'rest');
+      else { var obj=mmFindItem(id);
+             /* ficha de los Cayos abierta por enlace sin &type=keys: se abre con su propio diseño, no como restaurante */
+             if(obj&&!type){ try{ if(typeof kyFind==='function'&&kyFind(id)===obj) type='keys'; }catch(e){} }
+             if(obj) openItemModal(obj,type||'rest');
              else if(type==='biz') window._mmPendingBiz=id; }
     }catch(e){}
     try{ history.replaceState(null,'',location.pathname); }catch(e){}
