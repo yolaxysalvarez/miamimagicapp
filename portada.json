@@ -1,6 +1,6 @@
 {
   "_como_usar": "Extras de la portada de Miami Magic News. fechas: lo que vence (d = fecha AAAA-MM-DD, d2 = fin si es un rango, id = la nota que lo explica). videos: yid = el código del video de YouTube. mesa: restaurantes; patrocinado:true los pone primero con la etiqueta PATROCINADO. historia: Miami de antes (a = año), cada entrada enlazada a la nota donde se cuenta. hoteles: hoteles de la app con foto propia; rotan cada día. app: fichas de la app por categoría (rotan cada día); cada una lleva foto propia y un texto corto antes del enlace. rota_desde: día desde el que se cuenta la rotación; ese día cada sección abre con el primero de su lista, así que el orden de cada lista es el orden de prioridad. especial: bloque del evento grande en curso (id = nota de la tarjeta, d/d2 = fechas, notas = las del listado; cinta:false evita repetir la cuenta regresiva en la cinta). seguimiento: «Sigue en cartel», el evento que ya terminó y sigue dando contenido; va debajo de la Agenda, solo uno a la vez, y sale solo después de 'hasta'.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "canal": "https://www.youtube.com/@MiamiMagicApp",
   "fechas": [
     {
@@ -875,49 +875,6 @@
       "id": "key-west-old-town-harc-permiso"
     }
   ],
-  "especial": {
-    "id": "g20-doral-cierra-declaracion-sin-brasil",
-    "d": "2026-12-14",
-    "d2": "2026-12-15",
-    "cinta": false,
-    "k_es": "CUMBRE DEL G20 · DORAL · 14⁠–⁠15 DIC",
-    "k_en": "G20 SUMMIT · DORAL · DEC. 14⁠–⁠15",
-    "c_es": "G20 en Doral",
-    "c_en": "G20 in Doral",
-    "go_es": "LO QUE DEJÓ →",
-    "go_en": "WHAT IT LEFT →",
-    "foto": "fotos/mm-g20-doral-resort-aereo.jpg",
-    "pos": "50% 45%",
-    "pie_es": "Trump National Doral, sede de la cumbre",
-    "pie_en": "Trump National Doral, the summit venue",
-    "intro_es": "La cumbre más allá de los cierres: quién llega, dónde comer cerca y cómo se llegó hasta aquí.",
-    "intro_en": "The summit beyond the closures: who is coming, where to eat nearby and how it got here.",
-    "notas": [
-      {
-        "id": "g20-cena-trump-xi-doral-chips-china"
-      },
-      {
-        "id": "g20-doral-declaracion-ruta-trump-caucaso-asia-central"
-      },
-      {
-        "id": "g20-vizcaya-conyuges-lideres-almuerzo"
-      },
-      {
-        "id": "vizcaya-sede-de-lideres-reagan-papa-reina-cumbre-americas-g20"
-      },
-      {
-        "id": "g20-dron-doral-servicio-secreto-investiga"
-      },
-      {
-        "id": "g20-historia-como-nacio"
-      }
-    ],
-    "recap": "2026-12-22",
-    "intro_recap_es": "La cumbre terminó en Doral: lo que se firmó, lo que se habló en la cena con Xi y lo que pasó alrededor.",
-    "intro_recap_en": "The summit is over in Doral: what was signed, what was said at the dinner with Xi and what happened around it.",
-    "fin_es": "TERMINÓ EL 15 DE DICIEMBRE",
-    "fin_en": "ENDED DEC. 15"
-  },
   "rota_desde": "2026-11-13",
   "seguimiento": {
     "id": "art-basel-arte-gratis-playa",
@@ -1011,5 +968,49 @@
       "fuente_en": "Key West Tourist",
       "fuente_u": "https://www.keywesttourist.com/news/were-excited-for-this-seasons-new-openings-hogg-daddys-parties-in-on-new-years-eve-fn-nuts-is-ready-to-go-and-beer-church-is-putting-on-the-finishing-touches"
     }
-  ]
+  ],
+  "_especial_archivo": {
+    "id": "g20-doral-cierra-declaracion-sin-brasil",
+    "d": "2026-12-14",
+    "d2": "2026-12-15",
+    "cinta": false,
+    "k_es": "CUMBRE DEL G20 · DORAL · 14⁠–⁠15 DIC",
+    "k_en": "G20 SUMMIT · DORAL · DEC. 14⁠–⁠15",
+    "c_es": "G20 en Doral",
+    "c_en": "G20 in Doral",
+    "go_es": "LO QUE DEJÓ →",
+    "go_en": "WHAT IT LEFT →",
+    "foto": "fotos/mm-g20-doral-resort-aereo.jpg",
+    "pos": "50% 45%",
+    "pie_es": "Trump National Doral, sede de la cumbre",
+    "pie_en": "Trump National Doral, the summit venue",
+    "intro_es": "La cumbre más allá de los cierres: quién llega, dónde comer cerca y cómo se llegó hasta aquí.",
+    "intro_en": "The summit beyond the closures: who is coming, where to eat nearby and how it got here.",
+    "notas": [
+      {
+        "id": "g20-cena-trump-xi-doral-chips-china"
+      },
+      {
+        "id": "g20-doral-declaracion-ruta-trump-caucaso-asia-central"
+      },
+      {
+        "id": "g20-vizcaya-conyuges-lideres-almuerzo"
+      },
+      {
+        "id": "vizcaya-sede-de-lideres-reagan-papa-reina-cumbre-americas-g20"
+      },
+      {
+        "id": "g20-dron-doral-servicio-secreto-investiga"
+      },
+      {
+        "id": "g20-historia-como-nacio"
+      }
+    ],
+    "recap": "2026-12-22",
+    "intro_recap_es": "La cumbre terminó en Doral: lo que se firmó, lo que se habló en la cena con Xi y lo que pasó alrededor.",
+    "intro_recap_en": "The summit is over in Doral: what was signed, what was said at the dinner with Xi and what happened around it.",
+    "fin_es": "TERMINÓ EL 15 DE DICIEMBRE",
+    "fin_en": "ENDED DEC. 15"
+  },
+  "_especial_archivo_nota": "Bloque del G20 retirado de la portada el 21 de diciembre de 2026; sus notas siguen en el archivo y en sus secciones. Para un evento grande nuevo, crear de nuevo la clave \"especial\" con esta misma forma."
 }

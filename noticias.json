@@ -69,6 +69,66 @@
   "videos": [],
   "notas": [
     {
+      "id": "alguacil-revisa-arresto-madre-bebe-hard-rock-hurricanes",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-21",
+      "publicada": "2026-12-21T11:05:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "ultima": 2,
+      "foto": "mm-hard-rock-stadium-techo.jpg",
+      "foto_alt": "Techo del Hard Rock Stadium, en Miami Gardens",
+      "foto_pie": "Hard Rock Stadium, Miami Gardens. Foto: Adobe Stock (uso editorial)",
+      "foto_pie_en": "Hard Rock Stadium, Miami Gardens. Photo: Adobe Stock (editorial use)",
+      "fuentes": [
+        {
+          "n": "CBS Miami · La alguacil revisa el video del arresto (21 de diciembre)",
+          "u": "https://www.cbsnews.com/miami/news/miami-dade-deputy-mother-baby-miami-hurricanes-game-video/"
+        }
+      ],
+      "es": {
+        "etiqueta": "MIAMI-DADE",
+        "titulo": "La alguacil ordena revisar el arresto de una madre con su bebé en brazos en el Hard Rock",
+        "bajada": "Un video muestra a una agente agarrándola por la cara y el pelo durante el partido de los Hurricanes. El informe policial dice que la mujer empujó a una agente.",
+        "toca": [
+          "La revisión abarcará la actuación de los agentes, lo que pasó antes y el arresto, dijo la alguacil Rosie Cordero-Stutz.",
+          "La mujer está acusada de agresión a un agente de la ley, un delito grave.",
+          "No se ha anunciado ninguna medida disciplinaria."
+        ],
+        "cuerpo": [
+          "La alguacil de Miami-Dade, Rosie Cordero-Stutz, ordenó revisar el arresto de una madre que tenía a su hijo en brazos durante el partido de los Hurricanes del sábado 19 en el Hard Rock Stadium, después de que un video del momento circulara en redes, [informa CBS Miami](https://www.cbsnews.com/miami/news/miami-dade-deputy-mother-baby-miami-hurricanes-game-video/).",
+          "El video, publicado el domingo en Instagram por un hombre que dice ser primo de la mujer, muestra a varios agentes alrededor de ella en las gradas. Una agente parece agarrarla por la cara y el pelo y empujarla hacia atrás mientras sostiene al niño.",
+          "## Dos versiones",
+          "La mujer es Viana Diaz, de 32 años, vecina de Cutler Bay. Según el informe de arresto, agentes fuera de servicio acudieron poco después de las 9 p.m. a pedido del personal del estadio para sacar a un espectador; Diaz se puso a discutir, se negó a moverse y empujó con el codo en el pecho a una agente, que cayó sobre un asiento. El informe no menciona que cargaba a un niño ni la fuerza que se ve en el video.",
+          "El primo cuenta otra cosa: que los agentes sacaban a otra persona de la fila, que ella perdió el equilibrio con el bebé en brazos y que la agente la agarró por la cara y la empujó. Pide que la agente sea suspendida o despedida.",
+          "## Lo que dijo la alguacil",
+          "Cordero-Stutz dijo que entiende la preocupación por «la seguridad del niño» y que comparte el deseo del público de entender lo que pasó. No dio un plazo para la revisión. La nota de CBS Miami no precisa qué motivó el pedido del estadio ni si el niño sufrió algún daño."
+        ]
+      },
+      "en": {
+        "etiqueta": "MIAMI-DADE",
+        "titulo": "Sheriff orders review of the arrest of a mother holding her baby at Hard Rock",
+        "bajada": "A video shows a deputy grabbing her by the face and hair during the Hurricanes game. The arrest report says the woman shoved a deputy.",
+        "toca": [
+          "The review will cover the deputies' actions, what led up to the encounter and the arrest, Sheriff Rosie Cordero-Stutz said.",
+          "The woman is charged with battery on a law enforcement officer, a felony.",
+          "No discipline has been announced."
+        ],
+        "cuerpo": [
+          "Miami-Dade Sheriff Rosie Cordero-Stutz ordered a review of the arrest of a mother who was holding her child during the Hurricanes game on Saturday, Dec. 19, at Hard Rock Stadium, after a video of the moment circulated on social media, [CBS Miami reports](https://www.cbsnews.com/miami/news/miami-dade-deputy-mother-baby-miami-hurricanes-game-video/).",
+          "The video, posted Sunday on Instagram by a man who says he is the woman's cousin, shows several deputies around her in the stands. A female deputy appears to grab her by the face and hair and push her backward while she holds the child.",
+          "## Two accounts",
+          "The woman is Viana Diaz, 32, of Cutler Bay. According to the arrest report, off-duty deputies responded shortly after 9 p.m. to a stadium staff request to eject a spectator; Diaz became argumentative, refused to move and shoved a deputy in the chest with her elbow, causing the deputy to fall into a seat. The report does not mention that she was holding a child or the force seen in the video.",
+          "The cousin tells it differently: that deputies were removing someone else from the row, that she lost her balance with the baby in her arms and that the deputy grabbed her face and pushed her. He is calling for the deputy to be suspended or fired.",
+          "## What the sheriff said",
+          "Cordero-Stutz said she understands the concern about \"the safety of the child\" and shares the public's desire to understand what happened. She gave no timeline for the review. CBS Miami's report does not say what prompted the stadium's request or whether the child was hurt."
+        ]
+      }
+    },
+    {
       "id": "nochebuena-1873-key-west-serenatas-cubanas",
       "scope": "cayos",
       "tema": "historia",
@@ -139,7 +199,7 @@
       "fecha": "2026-12-20",
       "publicada": "2026-12-20T22:06:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 8,
+      "ultima": 9,
       "foto": "mm-keys-kw-old-town-aereo.jpg",
       "foto_mm": true,
       "foto_alt": "El Old Town de Key West visto desde el aire, con sus techos entre árboles",
@@ -232,7 +292,8 @@
           "In Bahama Village, the Frederick Douglass Community Center opened in October at 111 Olivia St. with a museum honoring the teachers of more than a century of segregated schools in Key West, [according to Keys Weekly](https://keysweekly.com/42/key-west-celebrates-grand-opening-of-bahama-village-museum-community-center/); the museum's visiting hours are not yet published. And for coffee, Baby's Coffee, the roaster from mile marker 15, now has a shop in Old Town at 418 Fleming St., open daily 6 a.m. to 6 p.m., [per Keys Weekly](https://keysweekly.com/42/babys-coffee-prompts-a-happy-buzz-with-new-old-town-location/).",
           "All nine are now in the Keys section of the [app](https://miamimagicapp.com)."
         ]
-      }
+      },
+      "arriba": 2
     },
     {
       "id": "tres-mesas-nuevas-loris-parm-seiya-call-your-mother",
@@ -245,7 +306,7 @@
       "fecha": "2026-12-20",
       "publicada": "2026-12-20T20:18:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 7,
+      "ultima": 8,
       "foto": "mm-wynwood-pared-murales-sol.jpg",
       "foto_mm": true,
       "foto_alt": "Murales de colores en una pared de Wynwood, con un sol que hace de DJ",
@@ -337,7 +398,7 @@
       "scope": "cayos",
       "tema": "ciudad",
       "vence": "2027-01-07",
-      "ultima": 5,
+      "ultima": 6,
       "arriba": 1,
       "foto": "mm-kw-gallo-casa-archivo.jpg",
       "foto_mm": false,
@@ -563,6 +624,10 @@
         {
           "n": "Hoops Nightly · HEAT 119, Kings 107",
           "u": "https://hoopsnightly.com/games/2026-12-20-sac-at-mia"
+        },
+        {
+          "n": "AP vía WSVN · HEAT 119, Kings 107",
+          "u": "https://wsvn.com/sports/miami-heat/giannis-antetokounmpo-bam-adebayo-lead-heat-to-12th-straight-home-win-119-107-over-kings/"
         }
       ],
       "es": {
@@ -571,7 +636,7 @@
         "bajada": "Miami le gana 35-33 a Texas Tech y va al Fiesta Bowl contra Utah. En casa, cuatro noches de HEAT y Panthers, y los Dolphins reciben a los Chargers.",
         "toca": [
           "Hurricanes: vencieron 35-33 a Texas Tech en doble prórroga; el 30 de diciembre juegan contra Utah, segundo de la llave, en el Fiesta Bowl.",
-          "HEAT: 19-9 tras ganarle 119-107 a los Kings. Bulls el lunes 21 y el miércoles 23 (7:30 p.m.), en Boston el día de Navidad (2:30 p.m., ABC/ESPN) y Hornets el domingo 27 (6 p.m.).",
+          "HEAT: 19-9 y 12 victorias seguidas en casa tras ganarle 119-107 a los Kings. Bulls el lunes 21 y el miércoles 23 (7:30 p.m.), en Boston el día de Navidad (2:30 p.m., ABC/ESPN) y Hornets el domingo 27 (6 p.m.).",
           "Panthers: St. Louis el lunes 21 (7 p.m.) y Tampa Bay el sábado 26 (6 p.m.), en Sunrise.",
           "Dolphins: 1-13 tras caer 28-7 en Green Bay; reciben a los Chargers el domingo 27 a la 1 p.m., en el Hard Rock Stadium."
         ],
@@ -579,7 +644,7 @@
           "Los Hurricanes siguen vivos en el College Football Playoff. Le ganaron 35-33 a Texas Tech en doble prórroga el sábado 19 en el Hard Rock Stadium, y el 30 de diciembre se miden a Utah, segundo de la llave, en el Fiesta Bowl, [informó AP](https://sports.yahoo.com/college-football/articles/miami-beats-texas-tech-35-051007267.html).",
           "Texas Tech ganaba 20-17 con 45 segundos por jugar. Un pase corto de Darian Mensah que Javian Mallory convirtió en 26 yardas puso a Miami en posición para el gol de campo del empate, [según Saturday Down South](https://www.saturdaydownsouth.com/news/college-football/miami-wins-ot-thriller-over-texas-tech-hurricanes-will-face-utah-in-fiesta-bowl/). En la primera prórroga, Terrance Carter anotó para Texas Tech y Elija Lofton respondió con una carrera de 7 yardas. En la segunda, Mensah encontró a Cooper Barkate para el touchdown y a Malachi Toney para la conversión de dos puntos; Thomas Castellanos lanzó un touchdown en cuarta oportunidad, pero su pase de dos puntos cayó incompleto, [contó Yahoo Sports](https://sports.yahoo.com/college-football/live/college-football-playoff-miami-rebounds-to-beat-texas-tech-35-33-in-double-overtime-051125221.html).",
           "## HEAT: tres en casa y Navidad en Boston",
-          "El HEAT llega a la semana con 19-9 después de vencer 119-107 a los Kings el domingo 20, con 33 puntos de Giannis Antetokounmpo y 30 puntos y 15 rebotes de Bam Adebayo, [según las estadísticas del partido](https://hoopsnightly.com/games/2026-12-20-sac-at-mia). Le toca una semana de fiesta: Chicago dos veces en el Kaseya Center, el lunes 21 y el miércoles 23 a las 7:30 p.m.; el partido de Navidad en Boston, a las 2:30 p.m. por ABC y ESPN, y Charlotte el domingo 27 a las 6 p.m., de acuerdo con el [calendario de la NBA](https://www.nba.com/team/1610612748/schedule/).",
+          "El HEAT llega a la semana con 19-9 después de vencer 119-107 a los Kings el domingo 20, con 33 puntos de Giannis Antetokounmpo y 30 puntos y 15 rebotes de Bam Adebayo. Son 12 victorias seguidas en casa, la racha más larga del equipo desde las 17 de 2012-13, y la línea de Antetokounmpo, con 10 rebotes, 6 asistencias y 6 bloqueos, no la había logrado nadie en la historia del HEAT, [según AP](https://wsvn.com/sports/miami-heat/giannis-antetokounmpo-bam-adebayo-lead-heat-to-12th-straight-home-win-119-107-over-kings/). Le toca una semana de fiesta: Chicago dos veces en el Kaseya Center, el lunes 21 y el miércoles 23 a las 7:30 p.m.; el partido de Navidad en Boston, a las 2:30 p.m. por ABC y ESPN, y Charlotte el domingo 27 a las 6 p.m., de acuerdo con el [calendario de la NBA](https://www.nba.com/team/1610612748/schedule/).",
           "## Panthers: Markström no afloja",
           "Los Panthers golearon 4-1 a Calgary el sábado en Sunrise, con goles de Matthew Tkachuk ante su antiguo equipo, Seth Jones, Sam Reinhart y Carter Verhaeghe, y 30 atajadas de Jacob Markström. Florida, con 21-10-5, suma 9-2-2 en sus últimos 13 partidos y 9-0-1 en las últimas diez salidas de Markström, según [ESPN](https://www.espn.com/nhl/recap?gameId=401892962). Reciben a St. Louis el lunes 21 a las 7 p.m. y, tras la pausa de Navidad, a Tampa Bay el sábado 26 a las 6 p.m.",
           "## Dolphins: los Chargers, en casa",
@@ -593,7 +658,7 @@
         "bajada": "Miami beats Texas Tech 35-33 and heads to the Fiesta Bowl against Utah. At home, four nights of HEAT and Panthers, and the Dolphins host the Chargers.",
         "toca": [
           "Hurricanes: beat Texas Tech 35-33 in double overtime; on Dec. 30 they face No. 2 seed Utah in the Fiesta Bowl.",
-          "HEAT: 19-9 after beating the Kings 119-107. Bulls Monday the 21st and Wednesday the 23rd (7:30 p.m.), at Boston on Christmas Day (2:30 p.m., ABC/ESPN) and Hornets Sunday the 27th (6 p.m.).",
+          "HEAT: 19-9 and 12 straight home wins after beating the Kings 119-107. Bulls Monday the 21st and Wednesday the 23rd (7:30 p.m.), at Boston on Christmas Day (2:30 p.m., ABC/ESPN) and Hornets Sunday the 27th (6 p.m.).",
           "Panthers: St. Louis Monday the 21st (7 p.m.) and Tampa Bay Saturday the 26th (6 p.m.), in Sunrise.",
           "Dolphins: 1-13 after a 28-7 loss at Green Bay; they host the Chargers Sunday the 27th at 1 p.m., at Hard Rock Stadium."
         ],
@@ -601,7 +666,7 @@
           "The Hurricanes are still alive in the College Football Playoff. They beat Texas Tech 35-33 in double overtime on Saturday, Dec. 19, at Hard Rock Stadium, and on Dec. 30 they meet No. 2 seed Utah in the Fiesta Bowl, [AP reported](https://sports.yahoo.com/college-football/articles/miami-beats-texas-tech-35-051007267.html).",
           "Texas Tech led 20-17 with 45 seconds left. A short Darian Mensah pass that Javian Mallory turned into 26 yards set up the tying field goal, [according to Saturday Down South](https://www.saturdaydownsouth.com/news/college-football/miami-wins-ot-thriller-over-texas-tech-hurricanes-will-face-utah-in-fiesta-bowl/). In the first overtime, Terrance Carter scored for Texas Tech and Elija Lofton answered with a 7-yard run. In the second, Mensah found Cooper Barkate for the touchdown and Malachi Toney for the two-point conversion; Thomas Castellanos threw a fourth-down touchdown, but his two-point pass fell incomplete, [Yahoo Sports reported](https://sports.yahoo.com/college-football/live/college-football-playoff-miami-rebounds-to-beat-texas-tech-35-33-in-double-overtime-051125221.html).",
           "## HEAT: three at home and Christmas in Boston",
-          "The HEAT come into the week at 19-9 after beating the Kings 119-107 on Sunday the 20th, behind 33 points from Giannis Antetokounmpo and 30 points and 15 rebounds from Bam Adebayo, [according to the game stats](https://hoopsnightly.com/games/2026-12-20-sac-at-mia). Next comes a holiday week: Chicago twice at Kaseya Center, Monday the 21st and Wednesday the 23rd at 7:30 p.m.; the Christmas game in Boston at 2:30 p.m. on ABC and ESPN; and Charlotte on Sunday the 27th at 6 p.m., per the [NBA schedule](https://www.nba.com/team/1610612748/schedule/).",
+          "The HEAT come into the week at 19-9 after beating the Kings 119-107 on Sunday the 20th, behind 33 points from Giannis Antetokounmpo and 30 points and 15 rebounds from Bam Adebayo. That makes 12 straight home wins, the team's longest streak since 17 in 2012-13, and Antetokounmpo's line, with 10 rebounds, 6 assists and 6 blocks, had never been posted in HEAT history, [according to AP](https://wsvn.com/sports/miami-heat/giannis-antetokounmpo-bam-adebayo-lead-heat-to-12th-straight-home-win-119-107-over-kings/). Next comes a holiday week: Chicago twice at Kaseya Center, Monday the 21st and Wednesday the 23rd at 7:30 p.m.; the Christmas game in Boston at 2:30 p.m. on ABC and ESPN; and Charlotte on Sunday the 27th at 6 p.m., per the [NBA schedule](https://www.nba.com/team/1610612748/schedule/).",
           "## Panthers: Markström keeps it up",
           "The Panthers beat Calgary 4-1 Saturday in Sunrise, with goals from Matthew Tkachuk against his former team, Seth Jones, Sam Reinhart and Carter Verhaeghe, and 30 saves from Jacob Markström. At 21-10-5, Florida is 9-2-2 in its last 13 games and 9-0-1 in Markström's last ten starts, according to [ESPN](https://www.espn.com/nhl/recap?gameId=401892962). They host St. Louis Monday the 21st at 7 p.m. and, after the Christmas break, Tampa Bay on Saturday the 26th at 6 p.m.",
           "## Dolphins: the Chargers, at home",
@@ -609,7 +674,7 @@
           "Every game, with its time and official link, is in the [Agenda](https://miamimagicapp.com/events)."
         ]
       },
-      "actualizada": "2026-12-21T08:47:00-05:00"
+      "actualizada": "2026-12-21T11:05:00-05:00"
     },
     {
       "hamaca": false,
@@ -725,7 +790,7 @@
         ]
       },
       "vence": "2026-12-21",
-      "ultima": 46
+      "ultima": 47
     },
     {
       "id": "cnn-planificacion-militar-posible-operacion-cuba",
@@ -738,6 +803,10 @@
       "foto": "us-habana-calle-bandera.jpg",
       "fuentes": [
         {
+          "n": "CBS Miami · Reacciones en La Pequeña Habana (20 de diciembre)",
+          "u": "https://www.cbsnews.com/miami/news/cubans-little-havana-possible-us-military-action/"
+        },
+        {
           "n": "CNN · planificación militar para una posible operación en Cuba (18 de diciembre)",
           "u": "https://kesq.com/news/national-politics/cnn-us-politics/2026/12/18/high-level-military-planning-is-underway-for-a-potential-us-operation-in-cuba-sources-say/"
         },
@@ -748,26 +817,34 @@
       ],
       "es": {
         "etiqueta": "CUBA",
-        "titulo": "El Pentágono planifica una posible operación en Cuba, según fuentes oficiales",
-        "bajada": "Tres funcionarios actuales y uno anterior hablaron con CNN de planes de alto nivel, sin objetivos ni fechas definidos.",
+        "titulo": "Díaz-Canel dice que Cuba «no es una amenaza»; el Pentágono no confirma ni descarta una operación",
+        "bajada": "El gobernante cubano respondió el sábado al reporte de planes militares. En La Pequeña Habana, los exiliados siguen la noticia con cautela.",
         "toca": [
-          "Ni el objetivo ni el momento de una posible operación están claros, según las mismas fuentes.",
+          "El Pentágono dijo el viernes que no comenta operaciones hipotéticas y que está preparado para cumplir lo que ordene el presidente.",
+          "Ni el objetivo ni el momento de una posible operación están claros, según las fuentes de CNN.",
           "La Habana repitió que está dispuesta a dialogar."
         ],
         "cuerpo": [
+          "Miguel Díaz-Canel respondió el sábado 19 ante la Asamblea Nacional de Cuba: «Cuba no es un agresor, no somos una amenaza para nadie», dijo, y advirtió que el país está preparado para defenderse de una invasión de Estados Unidos, [recoge CBS Miami](https://www.cbsnews.com/miami/news/cubans-little-havana-possible-us-military-action/). El viernes, el Pentágono declinó hablar de operaciones hipotéticas, dijo estar preparado para cumplir las misiones que ordene el presidente y no confirmó si Donald Trump autorizó alguna acción contra Cuba.",
+          "En La Pequeña Habana, la noticia se sigue con cautela. «Estoy siendo muy cautelosamente optimista, y rezando mucho», dijo a la cadena Ofelia Rasco, que salió de Cuba en 1960. «El pueblo cubano necesita libertad. Llevamos demasiado tiempo atrapados en esta dictadura», dijo Andrés Piandreu.",
+          "## Lo que se sabe de los planes",
           "En Estados Unidos se planifica a alto nivel una posible operación militar en Cuba, aunque sus objetivos y su momento no están claros, según tres funcionarios actuales y uno anterior citados por [CNN](https://kesq.com/news/national-politics/cnn-us-politics/2026/12/18/high-level-military-planning-is-underway-for-a-potential-us-operation-in-cuba-sources-say/). La cadena informa que el tema se trató esta semana en una reunión presidida por Ricky Buria, jefe de gabinete del secretario de Defensa, Pete Hegseth, con los jefes del Comando Sur, el general Frank Donovan, y del Comando de Operaciones Especiales Conjuntas, el teniente general Jonathan Braga. Consultado por la cadena, un funcionario del Pentágono no quiso comentar, por razones de seguridad operativa.",
           "Tras el reporte, funcionarios cubanos reiteraron su disposición a conversar por la vía diplomática, [recogió Local 10](https://www.local10.com/news/world/2026/12/18/possible-us-military-operation-against-cuba-discussed-at-high-level-meeting-uk-announces-humanitarian-aid/). La noticia llega tres días después de que 2 funcionarios confirmaran a CBS News que cientos de militares irán a entrenar a la base de Guantánamo en las próximas semanas."
         ]
       },
       "en": {
         "etiqueta": "CUBA",
-        "titulo": "The Pentagon is planning a possible operation in Cuba, officials say",
-        "bajada": "Three current officials and one former official told CNN of high-level planning, with no set targets or timing.",
+        "titulo": "Díaz-Canel says Cuba \"is not a threat\"; the Pentagon neither confirms nor rules out an operation",
+        "bajada": "Cuba's leader responded Saturday to the report of military planning. In Little Havana, exiles are following the news cautiously.",
         "toca": [
-          "Neither the goal nor the timing of a possible operation is clear, according to the same sources.",
-          "Havana repeated that it is open to talks."
+          "The Pentagon said Friday it does not discuss hypothetical operations and is prepared to carry out what the president directs.",
+          "Neither the goal nor the timing of a possible operation is clear, according to CNN's sources.",
+          "Havana repeated that it is willing to talk."
         ],
         "cuerpo": [
+          "Miguel Díaz-Canel responded Saturday, Dec. 19, before Cuba's National Assembly: \"Cuba is not an aggressor, we are not a threat to anyone,\" he said, warning that the country is prepared to defend itself against a U.S. invasion, [CBS Miami reports](https://www.cbsnews.com/miami/news/cubans-little-havana-possible-us-military-action/). On Friday, the Pentagon declined to discuss hypothetical operations, said it is prepared to carry out the missions the president directs, and did not confirm whether Donald Trump authorized any action against Cuba.",
+          "In Little Havana, the news is being followed cautiously. \"I'm being very cautiously optimistic and praying very hard,\" Ofelia Rasco, who left Cuba in 1960, told the station. \"The Cuban people need freedom. We have been stuck in this dictatorship for so long,\" said Andres Piandreu.",
+          "## What is known about the plans",
           "High-level planning is underway in the United States for a possible military operation in Cuba, though its goals and timing remain unclear, according to three current officials and one former official cited by [CNN](https://kesq.com/news/national-politics/cnn-us-politics/2026/12/18/high-level-military-planning-is-underway-for-a-potential-us-operation-in-cuba-sources-say/). The network reports the matter came up this week at a meeting chaired by Ricky Buria, chief of staff to Defense Secretary Pete Hegseth, with the heads of Southern Command, Gen. Frank Donovan, and Joint Special Operations Command, Lt. Gen. Jonathan Braga. Asked by the network, a Pentagon official declined to comment, citing operational security.",
           "After the report, Cuban officials reiterated their willingness to talk through diplomatic channels, [Local 10 reported](https://www.local10.com/news/world/2026/12/18/possible-us-military-operation-against-cuba-discussed-at-high-level-meeting-uk-announces-humanitarian-aid/). The news comes three days after 2 officials confirmed to CBS News that hundreds of troops will train at the Guantánamo base in the coming weeks."
         ]
@@ -776,7 +853,8 @@
       "foto_alt": "Una calle de La Habana con una bandera cubana en un balcón",
       "foto_pie": "Foto: JF Martin / Unsplash.",
       "foto_pie_en": "Photo: JF Martin / Unsplash.",
-      "ultima": 4
+      "ultima": 5,
+      "actualizada": "2026-12-21T11:05:00-05:00"
     },
     {
       "id": "graduacion-record-miami-dade-monroe-2025-26",
@@ -827,7 +905,7 @@
       "foto_alt": "Graduados con toga y birrete azules en una ceremonia",
       "foto_pie": "Foto: Ethan Gowans / Unsplash.",
       "foto_pie_en": "Photo: Ethan Gowans / Unsplash.",
-      "ultima": 11
+      "ultima": 12
     },
     {
       "id": "aritzia-701-lincoln-road-edificio-saks-noli",
@@ -882,7 +960,7 @@
       "foto_alt": "Lincoln Road, en Miami Beach, con palmas y tiendas",
       "foto_pie": "Foto: Zoshua Colah / Unsplash.",
       "foto_pie_en": "Photo: Zoshua Colah / Unsplash.",
-      "ultima": 13
+      "ultima": 14
     },
     {
       "id": "mia-falla-red-maletas-filas-viajes-fin-de-ano",
@@ -894,6 +972,10 @@
       "autor": "Yolaxys Alvarez",
       "foto": "mm-airport-mia.jpg",
       "fuentes": [
+        {
+          "n": "WSVN 7News · Demoras y tormenta navideña (21 de diciembre)",
+          "u": "https://wsvn.com/news/us-world/florida-airport-delays-holiday-storm/"
+        },
         {
           "n": "Aeropuerto Internacional de Miami · Consejos para la temporada de invierno (18 de diciembre)",
           "u": "https://news.miami-airport.com/mia-travel-tips-for-the-winter-holiday-season-release/"
@@ -921,14 +1003,15 @@
       ],
       "es": {
         "etiqueta": "TU CIUDAD",
-        "titulo": "MIA se va normalizando; sus días más cargados llegan después de Navidad",
-        "bajada": "El domingo amaneció con 45 vuelos demorados y 11 cancelados, muchos menos que el viernes.",
+        "titulo": "MIA: más de 350 demoras el domingo, y una tormenta amenaza las conexiones de Navidad",
+        "bajada": "El lunes amaneció con 40 vuelos demorados. Los días más cargados del aeropuerto llegan después de Navidad.",
         "toca": [
           "Revisa el estado del vuelo con la aerolínea antes de salir. El aeropuerto pide llegar al menos dos horas antes.",
           "Los días de más pasajeros que quedan en MIA: del 26 al 29 de diciembre y del 1 al 4 de enero.",
           "Si tu vuelo se cancela o se demora mucho y decides no viajar, tienes derecho al reembolso completo."
         ],
         "cuerpo": [
+          "El domingo 20 terminó con más de 350 vuelos demorados en el Aeropuerto Internacional de Miami y más de 300 en Fort Lauderdale, y el lunes 21 amaneció con 40 demorados en MIA, [informó WSVN](https://wsvn.com/news/us-world/florida-airport-delays-holiday-storm/). Las aerolíneas se preparan para la temporada navideña de más viajeros en 20 años, según los expertos, con 43.5 millones de pasajeros por los controles de la TSA en todo el país. Desde el martes, además, una tormenta cruza el país con tiempo severo en Texas, Oklahoma, Luisiana y Arkansas, lo que puede complicar las conexiones.",
           "El Aeropuerto Internacional de Miami amaneció el domingo 20 con 45 vuelos demorados y 11 cancelados, y Fort Lauderdale con 27 demorados y 6 cancelados, mientras las aerolíneas terminan de recuperarse del mal tiempo del viernes en la costa este, [según WSVN](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). La falla de red del viernes ya está resuelta. El miércoles 23 sería el día de más vuelos en todo el país, según el secretario de Transporte, Sean Duffy; en MIA, en cambio, el aeropuerto [proyecta sus picos](https://news.miami-airport.com/mia-travel-tips-for-the-winter-holiday-season-release/) del 26 al 29 de diciembre y del 1 al 4 de enero, con más de 180,000 pasajeros diarios. El consejo es reservar los primeros vuelos de la mañana y, si se puede, directos.",
           "El sábado 19 por la mañana seguían las filas en MIA. Hasta ese momento se habían cancelado 46 vuelos y demorado 162, según FlightAware, por la recuperación tras el mal tiempo del viernes en la costa este, que dejó en MIA más de 400 vuelos demorados y 17 cancelados, [informó WSVN](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). El aeropuerto recomienda revisar el estado del vuelo con la aerolínea antes de salir.",
           "El viernes por la tarde, una falla de red golpeó las operaciones del Aeropuerto Internacional de Miami, incluido el sistema que mueve las maletas. «Nuestros equipos están trabajando para que todo vuelva a funcionar lo antes posible», escribió el aeropuerto en su [aviso en X](https://x.com/iflymia), en el que pidió a los viajeros llegar con tiempo extra por las filas largas.",
@@ -938,14 +1021,15 @@
       },
       "en": {
         "etiqueta": "YOUR CITY",
-        "titulo": "MIA is getting back to normal; its busiest days come after Christmas",
-        "bajada": "Sunday began with 45 delayed flights and 11 cancellations, far fewer than Friday.",
+        "titulo": "MIA: more than 350 delays on Sunday, and a storm threatens Christmas connections",
+        "bajada": "Monday began with 40 delayed flights. The airport's busiest days come after Christmas.",
         "toca": [
           "Check your flight status with the airline before leaving. The airport asks travelers to arrive at least two hours early.",
           "The busiest days still ahead at MIA: Dec. 26–29 and Jan. 1–4.",
           "If your flight is canceled or significantly delayed and you choose not to travel, you are entitled to a full refund."
         ],
         "cuerpo": [
+          "Sunday the 20th ended with more than 350 delayed flights at Miami International Airport and more than 300 at Fort Lauderdale, and Monday the 21st began with 40 delays at MIA, [WSVN reported](https://wsvn.com/news/us-world/florida-airport-delays-holiday-storm/). Airlines are bracing for what experts call the busiest holiday travel season in 20 years, with 43.5 million passengers through TSA checkpoints nationwide. Starting Tuesday, a storm also crosses the country with severe weather in Texas, Oklahoma, Louisiana and Arkansas, which could complicate connections.",
           "Miami International Airport started Sunday the 20th with 45 delayed flights and 11 cancellations, and Fort Lauderdale with 27 delays and 6 cancellations, as airlines finish recovering from Friday's severe weather on the East Coast, [according to WSVN](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). Friday's network outage has been resolved. Wednesday the 23rd is expected to be the busiest day for flights nationwide, according to Transportation Secretary Sean Duffy; at MIA, however, the airport [projects its peaks](https://news.miami-airport.com/mia-travel-tips-for-the-winter-holiday-season-release/) for Dec. 26–29 and Jan. 1–4, with more than 180,000 passengers a day. The advice is to book the earliest morning flights and fly direct when possible.",
           "Lines continued at MIA on Saturday morning, Dec. 19. By then 46 flights had been canceled and 162 delayed, according to FlightAware, as the airport recovered from Friday's bad weather along the East Coast, which left MIA with more than 400 delayed flights and 17 cancellations, [WSVN reported](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). The airport advises checking flight status with the airline before leaving.",
           "A network outage hit Miami International Airport’s operations Friday afternoon, including the system that moves checked bags. “Our teams are on it, working to get everything back up and running as quickly as possible,” the airport wrote in its [advisory on X](https://x.com/iflymia), asking travelers to allow extra time for long lines.",
@@ -955,7 +1039,7 @@
       },
       "vence": "2027-01-04",
       "ultima": 1,
-      "actualizada": "2026-12-21T08:30:00-05:00"
+      "actualizada": "2026-12-21T11:05:00-05:00"
     },
     {
       "id": "doral-287g-ice-concejo-no-actua",
@@ -1010,7 +1094,7 @@
           "The debate had been stalled for months. In November, the Florida attorney general’s office warned Doral that walking away from the agreement without sufficient justification could be seen as a sanctuary policy banned by state law, [according to Miami New Times](https://www.miaminewtimes.com/news/florida-law-doral-ice-deal-immigration-40598918/). The same office later clarified that the law does not explicitly require cities to sign these agreements, [Florida Politics reported](https://floridapolitics.com/archives/838465-protesters-to-return-to-doral-city-hall-as-council-takes-up-ice-agreement/)."
         ]
       },
-      "ultima": 10
+      "ultima": 11
     },
     {
       "id": "seven-mile-bridge-run-2027-inscripciones",
@@ -1056,7 +1140,7 @@
         ]
       },
       "vence": "2027-02-03",
-      "ultima": 14
+      "ultima": 15
     },
     {
       "id": "helada-1894-azahares-tren-flagler-miami",
@@ -1353,7 +1437,7 @@
         ]
       },
       "vence": "2026-12-31",
-      "ultima": 15,
+      "ultima": 16,
       "foto_pos": "50% 22%"
     },
     {
@@ -1552,7 +1636,7 @@
           "- Latitudes, Sunset Key: sea bass, grilled steak and scallops, 5 to 10 p.m."
         ]
       },
-      "ultima": 16,
+      "ultima": 17,
       "ambos": true
     },
     {
@@ -1653,7 +1737,7 @@
           "In Key West, the big holiday meal is served on Christmas Day. On the 25th, [Latitudes](https://www.opalcollection.com/christmas-new-years-in-key-west/) on Sunset Key opens noon to 9 p.m.; [Flagler's](https://casamarinaresort.com/event-calendar/christmas-in-key-west/) at Casa Marina sets out its oceanfront Christmas buffet from noon to 4 p.m., and The Capitana serves brunch 10 a.m. to 2 p.m."
         ]
       },
-      "ultima": 6,
+      "ultima": 7,
       "ambos": true
     },
     {
@@ -1810,7 +1894,7 @@
         ]
       },
       "vence": "2027-01-29",
-      "ultima": 22
+      "ultima": 23
     },
     {
       "id": "g20-dron-doral-servicio-secreto-investiga",
@@ -1863,7 +1947,7 @@
           "There is no word on who was flying it or whether charges will follow. The agency reminded drone operators and pilots that they must follow the FAA’s temporary flight restrictions, which were still in effect in Doral after the summit, according to [CBS News Miami](https://www.cbsnews.com/miami/news/secret-service-unauthorized-drone-trump-national-doral-g20-summit-investigation/)."
         ]
       },
-      "ultima": 17
+      "ultima": 18
     },
     {
       "id": "tesla-cybercab-beachwalk-miami-beach-geocerca",
@@ -1912,7 +1996,7 @@
           "“This could’ve been tragic. Someone could’ve gotten struck by this vehicle,” police spokesman Christopher Bess said, adding that the city asked Tesla for a geofence so the car’s software excludes the Beachwalk. Tesla has been cooperative, according to Bess."
         ]
       },
-      "ultima": 21
+      "ultima": 22
     },
     {
       "id": "cuba-combustible-estados-unidos-mayor-proveedor",
@@ -1965,7 +2049,7 @@
           "The opening is a blockade exemption that allows sales to the island’s private businesses. Through that channel, U.S. traders shipped more than $230 million in fuel through August, according to figures cited by [OilPrice.com](https://oilprice.com/Energy/Energy-General/Cubas-Energy-Crisis-Turns-Into-a-Goldmine-for-US-Fuel-Exporters.html), which also reports the objection of Cuba’s deputy foreign trade minister, Carlos Luis Méndez: for Havana, depending on that fuel is “completely unacceptable.”"
         ]
       },
-      "ultima": 23
+      "ultima": 24
     },
     {
       "id": "visit-florida-keys-kara-franker-visit-lauderdale",
@@ -2014,7 +2098,7 @@
           "She leaves with numbers on the rise: about 3 million hotel room nights sold, up 4.4% from 2025, and about $1.1 billion in room revenue. “Most of all, I am proud of what tourism gives back,” she said. Board chair Diane Schmidt said a succession plan is in place and hopes to post the job before the holidays, with a national search."
         ]
       },
-      "ultima": 24
+      "ultima": 25
     },
     {
       "id": "camp-wesumkee-scout-key-parque-camping",
@@ -2065,7 +2149,7 @@
           "The idea is to tear down what remains and build a park with a picnic area, playground, sand volleyball, a bunkhouse, showers and 16 RV sites, paid for with tourist tax money and keeping the name. The Girl Scouts would get some exclusive weekends each year. Commissioner Michelle Lincoln stressed this is not about taking the site away, and a resident asked that nothing be signed until the title history is cleared up. The work could take two to three years."
         ]
       },
-      "ultima": 27
+      "ultima": 28
     },
     {
       "id": "key-west-diesel-plant-bahama-village-museo",
@@ -2114,7 +2198,7 @@
           "It will not be cheap. Just stabilizing the building and making it watertight would cost $6 million to $7 million, and turning it into a working space, $10 million to $15 million, according to city estimates. “It’s a multi-million, multi-year project,” Kaufman said, hoping the matter returns to the commission in February."
         ]
       },
-      "ultima": 26
+      "ultima": 27
     },
     {
       "id": "monroe-prioridades-tallahassee-2027-agua-card-sound",
@@ -2165,7 +2249,7 @@
           "The list also reaches the wallets of people who live in the Keys: capping Citizens wind premium increases at 10% a year, raising its coverage limit and dropping mandatory flood insurance outside flood zones. The county also seeks money for affordable housing, local control over e-bike safety and protection of its growth rules as an Area of Critical State Concern."
         ]
       },
-      "ultima": 28
+      "ultima": 29
     },
     {
       "id": "mia-veto-levine-cava-terminal-jets-privados-hotel",
@@ -2274,7 +2358,7 @@
           "Tuesday afternoon, Secret Service agents brought a van full of guests for lunch, and Barreat hopes they return. A few doors down, No Boundaries Sport did better: delegations rented bikes and shopped, according to owner Nicola Stasi."
         ]
       },
-      "ultima": 19
+      "ultima": 20
     },
     {
       "id": "card-sound-bridge-paradas-filmacion-jueves-17",
@@ -2369,7 +2453,7 @@
         ]
       },
       "vence": "2026-12-25",
-      "ultima": 9
+      "ultima": 10
     },
     {
       "id": "key-west-dia-memoria-personas-sin-hogar-18-diciembre",
@@ -2457,7 +2541,7 @@
           "The allegations fall into 9 categories, including punishment in a cage-like structure known as «the box», physical and verbal abuse, denial of medical care, pressure to sign self-deportation papers and lack of clean water and food. The report says DHS and ICE did not respond to a March letter from the senator. Ossoff calls for further investigation and reforms in Congress."
         ]
       },
-      "ultima": 25
+      "ultima": 26
     },
     {
       "id": "heat-cae-memphis-113-106-clippers-viernes",
@@ -2596,7 +2680,7 @@
         ]
       },
       "actualizada": "2026-12-18T19:45:00-05:00",
-      "ultima": 12
+      "ultima": 13
     },
     {
       "id": "bocelli-canta-lideres-g20-mar-a-lago",
@@ -2664,7 +2748,7 @@
       "foto_pie": "Andrea Bocelli en concierto en el sur de Florida, en el FLA Live Arena de Sunrise, el 14 de febrero de 2023. Foto: Miami Magic.",
       "foto_pie_en": "Andrea Bocelli in concert in South Florida, at FLA Live Arena in Sunrise, on Feb. 14, 2023. Photo: Miami Magic.",
       "foto_pos": "50% 45%",
-      "ultima": 29
+      "ultima": 30
     },
     {
       "id": "g20-cena-trump-xi-doral-chips-china",
@@ -2721,7 +2805,7 @@
           "What the summit left behind is in [The G20 closes in Doral with a declaration, but without Brazil](/noticias/g20-doral-cierra-declaracion-sin-brasil)."
         ]
       },
-      "ultima": 30
+      "ultima": 31
     },
     {
       "id": "g20-doral-cierra-declaracion-sin-brasil",
@@ -2787,7 +2871,7 @@
         ]
       },
       "actualizada": "2026-12-16T11:30",
-      "ultima": 31
+      "ultima": 32
     },
     {
       "id": "g20-doral-declaracion-ruta-trump-caucaso-asia-central",
@@ -2840,7 +2924,7 @@
           "That afternoon brought more sessions and Trump's final news conference, and in the evening his dinner with Chinese President Xi Jinping, told in [this story](/noticias/g20-cena-trump-xi-doral-chips-china). Street changes in Doral are in [the summit guide](/noticias/g20-doral-lo-que-cambia-en-la-ciudad)."
         ]
       },
-      "ultima": 32
+      "ultima": 33
     },
     {
       "id": "g20-vizcaya-conyuges-lideres-almuerzo",
@@ -2890,7 +2974,7 @@
         ]
       },
       "foto_pos": "50% 15%",
-      "ultima": 34
+      "ultima": 35
     },
     {
       "id": "vizcaya-sede-de-lideres-reagan-papa-reina-cumbre-americas-g20",
@@ -2963,7 +3047,7 @@
           "Thirty-two years later, the G20 came up the entrance drive again. Vizcaya itself, which opened as a public museum in 1953, [keeps each of those visits in its history](https://vizcaya.org/vizcaya-through-the-years/), and anyone who wants to tour it has the full guide in [Vizcaya, the villa Miami inherited](/noticias/vizcaya-villa-que-miami-heredo)."
         ]
       },
-      "ultima": 33
+      "ultima": 34
     },
     {
       "id": "fpl-isaias-cargo-aprobado-factura-enero",
@@ -3028,7 +3112,7 @@
           "When the first bill of the year arrives, it's worth setting it next to December's: that way you can see, line by line, how the account came out."
         ]
       },
-      "ultima": 37
+      "ultima": 38
     },
     {
       "id": "devoluciones-regalos-navidad-plazos-estafas",
@@ -3109,7 +3193,7 @@
           "The receipt, on paper or in your inbox, is still January's best ally. Kept with the gift box, it makes the return much simpler."
         ]
       },
-      "ultima": 38
+      "ultima": 39
     },
     {
       "id": "solsticio-invierno-2026-miami-tardes-mas-largas",
@@ -3235,7 +3319,7 @@
         ]
       },
       "hm": 1,
-      "ultima": 3,
+      "ultima": 4,
       "actualizada": "2026-12-20T19:18:00-05:00"
     },
     {
@@ -3316,7 +3400,7 @@
           "This year, December's full moon, a supermoon [according to Popular Science](https://www.popsci.com/science/skygazing-guide-december-2026/), arrives Wednesday the 23rd at 8:28 p.m. On the night of the 24th it rises at 6:27 p.m., still 99% lit, [according to the U.S. Naval Observatory](https://aa.usno.navy.mil/data/RS_OneDay), just as many families sit down to eat. A nearly full moon over the city to go with the smell of roast pork and conversations in no hurry to end."
         ]
       },
-      "ultima": 40
+      "ultima": 41
     },
     {
       "id": "conteo-navideno-aves-miami-cayos-christmas-bird-count",
@@ -3415,7 +3499,7 @@
           "With December's cool mornings, all it takes is heading out early and looking up to discover how many birds spend the winter with us."
         ]
       },
-      "ultima": 41
+      "ultima": 42
     },
     {
       "id": "velero-seven-mile-bridge-apagon-keys-energy",
@@ -3501,7 +3585,7 @@
         ]
       },
       "actualizada": "2026-12-15T09:05:00-05:00",
-      "ultima": 39
+      "ultima": 40
     },
     {
       "id": "el-muelle-agua-despues-del-frente-desfiles-19-diciembre",
@@ -3674,7 +3758,7 @@
       },
       "foto_pos": "50% 55%",
       "actualizada": "2026-12-15T07:30:00-05:00",
-      "ultima": 35
+      "ultima": 36
     },
     {
       "id": "portmiami-791-millones-seis-muelles-cruceros",
@@ -3736,7 +3820,7 @@
         ]
       },
       "foto_pos": "50% 60%",
-      "ultima": 42
+      "ultima": 43
     },
     {
       "id": "bomberos-miami-beach-transfusiones-de-sangre",
@@ -3978,7 +4062,7 @@
           "A rate cut doesn't mean every bill drops by the same amount: the final price depends on coverage, deductible and the home. The thing to do is check the renewal against last year's."
         ]
       },
-      "ultima": 43
+      "ultima": 44
     },
     {
       "id": "cartelera-semana-15-21-diciembre-luces-botes-solsticio",
@@ -4261,6 +4345,7 @@
         "titulo": "Nochebuena con calor y lluvia al caer la noche; Navidad, mucho más fresca",
         "bajada": "El frente llega entre la noche del 24 y la mañana del 25. Antes, un martes mojado y un miércoles de sol y viento.",
         "toca": [
+          "Lunes 21: riesgo alto de corrientes de resaca en las playas, según CBS Miami.",
           "Martes 22: chubascos probables y brisa fuerte; máximas en los 70 altos.",
           "Nochebuena: sol y calor de día, con lluvia y alguna tormenta hacia la noche. Conviene tener un plan bajo techo.",
           "Navidad: algún chubasco temprano y luego máximas en los 60."
@@ -4279,6 +4364,7 @@
         "titulo": "A warm Christmas Eve with rain by night, then a much cooler Christmas Day",
         "bajada": "The front arrives between the night of the 24th and the morning of the 25th. Before that, a wet Tuesday and a sunny, windy Wednesday.",
         "toca": [
+          "Monday, Dec. 21: high risk of rip currents at the beaches, according to CBS Miami.",
           "Tuesday the 22nd: showers likely and breezy, with highs in the upper 70s.",
           "Christmas Eve: sunny and warm by day, with rain and a few storms toward night. An indoor plan is a good idea.",
           "Christmas Day: a possible early shower, then highs in the 60s."
@@ -4292,7 +4378,7 @@
           "Friday night, Dec. 18, ended with water in the streets of Miami Beach: the National Weather Service issued a [flash flood warning](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930) for Miami Beach and Fisher Island, with 2 to 4 inches fallen, and Virginia Key recorded nearly 9 inches for the day, [Local 10 reported](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/)."
         ]
       },
-      "actualizada": "2026-12-21T08:30:00-05:00",
+      "actualizada": "2026-12-21T11:05:00-05:00",
       "vence": "2026-12-25"
     },
     {
@@ -4431,7 +4517,7 @@
         ]
       },
       "actualizada": "2026-12-17T10:40:00-05:00",
-      "ultima": 18
+      "ultima": 19
     },
     {
       "id": "g20-servicio-secreto-drones-cielo-cerrado",
@@ -4493,7 +4579,7 @@
           "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
         ]
       },
-      "ultima": 36
+      "ultima": 37
     },
     {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
@@ -4575,7 +4661,7 @@
           "Traces of that era are still in plain sight. The Oldest House, at 322 Duval Street, was home to wrecking captain Francis Watlington, and in Islamorada the Florida Keys History & Discovery Center, at 82100 Overseas Highway, has an exhibit on pirates, wreckers and salvagers, [according to the tourism council](https://fla-keys.com/keysvoices/?p=20225)."
         ]
       },
-      "ultima": 44
+      "ultima": 45
     },
     {
       "id": "doral-historia-nombre-doris-alfred-kaskel",
@@ -6117,7 +6203,7 @@
         ]
       },
       "actualizada": "2026-12-14T08:20:00-05:00",
-      "ultima": 45
+      "ultima": 46
     },
     {
       "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
@@ -13818,7 +13904,7 @@
       ],
       "actualizada": "2026-12-21T08:30:00-05:00",
       "desarrollo": false,
-      "ultima": 2
+      "ultima": 3
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -15284,7 +15370,7 @@
         }
       ],
       "actualizada": "2026-12-17T11:30:00-05:00",
-      "ultima": 20
+      "ultima": 21
     },
     {
       "id": "key-west-oyster-fest-ostras",
@@ -19110,7 +19196,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-21T08:47:00-05:00",
+  "updated_at": "2026-12-21T11:05:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
