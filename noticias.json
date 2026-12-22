@@ -185,7 +185,7 @@
           "How the city's businesses fared after the summit is in [this story](https://miamimagicapp.com/news/doral-negocios-despues-del-g20-marfil-bistro)."
         ]
       },
-      "ultima": 6
+      "ultima": 7
     },
     {
       "hamaca": false,
@@ -237,7 +237,7 @@
           "The state-run center opened in July 2025 and closed nearly six months ago, amid criticism from immigrant advocates over conditions and the treatment of detainees. Gov. Ron DeSantis defended it, saying it made Florida safer. The complaints gathered in Sen. Jon Ossoff's report are in [this story](https://miamimagicapp.com/news/alligator-alcatraz-informe-ossoff-denuncias-abusos)."
         ]
       },
-      "ultima": 9
+      "ultima": 10
     },
     {
       "hamaca": false,
@@ -319,7 +319,7 @@
       "id": "fontainebleau-juez-duenos-alquilan-por-su-cuenta-tresor-sorrento",
       "scope": "miami",
       "tema": "casa",
-      "ultima": 17,
+      "ultima": 18,
       "foto": "mm-fontainebleau-edificio-palmas.jpg",
       "foto_mm": false,
       "foto_alt": "El hotel Fontainebleau visto entre palmas, con la piscina al frente",
@@ -380,7 +380,7 @@
       "id": "miami-beach-fin-de-ano-2027-orquesta-fuegos-supercar",
       "scope": "miami",
       "tema": "cultura",
-      "ultima": 18,
+      "ultima": 5,
       "vence": "2027-01-02",
       "foto": "mm-mb-ocean-plaza.jpg",
       "foto_mm": true,
@@ -556,7 +556,7 @@
           "The Turtle Hospital has been rescuing, operating on and returning Keys turtles to the sea since 1986, and it can be visited; what it's like inside is in [this story](https://miamimagicapp.com/news/turtle-hospital-marathon-visita)."
         ]
       },
-      "ultima": 5,
+      "ultima": 6,
       "actualizada": "2026-12-22T15:48:00-05:00"
     },
     {
@@ -640,7 +640,7 @@
           "SB 418 creates \"blue envelopes\" for drivers with autism, holding the license and a communication card for police. And Citizens must launch a clearinghouse that seeks private offers for its commercial policies, under SB 1028."
         ]
       },
-      "ultima": 8,
+      "ultima": 9,
       "actualizada": "2026-12-22T15:48:00-05:00"
     },
     {
@@ -701,7 +701,7 @@
           "A heads-up for outdoor plans: the weather shifts midweek, with rain on Christmas Eve and a much cooler Christmas; the forecast is in [this story](https://miamimagicapp.com/news/frente-frio-martes-15-diciembre-lluvia-miami-cayos)."
         ]
       },
-      "ultima": 12
+      "ultima": 13
     },
     {
       "id": "alguacil-revisa-arresto-madre-bebe-hard-rock-hurricanes",
@@ -713,7 +713,7 @@
       "fecha": "2026-12-21",
       "publicada": "2026-12-21T11:05:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 7,
+      "ultima": 8,
       "foto": "mm-hard-rock-stadium-techo.jpg",
       "foto_alt": "Techo del Hard Rock Stadium, en Miami Gardens",
       "foto_pie": "Hard Rock Stadium, Miami Gardens. Foto: Adobe Stock (uso editorial)",
@@ -834,7 +834,7 @@
       "fecha": "2026-12-20",
       "publicada": "2026-12-20T22:06:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 16,
+      "ultima": 17,
       "foto": "mm-keys-kw-old-town-aereo.jpg",
       "foto_mm": true,
       "foto_alt": "El Old Town de Key West visto desde el aire, con sus techos entre árboles",
@@ -940,7 +940,7 @@
       "fecha": "2026-12-20",
       "publicada": "2026-12-20T20:18:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 15,
+      "ultima": 16,
       "foto": "mm-wynwood-pared-murales-sol.jpg",
       "foto_mm": true,
       "foto_alt": "Murales de colores en una pared de Wynwood, con un sol que hace de DJ",
@@ -1032,7 +1032,7 @@
       "scope": "cayos",
       "tema": "ciudad",
       "vence": "2027-01-07",
-      "ultima": 14,
+      "ultima": 15,
       "arriba": 3,
       "foto": "mm-kw-gallo-casa-archivo.jpg",
       "foto_mm": false,
@@ -2385,7 +2385,7 @@
           "Updated Dec. 22: Isla Bella serves its buffet on Christmas Day, not Christmas Eve, and the Flagler's buffet runs until 5 p.m."
         ]
       },
-      "ultima": 10,
+      "ultima": 11,
       "ambos": true,
       "actualizada": "2026-12-22T16:45:00-05:00"
     },
@@ -2543,7 +2543,8 @@
         ]
       },
       "vence": "2027-01-29",
-      "ultima": 32
+      "ultima": 32,
+      "muelle_portada": true
     },
     {
       "id": "g20-dron-doral-servicio-secreto-investiga",
@@ -3102,7 +3103,7 @@
         ]
       },
       "vence": "2026-12-25",
-      "ultima": 13,
+      "ultima": 14,
       "arriba": 4
     },
     {
@@ -3968,7 +3969,6 @@
           "At night: the Ursids, with 5 to 10 meteors an hour. The darkest sky near Miami is at Big Cypress."
         ]
       },
-      "hm": 1,
       "actualizada": "2026-12-20T19:18:00-05:00"
     },
     {
@@ -4049,7 +4049,8 @@
           "This year, December's full moon, a supermoon [according to Popular Science](https://www.popsci.com/science/skygazing-guide-december-2026/), arrives Wednesday the 23rd at 8:28 p.m. On the night of the 24th it rises at 6:27 p.m., still 99% lit, [according to the U.S. Naval Observatory](https://aa.usno.navy.mil/data/RS_OneDay), just as many families sit down to eat. A nearly full moon over the city to go with the smell of roast pork and conversations in no hurry to end."
         ]
       },
-      "ultima": 50
+      "ultima": 50,
+      "hm": 1
     },
     {
       "id": "conteo-navideno-aves-miami-cayos-christmas-bird-count",
@@ -4243,7 +4244,6 @@
       "tema": "mar",
       "hamaca": false,
       "muelle": true,
-      "muelle_portada": true,
       "destacada": false,
       "fecha": "2026-12-15",
       "publicada": "2026-12-15T09:20:00-05:00",
@@ -14561,7 +14561,7 @@
       ],
       "actualizada": "2026-12-21T08:30:00-05:00",
       "desarrollo": false,
-      "ultima": 11
+      "ultima": 12
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -19853,7 +19853,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-22T16:45:00-05:00",
+  "updated_at": "2026-12-22T16:50:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
