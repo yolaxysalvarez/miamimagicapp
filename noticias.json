@@ -2352,7 +2352,7 @@
         "cuerpo": [
           "La Nochebuena de este año cae en jueves, y varios restaurantes de Miami y los Cayos ya publicaron su cena del 24. Hay Nochebuena cubana en la Calle Ocho, degustaciones francesas en el Design District y, más al sur, mesas frente al agua para el día de Navidad. Esta selección reúne lo que cada lugar anunció para 2026.",
           "## En Miami",
-          "- [Café La Trova](https://www.cafelatrova.com/), en el 971 de la Calle Ocho: tres tiempos por $95++, con croquetas de langosta, bacalao salteado y New York strip, según [su anuncio de Noche Buena](https://www.cafelatrova.com/).",
+          "- [Café La Trova](https://www.cafelatrova.com/), en el 971 de la Calle Ocho: tres tiempos por $95++, con croquetas de langosta, bacalao salteado y New York strip, según [su anuncio de Noche Buena](https://www.cafelatrova.com/). El menú también puede incluir el Flan de la Flaca, que mencionan varias guías; conviene confirmarlo en la página del restaurante antes de reservar.",
           "- [Calle Dragones](https://miamimagicapp.com/?item=r44&type=rest), en el 1036 de la Calle Ocho: cena cubana gourmet de tres tiempos por $75, más 18% de servicio y 8% de impuesto, de 6:30 a 10:30 p.m., [según el restaurante](https://calledragonesmia.com/events).",
           "- [Toro Toro](https://miamimagicapp.com/?item=r10&type=rest), en el InterContinental (100 Chopin Plaza): carta especial a la carta el 24 y el 25, con empanadas de lomo saltado ($21), bisque de langosta ($26) y bacalao negro con chipotle y miso ($52), [detalla Resident](https://resident.com/food-and-drink/2026/12/04/intercontinental-miami-holiday-dining-christmas-new-years-eve).",
           "- [L'Atelier de Joël Robuchon](https://miamimagicapp.com/?item=r90&type=rest), en el Design District: el único restaurante con dos estrellas Michelin de Florida sirve «Le Réveillon» por $355, con maridaje opcional de $350, de 5:00 a 9:30 p.m. Pasa por foie gras, cangrejo real con caviar Kaluga, soufflé de gruyère con trufa y lenguado de Dover, [según su menú](https://latelier-miami.com/menus/christmas-eve/).",
@@ -2374,7 +2374,7 @@
         "cuerpo": [
           "Christmas Eve falls on a Thursday this year, and several restaurants in Miami and the Keys have already posted their December 24 dinners. There's Cuban Nochebuena on Calle Ocho, French tasting menus in the Design District and, farther south, tables by the water for Christmas Day. This roundup gathers what each place announced for 2026.",
           "## In Miami",
-          "- [Café La Trova](https://www.cafelatrova.com/), 971 Calle Ocho: three courses for $95++, with lobster croquetas, sautéed bacalao and New York strip, according to [its Noche Buena announcement](https://www.cafelatrova.com/).",
+          "- [Café La Trova](https://www.cafelatrova.com/), 971 Calle Ocho: three courses for $95++, with lobster croquetas, sautéed bacalao and New York strip, according to [its Noche Buena announcement](https://www.cafelatrova.com/). The menu may also include the Flan de la Flaca, which several guides mention; it is worth confirming on the restaurant’s page before booking.",
           "- [Calle Dragones](https://miamimagicapp.com/?item=r44&type=rest), 1036 Calle Ocho: a three-course gourmet Cuban dinner for $75, plus 18% service and 8% tax, 6:30 to 10:30 p.m., [per the restaurant](https://calledragonesmia.com/events).",
           "- [Toro Toro](https://miamimagicapp.com/?item=r10&type=rest), at the InterContinental (100 Chopin Plaza): an à la carte holiday menu on the 24th and 25th, with lomo saltado empanadas ($21), lobster bisque ($26) and chipotle-miso black cod ($52), [Resident reports](https://resident.com/food-and-drink/2026/12/04/intercontinental-miami-holiday-dining-christmas-new-years-eve).",
           "- [L'Atelier de Joël Robuchon](https://miamimagicapp.com/?item=r90&type=rest), Design District: Florida's only two-Michelin-star restaurant serves \"Le Réveillon\" for $355, with an optional $350 wine pairing, 5 to 9:30 p.m. It moves through foie gras, king crab with Kaluga caviar, a Gruyère and truffle soufflé and Dover sole, [per its menu](https://latelier-miami.com/menus/christmas-eve/).",
@@ -2387,7 +2387,7 @@
       },
       "ultima": 10,
       "ambos": true,
-      "actualizada": "2026-12-22T16:35:00-05:00"
+      "actualizada": "2026-12-22T16:45:00-05:00"
     },
     {
       "id": "deportes-hurricanes-playoff-texas-tech-messi-mvp-panthers-dolphins",
@@ -19853,7 +19853,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-22T16:35:00-05:00",
+  "updated_at": "2026-12-22T16:45:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
