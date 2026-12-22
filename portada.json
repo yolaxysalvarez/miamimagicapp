@@ -1,6 +1,6 @@
 {
   "_como_usar": "Extras de la portada de Miami Magic News. fechas: lo que vence (d = fecha AAAA-MM-DD, d2 = fin si es un rango, id = la nota que lo explica). videos: yid = el código del video de YouTube. mesa: restaurantes; patrocinado:true los pone primero con la etiqueta PATROCINADO. historia: Miami de antes (a = año), cada entrada enlazada a la nota donde se cuenta. hoteles: hoteles de la app con foto propia; rotan cada día. app: fichas de la app por categoría (rotan cada día); cada una lleva foto propia y un texto corto antes del enlace. rota_desde: día desde el que se cuenta la rotación; ese día cada sección abre con el primero de su lista, así que el orden de cada lista es el orden de prioridad. especial: bloque del evento grande en curso (id = nota de la tarjeta, d/d2 = fechas, notas = las del listado; cinta:false evita repetir la cuenta regresiva en la cinta). seguimiento: «Sigue en cartel», el evento que ya terminó y sigue dando contenido; va debajo de la Agenda, solo uno a la vez, y sale solo después de 'hasta'.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "canal": "https://www.youtube.com/@MiamiMagicApp",
   "fechas": [
     {
@@ -932,19 +932,6 @@
   },
   "_abre_pronto": "Bloque 'Abre pronto' de La Mesa en la portada de News. Cada ficha: name, zona_es/zona_en, cuando_es/cuando_en (número o fecha grande | línea chica, separados por |), es/en (texto atribuido a quien lo anunció), fuente_n y fuente_u (el anuncio original), hasta (AAAA-MM-DD: último día que se muestra; después se retira sola, porque no se afirma que abrió sin verificarlo).",
   "abre_pronto": [
-    {
-      "name": "Ristorante Caruso",
-      "zona_es": "HOLLYWOOD · GUITAR HOTEL",
-      "zona_en": "HOLLYWOOD · GUITAR HOTEL",
-      "cuando_es": "HOY|ABRE",
-      "cuando_en": "TODAY|OPENS",
-      "hasta": "2026-12-17",
-      "es": "Abre hoy, 17 de diciembre, en el Oculus del Guitar Hotel: italiano clásico de Major Food Group, el grupo de Carbone. Cena de miércoles a domingo, desde las 5:00 p.m.",
-      "en": "Opens today, Dec. 17, in the Guitar Hotel’s Oculus: classic Italian from Major Food Group, the team behind Carbone. Dinner Wednesday to Sunday from 5 p.m.",
-      "fuente_n": "Seminole Hard Rock",
-      "fuente_en": "Seminole Hard Rock",
-      "fuente_u": "https://casino.hardrock.com/hollywood/dining/fine-dining/ristorante-caruso"
-    },
     {
       "name": "Ladygoat",
       "zona_es": "WYNWOOD",

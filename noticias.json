@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo).",
-  "updated": "2026-11-08",
+  "updated": "2026-12-22T15:48:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -25,9 +25,9 @@
       "k": "gas",
       "es": "Gasolina en Miami-Dade",
       "en": "Gas in Miami-Dade",
-      "v": "$3.35",
+      "v": "$3.29",
       "fuente": "AAA",
-      "fecha": "2026-12-13",
+      "fecha": "2026-12-22",
       "u": "https://gasprices.aaa.com/?state=FL"
     },
     {
@@ -73,12 +73,82 @@
       "muelle": false,
       "destacada": false,
       "fecha": "2026-12-22",
+      "publicada": "2026-12-22T15:48:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "navidad-2026-que-abre-que-cierra-miami-supermercados-transporte",
+      "scope": "miami",
+      "tema": "ciudad",
+      "vence": "2026-12-25",
+      "foto": "mm-metromover-estacion.jpg",
+      "foto_mm": true,
+      "foto_alt": "Un vagón del Metromover llega a una estación elevada entre torres del downtown de Miami",
+      "foto_pie": "El Metromover, en el downtown de Miami. El día de Navidad circula con horario de domingo.",
+      "foto_pie_en": "The Metromover, in downtown Miami. On Christmas Day it runs on a Sunday schedule.",
+      "fuentes": [
+        {
+          "n": "NBC 6 · Navidad en el sur de Florida: qué abre y qué cierra (22 de diciembre)",
+          "u": "https://www.nbcmiami.com/news/local/christmas-day-in-south-florida-2026-whats-open-and-closed/3903406/"
+        },
+        {
+          "n": "USA TODAY vía Yahoo · Cierres y cambios de servicio en Miami-Dade y Broward (22 de diciembre)",
+          "u": "https://www.yahoo.com/news/us/articles/miami-dade-broward-christmas-closures-142312667.html"
+        }
+      ],
+      "es": {
+        "etiqueta": "NAVIDAD",
+        "titulo": "Qué abre y qué cierra en Nochebuena y Navidad: Publix cierra a las 7 p.m. del 24",
+        "bajada": "El 25 casi todos los supermercados cierran, no hay recogida de basura y el transporte de Miami-Dade circula con horario de domingo.",
+        "toca": [
+          "La compra, el jueves 24 y temprano: Publix cierra a las 7 p.m. y Sedano's a las 6 p.m.",
+          "El viernes 25 cierran Publix, Walmart, Costco, Whole Foods, Trader Joe's, Aldi y casi todos los Target.",
+          "Metrorail, Metrobus y Metromover: horario de domingo el 25. No hay recogida de basura ese día."
+        ],
+        "cuerpo": [
+          "La última compra de la cena hay que hacerla el jueves 24, y con reloj. Estos son los horarios de Nochebuena y Navidad que reunió [NBC 6](https://www.nbcmiami.com/news/local/christmas-day-in-south-florida-2026-whats-open-and-closed/3903406/); pueden variar por tienda, así que conviene confirmar la tuya.",
+          "## Jueves 24: supermercados",
+          "Publix abre de 7 a.m. a 7 p.m.; Sedano's, de 7 a.m. a 6 p.m.; Walmart, de 6 a.m. a 6 p.m.; Target, de 7 a.m. a 8 p.m.; Winn-Dixie, de 7 a.m. a 8 p.m.; Whole Foods, de 7:30 a.m. a 7 p.m.; Trader Joe's, de 8 a.m. a 5 p.m., y Aldi, de 9 a.m. a 4 p.m. Muchos Costco abren de 10 a.m. a 5 p.m. President abre hasta las 9:45 p.m., y Bravo tiene horario especial. Algunos bancos cierran al mediodía, y la mayoría de los centros comerciales abre, algunos con horario reducido.",
+          "## Viernes 25: casi todo cerrado",
+          "Cierran Publix, Walmart, Costco, Sam's Club, Whole Foods, Trader Joe's, Aldi, Sprouts, Home Depot, Lowe's, IKEA y Macy's, igual que la mayoría de los Target. Walmart reabre el sábado 26 a las 6 a.m. y Target, a las 7 a.m. Los bancos cierran por el feriado federal, y casi todos los centros comerciales también.",
+          "Para una urgencia quedan las farmacias: muchos CVS mantienen su horario normal, la mayoría de los Walgreens abre de 9 a.m. a 5 p.m. y los que atienden 24 horas siguen abiertos. Casi todos los 7-Eleven abren, igual que muchos Starbucks y McDonald's, con horarios que varían.",
+          "## Transporte, basura y oficinas",
+          "El día de Navidad, Metrobus, Metrorail y Metromover circulan con horario de domingo, y MetroConnect no funciona; el 24 el servicio es el de un día laborable. Tri-Rail usa su horario de fin de semana el 25, y los autobuses de Broward, el de domingo, sin rutas Express ni Breeze, [según USA TODAY](https://www.yahoo.com/news/us/articles/miami-dade-broward-christmas-closures-142312667.html). Miami-Dade y Broward no recogen basura el 25. Las oficinas de los condados y las ciudades, las bibliotecas y los tribunales cierran.",
+          "Si prefieres que la cena la sirva otro, estas son las [mesas de Nochebuena y Navidad](https://miamimagicapp.com/noticias/nochebuena-2026-donde-cenar-miami-cayos) en Miami y los Cayos. Y el tiempo de esos dos días, con la lluvia de la noche del 24, está en [el pronóstico](https://miamimagicapp.com/noticias/frente-frio-martes-15-diciembre-lluvia-miami-cayos)."
+        ]
+      },
+      "en": {
+        "etiqueta": "CHRISTMAS",
+        "titulo": "What's open and closed on Christmas Eve and Christmas Day: Publix closes at 7 p.m. on the 24th",
+        "bajada": "On the 25th nearly every supermarket is closed, there is no trash pickup and Miami-Dade transit runs on a Sunday schedule.",
+        "toca": [
+          "Shop on Thursday the 24th, and early: Publix closes at 7 p.m. and Sedano's at 6 p.m.",
+          "On Friday the 25th, Publix, Walmart, Costco, Whole Foods, Trader Joe's, Aldi and most Target stores are closed.",
+          "Metrorail, Metrobus and Metromover: Sunday schedule on the 25th. No trash pickup that day."
+        ],
+        "cuerpo": [
+          "The last grocery run for dinner has to happen Thursday the 24th, and on the clock. These are the Christmas Eve and Christmas Day hours gathered by [NBC 6](https://www.nbcmiami.com/news/local/christmas-day-in-south-florida-2026-whats-open-and-closed/3903406/); they can vary by store, so it's worth confirming yours.",
+          "## Thursday the 24th: supermarkets",
+          "Publix is open 7 a.m. to 7 p.m.; Sedano's, 7 a.m. to 6 p.m.; Walmart, 6 a.m. to 6 p.m.; Target, 7 a.m. to 8 p.m.; Winn-Dixie, 7 a.m. to 8 p.m.; Whole Foods, 7:30 a.m. to 7 p.m.; Trader Joe's, 8 a.m. to 5 p.m.; and Aldi, 9 a.m. to 4 p.m. Many Costco warehouses open 10 a.m. to 5 p.m. President stays open until 9:45 p.m., and Bravo has special hours. Some banks close at noon, and most malls are open, some with reduced hours.",
+          "## Friday the 25th: almost everything closed",
+          "Publix, Walmart, Costco, Sam's Club, Whole Foods, Trader Joe's, Aldi, Sprouts, Home Depot, Lowe's, IKEA and Macy's are closed, as are most Target stores. Walmart reopens Saturday the 26th at 6 a.m. and Target at 7 a.m. Banks are closed for the federal holiday, and so are nearly all malls.",
+          "For an emergency there are the pharmacies: many CVS stores keep normal hours, most Walgreens open 9 a.m. to 5 p.m. and 24-hour locations stay open. Nearly all 7-Eleven stores are open, as are many Starbucks and McDonald's, with hours that vary.",
+          "## Transit, trash and offices",
+          "On Christmas Day, Metrobus, Metrorail and Metromover run on a Sunday schedule and MetroConnect does not operate; on the 24th service is a regular weekday. Tri-Rail runs its weekend schedule on the 25th, and Broward buses run Sunday service with no Express or Breeze routes, [according to USA TODAY](https://www.yahoo.com/news/us/articles/miami-dade-broward-christmas-closures-142312667.html). Miami-Dade and Broward do not collect trash on the 25th. County and city offices, libraries and courthouses are closed.",
+          "If you'd rather have someone else serve dinner, here are the [Christmas Eve and Christmas Day tables](https://miamimagicapp.com/news/nochebuena-2026-donde-cenar-miami-cayos) in Miami and the Keys. And the weather for both days, with the rain on the night of the 24th, is in [the forecast](https://miamimagicapp.com/news/frente-frio-martes-15-diciembre-lluvia-miami-cayos)."
+        ]
+      },
+      "ultima": 3
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-22",
       "autor": "Yolaxys Alvarez",
       "publicada": "2026-12-22T16:05:00-05:00",
       "id": "fontainebleau-juez-duenos-alquilan-por-su-cuenta-tresor-sorrento",
       "scope": "miami",
       "tema": "casa",
-      "ultima": 1,
+      "ultima": 14,
       "foto": "mm-fontainebleau-edificio-palmas.jpg",
       "foto_mm": false,
       "foto_alt": "El hotel Fontainebleau visto entre palmas, con la piscina al frente",
@@ -139,7 +209,7 @@
       "id": "miami-beach-fin-de-ano-2027-orquesta-fuegos-supercar",
       "scope": "miami",
       "tema": "cultura",
-      "ultima": 2,
+      "ultima": 15,
       "vence": "2027-01-02",
       "foto": "mm-mb-ocean-plaza.jpg",
       "foto_mm": true,
@@ -206,7 +276,7 @@
       "id": "miami-septima-ciudad-navidad-wallethub-hialeah-ultima",
       "scope": "miami",
       "tema": "curioso",
-      "ultima": 3,
+      "ultima": 16,
       "foto": "mm-tropical-park-wonderland-arbol-dron.jpg",
       "foto_mm": false,
       "foto_alt": "Un árbol de Navidad iluminado entre paredes de luces, con gente caminando de noche",
@@ -269,6 +339,10 @@
       "foto_pie_en": "A sea turtle in the Keys. File photo: this is not Charlie.",
       "fuentes": [
         {
+          "n": "WSVN 7News · Charlie vuelve al mar frente a Key West (21 de diciembre)",
+          "u": "https://wsvn.com/news/local/florida/green-sea-turtle-released-key-west/"
+        },
+        {
           "n": "Key West Citizen · La liberación de Charlie en Higgs Beach",
           "u": "https://www.keysnews.com/news/local/turtle-release-monday-at-higgs-beach/article_cacc039a-969c-426a-a59e-93988b7ae922.html"
         },
@@ -279,39 +353,40 @@
       ],
       "es": {
         "etiqueta": "LOS CAYOS",
-        "titulo": "Charlie no podía sumergirse; este lunes tenía cita con el mar",
-        "bajada": "La tortuga verde que apareció flotando frente a Geiger Key en junio, cubierta de tumores, terminó su tratamiento en el Turtle Hospital. Su regreso al océano estaba programado en Higgs Beach.",
+        "titulo": "Charlie ya nada libre: la tortuga que no podía sumergirse volvió al mar en Key West",
+        "bajada": "La tortuga verde que apareció flotando frente a Geiger Key en junio, cubierta de tumores, regresó al océano tras seis meses en el Turtle Hospital, entre los aplausos de los niños.",
         "toca": [
-          "La liberación estaba programada para el lunes 21 a las 9:45 a.m. en Higgs Beach, Key West, detrás del restaurante Salute!.",
+          "Charlie volvió al mar frente a Key West; la liberación se había convocado en Higgs Beach para el lunes 21.",
           "Charlie pasó unos seis meses en el Turtle Hospital de Marathon.",
           "Si ves una tortuga marina enferma o herida en los Cayos, no la toques: avisa al Turtle Hospital."
         ],
         "cuerpo": [
           "Charlie llegó sin poder hacer lo más básico que hace una tortuga: sumergirse. En junio apareció flotando frente a Geiger Key, una tortuga verde juvenil con el cuerpo cargado de tumores de fibropapiloma, [cuenta el Key West Citizen](https://www.keysnews.com/news/local/turtle-release-monday-at-higgs-beach/article_cacc039a-969c-426a-a59e-93988b7ae922.html).",
           "En el Turtle Hospital de Marathon le quitaron los tumores en varias cirugías y lo trataron con antibióticos, fluidos, vitaminas y una dieta de vegetales y mariscos. Unos seis meses después, el hospital lo dio por recuperado y listo para volver al mar, según Bette Zirkelbach, del Turtle Hospital.",
-          "## La cita en Higgs Beach",
-          "El regreso estaba programado para este lunes 21 en Higgs Beach, en Key West, detrás del restaurante Salute!: la ambulancia del hospital a las 9:15 a.m. y la liberación a las 9:45. La invitación era abierta. «Trae a tu familia y a tus amigos para animar a Charlie», pedía el anuncio.",
+          "## De vuelta al mar",
+          "Charlie ya está en el océano. Lo soltaron frente a Key West, y el público, con varios niños entre los presentes, lo despidió con aplausos mientras se alejaba, [mostró WSVN 7News](https://wsvn.com/news/local/florida/green-sea-turtle-released-key-west/). El hospital había convocado la liberación para el lunes 21 en Higgs Beach, detrás del restaurante Salute!, con una invitación abierta: «Trae a tu familia y a tus amigos para animar a Charlie». Ahora va a «vivir su vida en libertad», dijo Bette Zirkelbach, la gerente general del Turtle Hospital, que lo llamó el mejor regalo de Navidad que el equipo podía pedir.",
           "El Turtle Hospital rescata, opera y devuelve al mar a las tortugas de los Cayos desde 1986, y se puede visitar; cómo es por dentro está en [esta nota](https://miamimagicapp.com/noticias/turtle-hospital-marathon-visita)."
         ]
       },
       "en": {
         "etiqueta": "THE KEYS",
-        "titulo": "Charlie couldn't dive; this Monday he had a date with the sea",
-        "bajada": "The green sea turtle found floating off Geiger Key in June, covered in tumors, finished his treatment at the Turtle Hospital. His return to the ocean was scheduled at Higgs Beach.",
+        "titulo": "Charlie swims free: the turtle that couldn't dive is back in the sea off Key West",
+        "bajada": "The green sea turtle found floating off Geiger Key in June, covered in tumors, returned to the ocean after six months at the Turtle Hospital, to cheers from children.",
         "toca": [
-          "The release was scheduled for Monday, Dec. 21, at 9:45 a.m. at Higgs Beach, Key West, behind Salute! restaurant.",
+          "Charlie returned to the sea off Key West; the release had been called for Monday, Dec. 21, at Higgs Beach.",
           "Charlie spent about six months at the Turtle Hospital in Marathon.",
           "If you see a sick or injured sea turtle in the Keys, don't touch it: call the Turtle Hospital."
         ],
         "cuerpo": [
           "Charlie arrived unable to do the most basic thing a turtle does: dive. In June he turned up floating off Geiger Key, a juvenile green sea turtle with a heavy load of fibropapilloma tumors, [the Key West Citizen reports](https://www.keysnews.com/news/local/turtle-release-monday-at-higgs-beach/article_cacc039a-969c-426a-a59e-93988b7ae922.html).",
           "At the Turtle Hospital in Marathon, the tumors were removed in several surgeries and he was treated with antibiotics, fluids, vitamins and a diet of greens and seafood. About six months later, the hospital declared him recovered and ready to return to sea, according to Bette Zirkelbach of the Turtle Hospital.",
-          "## The date at Higgs Beach",
-          "The return was scheduled for this Monday, Dec. 21, at Higgs Beach in Key West, behind Salute! restaurant: the hospital's ambulance at 9:15 a.m. and the release at 9:45. The invitation was open. \"Bring your family and friends to help cheer for Charlie,\" the announcement said.",
+          "## Back to the sea",
+          "Charlie is back in the ocean. He was released off Key West, and the crowd, with several children among them, cheered as he swam away, [WSVN 7News showed](https://wsvn.com/news/local/florida/green-sea-turtle-released-key-west/). The hospital had called the release for Monday, Dec. 21, at Higgs Beach, behind Salute! restaurant, with an open invitation: \"Bring your family and friends to help cheer for Charlie.\" Now he gets to live his life in the wild, said Bette Zirkelbach, the Turtle Hospital's general manager, who called it the best Christmas gift the team could ask for.",
           "The Turtle Hospital has been rescuing, operating on and returning Keys turtles to the sea since 1986, and it can be visited; what it's like inside is in [this story](https://miamimagicapp.com/news/turtle-hospital-marathon-visita)."
         ]
       },
-      "ultima": 6
+      "ultima": 4,
+      "actualizada": "2026-12-22T15:48:00-05:00"
     },
     {
       "hamaca": false,
@@ -336,6 +411,14 @@
         {
           "n": "News4Jax · Las leyes que entran en vigor el 1 de enero de 2027",
           "u": "https://www.news4jax.com/news/2026/12/01/here-are-all-the-new-laws-that-take-effect-in-florida-on-jan-1-2027/"
+        },
+        {
+          "n": "CBS Miami / News Service of Florida · Tasas y resoluciones de intención (18 de diciembre)",
+          "u": "https://www.cbsnews.com/miami/news/florida-local-governments-fees-assessments-amendment-3-resolutions-of-intent-jan-1-deadline/"
+        },
+        {
+          "n": "WLRN / Stet News · Las ciudades recurren a tasas (10 de diciembre)",
+          "u": "https://www.wlrn.org/government-politics/2026-12-10/south-florida-cities-turn-to-fees-to-offset-amendment-3"
         }
       ],
       "es": {
@@ -351,6 +434,7 @@
           "El año nuevo trae un puñado de leyes estatales nuevas, y una de ellas toca directamente la factura de impuestos de la casa. Estas son las que más se van a notar en Miami-Dade y en los Cayos, según el recuento del [Tallahassee Democrat](https://www.yahoo.com/news/politics/articles/amendment-3-florida-laws-effect-125820860.html) y de [News4Jax](https://www.news4jax.com/news/2026/12/01/here-are-all-the-new-laws-that-take-effect-in-florida-on-jan-1-2027/).",
           "## Tu casa",
           "La Enmienda 3 sube la exención de homestead de $50,000 a $150,000 en 2027 y a $250,000 en 2028, y baja de 10% a 5% el tope anual de aumento de la tasación de las propiedades que no son vivienda principal: negocios, apartamentos y segundas casas. El dueño paga menos; los gobiernos locales recaudan menos y pueden recortar servicios o subir tarifas. Lo que significa para el presupuesto del condado está en [esta nota](https://miamimagicapp.com/noticias/enmienda-3-condado-presupuesto), y cómo pedir el homestead antes de marzo, en [esta otra](https://miamimagicapp.com/noticias/homestead-como-pedirlo-miami-dade-monroe).",
+          "Hay otra fecha del 1 de enero que toca la casa. La ciudad o el condado que quiera cobrar una tasa nueva por servicios, como bomberos, basura o alumbrado, tiene que aprobar antes de ese día una resolución de intención; no lo obliga a cobrarla, pero le guarda la opción. Los gobiernos locales calculan que perderán $4,930 millones el próximo año fiscal por la Enmienda 3. De 103 revisados por la plataforma Promethea, 24 aprobaron esa resolución y siete la rechazaron o la retiraron, [según CBS Miami y News Service of Florida](https://www.cbsnews.com/miami/news/florida-local-governments-fees-assessments-amendment-3-resolutions-of-intent-jan-1-deadline/). En el condado de Palm Beach ya dieron el paso Juno Beach, North Palm Beach y Loxahatchee Groves, [contó WLRN](https://www.wlrn.org/government-politics/2026-12-10/south-florida-cities-turn-to-fees-to-offset-amendment-3). El gobernador Ron DeSantis dice que acordó con los líderes legislativos poner límites a esas tasas.",
           "## Tu voto",
           "La HB 991 cambia el código electoral. Registrarse o actualizar el registro podrá requerir prueba de ciudadanía estadounidense: el estado cruzará los datos con Vehículos Motorizados y otras bases, y quien no quede verificado tendrá que demostrarla. Las licencias de conducir y las tarjetas de identificación mostrarán el estatus legal, y dejan de servir como identificación para votar las tarjetas de débito o crédito y los carnés de estudiante, de centro de retiro, de asociación de vecinos y de asistencia pública.",
           "## Tu bolsillo",
@@ -374,6 +458,7 @@
           "The new year brings a handful of new state laws, and one of them goes straight to the property tax bill. These are the ones Miami-Dade and the Keys will notice most, according to rundowns by the [Tallahassee Democrat](https://www.yahoo.com/news/politics/articles/amendment-3-florida-laws-effect-125820860.html) and [News4Jax](https://www.news4jax.com/news/2026/12/01/here-are-all-the-new-laws-that-take-effect-in-florida-on-jan-1-2027/).",
           "## Your home",
           "Amendment 3 raises the homestead exemption from $50,000 to $150,000 in 2027 and to $250,000 in 2028, and lowers the annual assessment cap on non-homestead property, such as businesses, apartments and second homes, from 10% to 5%. Owners pay less; local governments collect less and may cut services or raise fees. What it means for the county budget is in [this story](https://miamimagicapp.com/news/enmienda-3-condado-presupuesto), and how to file for homestead before March is in [this one](https://miamimagicapp.com/news/homestead-como-pedirlo-miami-dade-monroe).",
+          "There is another Jan. 1 date that touches the house. A city or county that wants to charge a new service assessment, for fire, garbage or street lighting, must pass a resolution of intent before that day; it doesn't force the fee, but it keeps the option open. Local governments estimate they will lose $4.93 billion next fiscal year because of Amendment 3. Of 103 reviewed by the Promethea platform, 24 adopted that resolution and seven voted it down or pulled it, [according to CBS Miami and the News Service of Florida](https://www.cbsnews.com/miami/news/florida-local-governments-fees-assessments-amendment-3-resolutions-of-intent-jan-1-deadline/). In Palm Beach County, Juno Beach, North Palm Beach and Loxahatchee Groves have already moved, [WLRN reported](https://www.wlrn.org/government-politics/2026-12-10/south-florida-cities-turn-to-fees-to-offset-amendment-3). Gov. Ron DeSantis says he has an agreement with legislative leaders to limit those fees.",
           "## Your vote",
           "HB 991 revises the election code. Registering or updating a registration may require proof of U.S. citizenship: the state will check the data against the motor vehicle agency and other databases, and anyone not verified will have to prove it. Driver licenses and ID cards will show legal status, and debit or credit cards and student, retirement-center, HOA and public-assistance IDs will no longer be valid voter ID.",
           "## Your wallet",
@@ -384,7 +469,8 @@
           "SB 418 creates \"blue envelopes\" for drivers with autism, holding the license and a communication card for police. And Citizens must launch a clearinghouse that seeks private offers for its commercial policies, under SB 1028."
         ]
       },
-      "ultima": 8
+      "ultima": 6,
+      "actualizada": "2026-12-22T15:48:00-05:00"
     },
     {
       "hamaca": false,
@@ -444,7 +530,7 @@
           "A heads-up for outdoor plans: the weather shifts midweek, with rain on Christmas Eve and a much cooler Christmas; the forecast is in [this story](https://miamimagicapp.com/news/frente-frio-martes-15-diciembre-lluvia-miami-cayos)."
         ]
       },
-      "ultima": 11
+      "ultima": 9
     },
     {
       "id": "alguacil-revisa-arresto-madre-bebe-hard-rock-hurricanes",
@@ -577,7 +663,7 @@
       "fecha": "2026-12-20",
       "publicada": "2026-12-20T22:06:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 15,
+      "ultima": 13,
       "foto": "mm-keys-kw-old-town-aereo.jpg",
       "foto_mm": true,
       "foto_alt": "El Old Town de Key West visto desde el aire, con sus techos entre árboles",
@@ -683,7 +769,7 @@
       "fecha": "2026-12-20",
       "publicada": "2026-12-20T20:18:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 14,
+      "ultima": 12,
       "foto": "mm-wynwood-pared-murales-sol.jpg",
       "foto_mm": true,
       "foto_alt": "Murales de colores en una pared de Wynwood, con un sol que hace de DJ",
@@ -775,7 +861,7 @@
       "scope": "cayos",
       "tema": "ciudad",
       "vence": "2027-01-07",
-      "ultima": 12,
+      "ultima": 11,
       "arriba": 2,
       "foto": "mm-kw-gallo-casa-archivo.jpg",
       "foto_mm": false,
@@ -893,17 +979,17 @@
       ],
       "es": {
         "etiqueta": "CARTELERA",
-        "titulo": "Charlie vuelve al mar y el Cascanueces se despide",
-        "bajada": "Una tortuga rehabilitada regresa al océano en Key West, Miami City Ballet baila sus últimas funciones del año y Kwanzaa empieza el sábado: la semana del 21 al 27 de diciembre en Miami y los Cayos.",
+        "titulo": "Charlie volvió al mar y el Cascanueces se despide",
+        "bajada": "Una tortuga rehabilitada regresó al océano en Key West, Miami City Ballet baila sus últimas funciones del año y Kwanzaa empieza el sábado: la semana del 21 al 27 de diciembre en Miami y los Cayos.",
         "toca": [
-          "Charlie, una tortuga verde rehabilitada, vuelve al mar el lunes 21 a las 9:45 a.m. en Higgs Beach, Key West. Es gratis.",
+          "Charlie, la tortuga verde rehabilitada, volvió al mar el lunes 21 frente a Key West.",
           "El Cascanueces de Miami City Ballet termina el domingo 27 en el Arsht Center.",
           "Kwanzaa in the Gardens, el sábado 26 de 6:30 a 8:30 p.m., en Miami Gardens."
         ],
         "cuerpo": [
           "La semana de Navidad arranca en la arena. El lunes, en Key West, una tortuga que llegó enferma en junio vuelve al océano; en Miami, el Cascanueces entra en su última semana, las luces de temporada siguen encendidas y el sábado 26 empieza Kwanzaa.",
           "## En el agua",
-          "Charlie, una tortuga verde juvenil que apareció flotando frente a Geiger Key en junio, sin poder sumergirse y cubierta de tumores de fibropapiloma, regresa al mar el lunes 21 en Higgs Beach, detrás del restaurante Salute!. La ambulancia del Turtle Hospital llega a las 9:15 a.m. y la liberación es a las 9:45, [cuenta el Key West Citizen](https://www.newsbreak.com/the-key-west-citizen-1591783/5076648523999-turtle-release-monday-at-higgs-beach); está también en el [calendario de los Cayos](https://visitfloridakeys.com/plan-your-trip/plan-book/events/charlie-the-sea-turtle-release-a-return-to-the-ocean-in-key-west).",
+          "Charlie, una tortuga verde juvenil que apareció flotando frente a Geiger Key en junio, sin poder sumergirse y cubierta de tumores de fibropapiloma, volvió al mar el lunes 21 frente a Key West, entre aplausos, [mostró WSVN 7News](https://wsvn.com/news/local/florida/green-sea-turtle-released-key-west/). El Turtle Hospital había convocado la liberación en Higgs Beach, [según el Key West Citizen](https://www.newsbreak.com/the-key-west-citizen-1591783/5076648523999-turtle-release-monday-at-higgs-beach); su historia está en [esta nota](https://miamimagicapp.com/noticias/charlie-tortuga-verde-higgs-beach-turtle-hospital).",
           "Del lunes al jueves, la goleta America 2.0 sale al anochecer por el puerto de Key West con [Cocoa and Carols](https://media.visitfloridakeys.com/a-tropical-twist-on-tradition-florida-keys--key-west-crank-up-the-holiday-cheer): 90 minutos de villancicos, chocolate caliente y galletas. El día de Navidad hay brunch a bordo de la misma goleta y del catamarán Argo Navis.",
           "## Luces y escena",
           "Miami City Ballet baila sus últimos Cascanueces del año en el [Arsht Center](https://www.arshtcenter.org): el martes 22 a las 7 p.m., el miércoles 23 a la 1 y a las 7, en Nochebuena a mediodía, el sábado 26 a las 2 y a las 7, y el domingo 27 a mediodía y a las 5. La historia de su versión con piña está en [Cultura](https://miamimagicapp.com/noticias/cascanueces-miami-pina-balanchine-clara).",
@@ -919,17 +1005,17 @@
       },
       "en": {
         "etiqueta": "WHAT'S ON",
-        "titulo": "Charlie goes back to the sea, and the Nutcracker takes its last bows",
-        "bajada": "A rehabilitated turtle returns to the ocean in Key West, Miami City Ballet dances its last shows of the year and Kwanzaa begins Saturday: Dec. 21–27 in Miami and the Keys.",
+        "titulo": "Charlie is back in the sea, and the Nutcracker takes its last bows",
+        "bajada": "A rehabilitated turtle returned to the ocean in Key West, Miami City Ballet dances its last shows of the year and Kwanzaa begins Saturday: Dec. 21–27 in Miami and the Keys.",
         "toca": [
-          "Charlie, a rehabilitated green sea turtle, returns to the sea Monday, Dec. 21, at 9:45 a.m. at Higgs Beach, Key West. It's free.",
+          "Charlie, the rehabilitated green sea turtle, returned to the sea Monday, Dec. 21, off Key West.",
           "Miami City Ballet's Nutcracker closes Sunday, Dec. 27, at the Arsht Center.",
           "Kwanzaa in the Gardens is Saturday, Dec. 26, 6:30–8:30 p.m., in Miami Gardens."
         ],
         "cuerpo": [
           "Christmas week starts on the sand. On Monday in Key West, a turtle that came in sick in June goes back to the ocean; in Miami, the Nutcracker enters its final week, the season's lights stay on and Kwanzaa begins on Saturday the 26th.",
           "## On the water",
-          "Charlie, a juvenile green sea turtle found floating off Geiger Key in June, unable to dive and covered in fibropapilloma tumors, returns to the sea Monday, Dec. 21, at Higgs Beach, behind Salute! restaurant. The Turtle Hospital ambulance arrives at 9:15 a.m. and the release is at 9:45, [the Key West Citizen reports](https://www.newsbreak.com/the-key-west-citizen-1591783/5076648523999-turtle-release-monday-at-higgs-beach); it is also on the [Keys calendar](https://visitfloridakeys.com/plan-your-trip/plan-book/events/charlie-the-sea-turtle-release-a-return-to-the-ocean-in-key-west).",
+          "Charlie, a juvenile green sea turtle found floating off Geiger Key in June, unable to dive and covered in fibropapilloma tumors, returned to the sea Monday, Dec. 21, off Key West, to applause, [WSVN 7News showed](https://wsvn.com/news/local/florida/green-sea-turtle-released-key-west/). The Turtle Hospital had called the release at Higgs Beach, [according to the Key West Citizen](https://www.newsbreak.com/the-key-west-citizen-1591783/5076648523999-turtle-release-monday-at-higgs-beach); his story is in [this piece](https://miamimagicapp.com/news/charlie-tortuga-verde-higgs-beach-turtle-hospital).",
           "Monday through Thursday, the schooner America 2.0 sails Key West Harbor at dusk for [Cocoa and Carols](https://media.visitfloridakeys.com/a-tropical-twist-on-tradition-florida-keys--key-west-crank-up-the-holiday-cheer): 90 minutes of carols, hot cocoa and cookies. On Christmas Day there is brunch aboard the same schooner and the Argo Navis catamaran.",
           "## Lights and stage",
           "Miami City Ballet dances its last Nutcrackers of the year at the [Arsht Center](https://www.arshtcenter.org): Tuesday, Dec. 22, at 7 p.m.; Wednesday the 23rd at 1 and 7; Christmas Eve at noon; Saturday the 26th at 2 and 7; and Sunday the 27th at noon and 5. The story of its version with a pineapple is in [Culture](https://miamimagicapp.com/news/cascanueces-miami-pina-balanchine-clara).",
@@ -943,7 +1029,7 @@
           "Every plan, with its time and official link, is in the [Agenda](https://miamimagicapp.com/events)."
         ]
       },
-      "actualizada": "2026-12-20T13:00:00-05:00"
+      "actualizada": "2026-12-22T15:48:00-05:00"
     },
     {
       "hamaca": false,
@@ -962,6 +1048,14 @@
       "foto_pie": "Hard Rock Stadium, Miami Gardens. Foto: Adobe Stock (uso editorial)",
       "foto_pie_en": "Hard Rock Stadium, Miami Gardens. Photo: Adobe Stock (editorial use)",
       "fuentes": [
+        {
+          "n": "ESPN · HEAT 128, Bulls 122 (21 de diciembre)",
+          "u": "https://www.espn.com/nba/recap?gameId=401910163"
+        },
+        {
+          "n": "NHL · Blues 7, Panthers 5 (21 de diciembre)",
+          "u": "https://www.nhl.com/news/st-louis-blues-florida-panthers-game-recap-december-21-2026"
+        },
         {
           "n": "AP vía Yahoo Sports · Miami vence 35-33 a Texas Tech",
           "u": "https://sports.yahoo.com/college-football/articles/miami-beats-texas-tech-35-051007267.html"
@@ -1010,20 +1104,20 @@
       "es": {
         "etiqueta": "DEPORTES",
         "titulo": "Los Hurricanes sobreviven en doble prórroga; el HEAT juega en Navidad",
-        "bajada": "Miami le gana 35-33 a Texas Tech y va al Fiesta Bowl contra Utah. En casa, cuatro noches de HEAT y Panthers, y los Dolphins reciben a los Chargers.",
+        "bajada": "Miami le ganó 35-33 a Texas Tech y va al Fiesta Bowl contra Utah. El HEAT ya suma 13 victorias seguidas en casa, y los Panthers cayeron 7-5 ante St. Louis.",
         "toca": [
           "Hurricanes: vencieron 35-33 a Texas Tech en doble prórroga; el 30 de diciembre juegan contra Utah, segundo de la llave, en el Fiesta Bowl.",
-          "HEAT: 19-9 y 12 victorias seguidas en casa tras ganarle 119-107 a los Kings. Bulls el lunes 21 y el miércoles 23 (7:30 p.m.), en Boston el día de Navidad (2:30 p.m., ABC/ESPN) y Hornets el domingo 27 (6 p.m.).",
-          "Panthers: St. Louis el lunes 21 (7 p.m.) y Tampa Bay el sábado 26 (6 p.m.), en Sunrise.",
+          "HEAT: 20-9 y 13 victorias seguidas en casa tras ganarle 128-122 a los Bulls. Otra vez Chicago el miércoles 23 (7:30 p.m.), en Boston el día de Navidad (2:30 p.m., ABC/ESPN) y Hornets el domingo 27 (6 p.m.).",
+          "Panthers: 21-11-5 tras perder 7-5 con St. Louis el lunes 21; reciben a Tampa Bay el sábado 26 (6 p.m.), en Sunrise.",
           "Dolphins: 1-13 tras caer 28-7 en Green Bay; reciben a los Chargers el domingo 27 a la 1 p.m., en el Hard Rock Stadium."
         ],
         "cuerpo": [
           "Los Hurricanes siguen vivos en el College Football Playoff. Le ganaron 35-33 a Texas Tech en doble prórroga el sábado 19 en el Hard Rock Stadium, y el 30 de diciembre se miden a Utah, segundo de la llave, en el Fiesta Bowl, [informó AP](https://sports.yahoo.com/college-football/articles/miami-beats-texas-tech-35-051007267.html).",
           "Texas Tech ganaba 20-17 con 45 segundos por jugar. Un pase corto de Darian Mensah que Javian Mallory convirtió en 26 yardas puso a Miami en posición para el gol de campo del empate, [según Saturday Down South](https://www.saturdaydownsouth.com/news/college-football/miami-wins-ot-thriller-over-texas-tech-hurricanes-will-face-utah-in-fiesta-bowl/). En la primera prórroga, Terrance Carter anotó para Texas Tech y Elija Lofton respondió con una carrera de 7 yardas. En la segunda, Mensah encontró a Cooper Barkate para el touchdown y a Malachi Toney para la conversión de dos puntos; Thomas Castellanos lanzó un touchdown en cuarta oportunidad, pero su pase de dos puntos cayó incompleto, [contó Yahoo Sports](https://sports.yahoo.com/college-football/live/college-football-playoff-miami-rebounds-to-beat-texas-tech-35-33-in-double-overtime-051125221.html).",
-          "## HEAT: tres en casa y Navidad en Boston",
-          "El HEAT llega a la semana con 19-9 después de vencer 119-107 a los Kings el domingo 20, con 33 puntos de Giannis Antetokounmpo y 30 puntos y 15 rebotes de Bam Adebayo. Son 12 victorias seguidas en casa, la racha más larga del equipo desde las 17 de 2012-13, y la línea de Antetokounmpo, con 10 rebotes, 6 asistencias y 6 bloqueos, no la había logrado nadie en la historia del HEAT, [según AP](https://wsvn.com/sports/miami-heat/giannis-antetokounmpo-bam-adebayo-lead-heat-to-12th-straight-home-win-119-107-over-kings/). Le toca una semana de fiesta: Chicago dos veces en el Kaseya Center, el lunes 21 y el miércoles 23 a las 7:30 p.m.; el partido de Navidad en Boston, a las 2:30 p.m. por ABC y ESPN, y Charlotte el domingo 27 a las 6 p.m., de acuerdo con el [calendario de la NBA](https://www.nba.com/team/1610612748/schedule/).",
-          "## Panthers: Markström no afloja",
-          "Los Panthers golearon 4-1 a Calgary el sábado en Sunrise, con goles de Matthew Tkachuk ante su antiguo equipo, Seth Jones, Sam Reinhart y Carter Verhaeghe, y 30 atajadas de Jacob Markström. Florida, con 21-10-5, suma 9-2-2 en sus últimos 13 partidos y 9-0-1 en las últimas diez salidas de Markström, según [ESPN](https://www.espn.com/nhl/recap?gameId=401892962). Reciben a St. Louis el lunes 21 a las 7 p.m. y, tras la pausa de Navidad, a Tampa Bay el sábado 26 a las 6 p.m.",
+          "## HEAT: 13 seguidas en casa, y Navidad en Boston",
+          "El HEAT sufrió para llegar a 13 victorias seguidas en casa. El lunes 21 le ganó 128-122 a Chicago en el Kaseya Center después de ir arriba 104-86 a diez minutos del final: los Bulls respondieron con una racha de 34-13 y se pusieron tres puntos por delante a 2:20 del cierre. Klay Thompson empató con el triple número 3,000 de su carrera, Davion Mitchell anotó la bandeja de la ventaja a 1:06 y Bam Adebayo taponó a Norman Powell, que terminó con 40 puntos, [según ESPN](https://www.espn.com/nba/recap?gameId=401910163). Adebayo y Giannis Antetokounmpo anotaron 24 cada uno y Pelle Larsson, 20. Miami queda con 20-9, un juego por delante de Filadelfia por el segundo puesto del Este, y ha ganado 20 de sus últimos 25 partidos tras empezar 0-4. El domingo 20 había vencido 119-107 a los Kings, con 33 puntos, 10 rebotes, 6 asistencias y 6 bloqueos de Antetokounmpo, una línea que nadie había logrado en la historia del HEAT, [según AP](https://wsvn.com/sports/miami-heat/giannis-antetokounmpo-bam-adebayo-lead-heat-to-12th-straight-home-win-119-107-over-kings/). Lo que queda de la semana: Chicago otra vez el miércoles 23 a las 7:30 p.m. en el Kaseya Center; el partido de Navidad en Boston, a las 2:30 p.m. por ABC y ESPN, y Charlotte el domingo 27 a las 6 p.m., de acuerdo con el [calendario de la NBA](https://www.nba.com/team/1610612748/schedule/).",
+          "## Panthers: siete goles en contra antes de la pausa",
+          "Los Panthers perdieron 7-5 con St. Louis el lunes 21 en Sunrise, en un partido que cambió de dueño varias veces. Florida remontó un 4-2 con tres goles en ventaja numérica, de Sam Reinhart, Aleksander Barkov y Carter Verhaeghe, que puso el 5-4 al empezar el tercer periodo; Robert Thomas empató, Connor McMichael marcó el gol de la victoria a 4:08 del final y Colton Parayko cerró a puerta vacía, [según la NHL](https://www.nhl.com/news/st-louis-blues-florida-panthers-game-recap-december-21-2026). Matthew Tkachuk y Gustav Forsling habían anotado en el primer periodo. Florida queda con 21-11-5 y ve terminar una racha de seis partidos sumando puntos (4-0-2). El sábado 19 había goleado 4-1 a Calgary, según [ESPN](https://www.espn.com/nhl/recap?gameId=401892962). Tras la pausa de Navidad, recibe a Tampa Bay el sábado 26 a las 6 p.m.",
           "## Dolphins: los Chargers, en casa",
           "Los Dolphins perdieron 28-7 en Green Bay el domingo 20, su octava derrota seguida, y quedaron con 1-13, [según Yahoo Sports](https://sports.yahoo.com/nfl/articles/instant-analysis-green-bay-packers-210000534.html). El domingo 27 reciben a los Chargers, que llegan con 2-12, a la 1 p.m. en el Hard Rock Stadium, con transmisión de FOX, según la [NFL](https://www.nfl.com/games/chargers-at-dolphins-2026-reg-16) y [Miami & Beaches](https://www.miamiandbeaches.com/event/miami-dolphins-vs-los-angeles-chargers/18725).",
           "Cada partido, con su hora y enlace oficial, en la [Agenda](https://miamimagicapp.com/eventos)."
@@ -1032,26 +1126,26 @@
       "en": {
         "etiqueta": "SPORTS",
         "titulo": "The Hurricanes survive in double overtime; the HEAT play on Christmas",
-        "bajada": "Miami beats Texas Tech 35-33 and heads to the Fiesta Bowl against Utah. At home, four nights of HEAT and Panthers, and the Dolphins host the Chargers.",
+        "bajada": "Miami beat Texas Tech 35-33 and heads to the Fiesta Bowl against Utah. The HEAT have now won 13 straight at home, and the Panthers fell 7-5 to St. Louis.",
         "toca": [
           "Hurricanes: beat Texas Tech 35-33 in double overtime; on Dec. 30 they face No. 2 seed Utah in the Fiesta Bowl.",
-          "HEAT: 19-9 and 12 straight home wins after beating the Kings 119-107. Bulls Monday the 21st and Wednesday the 23rd (7:30 p.m.), at Boston on Christmas Day (2:30 p.m., ABC/ESPN) and Hornets Sunday the 27th (6 p.m.).",
-          "Panthers: St. Louis Monday the 21st (7 p.m.) and Tampa Bay Saturday the 26th (6 p.m.), in Sunrise.",
+          "HEAT: 20-9 and 13 straight home wins after beating the Bulls 128-122. Chicago again Wednesday the 23rd (7:30 p.m.), at Boston on Christmas Day (2:30 p.m., ABC/ESPN) and Hornets Sunday the 27th (6 p.m.).",
+          "Panthers: 21-11-5 after a 7-5 loss to St. Louis on Monday the 21st; they host Tampa Bay Saturday the 26th (6 p.m.), in Sunrise.",
           "Dolphins: 1-13 after a 28-7 loss at Green Bay; they host the Chargers Sunday the 27th at 1 p.m., at Hard Rock Stadium."
         ],
         "cuerpo": [
           "The Hurricanes are still alive in the College Football Playoff. They beat Texas Tech 35-33 in double overtime on Saturday, Dec. 19, at Hard Rock Stadium, and on Dec. 30 they meet No. 2 seed Utah in the Fiesta Bowl, [AP reported](https://sports.yahoo.com/college-football/articles/miami-beats-texas-tech-35-051007267.html).",
           "Texas Tech led 20-17 with 45 seconds left. A short Darian Mensah pass that Javian Mallory turned into 26 yards set up the tying field goal, [according to Saturday Down South](https://www.saturdaydownsouth.com/news/college-football/miami-wins-ot-thriller-over-texas-tech-hurricanes-will-face-utah-in-fiesta-bowl/). In the first overtime, Terrance Carter scored for Texas Tech and Elija Lofton answered with a 7-yard run. In the second, Mensah found Cooper Barkate for the touchdown and Malachi Toney for the two-point conversion; Thomas Castellanos threw a fourth-down touchdown, but his two-point pass fell incomplete, [Yahoo Sports reported](https://sports.yahoo.com/college-football/live/college-football-playoff-miami-rebounds-to-beat-texas-tech-35-33-in-double-overtime-051125221.html).",
-          "## HEAT: three at home and Christmas in Boston",
-          "The HEAT come into the week at 19-9 after beating the Kings 119-107 on Sunday the 20th, behind 33 points from Giannis Antetokounmpo and 30 points and 15 rebounds from Bam Adebayo. That makes 12 straight home wins, the team's longest streak since 17 in 2012-13, and Antetokounmpo's line, with 10 rebounds, 6 assists and 6 blocks, had never been posted in HEAT history, [according to AP](https://wsvn.com/sports/miami-heat/giannis-antetokounmpo-bam-adebayo-lead-heat-to-12th-straight-home-win-119-107-over-kings/). Next comes a holiday week: Chicago twice at Kaseya Center, Monday the 21st and Wednesday the 23rd at 7:30 p.m.; the Christmas game in Boston at 2:30 p.m. on ABC and ESPN; and Charlotte on Sunday the 27th at 6 p.m., per the [NBA schedule](https://www.nba.com/team/1610612748/schedule/).",
-          "## Panthers: Markström keeps it up",
-          "The Panthers beat Calgary 4-1 Saturday in Sunrise, with goals from Matthew Tkachuk against his former team, Seth Jones, Sam Reinhart and Carter Verhaeghe, and 30 saves from Jacob Markström. At 21-10-5, Florida is 9-2-2 in its last 13 games and 9-0-1 in Markström's last ten starts, according to [ESPN](https://www.espn.com/nhl/recap?gameId=401892962). They host St. Louis Monday the 21st at 7 p.m. and, after the Christmas break, Tampa Bay on Saturday the 26th at 6 p.m.",
+          "## HEAT: 13 straight at home, and Christmas in Boston",
+          "The HEAT had to sweat for their 13th straight home win. On Monday the 21st they beat Chicago 128-122 at Kaseya Center after leading 104-86 with ten minutes left: the Bulls answered with a 34-13 run and went up three with 2:20 to play. Klay Thompson tied it with the 3,000th 3-pointer of his career, Davion Mitchell hit the go-ahead layup with 1:06 left and Bam Adebayo blocked Norman Powell, who finished with 40 points, [according to ESPN](https://www.espn.com/nba/recap?gameId=401910163). Adebayo and Giannis Antetokounmpo scored 24 each and Pelle Larsson added 20. Miami is 20-9, a game ahead of Philadelphia for second in the East, and has won 20 of its last 25 after an 0-4 start. On Sunday the 20th they had beaten the Kings 119-107 behind Antetokounmpo's 33 points, 10 rebounds, 6 assists and 6 blocks, a line never before posted in HEAT history, [according to AP](https://wsvn.com/sports/miami-heat/giannis-antetokounmpo-bam-adebayo-lead-heat-to-12th-straight-home-win-119-107-over-kings/). Still to come this week: Chicago again Wednesday the 23rd at 7:30 p.m. at Kaseya Center; the Christmas game in Boston at 2:30 p.m. on ABC and ESPN; and Charlotte on Sunday the 27th at 6 p.m., per the [NBA schedule](https://www.nba.com/team/1610612748/schedule/).",
+          "## Panthers: seven goals against before the break",
+          "The Panthers lost 7-5 to St. Louis on Monday the 21st in Sunrise, in a game that changed hands several times. Florida erased a 4-2 deficit with three power-play goals, from Sam Reinhart, Aleksander Barkov and Carter Verhaeghe, who made it 5-4 early in the third; Robert Thomas tied it, Connor McMichael scored the winner with 4:08 left and Colton Parayko sealed it into an empty net, [according to the NHL](https://www.nhl.com/news/st-louis-blues-florida-panthers-game-recap-december-21-2026). Matthew Tkachuk and Gustav Forsling had scored in the first period. Florida is 21-11-5 and saw a six-game point streak (4-0-2) end. On Saturday the 19th it had beaten Calgary 4-1, according to [ESPN](https://www.espn.com/nhl/recap?gameId=401892962). After the Christmas break, it hosts Tampa Bay on Saturday the 26th at 6 p.m.",
           "## Dolphins: the Chargers, at home",
           "The Dolphins lost 28-7 at Green Bay on Sunday, Dec. 20, their eighth straight defeat, and are 1-13, [according to Yahoo Sports](https://sports.yahoo.com/nfl/articles/instant-analysis-green-bay-packers-210000534.html). On Sunday the 27th they host the Chargers, who arrive at 2-12, at 1 p.m. at Hard Rock Stadium on FOX, according to the [NFL](https://www.nfl.com/games/chargers-at-dolphins-2026-reg-16) and [Miami & Beaches](https://www.miamiandbeaches.com/event/miami-dolphins-vs-los-angeles-chargers/18725).",
           "Every game, with its time and official link, is in the [Agenda](https://miamimagicapp.com/events)."
         ]
       },
-      "actualizada": "2026-12-21T11:05:00-05:00"
+      "actualizada": "2026-12-22T15:48:00-05:00"
     },
     {
       "hamaca": false,
@@ -1180,6 +1274,10 @@
       "foto": "us-habana-calle-bandera.jpg",
       "fuentes": [
         {
+          "n": "CBS News vía Yahoo · Actividad militar cerca de Cuba (22 de diciembre)",
+          "u": "https://www.yahoo.com/news/us/articles/u-ramps-military-activity-near-142248966.html"
+        },
+        {
           "n": "CBS Miami · Reacciones en La Pequeña Habana (20 de diciembre)",
           "u": "https://www.cbsnews.com/miami/news/cubans-little-havana-possible-us-military-action/"
         },
@@ -1194,14 +1292,15 @@
       ],
       "es": {
         "etiqueta": "CUBA",
-        "titulo": "Díaz-Canel dice que Cuba «no es una amenaza»; el Pentágono no confirma ni descarta una operación",
-        "bajada": "El gobernante cubano respondió el sábado al reporte de planes militares. En La Pequeña Habana, los exiliados siguen la noticia con cautela.",
+        "titulo": "Maniobras de Estados Unidos cerca de Guantánamo; México y China advierten contra una acción militar en Cuba",
+        "bajada": "Cientos de militares entrenan abordajes y evacuaciones junto a la isla, según CBS News. La Habana respondió con un video de sus propios ejercicios.",
         "toca": [
-          "El Pentágono dijo el viernes que no comenta operaciones hipotéticas y que está preparado para cumplir lo que ordene el presidente.",
+          "Estados Unidos hace ejercicios cerca de Guantánamo; una acción contra Cuba «no es inminente», dijo a CBS Mike Waltz, próximo secretario de prensa de la Casa Blanca.",
           "Ni el objetivo ni el momento de una posible operación están claros, según las fuentes de CNN.",
           "La Habana repitió que está dispuesta a dialogar."
         ],
         "cuerpo": [
+          "Fuerzas de Estados Unidos realizan «eventos de entrenamiento» cerca de la bahía de Guantánamo, con abordajes y capturas de embarcaciones, rescate de personal y evacuación de heridos, confirmaron fuentes militares a [CBS News](https://www.yahoo.com/news/us/articles/u-ramps-military-activity-near-142248966.html) el martes 22. Hay cientos de militares en la isla y sus alrededores, entre ellos infantes de marina y fuerzas de operaciones especiales, un despliegue menor que el de principios de enero, antes de la captura de Nicolás Maduro, según la cadena. El lunes, la presidenta de México, Claudia Sheinbaum, advirtió contra una acción militar: «Es el pueblo cubano el que define el futuro de Cuba». China exigió ese mismo día el fin de las sanciones y las amenazas contra la isla. El martes, las fuerzas de seguridad cubanas difundieron un video de sus propios ejercicios. Mike Waltz, próximo secretario de prensa de la Casa Blanca, dijo a CBS que cualquier acción depende de Donald Trump y no es inminente.",
           "Miguel Díaz-Canel respondió el sábado 19 ante la Asamblea Nacional de Cuba: «Cuba no es un agresor, no somos una amenaza para nadie», dijo, y advirtió que el país está preparado para defenderse de una invasión de Estados Unidos, [recoge CBS Miami](https://www.cbsnews.com/miami/news/cubans-little-havana-possible-us-military-action/). El viernes, el Pentágono declinó hablar de operaciones hipotéticas, dijo estar preparado para cumplir las misiones que ordene el presidente y no confirmó si Donald Trump autorizó alguna acción contra Cuba.",
           "En La Pequeña Habana, la noticia se sigue con cautela. «Estoy siendo muy cautelosamente optimista, y rezando mucho», dijo a la cadena Ofelia Rasco, que salió de Cuba en 1960. «El pueblo cubano necesita libertad. Llevamos demasiado tiempo atrapados en esta dictadura», dijo Andrés Piandreu.",
           "## Lo que se sabe de los planes",
@@ -1211,14 +1310,15 @@
       },
       "en": {
         "etiqueta": "CUBA",
-        "titulo": "Díaz-Canel says Cuba \"is not a threat\"; the Pentagon neither confirms nor rules out an operation",
-        "bajada": "Cuba's leader responded Saturday to the report of military planning. In Little Havana, exiles are following the news cautiously.",
+        "titulo": "U.S. drills near Guantánamo; Mexico and China warn against military action in Cuba",
+        "bajada": "Hundreds of troops are training in vessel seizures and evacuations near the island, CBS News reports. Havana answered with a video of its own exercises.",
         "toca": [
-          "The Pentagon said Friday it does not discuss hypothetical operations and is prepared to carry out what the president directs.",
+          "The U.S. is holding exercises near Guantánamo; action against Cuba is \"not imminent,\" incoming White House press secretary Mike Waltz told CBS.",
           "Neither the goal nor the timing of a possible operation is clear, according to CNN's sources.",
           "Havana repeated that it is willing to talk."
         ],
         "cuerpo": [
+          "U.S. forces are conducting \"training events\" near Guantánamo Bay, including vessel seizures, personnel recovery and casualty evacuation, military sources confirmed to [CBS News](https://www.yahoo.com/news/us/articles/u-ramps-military-activity-near-142248966.html) on Tuesday the 22nd. Hundreds of troops are in and around the island, among them Marines and Special Operations forces, a smaller buildup than the one in early January before the capture of Nicolás Maduro, the network said. On Monday, Mexican President Claudia Sheinbaum warned against military action: \"It is the Cuban people who define Cuba's future.\" China demanded the same day an end to sanctions and threats against the island. On Tuesday, Cuban security forces released a video of their own exercises. Incoming White House press secretary Mike Waltz told CBS that any action is up to Donald Trump and is not imminent.",
           "Miguel Díaz-Canel responded Saturday, Dec. 19, before Cuba's National Assembly: \"Cuba is not an aggressor, we are not a threat to anyone,\" he said, warning that the country is prepared to defend itself against a U.S. invasion, [CBS Miami reports](https://www.cbsnews.com/miami/news/cubans-little-havana-possible-us-military-action/). On Friday, the Pentagon declined to discuss hypothetical operations, said it is prepared to carry out the missions the president directs, and did not confirm whether Donald Trump authorized any action against Cuba.",
           "In Little Havana, the news is being followed cautiously. \"I'm being very cautiously optimistic and praying very hard,\" Ofelia Rasco, who left Cuba in 1960, told the station. \"The Cuban people need freedom. We have been stuck in this dictatorship for so long,\" said Andres Piandreu.",
           "## What is known about the plans",
@@ -1230,8 +1330,8 @@
       "foto_alt": "Una calle de La Habana con una bandera cubana en un balcón",
       "foto_pie": "Foto: JF Martin / Unsplash.",
       "foto_pie_en": "Photo: JF Martin / Unsplash.",
-      "ultima": 10,
-      "actualizada": "2026-12-21T11:05:00-05:00"
+      "ultima": 2,
+      "actualizada": "2026-12-22T15:48:00-05:00"
     },
     {
       "id": "graduacion-record-miami-dade-monroe-2025-26",
@@ -1380,15 +1480,15 @@
       ],
       "es": {
         "etiqueta": "TU CIUDAD",
-        "titulo": "MIA: más de 350 demoras el domingo, y una tormenta amenaza las conexiones de Navidad",
-        "bajada": "El lunes amaneció con 40 vuelos demorados. Los días más cargados del aeropuerto llegan después de Navidad.",
+        "titulo": "MIA: más de 1,200 demoras en el fin de semana, y quedan 3.2 millones de pasajeros hasta el 4 de enero",
+        "bajada": "El lunes por la mañana iban unas 215 más. La tormenta que cruza el país desde el martes puede complicar las conexiones de Navidad.",
         "toca": [
           "Revisa el estado del vuelo con la aerolínea antes de salir. El aeropuerto pide llegar al menos dos horas antes.",
           "Los días de más pasajeros que quedan en MIA: del 26 al 29 de diciembre y del 1 al 4 de enero.",
           "Si tu vuelo se cancela o se demora mucho y decides no viajar, tienes derecho al reembolso completo."
         ],
         "cuerpo": [
-          "El domingo 20 terminó con más de 350 vuelos demorados en el Aeropuerto Internacional de Miami y más de 300 en Fort Lauderdale, y el lunes 21 amaneció con 40 demorados en MIA, [informó WSVN](https://wsvn.com/news/us-world/florida-airport-delays-holiday-storm/). Las aerolíneas se preparan para la temporada navideña de más viajeros en 20 años, según los expertos, con 43.5 millones de pasajeros por los controles de la TSA en todo el país. Desde el martes, además, una tormenta cruza el país con tiempo severo en Texas, Oklahoma, Luisiana y Arkansas, lo que puede complicar las conexiones.",
+          "El Aeropuerto Internacional de Miami acumuló más de 1,200 vuelos demorados entre el sábado 19 y el domingo 20, y unos 215 más en la mañana del lunes 21, según los datos de FlightAware que [recoge WSVN](https://wsvn.com/news/us-world/florida-airport-delays-holiday-storm/). En Fort Lauderdale fueron más de 900 en el fin de semana. MIA espera más de 3.2 millones de pasajeros entre el lunes 21 y el 4 de enero, unos 180,000 al día, en la temporada navideña de más viajeros en más de 20 años, según AAA. Desde el martes 22, además, una tormenta cruza el país con tiempo severo de Texas y Oklahoma hacia Luisiana y Arkansas, lo que puede complicar las conexiones.",
           "El Aeropuerto Internacional de Miami amaneció el domingo 20 con 45 vuelos demorados y 11 cancelados, y Fort Lauderdale con 27 demorados y 6 cancelados, mientras las aerolíneas terminan de recuperarse del mal tiempo del viernes en la costa este, [según WSVN](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). La falla de red del viernes ya está resuelta. El miércoles 23 sería el día de más vuelos en todo el país, según el secretario de Transporte, Sean Duffy; en MIA, en cambio, el aeropuerto [proyecta sus picos](https://news.miami-airport.com/mia-travel-tips-for-the-winter-holiday-season-release/) del 26 al 29 de diciembre y del 1 al 4 de enero, con más de 180,000 pasajeros diarios. El consejo es reservar los primeros vuelos de la mañana y, si se puede, directos.",
           "El sábado 19 por la mañana seguían las filas en MIA. Hasta ese momento se habían cancelado 46 vuelos y demorado 162, según FlightAware, por la recuperación tras el mal tiempo del viernes en la costa este, que dejó en MIA más de 400 vuelos demorados y 17 cancelados, [informó WSVN](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). El aeropuerto recomienda revisar el estado del vuelo con la aerolínea antes de salir.",
           "El viernes por la tarde, una falla de red golpeó las operaciones del Aeropuerto Internacional de Miami, incluido el sistema que mueve las maletas. «Nuestros equipos están trabajando para que todo vuelva a funcionar lo antes posible», escribió el aeropuerto en su [aviso en X](https://x.com/iflymia), en el que pidió a los viajeros llegar con tiempo extra por las filas largas.",
@@ -1398,15 +1498,15 @@
       },
       "en": {
         "etiqueta": "YOUR CITY",
-        "titulo": "MIA: more than 350 delays on Sunday, and a storm threatens Christmas connections",
-        "bajada": "Monday began with 40 delayed flights. The airport's busiest days come after Christmas.",
+        "titulo": "MIA: more than 1,200 delays over the weekend, with 3.2 million passengers still to come through Jan. 4",
+        "bajada": "About 215 more had piled up by Monday morning. The storm crossing the country from Tuesday could complicate Christmas connections.",
         "toca": [
           "Check your flight status with the airline before leaving. The airport asks travelers to arrive at least two hours early.",
           "The busiest days still ahead at MIA: Dec. 26–29 and Jan. 1–4.",
           "If your flight is canceled or significantly delayed and you choose not to travel, you are entitled to a full refund."
         ],
         "cuerpo": [
-          "Sunday the 20th ended with more than 350 delayed flights at Miami International Airport and more than 300 at Fort Lauderdale, and Monday the 21st began with 40 delays at MIA, [WSVN reported](https://wsvn.com/news/us-world/florida-airport-delays-holiday-storm/). Airlines are bracing for what experts call the busiest holiday travel season in 20 years, with 43.5 million passengers through TSA checkpoints nationwide. Starting Tuesday, a storm also crosses the country with severe weather in Texas, Oklahoma, Louisiana and Arkansas, which could complicate connections.",
+          "Miami International Airport racked up more than 1,200 delayed flights between Saturday the 19th and Sunday the 20th, and about 215 more on Monday morning the 21st, according to FlightAware data [cited by WSVN](https://wsvn.com/news/us-world/florida-airport-delays-holiday-storm/). Fort Lauderdale had more than 900 over the weekend. MIA expects more than 3.2 million passengers between Monday the 21st and Jan. 4, about 180,000 a day, in what AAA calls the busiest holiday travel season in more than 20 years. Starting Tuesday the 22nd, a storm is also crossing the country with severe weather from Texas and Oklahoma toward Louisiana and Arkansas, which could complicate connections.",
           "Miami International Airport started Sunday the 20th with 45 delayed flights and 11 cancellations, and Fort Lauderdale with 27 delays and 6 cancellations, as airlines finish recovering from Friday's severe weather on the East Coast, [according to WSVN](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). Friday's network outage has been resolved. Wednesday the 23rd is expected to be the busiest day for flights nationwide, according to Transportation Secretary Sean Duffy; at MIA, however, the airport [projects its peaks](https://news.miami-airport.com/mia-travel-tips-for-the-winter-holiday-season-release/) for Dec. 26–29 and Jan. 1–4, with more than 180,000 passengers a day. The advice is to book the earliest morning flights and fly direct when possible.",
           "Lines continued at MIA on Saturday morning, Dec. 19. By then 46 flights had been canceled and 162 delayed, according to FlightAware, as the airport recovered from Friday's bad weather along the East Coast, which left MIA with more than 400 delayed flights and 17 cancellations, [WSVN reported](https://wsvn.com/news/local/miami-dade/mia-flight-delays-weather/). The airport advises checking flight status with the airline before leaving.",
           "A network outage hit Miami International Airport’s operations Friday afternoon, including the system that moves checked bags. “Our teams are on it, working to get everything back up and running as quickly as possible,” the airport wrote in its [advisory on X](https://x.com/iflymia), asking travelers to allow extra time for long lines.",
@@ -1415,8 +1515,8 @@
         ]
       },
       "vence": "2027-01-04",
-      "ultima": 4,
-      "actualizada": "2026-12-21T11:05:00-05:00"
+      "ultima": 1,
+      "actualizada": "2026-12-22T15:48:00-05:00"
     },
     {
       "id": "doral-287g-ice-concejo-no-actua",
@@ -2114,7 +2214,7 @@
           "In Key West, the big holiday meal is served on Christmas Day. On the 25th, [Latitudes](https://www.opalcollection.com/christmas-new-years-in-key-west/) on Sunset Key opens noon to 9 p.m.; [Flagler's](https://casamarinaresort.com/event-calendar/christmas-in-key-west/) at Casa Marina sets out its oceanfront Christmas buffet from noon to 4 p.m., and The Capitana serves brunch 10 a.m. to 2 p.m."
         ]
       },
-      "ultima": 13,
+      "ultima": 7,
       "ambos": true
     },
     {
@@ -2830,7 +2930,7 @@
         ]
       },
       "vence": "2026-12-25",
-      "ultima": 16,
+      "ultima": 10,
       "arriba": 3
     },
     {
@@ -3697,7 +3797,6 @@
         ]
       },
       "hm": 1,
-      "ultima": 9,
       "actualizada": "2026-12-20T19:18:00-05:00"
     },
     {
@@ -4698,6 +4797,14 @@
       "foto_pie_en": "Ocean Drive in Miami Beach, one of the streets that flooded Friday night. Photo: Miami Magic.",
       "fuentes": [
         {
+          "n": "CBS Miami · Calor cerca del récord, lluvia y tormentas (22 de diciembre, 6:32 a.m.)",
+          "u": "https://www.cbsnews.com/miami/news/south-florida-weather-christmas-eve-day-rain-storms-record-heat/"
+        },
+        {
+          "n": "Axios Miami · Pronóstico de Nochebuena y Navidad (22 de diciembre)",
+          "u": "https://www.axios.com/local/miami/2026/12/22/christmas-weather-forecast-christmas-eve-rain"
+        },
+        {
           "n": "Servicio Nacional de Meteorología · Pronóstico por zonas, Miami-Dade costero (21 dic, 1:22 a.m.)",
           "u": "https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt"
         },
@@ -4720,43 +4827,43 @@
       ],
       "es": {
         "etiqueta": "EL TIEMPO",
-        "titulo": "Nochebuena con calor y lluvia al caer la noche; Navidad, mucho más fresca",
-        "bajada": "El frente llega entre la noche del 24 y la mañana del 25. Antes, un martes mojado y un miércoles de sol y viento.",
+        "titulo": "Nochebuena con calor y tormentas hacia la medianoche; Navidad, casi 20 grados más fresca",
+        "bajada": "El frente llega entre la noche del 24 y la mañana del 25. Antes, un miércoles que roza el récord de calor.",
         "toca": [
-          "Lunes 21: riesgo alto de corrientes de resaca en las playas, según CBS Miami.",
-          "Martes 22: chubascos probables y brisa fuerte; máximas en los 70 altos.",
-          "Nochebuena: sol y calor de día, con lluvia y alguna tormenta hacia la noche. Conviene tener un plan bajo techo.",
-          "Navidad: algún chubasco temprano y luego máximas en los 60."
+          "Martes 22: chubascos dispersos, máximas en los 70 altos y riesgo alto de corrientes de resaca; no se recomienda bañarse en el mar.",
+          "Miércoles 23: seca desde media mañana y Miami sube a unos 83 °F, a dos grados del récord.",
+          "Nochebuena: 50% de lluvia de día y 90% de noche, con las tormentas más fuertes hacia la medianoche. La cena, mejor bajo techo.",
+          "Navidad: lluvia hasta media mañana y luego mucho más fresco. Sábado y domingo, secos."
         ],
         "cuerpo": [
-          "La cena de Nochebuena en el patio necesita un plan B. El jueves 24 empieza con sol y máximas en los 80, pero la lluvia se vuelve probable por la noche, con posibles tormentas, [según el Servicio Nacional de Meteorología](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt).",
-          "El primer turno de agua llega antes. Los chubascos entran por los Cayos bajos el lunes 21, suben hacia Miami-Dade y Broward de noche y dejan un martes mojado, [adelanta CBS Miami](https://www.cbsnews.com/miami/news/south-florida-weather-miami-broward-christmas-eve-rain-temperature-drop/). El riesgo de inundación es bajo, aunque no se descarta algún aguacero cerca de la costa, y el miércoles 23 vuelve el sol, con viento fuerte del sureste y máximas a mitad de los 80, de acuerdo con [WSVN 7News](https://wsvn.com/uncategorized/warming-and-windy-ramp-up-leading-to-christmas/).",
+          "La cena de Nochebuena en el patio necesita un plan B. El jueves 24 trae calor cerca del récord y 50% de probabilidad de lluvia de día; de noche sube al 90%, con tormentas, [según el pronóstico del Servicio Nacional de Meteorología que recoge Axios](https://www.axios.com/local/miami/2026/12/22/christmas-weather-forecast-christmas-eve-rain). Las más fuertes se esperan hacia la medianoche, y lo prudente es mover adentro las celebraciones al aire libre, [advierte CBS Miami](https://www.cbsnews.com/miami/news/south-florida-weather-christmas-eve-day-rain-storms-record-heat/).",
+          "Antes hay dos días distintos. El martes 22 deja chubascos dispersos y máximas en los 70 altos, con la lluvia más intensa en la costa norte de Broward por la tarde y la noche. El riesgo de corrientes de resaca es alto, hay aviso para embarcaciones pequeñas en el Atlántico y se pide precaución a quienes naveguen en los Cayos, [según CBS Miami](https://www.cbsnews.com/miami/news/south-florida-weather-christmas-eve-day-rain-storms-record-heat/). El miércoles 23 quedan chubascos por la mañana y después seca: Miami sube a unos 83 °F, a dos grados del récord.",
           "## Una Navidad de abrigo ligero",
-          "El frente frío cambia el día. En la mañana del viernes 25 todavía puede caer algún chubasco; después abre el cielo, sopla la brisa y la temperatura se queda en los 60, casi 20 grados por debajo de la víspera, [calcula CBS Miami](https://www.cbsnews.com/miami/news/south-florida-weather-miami-broward-christmas-eve-rain-temperature-drop/). El sábado 26 sube a los 70 bajos y el domingo 27 ronda los 75, con más sol.",
+          "El frente frío cambia el día. La lluvia sigue hasta media mañana del viernes 25 y luego va cediendo; la temperatura cae a los 60, casi 20 grados por debajo de la víspera, [calcula CBS Miami](https://www.cbsnews.com/miami/news/south-florida-weather-christmas-eve-day-rain-storms-record-heat/). El sábado 26 y el domingo 27 vuelven secos, con máximas a mitad de los 70, según Axios.",
           "## Lo que dejó el frente anterior",
           "La noche del viernes 18 terminó con agua en las calles de Miami Beach: el Servicio Nacional de Meteorología emitió un [aviso de inundación repentina](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930) para Miami Beach y Fisher Island, con 2 a 4 pulgadas caídas, y Virginia Key registró casi 9 pulgadas en el día, [informó Local 10](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/)."
         ]
       },
       "en": {
         "etiqueta": "WEATHER",
-        "titulo": "A warm Christmas Eve with rain by night, then a much cooler Christmas Day",
-        "bajada": "The front arrives between the night of the 24th and the morning of the 25th. Before that, a wet Tuesday and a sunny, windy Wednesday.",
+        "titulo": "A warm Christmas Eve with storms toward midnight, then a Christmas Day nearly 20 degrees cooler",
+        "bajada": "The front arrives between the night of the 24th and the morning of the 25th. Before that, a Wednesday that flirts with the heat record.",
         "toca": [
-          "Monday, Dec. 21: high risk of rip currents at the beaches, according to CBS Miami.",
-          "Tuesday the 22nd: showers likely and breezy, with highs in the upper 70s.",
-          "Christmas Eve: sunny and warm by day, with rain and a few storms toward night. An indoor plan is a good idea.",
-          "Christmas Day: a possible early shower, then highs in the 60s."
+          "Tuesday the 22nd: scattered showers, highs in the upper 70s and a high rip current risk; swimming is discouraged.",
+          "Wednesday the 23rd: drying out from midmorning, with Miami reaching about 83°F, two degrees shy of the record.",
+          "Christmas Eve: a 50% chance of rain by day and 90% at night, with the strongest storms around midnight. Dinner is better indoors.",
+          "Christmas Day: rain through midmorning, then much cooler. Saturday and Sunday stay dry."
         ],
         "cuerpo": [
-          "Christmas Eve dinner on the patio needs a plan B. Thursday the 24th starts sunny with highs in the 80s, but rain becomes likely at night, with possible thunderstorms, [according to the National Weather Service](https://tgftp.ncep.noaa.gov/data/forecasts/zone/fl/flz173.txt).",
-          "The first round of rain comes sooner. Showers move in over the Lower Keys on Monday the 21st, reach Miami-Dade and Broward at night and leave a wet Tuesday, [CBS Miami forecasts](https://www.cbsnews.com/miami/news/south-florida-weather-miami-broward-christmas-eve-rain-temperature-drop/). The flooding threat is low, though a downpour near the coast can't be ruled out, and the sun returns on Wednesday the 23rd with strong southeast winds and highs in the mid-80s, per [WSVN 7News](https://wsvn.com/uncategorized/warming-and-windy-ramp-up-leading-to-christmas/).",
+          "Christmas Eve dinner on the patio needs a plan B. Thursday the 24th brings near-record warmth and a 50% chance of rain by day; at night it rises to 90%, with thunderstorms, [according to the National Weather Service forecast cited by Axios](https://www.axios.com/local/miami/2026/12/22/christmas-weather-forecast-christmas-eve-rain). The strongest are expected around midnight, and the sensible move is to take outdoor celebrations inside, [CBS Miami warns](https://www.cbsnews.com/miami/news/south-florida-weather-christmas-eve-day-rain-storms-record-heat/).",
+          "Two different days come first. Tuesday the 22nd brings scattered showers and highs in the upper 70s, with the heaviest rain along the northern Broward coast in the afternoon and evening. The rip current risk is high, a small craft advisory covers Atlantic waters and Keys boaters are urged to be cautious, [according to CBS Miami](https://www.cbsnews.com/miami/news/south-florida-weather-christmas-eve-day-rain-storms-record-heat/). On Wednesday the 23rd showers linger in the morning and then it dries out: Miami reaches about 83°F, two degrees shy of the record.",
           "## A light-jacket Christmas",
-          "The cold front changes the day. A shower is still possible on the morning of Friday the 25th; then skies open up, the breeze picks up and temperatures stay in the 60s, nearly 20 degrees below the day before, [CBS Miami estimates](https://www.cbsnews.com/miami/news/south-florida-weather-miami-broward-christmas-eve-rain-temperature-drop/). Saturday the 26th climbs to the low 70s and Sunday the 27th to around 75, with more sun.",
+          "The cold front changes the day. Rain continues through midmorning on Friday the 25th and then tapers off; temperatures fall into the 60s, nearly 20 degrees below the day before, [CBS Miami estimates](https://www.cbsnews.com/miami/news/south-florida-weather-christmas-eve-day-rain-storms-record-heat/). Saturday the 26th and Sunday the 27th turn dry again, with highs in the mid-70s, according to Axios.",
           "## What the last front left behind",
           "Friday night, Dec. 18, ended with water in the streets of Miami Beach: the National Weather Service issued a [flash flood warning](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930) for Miami Beach and Fisher Island, with 2 to 4 inches fallen, and Virginia Key recorded nearly 9 inches for the day, [Local 10 reported](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/)."
         ]
       },
-      "actualizada": "2026-12-21T11:05:00-05:00",
+      "actualizada": "2026-12-22T15:48:00-05:00",
       "vence": "2026-12-25"
     },
     {
@@ -14282,7 +14389,7 @@
       ],
       "actualizada": "2026-12-21T08:30:00-05:00",
       "desarrollo": false,
-      "ultima": 7
+      "ultima": 8
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",

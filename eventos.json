@@ -1,6 +1,6 @@
 {
   "_como_usar": "Este archivo manda sobre la cartelera de la app, sin pasar por Apple. Lo que pongas aquí se suma o corrige lo que ya trae la app; lo que no toques se queda igual. Sube el archivo a GitHub y lo ven iPhone, Android y web la próxima vez que se abra la app. Cambia \"updated\" cada vez.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "semana": [
     {
       "id": "realestate-semana",
@@ -655,48 +655,6 @@
       "link": "https://visitfloridakeys.com/plan-your-trip/plan-book/insiders-guide/NewYearsEveDrops"
     },
     {
-      "id": "heat-1220-26",
-      "scope": "local",
-      "d": "2026-12-20",
-      "name": "Miami HEAT vs Sacramento Kings",
-      "name_es": "Miami HEAT vs Sacramento Kings",
-      "venue": "Kaseya Center · Downtown",
-      "venue_es": "Kaseya Center · Downtown",
-      "time": "Sun · 6:00 PM",
-      "time_es": "Dom · 6:00 PM",
-      "price": "$$",
-      "price_es": "$$",
-      "type": "Sports · NBA",
-      "type_es": "Deportes · NBA",
-      "desc": "HEAT home game at Kaseya Center.",
-      "desc_es": "Partido del HEAT en casa, en el Kaseya Center.",
-      "tags": [
-        "Sports"
-      ],
-      "link": "https://www.kaseyacenter.com/calendar"
-    },
-    {
-      "id": "heat-1221-26",
-      "scope": "local",
-      "d": "2026-12-21",
-      "name": "Miami HEAT vs Chicago Bulls",
-      "name_es": "Miami HEAT vs Chicago Bulls",
-      "venue": "Kaseya Center · Downtown",
-      "venue_es": "Kaseya Center · Downtown",
-      "time": "Mon · 7:30 PM",
-      "time_es": "Lun · 7:30 PM",
-      "price": "$$",
-      "price_es": "$$",
-      "type": "Sports · NBA",
-      "type_es": "Deportes · NBA",
-      "desc": "HEAT home game at Kaseya Center.",
-      "desc_es": "Partido del HEAT en casa, en el Kaseya Center.",
-      "tags": [
-        "Sports"
-      ],
-      "link": "https://www.kaseyacenter.com/calendar"
-    },
-    {
       "id": "heat-1223-26",
       "scope": "local",
       "d": "2026-12-23",
@@ -737,27 +695,6 @@
         "Sports"
       ],
       "link": "https://www.kaseyacenter.com/calendar"
-    },
-    {
-      "id": "pan-1221-26",
-      "scope": "local",
-      "d": "2026-12-21",
-      "name": "Florida Panthers vs St. Louis Blues",
-      "name_es": "Florida Panthers vs St. Louis Blues",
-      "venue": "Amerant Bank Arena · Sunrise",
-      "venue_es": "Amerant Bank Arena · Sunrise",
-      "time": "Mon · 7:00 PM",
-      "time_es": "Lun · 7:00 PM",
-      "price": "$$",
-      "price_es": "$$",
-      "type": "Sports · NHL",
-      "type_es": "Deportes · NHL",
-      "desc": "Panthers home game in Sunrise.",
-      "desc_es": "Partido de los Panthers en casa, en Sunrise.",
-      "tags": [
-        "Sports"
-      ],
-      "link": "https://www.nhl.com/panthers/schedule"
     },
     {
       "id": "pan-1226-26",
@@ -978,52 +915,6 @@
         "Free"
       ],
       "link": "https://casamarinaresort.com/event-calendar/sands-of-the-season-holiday-village/"
-    },
-    {
-      "id": "mb-festlights26",
-      "scope": "local",
-      "d": "2026-12-19",
-      "d2": "2026-12-20",
-      "name": "Miami Beach Holiday Festival of Lights",
-      "name_es": "Festival de luces navideñas de Miami Beach",
-      "venue": "The Betsy, 1440 Ocean Dr · Miami Beach",
-      "venue_es": "The Betsy, 1440 Ocean Dr · Miami Beach",
-      "time": "Sat & Sun · shows at 6 and 7:30 PM",
-      "time_es": "Sáb y dom · funciones a las 6 y a las 7:30 PM",
-      "price": "Free",
-      "price_es": "Gratis",
-      "free": true,
-      "type": "Holidays · Music",
-      "type_es": "Navidad · Música",
-      "desc": "A full symphony orchestra plays while projection mapping lights up the Ocean Drive facades, with holiday characters for the kids. Presented by the Miami Beach Classical Music Festival.",
-      "desc_es": "Una orquesta sinfónica toca mientras las fachadas de Ocean Drive se iluminan con proyecciones, con personajes navideños para los niños. Lo presenta el Miami Beach Classical Music Festival.",
-      "tags": [
-        "Holidays",
-        "Family"
-      ],
-      "link": "https://www.miamimusicfestival.com/holidayfestivaloflights"
-    },
-    {
-      "id": "ky-solstice26",
-      "scope": "keys",
-      "d": "2026-12-20",
-      "name": "Winter Solstice Sunset Celebration",
-      "name_es": "Atardecer del solsticio de invierno",
-      "venue": "Mallory Square · Key West",
-      "venue_es": "Mallory Square · Key West",
-      "time": "Sun · from 4:15 PM",
-      "time_es": "Dom · desde las 4:15 PM",
-      "price": "Details on the official page",
-      "price_es": "Detalles en la página oficial",
-      "type": "Holidays · Sunset",
-      "type_es": "Navidad · Atardecer",
-      "desc": "The shortest day of the year at the sunset celebration: photos with Santa, Key West Wildlife Center ambassadors and holiday crafts.",
-      "desc_es": "El día más corto del año en la celebración del atardecer: fotos con Santa, animales del Key West Wildlife Center y manualidades navideñas.",
-      "tags": [
-        "Holidays",
-        "Family"
-      ],
-      "link": "https://www.keysnews.com/news/local/embracing-the-winter-solstice-at-mallory-square/article_a0bab769-0ed6-4aab-8375-49a88d78fa82.html"
     },
     {
       "id": "ky-trumanholiday26",
@@ -1267,50 +1158,6 @@
         "Music"
       ],
       "link": "https://tickets-smdcac.miamidade.gov/TheatreManager/1/login?venue=1"
-    },
-    {
-      "id": "ky-charlie-tortuga26",
-      "scope": "keys",
-      "d": "2026-12-21",
-      "name": "Charlie the sea turtle goes back to the ocean",
-      "name_es": "Charlie, la tortuga marina, vuelve al océano",
-      "venue": "Higgs Beach, behind Salute! · Key West",
-      "venue_es": "Higgs Beach, detrás de Salute! · Key West",
-      "time": "Mon · 9:45 AM (Turtle Hospital ambulance arrives 9:15)",
-      "time_es": "Lun · 9:45 AM (la ambulancia del Turtle Hospital llega a las 9:15)",
-      "price": "Free",
-      "price_es": "Gratis",
-      "free": true,
-      "type": "Nature · Family",
-      "type_es": "Naturaleza · Familia",
-      "desc": "Charlie, a juvenile green sea turtle found floating off Geiger Key in June with fibropapilloma tumors, returns to the sea after surgery and months of care at the Turtle Hospital.",
-      "desc_es": "Charlie, una tortuga verde juvenil que apareció flotando frente a Geiger Key en junio con tumores de fibropapiloma, vuelve al mar tras sus cirugías y meses de cuidados en el Turtle Hospital.",
-      "tags": [
-        "Family",
-        "Free"
-      ],
-      "link": "https://visitfloridakeys.com/plan-your-trip/plan-book/events/charlie-the-sea-turtle-release-a-return-to-the-ocean-in-key-west"
-    },
-    {
-      "id": "ky-islabella-solstice26",
-      "scope": "keys",
-      "d": "2026-12-21",
-      "name": "Solstice in the Square at Isla Bella",
-      "name_es": "Solstice in the Square en Isla Bella",
-      "venue": "Isla Bella Beach Resort · Marathon",
-      "venue_es": "Isla Bella Beach Resort · Marathon",
-      "time": "Mon · 4–7 PM",
-      "time_es": "Lun · 4–7 PM",
-      "price": "See official site",
-      "price_es": "Ver sitio oficial",
-      "type": "Holidays",
-      "type_es": "Navidad",
-      "desc": "A holiday celebration for the winter solstice at the Marathon resort.",
-      "desc_es": "Una celebración navideña por el solsticio de invierno en el resort de Marathon.",
-      "tags": [
-        "Holidays"
-      ],
-      "link": "https://visitfloridakeys.com/plan-your-trip/plan-book/events/solstice-in-the-square-a-holiday-celebration-at-isla-bella-beach"
     },
     {
       "id": "ky-cocoacarols26",
@@ -2180,7 +2027,7 @@
   "_anuales": "Calendario anual, el de 'Eventos imperdibles'. Mismo criterio: por id (ae1, ae2...) reemplaza o agrega. Campos: id, d, d2, month, name, name_es, venue, venue_es, desc, desc_es.",
   "anuales": [],
   "quitar_anuales": [],
-  "_verificado": "Cartelera del 26 de septiembre al 31 de diciembre de 2026. Conciertos verificados el 26 de septiembre en la web oficial de cada sede o en su vendedor oficial: kaseyacenter.com (todos los del Kaseya), hardrockstadium.com (Karol G), casino.hardrock.com/hollywood y Ticketmaster (Hard Rock Live), amerantbankarena.com y su boletería (Amerant), pompanobeacharts.org/AXS (Pompano), fillmoremb.com. Precios en $ / $$ / $$$: orientativos, siempre en el vendedor oficial. · Actualización del 1 de octubre de 2026 (eventos de octubre que no son conciertos), verificada en las webs oficiales: miamicarnival.org, redlandorchidfestival.com, sobeseafoodfest.com, zoomiami.org, iiipoints.com, kaseyacenter.com y miamiandbeaches.com (calendario oficial de turismo). Halloween en la calle y otros eventos sin fecha oficial confirmada quedan fuera. · Actualización del 5 de octubre de 2026: Live En La Playa, Lincoln Road Farmers Market y Ocean Drive Promenade Music Series verificados en el calendario oficial de la ciudad (events.miamibeachfl.gov); Inter Miami vs D.C. United (sáb 10 oct, 7:30 PM, Nu Stadium) confirmado en Ticketmaster. · Boots & Blooms (jue 8 oct) verificado en fairchildgarden.org; Orchids in October (10–11 oct) en Miami Living Magazine. · 6 oct 2026: Salsa Fest (miamibeachbandshell.com), Teatro Real y Ghostbusters (arshtcenter.org), Zombie Run (pinecrest-fl.gov), Billboard Latin Music Week (Billboard/Miami New Times), Miami Fashion Week (miamifashionweek.com), Berry Farm y Pumpkin Patch de Coral Gables (Miami on the Cheap); Trick-or-Treat on the Mile y Día de Muertos de Coral Gables con aviso de confirmar horario. · 6 oct 2026 (Ruta del Terror): Horrorland, House of Horror y Sounds of Screams (Miami New Times, 23 sep 2026); Deering Estate (South Florida Family Life); Miami Haunts (MiamiHauntedHouses.com); HalloWYN (Eventbrite); Lincoln Road, Hialeah Cares, Moss Center, Cutler Bay, MIM y W Rooftop (The Miami Guide / Mommy Poppins 2026). · 6 oct 2026: La Ruta del Terror (rutaterror26) enlaza a /terror.html, que lee las 15 paradas de este mismo archivo. · Actualización del 12 de octubre de 2026, verificada en la web oficial de cada evento o sede: oktoberfest.miami (Eventbrite oficial del German American Social Club), miamidesigndistrict.com (Fiesta Latina Kick-Off, Creed, ICA), amerantbankarena.com (Panthers: 15, 17 y 30 de oct; la hora no está publicada), miamifilmfestival.com y WLRN (GEMS y Vizcaya), flibs.com, miamifashionweek.com (MIAFW hasta el 18), reef.org, waterfrontplayhouse.org, ladiesletsgofishing.com, keysdiscovery.com, marathonfirerescue.org, marinelab.org, islamorada.fl.us y keysso.net. · Actualización del 25 de octubre de 2026 (semana 26 oct–1 nov): Inter Miami vs FC Cincinnati (intermiamicf.com, 7:30 PM), Dolphins vs Patriots (4:25 PM, CBS), Spooktacular Miami City Cemetery Walking Tour (miamiandbeaches.com / museumofmiami.org), Cayos (visitfloridakeys.com) y World's Fastest Boat Parade (keysweekly.com). · Actualización del 27 de noviembre de 2026 (semana del arte, ids aw26-*): verificado en miamibeachfl.gov (programa de Art Week, No Vacancy), artbasel.com, pamm.org, artmiami.com, redwoodartgroup.com y la agenda de miamiartweek.org. · Actualización del 14 de diciembre de 2026: fuera los desfiles de Stock Island y Key Colony Beach y Dolphins vs Bears (ya pasaron). Holiday Festival of Lights verificado en miamiandbeaches.com; Cayos verificados en visitfloridakeys.com (Callaway, coro y orquesta, REEF, Bahia Honda, Deck the Hulls, Kiki's, Isla Bella, Celtic Festival), tskw.org, reef.org, christmasinkeywest.com (Gingerbread Build, Truman Little White House, Home Tours), kwls.org, Keys Weekly (Fun Fest, Nochebuena en Marathon) y Key West Citizen (Kris Kringle Mart, solsticio, bomberos de Monroe). Fuera por ahora: Waterfront Winter Wonderland (fechas distintas según la fuente) y la bajada del Key Lime Wedge (una sola fuente). · Actualización del 20 de diciembre de 2026 (semana 21–27 dic): fuera 233 eventos ya pasados que ninguna página ni nota enlaza. Nuevos: Charlie, la tortuga del Turtle Hospital (Key West Citizen y visitfloridakeys.com), Solstice in the Square en Isla Bella, crucero Cocoa and Carols (visitfloridakeys.com), Scott Kirby en el Key West Theater (axs.com), granja del Sheriff (visitfloridakeys.com), Kwanzaa in the Gardens (miamigardens-fl.gov), Kwanzaa de M Ensemble (miamiandbeaches.com) y Marcello Hernández en español (casino.hardrock.com). Confirmados: HEAT 21, 23 y 27 (nba.com), Panthers 21 y 26, Dolphins 27 a la 1 PM (miamiandbeaches.com, nfl.com), Truman Little White House 22–23, 6–8 PM (visitfloridakeys.com). Añadido el 20 de diciembre: taller de bolígrafos con espinas de pez león en Green Turtle Hammock, Islamorada (visitfloridakeys.com). Sigue fuera la celebración de Kwanzaa de la biblioteca de Arcola Lakes del 29 de diciembre (solo en un agregador; la página de mdpls.org no abre). Añadidos el 21 de diciembre: Art Deco Weekend (artdecoweekend.org), FIFA Women's Champions Cup (inside.fifa.com, the-afc.com y horarios de ticketmaster.com), Miami Marathon (themiamimarathon.com; salida 6 AM, NBC 6) y Mile 0 Fest (visitfloridakeys.com).",
+  "_verificado": "Cartelera del 26 de septiembre al 31 de diciembre de 2026. Conciertos verificados el 26 de septiembre en la web oficial de cada sede o en su vendedor oficial: kaseyacenter.com (todos los del Kaseya), hardrockstadium.com (Karol G), casino.hardrock.com/hollywood y Ticketmaster (Hard Rock Live), amerantbankarena.com y su boletería (Amerant), pompanobeacharts.org/AXS (Pompano), fillmoremb.com. Precios en $ / $$ / $$$: orientativos, siempre en el vendedor oficial. · Actualización del 1 de octubre de 2026 (eventos de octubre que no son conciertos), verificada en las webs oficiales: miamicarnival.org, redlandorchidfestival.com, sobeseafoodfest.com, zoomiami.org, iiipoints.com, kaseyacenter.com y miamiandbeaches.com (calendario oficial de turismo). Halloween en la calle y otros eventos sin fecha oficial confirmada quedan fuera. · Actualización del 5 de octubre de 2026: Live En La Playa, Lincoln Road Farmers Market y Ocean Drive Promenade Music Series verificados en el calendario oficial de la ciudad (events.miamibeachfl.gov); Inter Miami vs D.C. United (sáb 10 oct, 7:30 PM, Nu Stadium) confirmado en Ticketmaster. · Boots & Blooms (jue 8 oct) verificado en fairchildgarden.org; Orchids in October (10–11 oct) en Miami Living Magazine. · 6 oct 2026: Salsa Fest (miamibeachbandshell.com), Teatro Real y Ghostbusters (arshtcenter.org), Zombie Run (pinecrest-fl.gov), Billboard Latin Music Week (Billboard/Miami New Times), Miami Fashion Week (miamifashionweek.com), Berry Farm y Pumpkin Patch de Coral Gables (Miami on the Cheap); Trick-or-Treat on the Mile y Día de Muertos de Coral Gables con aviso de confirmar horario. · 6 oct 2026 (Ruta del Terror): Horrorland, House of Horror y Sounds of Screams (Miami New Times, 23 sep 2026); Deering Estate (South Florida Family Life); Miami Haunts (MiamiHauntedHouses.com); HalloWYN (Eventbrite); Lincoln Road, Hialeah Cares, Moss Center, Cutler Bay, MIM y W Rooftop (The Miami Guide / Mommy Poppins 2026). · 6 oct 2026: La Ruta del Terror (rutaterror26) enlaza a /terror.html, que lee las 15 paradas de este mismo archivo. · Actualización del 12 de octubre de 2026, verificada en la web oficial de cada evento o sede: oktoberfest.miami (Eventbrite oficial del German American Social Club), miamidesigndistrict.com (Fiesta Latina Kick-Off, Creed, ICA), amerantbankarena.com (Panthers: 15, 17 y 30 de oct; la hora no está publicada), miamifilmfestival.com y WLRN (GEMS y Vizcaya), flibs.com, miamifashionweek.com (MIAFW hasta el 18), reef.org, waterfrontplayhouse.org, ladiesletsgofishing.com, keysdiscovery.com, marathonfirerescue.org, marinelab.org, islamorada.fl.us y keysso.net. · Actualización del 25 de octubre de 2026 (semana 26 oct–1 nov): Inter Miami vs FC Cincinnati (intermiamicf.com, 7:30 PM), Dolphins vs Patriots (4:25 PM, CBS), Spooktacular Miami City Cemetery Walking Tour (miamiandbeaches.com / museumofmiami.org), Cayos (visitfloridakeys.com) y World's Fastest Boat Parade (keysweekly.com). · Actualización del 27 de noviembre de 2026 (semana del arte, ids aw26-*): verificado en miamibeachfl.gov (programa de Art Week, No Vacancy), artbasel.com, pamm.org, artmiami.com, redwoodartgroup.com y la agenda de miamiartweek.org. · Actualización del 14 de diciembre de 2026: fuera los desfiles de Stock Island y Key Colony Beach y Dolphins vs Bears (ya pasaron). Holiday Festival of Lights verificado en miamiandbeaches.com; Cayos verificados en visitfloridakeys.com (Callaway, coro y orquesta, REEF, Bahia Honda, Deck the Hulls, Kiki's, Isla Bella, Celtic Festival), tskw.org, reef.org, christmasinkeywest.com (Gingerbread Build, Truman Little White House, Home Tours), kwls.org, Keys Weekly (Fun Fest, Nochebuena en Marathon) y Key West Citizen (Kris Kringle Mart, solsticio, bomberos de Monroe). Fuera por ahora: Waterfront Winter Wonderland (fechas distintas según la fuente) y la bajada del Key Lime Wedge (una sola fuente). · Actualización del 20 de diciembre de 2026 (semana 21–27 dic): fuera 233 eventos ya pasados que ninguna página ni nota enlaza. Nuevos: Charlie, la tortuga del Turtle Hospital (Key West Citizen y visitfloridakeys.com), Solstice in the Square en Isla Bella, crucero Cocoa and Carols (visitfloridakeys.com), Scott Kirby en el Key West Theater (axs.com), granja del Sheriff (visitfloridakeys.com), Kwanzaa in the Gardens (miamigardens-fl.gov), Kwanzaa de M Ensemble (miamiandbeaches.com) y Marcello Hernández en español (casino.hardrock.com). Confirmados: HEAT 21, 23 y 27 (nba.com), Panthers 21 y 26, Dolphins 27 a la 1 PM (miamiandbeaches.com, nfl.com), Truman Little White House 22–23, 6–8 PM (visitfloridakeys.com). Añadido el 20 de diciembre: taller de bolígrafos con espinas de pez león en Green Turtle Hammock, Islamorada (visitfloridakeys.com). Sigue fuera la celebración de Kwanzaa de la biblioteca de Arcola Lakes del 29 de diciembre (solo en un agregador; la página de mdpls.org no abre). Añadidos el 21 de diciembre: Art Deco Weekend (artdecoweekend.org), FIFA Women's Champions Cup (inside.fifa.com, the-afc.com y horarios de ticketmaster.com), Miami Marathon (themiamimarathon.com; salida 6 AM, NBC 6) y Mile 0 Fest (visitfloridakeys.com). | 2026-12-22: retirados siete eventos ya pasados (HEAT 20 y 21 dic, Panthers 21 dic, Festival of Lights, los dos del solsticio y la liberación de Charlie).",
   "_campos": "Cada concierto lleva: d (fecha), d2 (si son dos noches), name, venue con la distancia desde Miami cuando está fuera, time/time_es, price, type, desc/desc_es, link al vendedor oficial. Para quitar uno, pon su id en quitar_semana. La app enseña solo los próximos 10 días en Esta Semana; el resto aparece cuando le toca.",
   "proximos": [
     {
