@@ -1,6 +1,6 @@
 {
  "_como_usar": "Este archivo cambia los lugares de la guía sin pasar por Apple. Funciona por id: si el id YA EXISTE, corrige solo los campos que pongas y el resto se queda igual; si el id es NUEVO y lleva \"name\", AÑADE el lugar a su sección; \"active\": false lo quita de la guía sin borrarlo de aquí. Sube el archivo a GitHub y lo ven iPhone, Android y web la próxima vez que se abra la app. Cambia 'updated' cada vez.",
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "_campos": "Los más usados: photo_url (el video de YouTube de la ficha), hrs y hrs_es (horario), addr (dirección), price ($ a $$$$), link (sitio web), desc y desc_es (la descripción), pnote y pnote_es (el aviso en amarillo). Solo para lugares nuevos: zone (little-havana, brickell, south-beach…), photo (fotos/….jpg para la tarjeta) y top (true = sale primero). Foto que no es del lugar: ilus (true = la tarjeta lleva el rótulo \"Foto ilustrativa\"; se usa cuando la foto es de un plato parecido, no del restaurante) y photo_src (de dónde salió, solo para nosotros). area_photo (\"Downtown\") pone el rótulo \"Foto de la zona\".",
  "_secciones": "restaurantes, hoteles, noche, playas, museos, lugares, teatros, parques, compras, cafes, ninos, galerias, excursiones, conciertos, estadios, botes, lujo, cruceros, cines, aeropuertos",
  "_app": {
@@ -1003,6 +1003,35 @@
    "desc_es": "La tienda de bagels y deli de Washington D.C., en su primer local de Florida. Bagels hechos cada día con miel, cremas para untar, café y sándwiches de desayuno, con nombres del sur de Florida en el menú: el Jetski (brisket, pastrami, sofrito, queso y jalapeño en bagel de cheddar), el Delray Club y el Sun City.",
    "pnote": "It closes early: 2 PM on weekdays and 3 PM on weekends. You can order ahead online.",
    "pnote_es": "Cierra temprano: a las 2 PM entre semana y a las 3 PM los fines de semana. Se puede pedir por internet."
+  },
+  "r117": {
+   "name": "Ropa Vieja",
+   "cat": "Cuban",
+   "cat_es": "Cubano",
+   "filter": "cuban",
+   "bg": "bg-coral",
+   "badge": "New in Coral Gables",
+   "badge_es": "Nuevo en Coral Gables",
+   "occ": "Dine-in · Delivery",
+   "occ_es": "Salón · Entregas",
+   "tags": [
+    "Cuban",
+    "New",
+    "Delivery",
+    "Coral Gables"
+   ],
+   "addr": "1915 Ponce de Leon Blvd, Coral Gables",
+   "hrs": "Mon–Fri 11 AM–7 PM · Sat 5 PM–12 AM · Closed Sun",
+   "hrs_es": "Lun–Vie 11 AM–7 PM · Sáb 5 PM–12 AM · Dom cerrado",
+   "link": "https://www.instagram.com/ropaviejagables/",
+   "zone": "coral-gables",
+   "photo": "fotos/mm-ropa-vieja-gables-apertura.jpg",
+   "pro": false,
+   "desc": "A Cuban restaurant on Ponce de Leon that opened on December 21, 2026. Scenes of old Havana on the walls and a glowing neon sign set the room. Dine-in and delivery.",
+   "desc_es": "Restaurante cubano en Ponce de Leon que abrió el 21 de diciembre de 2026. Escenas de La Habana vieja en las paredes y un letrero de neón marcan el salón. Servicio en el salón y entregas a domicilio.",
+   "pnote": "Hours can change in the first weeks, so call before you go: (305) 456-5232. <a href=\"https://www.miamimagicapp.com/noticias/ropa-vieja-coral-gables-restaurante-cubano-abre\" onclick=\"if(window.mmNewsOpen){mmNewsOpen('ropa-vieja-coral-gables-restaurante-cubano-abre');return false}\" style=\"font-weight:700;text-decoration:underline;color:#0E7C6B\">The opening, in Miami Magic News →</a>",
+   "pnote_es": "Los horarios pueden cambiar en las primeras semanas; llama antes de ir: (305) 456-5232. <a href=\"https://www.miamimagicapp.com/noticias/ropa-vieja-coral-gables-restaurante-cubano-abre\" onclick=\"if(window.mmNewsOpen){mmNewsOpen('ropa-vieja-coral-gables-restaurante-cubano-abre');return false}\" style=\"font-weight:700;text-decoration:underline;color:#0E7C6B\">La apertura, en Miami Magic News →</a>",
+   "price": ""
   }
  },
  "hoteles": {
