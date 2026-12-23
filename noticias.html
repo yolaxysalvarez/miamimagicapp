@@ -2348,18 +2348,22 @@ function vvDayKey(o){var t0=new Date();t0.setHours(0,0,0,0);return o.o||o.a<t0?'
 function vvTimeline(){var r=document.getElementById('vvaR'),box=document.getElementById('vvTl');if(!r||!box)return;var en=L==='en',seen={},stops=[];
   [].forEach.call(r.children,function(c){if(c.hidden)return;var o=VV.ev[+c.dataset.i];if(!o)return;var k=vvDayKey(o);if(seen[k])return;seen[k]=1;var d=vvEvDate(o,en);
     stops.push({k:k,c:c,ky:o.k,lb:k==='ya'?(en?'<i>ON</i> NOW':'<i>EN</i> CURSO'):'<i>'+esc(k===vvDayKey({a:new Date()})?(en?'TODAY':'HOY'):d[0])+'</i> '+d[1]})});
-  VVtl.stops=stops;var n=stops.length,t=box.querySelector('.vvtl-t');
+  VVtl.stops=stops;VVtl.pin=null;var n=stops.length,t=box.querySelector('.vvtl-t');
   t.innerHTML=stops.map(function(s,i){var x=n<2?50:4+i*92/(n-1);s.x=x;return '<button type="button" class="vvtl-s" data-s="'+i+'" style="left:'+x+'%"><span class="lb">'+s.lb+'</span><span class="dt"></span></button>'}).join('')+'<span class="vvtl-h" aria-hidden="true"><i class="l"></i><i class="r"></i></span>';
   box.style.display=n>1?'':'none';vvTlSync()}
 function vvTlSync(){var r=document.getElementById('vvaR'),h=document.querySelector('#vvTl .vvtl-h');if(!r||!h||!VVtl.stops.length)return;
   var sl=r.scrollLeft+8,cur=0;VVtl.stops.forEach(function(s,i){if(s.c.offsetLeft-r.firstElementChild.offsetLeft<=sl)cur=i});
   if(r.scrollLeft>8&&r.scrollLeft+r.clientWidth>=r.scrollWidth-4)cur=VVtl.stops.length-1;
+  /* dic 2026: el día que se toca manda. Con pocos planes (p. ej. solo Los Cayos) caben varios días en pantalla y la fila
+     no puede correr hasta el día elegido; el marcador se queda en él mientras su tarjeta siga a la vista. */
+  if(VVtl.pin!=null&&VVtl.stops[VVtl.pin]){var pc=VVtl.stops[VVtl.pin].c,px=pc.offsetLeft-r.firstElementChild.offsetLeft-r.scrollLeft;
+    if(Date.now()-(VVtl.pinT||0)<1400||(px>-12&&px<r.clientWidth-60))cur=VVtl.pin;else VVtl.pin=null}
   h.style.left=VVtl.stops[cur].x+'%';[].forEach.call(document.querySelectorAll('#vvTl .vvtl-s'),function(b,i){b.classList.toggle('on',i===cur)});VVtl.cur=cur}
 document.addEventListener('scroll',function(e){if(e.target&&e.target.id==='vvaR'){if(!VVtl.tk){VVtl.tk=1;requestAnimationFrame(function(){VVtl.tk=0;vvTlSync()})}}},true);
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#vvTl .vvtl-s,#vvTl .vvtl-ch');if(!b)return;var r=document.getElementById('vvaR');if(!r)return;
   var i=b.classList.contains('vvtl-ch')?Math.max(0,Math.min(VVtl.stops.length-1,(VVtl.cur||0)+(+b.dataset.d))):+b.dataset.s,s=VVtl.stops[i];
-  if(b.classList.contains('vvtl-ch')&&i===(VVtl.cur||0)){r.scrollBy({left:(+b.dataset.d)*Math.max(250,r.clientWidth*.7),behavior:VVR?'auto':'smooth'});return}
-  if(s){vvOpenCard(s.c,0);r.scrollTo({left:s.c.offsetLeft-r.firstElementChild.offsetLeft,behavior:VVR?'auto':'smooth'})}});
+  if(b.classList.contains('vvtl-ch')&&i===(VVtl.cur||0)){VVtl.pin=null;r.scrollBy({left:(+b.dataset.d)*Math.max(250,r.clientWidth*.7),behavior:VVR?'auto':'smooth'});return}
+  if(s){VVtl.pin=i;VVtl.pinT=Date.now();vvOpenCard(s.c,0);r.scrollTo({left:s.c.offsetLeft-r.firstElementChild.offsetLeft,behavior:VVR?'auto':'smooth'});vvTlSync()}});
 
 /* fichas en acordeón: una abierta a la vez */
 function vvOpenCard(c,scroll){var r=document.getElementById('vvaR');if(!r||!c)return;[].forEach.call(r.querySelectorAll('.vva-c.op'),function(x){if(x!==c)x.classList.remove('op')});c.classList.add('op');
