@@ -5965,6 +5965,10 @@ coffee:[
 };
 // ── LANGUAGE ──
 let lang=(function(){try{var s=localStorage.getItem('mm_lang');if(s==='es'||s==='en')return s;var b=/^es/i.test((navigator.languages&&navigator.languages[0])||navigator.language||'')?'es':'en';try{localStorage.setItem('mm_lang',b);}catch(e){}return b;}catch(e){return 'en';}})(), activeFlt='all';
+/* Fichas en español (22 dic 2026): horario, precio de hotel y «reseñas» */
+function mmHrsEs(s){s=String(s||'');var M=[[/\bReservations required\b/g,'Reserva obligatoria'],[/\bShowtimes vary\b/g,'Horarios según la función'],[/\bBox office\b/g,'Taquilla'],[/\bCheck (the )?calendar\b/g,'Consulta el calendario'],[/\bcheck (the )?calendar\b/g,'consulta el calendario'],[/\bCheck (the )?site\b/g,'Consulta el sitio'],[/\bcheck (the )?site\b/g,'consulta el sitio'],[/\bOpen 24 ?h\b/g,'Abierto 24 h'],[/\bMon\b/g,'Lun'],[/\bTue\b/g,'Mar'],[/\bWed\b/g,'Mié'],[/\bThu\b/g,'Jue'],[/\bFri\b/g,'Vie'],[/\bSat\b/g,'Sáb'],[/\bSun\b/g,'Dom'],[/\bClosed\b/g,'Cerrado'],[/\bclosed\b/g,'cerrado'],[/\bDaily\b/g,'Todos los días'],[/\bdaily\b/g,'todos los días'],[/\bOpen\b/g,'Abierto'],[/\bopen\b/g,'abierto'],[/\bSunrise\b/g,'Amanecer'],[/\bsunrise\b/g,'amanecer'],[/\bSunset\b/g,'Atardecer'],[/\bsunset\b/g,'atardecer'],[/\buntil\b/g,'hasta'],[/\bbefore\b/g,'antes de'],[/\bfrom\b/g,'desde'],[/\bBreakfast\b/g,'Desayuno'],[/\bLunch\b/g,'Almuerzo'],[/\bDinner\b/g,'Cena'],[/\bLifeguards\b/g,'Salvavidas'],[/\bSeatings\b/g,'Turnos'],[/\bDoors\b/g,'Puertas'],[/\bGates\b/g,'Puertas'],[/\bFree\b/g,'Gratis'],[/\bonly\b/g,'solo'],[/\bseason\b/g,'temporada']];for(var k=0;k<M.length;k++)s=s.replace(M[k][0],M[k][1]);return s;}
+function mmHrs(o){try{if(!o)return '';if(lang!=='es')return o.hrs||'';return o.hrs_es||mmHrsEs(o.hrs);}catch(e){return (o&&o.hrs)||'';}}
+function mmPrice(p){try{if(lang!=='es'||!p)return p;return String(p).replace(/^From\b/,'Desde').replace(/\/night\b/,'/noche');}catch(e){return p;}}
 try{document.documentElement.lang=lang;}catch(e){}
 const TX={
 en:{logoTag:'The Ultimate City Guide',eye:'Your Ultimate City Guide',l1:'Discover',sub:'Restaurants, beaches, museums, theaters, stadiums, events and nightlife — the complete guide to the Magic&nbsp;City.',cta1:'Explore Now',cta2:'Upcoming Events',stats:[{n:'108',l:'Restaurants'},{n:'8',l:'Beaches'},{n:'8',l:'Museums'},{n:'6',l:'Stadiums'},{n:'6',l:'Events'},{n:'8',l:'Nightlife'}],sph:'Search anything — restaurant, concert, artist, event…',sgo:'Search',biz:'For Business',langTxt:'Español',reserveBtn:'Reserve on OpenTable →',ticketsBtn:'Buy Tickets on Ticketmaster →',moreBtn:'More Info →',mapsBtn:'View on Google Maps →',gamesBtn:'Get Game Tickets →',upLbl:'Upcoming Shows:',tipLbl:'Insider Tip',
@@ -6950,7 +6954,7 @@ function openItemModal(obj,type,link,btnLabel){
   const t=T(); let cat,title,desc,rows='',upHtml='',tipHtml='';
   if(type==='rest'){
     cat=n(obj.cat,obj.cat_es); title=obj.name; desc=n(obj.desc,obj.desc_es);
-    rows=mmAddrRow(obj.addr)+'<div class="m-row"> '+obj.hrs+'</div>'+(obj.rating?'<div class="m-row"> '+obj.rating+'/5 ('+obj.rev+' reviews)'+(obj.price?' · '+obj.price:'')+'</div>':(obj.price?'<div class="m-row"> '+obj.price+'</div>':''))+(obj.pro?'<div class="m-row" style="color:var(--amber);font-weight:700"> Pro Listing</div>':'');
+    rows=mmAddrRow(obj.addr)+'<div class="m-row"> '+mmHrs(obj)+'</div>'+(obj.rating?'<div class="m-row"> '+obj.rating+'/5 ('+obj.rev+(lang==='es'?' reseñas)':' reviews)')+(obj.price?' · '+mmPrice(obj.price):'')+'</div>':(obj.price?'<div class="m-row"> '+mmPrice(obj.price)+'</div>':''))+(obj.pro?'<div class="m-row" style="color:var(--amber);font-weight:700"> Pro Listing</div>':'');
     link=link||obj.link; btnLabel=btnLabel||t.reserveBtn;
     rows+=mmVideoRow(obj)+mmGalleryRow(obj);
     var mmNote = n(obj.mmNote, obj.mmNote_es);
@@ -6974,7 +6978,7 @@ function openItemModal(obj,type,link,btnLabel){
     link=link||((obj.tq && typeof tqLink==='function')?tqLink(obj.tq):obj.link); btnLabel=btnLabel||(obj.tq?(lang==='es'?'Comprar Entradas →':'Get Tickets →'):(lang==='es'?'Comprar Entradas →':'Buy Tickets →')); rows+=mmOffWeb(obj); setModalImg(obj.bg,obj.emoji,obj.id);
   } else if(type==='theater'){
     cat=n(obj.cat,obj.cat_es); title=n(obj.name,obj.name_es); desc=n(obj.desc,obj.desc_es);
-    rows=mmAddrRow(obj.addr)+'<div class="m-row"> '+obj.hrs+'</div>';
+    rows=mmAddrRow(obj.addr)+'<div class="m-row"> '+mmHrs(obj)+'</div>';
     link=link||obj.link; btnLabel=btnLabel||t.ticketsBtn; setModalImg('bg-purple',obj.emoji,obj.id);
   } else if(type==='stadium'){
     cat=n(obj.cat,obj.cat_es); title=n(obj.name,obj.name_es); desc=n(obj.desc,obj.desc_es);
@@ -6995,7 +6999,7 @@ function openItemModal(obj,type,link,btnLabel){
           return '<div class="mm-prof-cv"><div class="mm-prof-hd"><span></span>'+(lang==='es'?'Trayectoria':'Experience')+'</div>'
             +cv.map(function(l){ var p=String(l).split(' | '); return '<div class="mm-cv-row">'+(p.length>1?'<b>'+p[0]+'</b><span>'+p.slice(1).join(' | ')+'</span>':'<span>'+p[0]+'</span>')+'</div>'; }).join('')+'</div>'; })()
       +(obj.addr?mmAddrRow(obj.addr):'')
-      +(obj.hrs?'<div class="m-row"> '+obj.hrs+'</div>':'')
+      +(obj.hrs?'<div class="m-row"> '+mmHrs(obj)+'</div>':'')
       +mmBizContactRows(obj);
     if(obj.photos && obj.photos.length){
       rows+=mmGalleryRow({photos:obj.photos.map(function(u){ return (typeof mmMedia==='function')?mmMedia(u):u; })});
@@ -7101,7 +7105,7 @@ function openItemModal(obj,type,link,btnLabel){
     link=link||obj.link; btnLabel=btnLabel||t.moreBtn; setModalImg(obj.bg,obj.emoji,obj.id);
   } else if(type==='hotel'){
     cat=obj.cat; title=obj.name; desc=n(obj.desc,obj.desc_es)||'';
-    rows=mmAddrRow(obj.addr,miSvg('pin',13))+((obj.price&&obj.price!=='$$')?'<div class="m-row">'+miSvg('price',13)+' '+obj.price+' <span style="color:#8a8f98;font-size:.7rem;font-weight:400;">'+(lang==='es'?'· tarifa orientativa — varía por temporada y día':'· indicative rate — varies by season & day')+'</span></div>':'')+(obj.rating?'<div class="m-row"> '+obj.rating+'/5'+(obj.rev?' ('+Number(obj.rev).toLocaleString('en-US')+' reviews)':'')+'</div>':'')+(obj.stars?'<div class="m-row">'+obj.stars+'</div>':'');
+    rows=mmAddrRow(obj.addr,miSvg('pin',13))+((obj.price&&obj.price!=='$$')?'<div class="m-row">'+miSvg('price',13)+' '+mmPrice(obj.price)+' <span style="color:#8a8f98;font-size:.7rem;font-weight:400;">'+(lang==='es'?'· tarifa orientativa — varía por temporada y día':'· indicative rate — varies by season & day')+'</span></div>':'')+(obj.rating?'<div class="m-row"> '+obj.rating+'/5'+(obj.rev?' ('+Number(obj.rev).toLocaleString('en-US')+(lang==='es'?' reseñas)':' reviews)'):'')+'</div>':'')+(obj.stars?'<div class="m-row">'+obj.stars+'</div>':'');
     /* chip de Google Maps eliminado: la fila de direccion ya abre Maps */
     link=link||affLink(obj)||obj.link; btnLabel=btnLabel||'Book Now';
     setModalImg('bg-teal','',obj.id);
@@ -7113,18 +7117,18 @@ function openItemModal(obj,type,link,btnLabel){
     rows+=mmGalleryRow({photos:(obj.photos||[]).map(function(u){ return (typeof mmMedia==='function')?mmMedia(u):u; })});
   } else if(type==='gallery'){
     cat=lang==='es'?'Arte y Galerías':'Art and Galleries'; title=n(obj.name,obj.name_es); desc=n(obj.desc,obj.desc_es);
-    rows=mmAddrRow(obj.addr,miSvg('pin',13))+'<div class="m-row">'+miSvg('clock',13)+' '+obj.hrs+'</div>';
+    rows=mmAddrRow(obj.addr,miSvg('pin',13))+'<div class="m-row">'+miSvg('clock',13)+' '+mmHrs(obj)+'</div>';
     /* chip de Google Maps eliminado: la fila de direccion ya abre Maps */
     link=link||obj.link; btnLabel=btnLabel||(lang==='es'?'Más Información →':'More Info →');
     setModalImg(obj.bg||'bg-coral',obj.emoji||'',obj.id);
   } else if(type==='coffee'){
     cat=lang==='es'?'Cafeterías':'Coffee Shops'; title=n(obj.name,obj.name_es); desc=n(obj.desc,obj.desc_es);
-    rows=mmAddrRow(obj.addr,miSvg('pin',13))+'<div class="m-row">'+miSvg('clock',13)+' '+obj.hrs+'</div>';
+    rows=mmAddrRow(obj.addr,miSvg('pin',13))+'<div class="m-row">'+miSvg('clock',13)+' '+mmHrs(obj)+'</div>';
     link=link||obj.link; btnLabel=btnLabel||(lang==='es'?'Visitar Sitio Web →':'Visit Website →');
     setModalImg(obj.bg||'bg-amber',obj.emoji||'',obj.id);
   } else if(type==='kids'){
     cat=lang==='es'?'Niños y Familias':'Kids and Families'; title=n(obj.name,obj.name_es); desc=n(obj.desc,obj.desc_es);
-    rows=mmAddrRow(obj.addr,'<svg style="width:14px;height:14px;vertical-align:-2px;margin-right:4px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>')+'<div class="m-row"><svg style="width:14px;height:14px;vertical-align:-2px;margin-right:4px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>'+obj.hrs+'</div><div class="m-row"><svg style="width:14px;height:14px;vertical-align:-2px;margin-right:4px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41L13.41 20.59a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>'+obj.price+'</div><div class="m-row"><svg style="width:14px;height:14px;vertical-align:-2px;margin-right:4px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>'+obj.age+'</div>';
+    rows=mmAddrRow(obj.addr,'<svg style="width:14px;height:14px;vertical-align:-2px;margin-right:4px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>')+'<div class="m-row"><svg style="width:14px;height:14px;vertical-align:-2px;margin-right:4px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>'+mmHrs(obj)+'</div><div class="m-row"><svg style="width:14px;height:14px;vertical-align:-2px;margin-right:4px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41L13.41 20.59a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>'+mmPrice(obj.price)+'</div><div class="m-row"><svg style="width:14px;height:14px;vertical-align:-2px;margin-right:4px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>'+obj.age+'</div>';
     /* chip de Google Maps eliminado: la fila de direccion ya abre Maps */
     link=link||((obj.tq && typeof tqLink==='function')?tqLink(obj.tq):obj.link); btnLabel=btnLabel||(obj.tq?(lang==='es'?'Comprar Entradas →':'Get Tickets →'):(lang==='es'?'Más Info →':'More Info →')); rows+=mmOffWeb(obj);
     setModalImg(obj.bg||'bg-teal','<svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.85)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">'+(obj.ico_path||'')+'</svg>',obj.id);
@@ -7135,13 +7139,13 @@ function openItemModal(obj,type,link,btnLabel){
     setModalImg(obj.bg||'bg-navy','<svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.85)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">'+(obj.ico_path||'')+'</svg>',obj.id);
   } else if(type==='park'){
     cat=lang==='es'?'Parque':'Park'; title=n(obj.name,obj.name_es); desc=n(obj.desc,obj.desc_es);
-    rows=mmAddrRow(obj.addr,miSvg('pin',13))+'<div class="m-row">'+miSvg('clock',13)+' '+obj.hrs+'</div>';
+    rows=mmAddrRow(obj.addr,miSvg('pin',13))+'<div class="m-row">'+miSvg('clock',13)+' '+mmHrs(obj)+'</div>';
     link=link||obj.link||('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(n(obj.name,obj.name_es)+' Miami'));
     btnLabel=btnLabel||(obj.link?(lang==='es'?'Ver sitio oficial \u2192':'Visit the official site \u2192'):t.mapsBtn);
     setModalImg(obj.bg||'bg-teal',obj.emoji||'',obj.id);
   } else if(type==='shop'){
     cat=lang==='es'?'Shopping':'Shopping'; title=n(obj.name,obj.name_es); desc=n(obj.desc,obj.desc_es)||obj.badge||'';
-    rows=mmAddrRow(obj.addr,miSvg('pin',13))+'<div class="m-row">'+miSvg('clock',13)+' '+obj.hrs+'</div>';
+    rows=mmAddrRow(obj.addr,miSvg('pin',13))+'<div class="m-row">'+miSvg('clock',13)+' '+mmHrs(obj)+'</div>';
     link=link||obj.link||('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(n(obj.name,obj.name_es)+' Miami'));
     btnLabel=btnLabel||(obj.link?(lang==='es'?'Ver sitio oficial \u2192':'Visit the official site \u2192'):t.mapsBtn);
     setModalImg(obj.bg||'bg-coral',obj.emoji||'',obj.id);
@@ -8631,7 +8635,7 @@ function renderHotels(){
     var hArea=(h.addr||'').split(',').slice(-1)[0].trim();
     html += '<div class="rcard-cat">'+(h.cat||'').split('·')[0].trim()+(hArea?' · '+hArea:'')+'</div>';
     html += '<div class="rcard-name">'+h.name+'</div>';
-    if(h.price||hStars) html += '<div class="card-meta">'+(h.price?'<span class="card-price">'+h.price+'</span>':'')+(hStars?'<span class="card-stars">'+hStars+'</span>':'')+'</div>';
+    if(h.price||hStars) html += '<div class="card-meta">'+(h.price?'<span class="card-price">'+mmPrice(h.price)+'</span>':'')+(hStars?'<span class="card-stars">'+hStars+'</span>':'')+'</div>';
     html += '<div class="rcard-actions"><a class="maps-btn" href="'+mapsUrl+'" target="_blank" onclick="event.stopPropagation()">'+miSvg('pin')+' Maps</a></div>';
     html += '</div></div>';
     return html;
@@ -22528,7 +22532,7 @@ function kyModal(obj){
   if(kyT(obj,'when')) rows+='<div class="m-row">'+(typeof miSvg==='function'?miSvg('clock',13):'')+' '+kyEsc(kyT(obj,'when'))+'</div>';
   if(obj.addr) rows+=mmAddrRow(obj.addr);
   if(kyT(obj,'hrs')) rows+='<div class="m-row">'+(typeof miSvg==='function'?miSvg('clock',13):'')+' '+kyEsc(kyT(obj,'hrs'))+'</div>';
-  if(obj.rating) rows+='<div class="m-row"> '+obj.rating+'/5'+(obj.rev?' ('+Number(obj.rev).toLocaleString('en-US')+' reviews)':'')+(obj.price?' · '+obj.price:'')+'</div>';
+  if(obj.rating) rows+='<div class="m-row"> '+obj.rating+'/5'+(obj.rev?' ('+Number(obj.rev).toLocaleString('en-US')+(lang==='es'?' reseñas)':' reviews)'):'')+(obj.price?' · '+mmPrice(obj.price):'')+'</div>';
   if(obj.phone) rows+='<a class="m-row" href="tel:'+obj.phone.replace(/[^+\d]/g,'')+'" onclick="event.stopPropagation()">'+(es?'Llamar':'Call')+' · '+kyEsc(obj.phone)+'</a>';
   var tip=kyT(obj,'tip');
   if(tip) rows+='<div class="ky-tipbox"><b>'+(es?'Dato de local':'Local tip')+'</b>'+kyEsc(tip)+'</div>';
