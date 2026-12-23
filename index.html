@@ -2674,6 +2674,9 @@ body.hm-open .mm-fsearch{opacity:0;pointer-events:none;}
 .hero-greet .hg-date .hg-go{width:14px;height:14px;color:#FFD166;opacity:.9;margin-left:2px;}
 .hero-greet .hg-date .hg-id{display:flex;flex-direction:column;align-items:center;gap:6px;white-space:normal;text-align:center;}
 .hero-greet .hg-date .hg-id b{font:900 clamp(2.15rem,9.8vw,2.75rem)/1 'Playfair Display',serif;font-style:normal;text-transform:none;letter-spacing:-.005em;color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.5);}
+.hero-greet .hg-date .hg-id u{text-decoration:none;font-weight:800}
+.hero-greet .hg-date .hg-id u.mi{color:#FF7A5C}
+.hero-greet .hg-date .hg-id u.ky{color:#5FE3A6}
 .hero-greet .hg-date .hg-id i{font:600 clamp(.82rem,3.6vw,.95rem)/1.3 'DM Sans',sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.5);}
 /* palma sola, centrada, encima de Fly Over Miami */
 .hero-body .hero-palm.hero-palm-top{display:block;margin:-62px auto 24px!important;width:30px!important;height:45px!important;position:relative;z-index:2;animation:up .8s .1s both;
@@ -3950,7 +3953,7 @@ body{padding-bottom:0;}
       <div class="hero-brand hb-greet">
         <h1 class="hero-h1 hero-greet" id="heroGreet"><span class="hg-date" id="hgDate"></span><span class="hg-hi" id="hgHi">Miami Magic</span><span class="hg-st" id="hgSt"></span></h1>
       </div>
-      <p class="hero-line" aria-label="Miami Magic highlights"><span class="hl-go" role="button" tabindex="0" onclick="hlGo('spots')" data-en="300+ Spots" data-es="300+ Lugares">300+ Spots</span><span class="hl-sep">·</span><span class="hl-live hl-go" role="button" tabindex="0" onclick="hlGo('cams')"><i class="hchip-live"></i><span data-en="Live Cams" data-es="Cámaras en Vivo">Live Cams</span></span><span class="hl-sep">·</span><span class="hl-go" role="button" tabindex="0" onclick="hlGo('keys')" data-en="Florida Keys" data-es="Los Cayos">Florida Keys</span></p>
+      <p class="hero-line" aria-label="Miami Magic highlights"><span class="hl-go" role="button" tabindex="0" onclick="hlGo('events')" data-en="Events" data-es="Eventos">Events</span><span class="hl-sep">·</span><span class="hl-live hl-go" role="button" tabindex="0" onclick="hlGo('news')"><i class="hchip-live"></i><span data-en="News" data-es="News">News</span></span><span class="hl-sep">·</span><span class="hl-go" role="button" tabindex="0" onclick="hlGo('keys')" data-en="Florida Keys" data-es="Los Cayos">Florida Keys</span></p>
       <!-- Barra de búsqueda glass funcional -->
       <div class="hero-search">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
@@ -9104,6 +9107,8 @@ function renderJune(MODE){
 
 function hlGo(k){
   try{
+    if(k==='events'){ if(window.mmNewsGo){ mmNewsGo('agenda'); } return; }
+    if(k==='news'){ if(window.mmNewsOpen){ mmNewsOpen(''); } return; }
     if(k==='cams'){
       go('sec-livecams');
       setTimeout(function(){
@@ -12622,7 +12627,7 @@ function mmHeroTop(){
     var chev='<svg class="hg-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
     /* dic 2026: la portada dice primero qué es la app; el anuncio de eventos sale de aquí
        porque Esta Semana es ahora la primera sección del Home */
-    d.innerHTML='<span class="hg-id"><b>Miami Magic</b><i>'+(ES?'Tu guía de Miami y los Cayos':'Your guide to Miami and the Keys')+'</i></span>';
+    d.innerHTML='<span class="hg-id"><b>Miami Magic</b><i>'+(ES?'Tu guía de <u class="mi">Miami</u> y <u class="ky">los Cayos</u>':'Your guide to <u class="mi">Miami</u> and <u class="ky">the Keys</u>')+'</i></span>';
     d.removeAttribute('role'); d.removeAttribute('tabindex'); d.onclick=null; d.onkeydown=null; d.style.cursor='default';
     mmGreetFit();
   }catch(e){}
@@ -16218,7 +16223,7 @@ document.addEventListener('DOMContentLoaded',function(){
 @media(min-width:900px){#mmBackNews:not(.inflow){left:22px;transform:none;top:18px;bottom:auto}}
 @media(max-width:520px){.bottom-nav{padding:10px 8px;gap:0;max-width:calc(100vw - 16px)}.bottom-nav .bn-item{padding:6px 8px}.bottom-nav .bn-lbl{letter-spacing:.02em}}
 </style>
-<script>(function(){try{if(location.protocol==='capacitor:'||location.protocol==='ionic:')return;var r=document.referrer||'',fn=/[?&]from=news/.test(location.search);try{if(fn||/^https?:\/\/[^/]+\/(noticias|news)(\/|\?|$)/.test(r))sessionStorage.setItem('mmFromNews',/\/news(\/|\?|$)/.test(r)?'en':'es')}catch(e){}var v=null;try{v=sessionStorage.getItem('mmFromNews')}catch(e){}if(!v)return;var a=document.getElementById('mmBackNews');a.href=(v==='en'?'/news':'/noticias');a.style.display='inline-flex';try{var hs=document.querySelector('.hero-search');if(hs){a.classList.add('inflow');hs.appendChild(a);a.addEventListener('click',function(e){e.stopPropagation()})}}catch(e){}a.addEventListener('click',function(e){if(r&&/\/(noticias|news)(\/|\?|$)/.test(r)&&history.length>1){e.preventDefault();history.back()}})}catch(e){}})();</script>
+<script>(function(){try{if(location.protocol==='capacitor:'||location.protocol==='ionic:')return;var r=document.referrer||'',fn=/[?&]from=news/.test(location.search);try{if(fn||/^https?:\/\/[^/]+\/(noticias|news)(\/|\?|$)/.test(r))sessionStorage.setItem('mmFromNews',/\/news(\/|\?|$)/.test(r)?'en':'es')}catch(e){}var v=null;try{v=sessionStorage.getItem('mmFromNews')}catch(e){}return;/* dic 2026: botón retirado; News está en los accesos de la portada */var a=document.getElementById('mmBackNews');a.href=(v==='en'?'/news':'/noticias');a.style.display='inline-flex';try{var hs=document.querySelector('.hero-search');if(hs){a.classList.add('inflow');hs.appendChild(a);a.addEventListener('click',function(e){e.stopPropagation()})}}catch(e){}a.addEventListener('click',function(e){if(r&&/\/(noticias|news)(\/|\?|$)/.test(r)&&history.length>1){e.preventDefault();history.back()}})}catch(e){}})();</script>
 <nav class="bottom-nav" id="bottomNav">
   <button class="bn-item active" onclick="window.scrollTo({top:0,behavior:'smooth'});bnActive(this)">
     <span class="bn-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1H4a1 1 0 01-1-1V9.5z"/><path d="M9 21V12h6v9"/></svg></span>
@@ -22659,7 +22664,7 @@ function kyRenderSimilar(obj){
 <style id="mm20-css">
 #heroTicker,#sec-june,#juneTop,#sec-month,#sec-savedate,#sec-news,#sec-cc{display:none!important}
 /* dic 2026: la entrada a News es la tira de tarjetas de la portada; aquí queda solo la guía gratuita */
-#mmDoor .dr-top,#mmDoor .dr-stage,#mmDoor .dr-ix{display:none!important}
+#mmDoor{display:none!important}
 #mmDoor .dr-guia2{margin-top:0!important;padding:4px!important}
 #sec-weekrow .wkr-row{display:flex;gap:12px;overflow-x:auto;padding:4px 22px 12px;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 #sec-weekrow .wkr-row::-webkit-scrollbar{display:none}
