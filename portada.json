@@ -1,6 +1,6 @@
 {
   "_como_usar": "Extras de la portada de Miami Magic News. fechas: lo que vence (d = fecha AAAA-MM-DD, d2 = fin si es un rango, id = la nota que lo explica). videos: yid = el código del video de YouTube. mesa: restaurantes; patrocinado:true los pone primero con la etiqueta PATROCINADO. historia: Miami de antes (a = año), cada entrada enlazada a la nota donde se cuenta. hoteles: hoteles de la app con foto propia; rotan cada día. app: fichas de la app por categoría (rotan cada día); cada una lleva foto propia y un texto corto antes del enlace. rota_desde: día desde el que se cuenta la rotación; ese día cada sección abre con el primero de su lista, así que el orden de cada lista es el orden de prioridad. especial: bloque del evento grande en curso (id = nota de la tarjeta, d/d2 = fechas, notas = las del listado; cinta:false evita repetir la cuenta regresiva en la cinta). seguimiento: «Sigue en cartel», el evento que ya terminó y sigue dando contenido; va debajo de la Agenda, solo uno a la vez, y sale solo después de 'hasta'.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "canal": "https://www.youtube.com/@MiamiMagicApp",
   "fechas": [
     {
@@ -901,7 +901,7 @@
     "k_en": "Art Week",
     "intro_es": "La feria terminó, pero esto se sigue viendo: las firmas nuevas en las paredes de Wynwood y las exposiciones que continúan.",
     "intro_en": "The fair is over, but this is still on view: the new signatures on Wynwood's walls and the exhibitions that continue.",
-    "hasta": "2026-12-31",
+    "hasta": "2026-12-22",
     "notas": [
       {
         "id": "lam-ogue-orisa-wynwood",
