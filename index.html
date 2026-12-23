@@ -2672,6 +2672,9 @@ body.hm-open .mm-fsearch{opacity:0;pointer-events:none;}
 .hero-greet .hg-date .hg-lbl{display:flex;flex-direction:column;align-items:flex-start;line-height:1.35;}
 .hero-greet .hg-date .hg-lbl i{font-style:normal;color:#fff;opacity:.92;}
 .hero-greet .hg-date .hg-go{width:14px;height:14px;color:#FFD166;opacity:.9;margin-left:2px;}
+.hero-greet .hg-date .hg-id{display:flex;flex-direction:column;align-items:center;gap:6px;white-space:normal;text-align:center;}
+.hero-greet .hg-date .hg-id b{font:italic 400 clamp(2rem,9vw,2.5rem)/1 'Playfair Display',serif;letter-spacing:-.01em;color:#FFD166;text-shadow:0 2px 14px rgba(0,0,0,.45);}
+.hero-greet .hg-date .hg-id i{font:600 clamp(.82rem,3.6vw,.95rem)/1.3 'DM Sans',sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.5);}
 /* palma sola, centrada, encima de Fly Over Miami */
 .hero-body .hero-palm.hero-palm-top{display:block;margin:-62px auto 24px!important;width:30px!important;height:45px!important;position:relative;z-index:2;animation:up .8s .1s both;
   /* dorado de la portada (el mismo del 14 y de las líneas): no deslumbra y hace familia */
@@ -12585,12 +12588,10 @@ function mmHeroTop(){
     var d=document.getElementById('hgDate'); if(!d) return;
     var ES=(typeof lang!=='undefined'&&lang==='es'), n=window._mmWeekCount||0;
     var chev='<svg class="hg-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
-    d.innerHTML = n>0
-      ? '<b class="hg-n">'+n+'</b><span class="hg-lbl"><span>'+(ES?(n===1?'Evento':'Eventos'):(n===1?'Event':'Events'))+'</span><i>'+(ES?'esta semana':'this week')+'</i></span>'+chev
-      : '<span class="hg-lbl"><span>'+(ES?'Qué hacer':'What to do')+'</span><i>'+(ES?'en Miami':'in Miami')+'</i></span>'+chev;
-    d.setAttribute('role','button'); d.setAttribute('tabindex','0');
-    d.onclick=function(){ try{ mmTrack('hero_week',String(n)); }catch(e){} goWeek(); };
-    d.onkeydown=function(ev){ if(ev.key==='Enter') d.onclick(); };
+    /* dic 2026: la portada dice primero qué es la app; el anuncio de eventos sale de aquí
+       porque Esta Semana es ahora la primera sección del Home */
+    d.innerHTML='<span class="hg-id"><b>Miami Magic</b><i>'+(ES?'Tu guía de Miami y los Cayos':'Your guide to Miami and the Keys')+'</i></span>';
+    d.removeAttribute('role'); d.removeAttribute('tabindex'); d.onclick=null; d.onkeydown=null; d.style.cursor='default';
     mmGreetFit();
   }catch(e){}
 }
@@ -12616,7 +12617,7 @@ function mmHeroMoment(ES,now,h,S,W){
   else if(dn && tNow>=dn && S.sunriseNext) part.push((ES?'amanecer mañana ':'sunrise tomorrow ')+'<b>'+S.sunriseNext+'</b>');
   else if(S.sunrise) part.push((ES?'amanecer ':'sunrise ')+'<b>'+S.sunrise+'</b>');
   else if(S.sunset) part.push((ES?'atardecer ':'sunset ')+'<b>'+S.sunset+'</b>');
-  return part.length ? part.join(' <span class="mm-now-sep">·</span> ') : (ES?'Tu guía, en tiempo real':'Your guide, in real time');
+  return part.length ? part.join(' <span class="mm-now-sep">·</span> ') : (ES?'Qué hacer, dónde comer y qué pasa hoy':'What to do, where to eat and what’s on today');
 }
 function mmGreetFit(){
   /* v1.4 (2ª vuelta): sin saludo. La palma acompaña a la fecha y mide
@@ -12672,7 +12673,7 @@ function mmNowRender(){
   } else if(S.sunset){
     st.push('<span style="white-space:nowrap">'+(ES?'atardecer ':'sunset ')+'<b class="mm-nw-sun">'+S.sunset+'</b></span>');
   }
-  var status = st.length ? st.join(' <span class="mm-now-sep">·</span> ') : (ES?'Tu guía, en tiempo real':'Your guide, in real time');
+  var status = st.length ? st.join(' <span class="mm-now-sep">·</span> ') : (ES?'Qué hacer, dónde comer y qué pasa hoy':'What to do, where to eat and what’s on today');
   var ev=mmNowToday(), evH='';
   ev.forEach(function(e){
     var act = e.src==='month' ? "go('sec-month')" : 'goWeek()';
@@ -13081,7 +13082,7 @@ function build(){
     })();
   }
   try{ renderAirports(); }catch(e){}   /* prepara las tarjetas de Antes de Volar; los aeropuertos ahora van dentro de Transporte */
-  document.getElementById('app').innerHTML=renderTransport()+renderBeforeFly()+renderRest()+renderHotels()+renderBeach()+renderWater()+renderEsc()+(typeof renderKeys==='function'?renderKeys():'')+renderCine()+renderNight()+renderLux()+renderEvents()+renderExploreGrid()
+  document.getElementById('app').innerHTML=renderRest()+renderBeach()+(typeof renderKeys==='function'?renderKeys():'')+renderHotels()+renderWater()+renderEsc()+renderCine()+renderNight()+renderLux()+renderEvents()+renderTransport()+renderBeforeFly()+renderExploreGrid()
     +'<div id="moreWrap"></div>';
   /* Velocidad: las fotos de fondo de todas las secciones pasan al motor perezoso en este mismo instante,
      antes de que el navegador calcule el diseño; si no, las pedía todas al abrir. */
