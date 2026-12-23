@@ -847,7 +847,14 @@ html{font-size:17px;}
 .mmtour-big-go{position:absolute;right:11px;bottom:11px;width:28px;height:28px;border-radius:50%;background:var(--tp);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.6rem;box-shadow:0 3px 10px rgba(0,0,0,.35);}
 
 .mmtour-row{margin:6px 0 16px;}
-.mmtour-row-tt{font:700 .62rem 'DM Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#FF4D35;margin:0 0 8px;}
+.mmtour-row-tt{display:flex;align-items:center;gap:10px;font:700 .8rem 'DM Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#0E1B30;margin:0 0 10px;}
+.mmtour-row-tt::before{content:'';width:26px;height:1.5px;background:#C9962E;flex:none}
+[data-theme="dark"] .mmtour-row-tt{color:#fff}
+/* dic 2026 · mapa: mismo título que las demás secciones, mismos márgenes y marco dorado */
+#sec-map .mapx-hd{margin:0;padding-left:0}
+#sec-map>div{padding-top:22px!important;padding-bottom:26px!important}
+@media(max-width:900px){#sec-map>div{padding:18px 16px 24px!important}#sec-map>div>div:first-child{gap:12px!important;margin-bottom:14px!important}#sec-map #mapFilters{margin:0 -30px;padding-left:30px;padding-right:30px;scroll-padding-left:30px}#sec-map .mmtour-row-cards{margin:0 -30px;padding-left:30px;padding-right:30px}#sec-map #miami-map{height:460px!important}}
+@media(min-width:900px){#sec-map>div{padding-left:calc(max(40px,var(--mm-gutter)) + 28px)!important}}
 .mmtour-row-cards{display:flex;gap:9px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;}
 .mmtour-row-cards::-webkit-scrollbar{display:none;}
 .mmtour-sel{flex:0 0 auto;display:flex;align-items:center;gap:10px;background:linear-gradient(160deg,#0E1B30,#0B1526);border:1.5px solid rgba(255,255,255,.1);border-left:3px solid var(--tp);border-radius:15px;padding:10px 13px;cursor:pointer;transition:transform .15s,box-shadow .2s;}
@@ -2642,6 +2649,24 @@ body.hm-open .mm-fsearch{opacity:0;pointer-events:none;}
 .biz-type{display:inline-block;margin:4px 0 5px;padding:2px 9px;border-radius:20px;font-family:'DM Sans',sans-serif;font-size:.62rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;}
 .biz-tx i{display:block;font-style:normal;font-family:'DM Sans',sans-serif;font-size:.76rem;color:rgba(14,27,48,.62);line-height:1.45;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;}
 .biz-addr{font-family:'DM Sans',sans-serif;font-size:.7rem;color:rgba(14,27,48,.5);margin-top:5px;}
+.bzt-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+@media(min-width:900px){.bzt-grid{grid-template-columns:repeat(4,1fr);gap:12px}}
+.bzt{position:relative;aspect-ratio:1;border-radius:16px;overflow:hidden;cursor:pointer;background:#0E1B30;color:#fff;display:flex;align-items:flex-end;box-shadow:0 10px 26px -16px rgba(14,27,48,.55);transition:transform .25s}
+.bzt:active{transform:scale(.985)}
+.bzt-w{grid-column:span 2;aspect-ratio:2/1;align-items:center;gap:16px;padding:0 18px;background:linear-gradient(135deg,#0E1B30 0%,#16294A 100%);border:1px solid rgba(201,150,46,.45)}
+.bzt-ph{position:absolute;inset:0;background-size:cover;background-position:center 12%}
+.bzt-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,15,30,0) 38%,rgba(8,15,30,.86) 100%)}
+.bzt-lg{flex:0 0 34%;max-width:132px;aspect-ratio:1;background:var(--lg) center/contain no-repeat}
+.bzt-ic{position:absolute;top:14px;left:14px;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,209,102,.5);color:#FFD166}
+.bzt-ic svg{width:20px;height:20px}
+.bzt-tx{position:relative;z-index:1;display:flex;flex-direction:column;gap:4px;min-width:0;padding:12px 12px 13px;width:100%}
+.bzt-w .bzt-tx{padding:0;flex:1}
+.bzt-tag{font:400 .86rem/1.15 'Bebas Neue',sans-serif;letter-spacing:.14em;color:#FFD166;text-transform:uppercase;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bzt-name{font:700 1.08rem/1.18 'Playfair Display',serif;color:#fff}
+.bzt-w .bzt-name{font-size:1.3rem}
+.bzt-desc{font:400 .86rem/1.4 'DM Sans',sans-serif;font-style:normal;color:rgba(255,255,255,.82);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bzt-hint{font:600 .8rem/1.2 'DM Sans',sans-serif;color:rgba(255,255,255,.9)}
+@media(min-width:900px){.bzt-name{font-size:1.25rem}.bzt-w .bzt-name{font-size:1.7rem}.bzt-desc{font-size:.98rem;-webkit-line-clamp:3}.bzt-tag{font-size:.98rem}.bzt-w{padding:0 28px;gap:26px}.bzt-tx{padding:18px}}
 .biz-note{margin-top:14px;font-family:'DM Sans',sans-serif;font-size:.74rem;color:rgba(14,27,48,.55);line-height:1.6;}
 .biz-note a{color:#FF4D35;font-weight:700;text-decoration:none;}
 [data-theme="dark"] .biz-card{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12);box-shadow:0 10px 26px -14px rgba(0,0,0,.5);}
@@ -4349,16 +4374,13 @@ html body .twx-pill{font-size:.78rem!important}
 <!-- MIAMI IN PHOTOS — ahora debajo de las cámaras en vivo -->
 <div id="ugcWrap"></div>
 <!-- MAP SECTION -->
-<section class="sec fade" id="sec-map" style="padding:0;background:#f8f4f0;">
+<section class="sec fade" id="sec-map" style="padding:0;background:transparent;">
   <div style="max-width:1380px;margin:0 auto;padding:52px 40px 40px;">
     <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-bottom:24px;">
-      <div>
-        <p style="font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#FF4D35;margin:0 0 6px" data-en="Interactive" data-es="Interactivo">Interactive</p>
-        <h2 style="font-family:'Playfair Display',serif;font-size:2rem;color:#080F1E;margin:0" data-en="Miami Map" data-es="Mapa de Miami">Miami Map</h2>
-      </div>
+      <div class="sec-hd mapx-hd"><div class="sec-tt"><span data-en="Map" data-es="Mapa">Map</span><span class="sec-inf" data-en="places and walking tours" data-es="lugares y tours a pie">places and walking tours</span></div></div>
       <div class="rcat-rail" id="mapFilters" style="max-width:100%;"><button class="rcat-tile map-filter-btn on active" data-cat="all" style="--rc-ac:#FF4D35" onclick="filterMap('all',this)"><span class="rcat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span><span class="rcat-lbl" data-en="All" data-es="Todo">All</span></button><button class="rcat-tile map-filter-btn" data-cat="rest" style="--rc-ac:#FF4D35" onclick="filterMap('rest',this)"><span class="rcat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4v7M6 4v3.5a2 2 0 0 0 4 0V4"/><path d="M16.5 4c-1.4 1-2 2.8-2 4.6 0 1.9.8 2.9 2 2.9V20"/><path d="M8 13v7"/></svg></span><span class="rcat-lbl" data-en="Food" data-es="Comida">Food</span></button><button class="rcat-tile map-filter-btn" data-cat="beach" style="--rc-ac:#00C9B1" onclick="filterMap('beach',this)"><span class="rcat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4a8.5 8.5 0 0 1 8.5 8.5H3.5A8.5 8.5 0 0 1 12 4z"/><path d="M12 12.5V20"/><path d="M9 20h6"/></svg></span><span class="rcat-lbl" data-en="Beaches" data-es="Playas">Beaches</span></button><button class="rcat-tile map-filter-btn" data-cat="museum" style="--rc-ac:#7B5EA7" onclick="filterMap('museum',this)"><span class="rcat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M12 3.5 4.5 8.5h15L12 3.5z"/><path d="M6.5 11v6M12 11v6M17.5 11v6"/></svg></span><span class="rcat-lbl" data-en="Culture" data-es="Cultura">Culture</span></button><button class="rcat-tile map-filter-btn" data-cat="night" style="--rc-ac:#FFD166" onclick="filterMap('night',this)"><span class="rcat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 4.5h13L12 12 5.5 4.5z"/><path d="M12 12v6.5"/><path d="M8.5 20h7"/></svg></span><span class="rcat-lbl" data-en="Nightlife" data-es="Noche">Nightlife</span></button><button class="rcat-tile map-filter-btn" data-cat="hotel" style="--rc-ac:#4A9EDB" onclick="filterMap('hotel',this)"><span class="rcat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 6.5v13"/><path d="M3.5 14h17v5.5"/><path d="M3.5 11h7.5a4 4 0 0 1 4 4"/><circle cx="7" cy="9" r="1.4"/></svg></span><span class="rcat-lbl" data-en="Hotels" data-es="Hoteles">Hotels</span></button><button class="rcat-tile map-filter-btn" data-cat="sport" style="--rc-ac:#3E7BFA" onclick="filterMap('sport',this)"><span class="rcat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 20.5h7M12 16.5v4"/><path d="M6.5 4h11v4.5a5.5 5.5 0 0 1-11 0V4z"/><path d="M6.5 6H4.5a2 2 0 0 0 2 3.6M17.5 6h2a2 2 0 0 1-2 3.6"/></svg></span><span class="rcat-lbl" data-en="Sports" data-es="Deportes">Sports</span></button><button class="rcat-tile map-filter-btn" data-cat="park" style="--rc-ac:#3FA65C" onclick="filterMap('park',this)"><span class="rcat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 6.8 11h3l-4 6h12.4l-4-6h3L12 3.5z"/><path d="M12 17v3.5"/></svg></span><span class="rcat-lbl" data-en="Parks" data-es="Parques">Parks</span></button><button class="rcat-tile map-filter-btn" data-cat="shop" style="--rc-ac:#E85D9C" onclick="filterMap('shop',this)"><span class="rcat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8.5h12l1 12H5l1-12z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg></span><span class="rcat-lbl" data-en="Shops" data-es="Tiendas">Shops</span></button><button class="rcat-tile map-filter-btn" data-cat="coffee" style="--rc-ac:#B07D48" onclick="filterMap('coffee',this)"><span class="rcat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 9.5h10v4a4.2 4.2 0 0 1-4.2 4.2h-1.6a4.2 4.2 0 0 1-4.2-4.2v-4z"/><path d="M15.5 10.5h1.5a2 2 0 0 1 0 4h-1.5"/><path d="M8.5 6.5c0-1.3.9-1.3.9-2.6M11.8 6.5c0-1.3.9-1.3.9-2.6"/></svg></span><span class="rcat-lbl" data-en="Coffee" data-es="Café">Coffee</span></button><button class="rcat-tile map-filter-btn" data-cat="kids" style="--rc-ac:#FF8A3D" onclick="filterMap('kids',this)"><span class="rcat-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4.5"/><path d="M12 12.5c-.8 2.2.8 3 .1 5"/><path d="M10.3 7.4a2.4 2.4 0 0 1 1.7-.9"/></svg></span><span class="rcat-lbl" data-en="Kids" data-es="Niños">Kids</span></button></div>
     </div>
-    <div class="mmtour-row"><p class="mmtour-row-tt" data-en="&#9654; Walking Tours" data-es="&#9654; Tours guiados a pie">&#9654; Walking Tours</p><div class="mmtour-row-cards"><button class="mmtour-big" style="--tp:#FF4D35" onclick="startTour('havana')"><span class="mmtour-big-bg" style="background-image:linear-gradient(180deg,rgba(8,15,30,.15),rgba(8,15,30,.85)),url('fotos/m/mm-little-havana-mural-letras.jpg.webp')"></span><span class="mmtour-big-tx"><em data-en="WALKING TOUR" data-es="TOUR A PIE">WALKING TOUR</em><b>Little Havana</b><i data-en="7 stops · ~2 h" data-es="7 paradas · ~2 h">7 stops · ~2 h</i></span><span class="mmtour-big-go">&#9654;</span></button><button class="mmtour-big" style="--tp:#00C9B1" onclick="startTour('wynwood')"><span class="mmtour-big-bg" style="background-image:linear-gradient(180deg,rgba(8,15,30,.15),rgba(8,15,30,.85)),url('fotos/m/mm-wynwood-mural-robot-completo.jpg.webp')"></span><span class="mmtour-big-tx"><em data-en="WALKING TOUR" data-es="TOUR A PIE">WALKING TOUR</em><b>Wynwood Street Art</b><i data-en="6 stops · ~1.5 h" data-es="6 paradas · ~1.5 h">6 stops · ~1.5 h</i></span><span class="mmtour-big-go">&#9654;</span></button><button class="mmtour-big" style="--tp:#FFD166" onclick="startTour('sobe')"><span class="mmtour-big-bg" style="background-image:linear-gradient(180deg,rgba(8,15,30,.15),rgba(8,15,30,.85)),url('fotos/m/mm-mb-calle-03.jpg.webp')"></span><span class="mmtour-big-tx"><em data-en="WALKING TOUR" data-es="TOUR A PIE">WALKING TOUR</em><b>South Beach & Art Deco</b><i data-en="6 stops · ~2 h" data-es="6 paradas · ~2 h">6 stops · ~2 h</i></span><span class="mmtour-big-go">&#9654;</span></button></div></div><div id="miami-map" style="height:520px;border-radius:20px;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.12);"></div>
+    <div class="mmtour-row"><p class="mmtour-row-tt" data-en="Walking tours" data-es="Tours guiados a pie">Walking tours</p><div class="mmtour-row-cards"><button class="mmtour-big" style="--tp:#FF4D35" onclick="startTour('havana')"><span class="mmtour-big-bg" style="background-image:linear-gradient(180deg,rgba(8,15,30,.15),rgba(8,15,30,.85)),url('fotos/m/mm-little-havana-mural-letras.jpg.webp')"></span><span class="mmtour-big-tx"><em data-en="WALKING TOUR" data-es="TOUR A PIE">WALKING TOUR</em><b>Little Havana</b><i data-en="7 stops · ~2 h" data-es="7 paradas · ~2 h">7 stops · ~2 h</i></span><span class="mmtour-big-go">&#9654;</span></button><button class="mmtour-big" style="--tp:#00C9B1" onclick="startTour('wynwood')"><span class="mmtour-big-bg" style="background-image:linear-gradient(180deg,rgba(8,15,30,.15),rgba(8,15,30,.85)),url('fotos/m/mm-wynwood-mural-robot-completo.jpg.webp')"></span><span class="mmtour-big-tx"><em data-en="WALKING TOUR" data-es="TOUR A PIE">WALKING TOUR</em><b>Wynwood Street Art</b><i data-en="6 stops · ~1.5 h" data-es="6 paradas · ~1.5 h">6 stops · ~1.5 h</i></span><span class="mmtour-big-go">&#9654;</span></button><button class="mmtour-big" style="--tp:#FFD166" onclick="startTour('sobe')"><span class="mmtour-big-bg" style="background-image:linear-gradient(180deg,rgba(8,15,30,.15),rgba(8,15,30,.85)),url('fotos/m/mm-mb-calle-03.jpg.webp')"></span><span class="mmtour-big-tx"><em data-en="WALKING TOUR" data-es="TOUR A PIE">WALKING TOUR</em><b>South Beach & Art Deco</b><i data-en="6 stops · ~2 h" data-es="6 paradas · ~2 h">6 stops · ~2 h</i></span><span class="mmtour-big-go">&#9654;</span></button></div></div><div id="miami-map" style="height:520px;border-radius:22px;overflow:hidden;border:1px solid rgba(201,150,46,.5);box-shadow:0 26px 54px -30px rgba(14,27,48,.5),0 2px 0 rgba(255,255,255,.6) inset;"></div>
   </div>
 </section>
 
@@ -4366,9 +4388,9 @@ html body .twx-pill{font-size:.78rem!important}
   <div class="mmsub-inner">
     <div class="mmsub-glow"></div>
     <div class="mmsub-tx">
-      <span class="mmsub-eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:13px;height:13px"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5v-11z"/><path d="m5 7 7 5.5L19 7"/></svg><span data-en="Join the Magic" data-es="Únete a la Magia">Join the Magic</span></span>
-      <h3 class="mmsub-tt" data-en="Get the best of Miami and the Keys, first" data-es="Recibe lo mejor de Miami y los Cayos, primero">Get the best of Miami and the Keys, first</h3>
-      <p class="mmsub-sb" data-en="New events, hidden gems &amp; insider tours — straight to your inbox. No spam, just Miami and the Keys." data-es="Nuevos eventos, joyas escondidas y tours insider — directo a tu correo. Sin spam, solo Miami y los Cayos.">New events, hidden gems &amp; insider tours — straight to your inbox. No spam, just Miami and the Keys.</p>
+      <span class="mmsub-eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:13px;height:13px"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5v-11z"/><path d="m5 7 7 5.5L19 7"/></svg><span data-en="Free newsletter" data-es="Boletín gratis">Free newsletter</span></span>
+      <h3 class="mmsub-tt" data-en="What moves Miami and the Keys, in your inbox" data-es="Lo que mueve a Miami y los Cayos, en tu correo">What moves Miami and the Keys, in your inbox</h3>
+      <p class="mmsub-sb" data-en="Events, new places and news. No spam." data-es="Eventos, lugares nuevos y noticias. Sin spam.">Events, new places and news. No spam.</p>
     </div>
     <div class="mmsub-form" id="mmsubForm">
       <div class="mmsub-field">
@@ -12276,6 +12298,27 @@ function bizCard(b,ES){
     +hint
     +'</span><span class="bzb-go">'+go+'</span></div>';
 }
+/* dic 2026 · Negocios en mosaico (como el bloque de Instagram): una tarjeta larga para el
+   destacado y cuadrados para los demás. La tarjeta larga es de quien lleve 'destacado': true
+   en el directorio; mientras nadie lo lleve, es YY Entertainment. */
+function bizTile(b,ES,wide){
+  var m=MM_BIZ_META[b.cat]||MM_BIZ_META.business;
+  var tx=function(k){ return ES?(b[k+'_es']||b[k]||''):(b[k]||''); };
+  var md=function(u){ return (typeof mmMedia==='function')?mmMedia(u):u; };
+  var tap=' role="button" tabindex="0" onclick="mmBizOpen(\''+b.id+'\')" onkeydown="if(event.key===\'Enter\')mmBizOpen(\''+b.id+'\')"';
+  var props=mmBizProps(b.id), hint='';
+  if(props.length){
+    var rent=props.every(function(p){ return /renta|rent/i.test((p.type_es||'')+' '+(p.type||'')); });
+    hint='<span class="bzt-hint">'+(props.length===1 ? (ES?(rent?'1 propiedad en renta':'1 propiedad'):(rent?'1 home for rent':'1 property'))
+        : (ES?props.length+(rent?' propiedades en renta':' propiedades'):props.length+(rent?' homes for rent':' properties')))+'</span>';
+  }
+  var art = b.photo ? '<span class="bzt-ph" style="background-image:url(\''+md(b.photo)+'\')"></span>'
+          : b.logo  ? '<span class="bzt-lg" style="--lg:url(\''+(b.logo_dark||b.logo)+'\')"></span>'
+          : '<span class="bzt-ic">'+bizIco(b.cat)+'</span>';
+  return '<div class="bzt'+(wide?' bzt-w':'')+(b.photo?' bzt-photo':'')+'"'+tap+'>'+art
+    +'<span class="bzt-tx"><span class="bzt-tag">'+tx('type')+'</span><b class="bzt-name">'+tx('name')+'</b>'
+    +(wide?'<i class="bzt-desc">'+tx('desc')+'</i>':'')+hint+'</span></div>';
+}
 function renderBiz(){
   if(!MM_DIR) return '';
   var ES=(typeof lang!=='undefined'&&lang==='es');
@@ -12287,7 +12330,13 @@ function renderBiz(){
     +'<div class="sec-hd"><div class="sec-tt"><small><span class="eyebrow-dot-mini"></span>'
     +(ES?'Negocios y profesionales':'Business & professionals')+'</small>'
     +(ES?'Negocios de Miami y los Cayos':'Miami & Keys business')+'</div></div>'
-    +'<div class="bz-grid">'+vis.map(function(b){ return bizCard(b,ES); }).join('')+'</div>';
+    +(function(){
+      var pros=vis.filter(function(b){ return !b.cover; }), casas=vis.filter(function(b){ return b.cover; });
+      var w=pros.filter(function(b){ return b.destacado; })[0]||pros.filter(function(b){ return b.id==='yy1'; })[0]||pros[0];
+      var rest=pros.filter(function(b){ return b!==w; });
+      return '<div class="bzt-grid">'+(w?bizTile(w,ES,true):'')+rest.map(function(b){ return bizTile(b,ES,false); }).join('')+'</div>'
+        +(casas.length?'<div class="bz-grid" style="margin-top:10px">'+casas.map(function(b){ return bizCard(b,ES); }).join('')+'</div>':'');
+    })();
   out+='<div class="biz-note">'+(ES
     ?'\u00bfTienes un negocio en Miami? <a href="https://www.miamimagicdirectory.com" rel="noopener" onclick="openInAppSheet(this.href,this.textContent);return false;">Aparece aqu\u00ed \u2192</a>'
     :'Run a Miami business? <a href="https://www.miamimagicdirectory.com" rel="noopener" onclick="openInAppSheet(this.href,this.textContent);return false;">Get listed here \u2192</a>')
