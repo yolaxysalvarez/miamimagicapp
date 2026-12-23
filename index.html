@@ -233,6 +233,8 @@ button,a{cursor:pointer;}
 .sec-tt small::before{content:'';width:34px;height:3px;border-radius:0;background:var(--teal);flex-shrink:0;}
 /* dic 2026: sin la línea verde sobre cada título; el título de la sección basta y los bloques quedan más juntos */
 .sec-tt small{display:none!important}
+/* dic 2026: Miami en el Tiempo e Insiders salen del Home (la historia vive en News) */
+#pastTop,#insTop,#sec-mtt,#sec-insiders{display:none!important}
 .sec-tt .sec-inf{display:inline-block;margin-left:12px;padding-left:12px;border-left:1.5px solid #C9962E;font:500 .92rem/1.15 'DM Sans',sans-serif;letter-spacing:.01em;color:rgba(14,27,48,.66);vertical-align:.14em;white-space:nowrap}
 .sec-tt .sec-inf b{font-weight:800;color:#C4331C}
 @media(max-width:400px){.sec-tt .sec-inf{font-size:.86rem;margin-left:9px;padding-left:9px}}
@@ -3757,7 +3759,7 @@ body{padding-bottom:0;}
         <div class="hm-ico-wrap c-coral"><svg class="hm-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:.17s"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><circle cx="12" cy="16" r="1.5" fill="currentColor"/></svg></div>
         <span data-en="Events" data-es="Eventos">Eventos</span> <span class="hm-link-badge hm-badge-coral" style="animation-delay:.38s">10</span>
       </a>
-      <a href="#" onclick="toggleHM();var el=document.getElementById('sec-insiders');if(el){el.scrollIntoView({behavior:'smooth'});setTimeout(function(){if(!document.getElementById('miPanel').classList.contains('open'))miToggle();},400);}return false;" class="hm-link" style="background:linear-gradient(135deg,rgba(220,80,60,.12),rgba(220,80,60,.05));border-left:3px solid var(--coral);">
+      <a href="#" onclick="toggleHM();var el=document.getElementById('sec-insiders');if(el){el.scrollIntoView({behavior:'smooth'});setTimeout(function(){if(!document.getElementById('miPanel').classList.contains('open'))miToggle();},400);}return false;" class="hm-link" style="display:none!important;background:linear-gradient(135deg,rgba(220,80,60,.12),rgba(220,80,60,.05));border-left:3px solid var(--coral);">
         <div class="hm-ico-wrap"><svg class="hm-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="animation-delay:.20s"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
         Miami Insiders <span class="hm-link-badge" style="background:linear-gradient(135deg,#f5a623,#f7c948);color:#7a4d00;animation-delay:.20s;"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none" style="width:10px;height:10px;vertical-align:-1px"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
       </a>
@@ -3852,7 +3854,7 @@ body{padding-bottom:0;}
         <div class="hm-ico-wrap c-teal"><svg class="hm-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/><path d="M16 3.5c1.5.5 2.5 2 2.5 3.5s-1 3-2.5 3.5"/></svg></div>
         <span id="hm-lbl-localspot">Ask a Local</span> <span class="hm-link-badge hm-badge-teal">AI</span>
       </a>
-      <a href="#" onclick="toggleHM();var el=document.getElementById('sec-mtt');if(el){el.scrollIntoView({behavior:'smooth'});setTimeout(function(){if(!document.getElementById('mttPanel').classList.contains('open'))mttToggle();},400);}return false;" class="hm-link" >
+      <a href="#" onclick="toggleHM();var el=document.getElementById('sec-mtt');if(el){el.scrollIntoView({behavior:'smooth'});setTimeout(function(){if(!document.getElementById('mttPanel').classList.contains('open'))mttToggle();},400);}return false;" class="hm-link" style="display:none!important">
         <div class="hm-ico-wrap"><svg class="hm-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 3.5"/><path d="M7.5 4.5l-2-2M16.5 4.5l2-2"/></svg></div>
         Time Machine
       </a>
