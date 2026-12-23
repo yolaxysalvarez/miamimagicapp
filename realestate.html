@@ -55,6 +55,8 @@ h1 em{font-style:italic;font-weight:700;color:var(--gold)}
 .st .n{font-size:12px;color:var(--teal);font-weight:700;margin-top:6px}
 .src{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:10px 2px;font-size:13.5px;color:var(--mut);text-decoration:none;border-bottom:1px solid var(--line)}
 .src>span:last-child{color:var(--coral);font-weight:700}
+.stats.ky .st .v{color:#12724E}.stats.ky .st{border-top:3px solid #1F9468}
+.h2.ky b{color:#12724E}
 .stats.four{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(min-width:720px){.stats.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .list{display:flex;flex-direction:column;gap:16px}
@@ -144,6 +146,13 @@ function render(){
     h+='<div class="h2"><b>'+T('EL MERCADO EN CIFRAS','THE MARKET IN NUMBERS')+'</b><span>'+esc(F(D,'cifras_mes'))+'</span></div><div class="stats'+(D.cifras.length===4?' four':'')+'">'
       +D.cifras.map(function(c){return '<div class="st"><div class="v">'+esc(c.v)+'</div><div class="l">'+esc(F(c,'l'))+'</div>'+(c.n?'<div class="n">'+esc(F(c,'n'))+'</div>':'')+'</div>'}).join('')+'</div>';
     if(D.cifras_url) h+='<a class="src" href="'+esc(D.cifras_url)+'" rel="noopener"><span>'+T('Fuente','Source')+' · '+esc(D.cifras_fuente||host(D.cifras_url))+'</span><span>↗</span></a>';
+  }
+  /* Los Cayos a la par: bloque propio, en verde, con su fuente */
+  var K=D.cayos;
+  if(K&&K.cifras&&K.cifras.length){
+    h+='<div class="h2 ky"><b>'+T('LOS CAYOS EN CIFRAS','THE KEYS IN NUMBERS')+'</b><span>'+esc(F(K,'mes'))+'</span></div><div class="stats ky">'
+      +K.cifras.map(function(c){return '<div class="st"><div class="v">'+esc(c.v)+'</div><div class="l">'+esc(F(c,'l'))+'</div>'+(c.n?'<div class="n">'+esc(F(c,'n'))+'</div>':'')+'</div>'}).join('')+'</div>';
+    if(K.url) h+='<a class="src" href="'+esc(K.url)+'" rel="noopener"><span>'+T('Fuente','Source')+' · '+esc(K.fuente||host(K.url))+'</span><span>↗</span></a>';
   }
   var CC=casa();
   if(CC.length){

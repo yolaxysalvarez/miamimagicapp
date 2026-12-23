@@ -1,5 +1,5 @@
 {
-  "_como_usar": "Se actualiza cada lunes. realestate.html lee este archivo. Cada noticia lleva su fuente (url). Las cifras del mercado llevan el mes y la fuente, y el mes empieza con el condado (\"Miami-Dade · \") y termina en \"· último dato publicado\" / \"· latest data published\". No escribas opiniones sobre temas políticos: solo qué es, qué cambia y qué dice cada lado. Desde el 22 dic 2026 la página muestra las notas de Casa & Coast tomadas de noticias.json (tema casa): las de 'noticias' aquí solo salen de respaldo si News no carga, así que no hace falta escribirlas. La hipoteca semanal de Freddie Mac va como cuarta cifra en 'cifras', con su fuente y fecha en 'n'.",
+  "_como_usar": "Se actualiza cada lunes. realestate.html lee este archivo. Cada noticia lleva su fuente (url). Las cifras del mercado llevan el mes y la fuente, y el mes empieza con el condado (\"Miami-Dade · \") y termina en \"· último dato publicado\" / \"· latest data published\". No escribas opiniones sobre temas políticos: solo qué es, qué cambia y qué dice cada lado. Desde el 22 dic 2026 la página muestra las notas de Casa & Coast tomadas de noticias.json (tema casa): las de 'noticias' aquí solo salen de respaldo si News no carga, así que no hace falta escribirlas. La hipoteca semanal de Freddie Mac va como cuarta cifra en 'cifras', con su fuente y fecha en 'n'. 'cayos' es el bloque de Los Cayos (condado de Monroe): los datos salen de la página de Redfin del condado, que suma todos los tipos de vivienda y da el precio como mediana de tres meses; se actualiza a mano con una captura verificada, y si no hay dato nuevo se deja el mes que tenga.",
   "updated": "2026-12-21",
   "semana": "2026-12-21",
   "semana_fin": "2026-12-27",
@@ -100,5 +100,34 @@
     "telefono": "+17866094023",
     "telefono_txt": "786-609-4023",
     "ig": "alvarez_castelao"
+  },
+  "cayos": {
+    "mes": "Monroe County · three months through November 2026",
+    "mes_es": "Condado de Monroe · trimestre a noviembre de 2026",
+    "fuente": "Redfin",
+    "url": "https://www.redfin.com/county/480/FL/Monroe-County/housing-market",
+    "cifras": [
+      {
+        "v": "$1.2M",
+        "l": "median sale price, all home types",
+        "l_es": "precio mediano de venta, todas las viviendas",
+        "n": "+16.1% vs 2025",
+        "n_es": "+16.1% vs 2025"
+      },
+      {
+        "v": "114",
+        "l": "homes sold in November",
+        "l_es": "viviendas vendidas en noviembre",
+        "n": "109 a year earlier",
+        "n_es": "109 un año antes"
+      },
+      {
+        "v": "129",
+        "l": "median days on the market",
+        "l_es": "días en el mercado, mediana",
+        "n": "131 a year earlier",
+        "n_es": "131 un año antes"
+      }
+    ]
   }
 }
