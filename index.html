@@ -235,7 +235,8 @@ button,a{cursor:pointer;}
 .sec-tt small{display:none!important}
 .sec-tt .sec-inf{display:inline-block;margin-left:12px;padding-left:12px;border-left:1.5px solid #C9962E;font:500 .92rem/1.15 'DM Sans',sans-serif;letter-spacing:.01em;color:rgba(14,27,48,.66);vertical-align:.14em;white-space:nowrap}
 .sec-tt .sec-inf b{font-weight:800;color:#C4331C}
-.sec-tt .sec-inf{display:none}/* vista previa pendiente de aprobación */
+@media(max-width:400px){.sec-tt .sec-inf{font-size:.86rem;margin-left:9px;padding-left:9px}}
+@media(max-width:375px){.sec-tt .sec-inf{font-size:.8rem;margin-left:7px;padding-left:7px}}
 .sec-hd{padding-left:28px}
 #sec-weekrow .wkr-row{padding-left:28px!important;scroll-padding-left:28px}
 @media(max-width:900px){.sec-hd{padding-left:16px}#sec-weekrow .wkr-row{padding-left:16px!important;scroll-padding-left:16px}}
@@ -7575,16 +7576,18 @@ function mmSecInfo(key){
     var n=function(v,es,en){ return v>0?'<b>'+v+'</b> '+(ES?es:en):''; };
     var c=function(k){ try{ return (D[k]||[]).length; }catch(e){ return 0; } };
     var t='';
-    if(key==='rest')   t=n(c('restaurants'),'lugares','places');
-    if(key==='beach')  t=n(c('beaches'),'lugares','places');
-    if(key==='hotels') t=n(c('hotels'),'lugares','places');
-    if(key==='night')  t=n(c('nightlife'),'lugares','places');
-    if(key==='cine')   t=n((typeof MM_CINE!=='undefined'&&MM_CINE?MM_CINE.length:0),'salas','theaters');
-    if(key==='keys')   t=n((typeof kyItems==='function'&&typeof kyActive==='function')?kyItems().filter(kyActive).length:0,'lugares','places');
-    if(key==='events') t=n((window.annualEvents||[]).length,'en el año','a year');
-    if(key==='water')  t=ES?'pesca, kayak y paseos':'fishing, kayaks and cruises';
-    if(key==='esc')    t=ES?'y escapadas a Bimini':'and getaways to Bimini';
-    if(key==='lux')    t=ES?'yates, helicóptero y spa':'yachts, helicopter and spa';
+    /* frases fijas (ella las prefirió a los números): si cambia el contenido de una sección, se revisa su frase */
+    var M={rest:['de la ventanita al omakase','ventanita to omakase'],
+           beach:['de South Beach a Key Biscayne','South Beach to Key Biscayne'],
+           keys:['de Key Largo a Key West','Key Largo to Key West'],
+           hotels:['Art Deco, resorts y clásicos','Art Deco, resorts and classics'],
+           water:['pesca, kayak y paseos','fishing, kayaks and cruises'],
+           esc:['y escapadas a Bimini','and getaways to Bimini'],
+           cine:['salas, azotea y autocine','theaters, rooftop and drive-in'],
+           night:['salsa, azoteas y clubes','salsa, rooftops and clubs'],
+           lux:['yates, helicóptero y spa','yachts, helicopter and spa'],
+           events:['festivales y deporte','festivals and sports']};
+    if(M[key]) t=M[key][ES?0:1];
     return t?'<span class="sec-inf">'+t+'</span>':'';
   }catch(e){ return ''; }
 }
