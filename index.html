@@ -2673,7 +2673,7 @@ body.hm-open .mm-fsearch{opacity:0;pointer-events:none;}
 .hero-greet .hg-date .hg-lbl i{font-style:normal;color:#fff;opacity:.92;}
 .hero-greet .hg-date .hg-go{width:14px;height:14px;color:#FFD166;opacity:.9;margin-left:2px;}
 .hero-greet .hg-date .hg-id{display:flex;flex-direction:column;align-items:center;gap:6px;white-space:normal;text-align:center;}
-.hero-greet .hg-date .hg-id b{font:italic 400 clamp(2rem,9vw,2.5rem)/1 'Playfair Display',serif;letter-spacing:-.01em;color:#FFD166;text-shadow:0 2px 14px rgba(0,0,0,.45);}
+.hero-greet .hg-date .hg-id b{font:900 clamp(2.15rem,9.8vw,2.75rem)/1 'Playfair Display',serif;font-style:normal;text-transform:none;letter-spacing:-.005em;color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.5);}
 .hero-greet .hg-date .hg-id i{font:600 clamp(.82rem,3.6vw,.95rem)/1.3 'DM Sans',sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.5);}
 /* palma sola, centrada, encima de Fly Over Miami */
 .hero-body .hero-palm.hero-palm-top{display:block;margin:-62px auto 24px!important;width:30px!important;height:45px!important;position:relative;z-index:2;animation:up .8s .1s both;
@@ -8168,6 +8168,37 @@ function mmPromoStart(){
   if(_mmPromoTimer){ clearInterval(_mmPromoTimer); _mmPromoTimer=null; }
   mmPromoPaint();
 }
+
+/* dic 2026 · Esta semana en el Home: una fila corta con lo próximo de la Agenda.
+   El listado completo vive en News; cada tarjeta abre la Agenda. */
+function renderWeekRow(){
+  try{
+    var ES=(typeof lang!=='undefined'&&lang==='es'), L=(window._mmWeekList||[]).filter(function(e){return e&&e.d&&(e.name||e.name_es)});
+    if(!L.length) return '<section class="sec fade" id="sec-weekrow" style="display:none"></section>';
+    var t=new Date(), z=function(x){return (x<10?'0':'')+x}, hoy=t.getFullYear()+'-'+z(t.getMonth()+1)+'-'+z(t.getDate());
+    var byD=function(a,b){return String(a.d).localeCompare(String(b.d))};
+    var up=L.filter(function(e){return !e.d2&&e.d>=hoy}).sort(byD);
+    if(up.length<4) up=up.concat(L.filter(function(e){return e.d2&&e.d2>=hoy&&up.indexOf(e)<0}).sort(byD));
+    var seen={}; up=up.filter(function(e){var k=(e.name||'')+e.d; if(seen[k]) return false; seen[k]=1; return true;}).slice(0,6);
+    if(!up.length) return '<section class="sec fade" id="sec-weekrow" style="display:none"></section>';
+    var DW=ES?['DOM','LUN','MAR','MIÉ','JUE','VIE','SÁB']:['SUN','MON','TUE','WED','THU','FRI','SAT'];
+    var h=function(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+    var cards=up.map(function(e){
+      var p=String(e.d).split('-'), dt=new Date(+p[0],+p[1]-1,+p[2]), ky=(e.scope==='keys');
+      var tp=String((ES?(e.type_es||e.type):e.type)||'').split('·')[0].trim();
+      var vn=String((ES?(e.venue_es||e.venue):e.venue)||'').split('·')[0].trim();
+      return '<button type="button" class="wkr-c" onclick="try{mmTrack(\'week_row\',\''+h(String(e.id||'')).replace(/[^a-z0-9_-]/gi,'')+'\')}catch(x){};mmNewsGo(\'agenda\')">'
+        +'<span class="wkr-d"><i>'+DW[dt.getDay()]+'</i><b>'+dt.getDate()+'</b></span>'
+        +'<span class="wkr-t"><em class="'+(ky?'ky':'')+'">'+(ky?(ES?'LOS CAYOS':'THE KEYS'):'MIAMI')+(tp?' · '+h(tp):'')+'</em><strong>'+h(ES?(e.name_es||e.name):e.name)+'</strong>'+(vn?'<small>'+h(vn)+'</small>':'')+'</span></button>';
+    }).join('');
+    var n=window._mmWeekCount||L.length;
+    return '<section class="sec fade" id="sec-weekrow">'
+      +'<div class="sec-hd"><div class="sec-tt"><small><span class="eyebrow-dot-mini"></span>'+(ES?'Esta semana':'This week')+'</small>'+(ES?'Qué hacer en Miami y los Cayos':'What to do in Miami and the Keys')+'</div></div>'
+      +'<div class="wkr-row">'+cards+'</div>'
+      +'<div class="ver-todos-wrap"><button class="ver-todos-btn" onclick="mmNewsGo(\'agenda\')">'+(ES?'Ver la Agenda':'See the calendar')+' ('+n+') →</button></div>'
+      +'</section>';
+  }catch(e){ return ''; }
+}
 function renderRest(){
   const t=T();
   const filt=D.restaurants;
@@ -9039,6 +9070,7 @@ function renderJune(MODE){
 
   // ── barra maestra estilo acordeón premium (como las otras secciones) ──
   var heroBg = 'fotos/mm-week-brickell.jpg';   /* AdobeStock 259445495 */
+  window._mmWeekList = list;
   window._mmWeekCount = list.length;   /* v1.4: la portada lo muestra junto a la palma */
   try{ setTimeout(function(){ if(typeof mmHeroTop==='function') mmHeroTop(); },0); }catch(e){}
   var eyebrow = ES ? 'Miami · Los Cayos' : 'Miami · The Keys';  /* v1.8: dice dónde, no qué; el conteo vive en la línea de fechas */
@@ -13082,7 +13114,7 @@ function build(){
     })();
   }
   try{ renderAirports(); }catch(e){}   /* prepara las tarjetas de Antes de Volar; los aeropuertos ahora van dentro de Transporte */
-  document.getElementById('app').innerHTML=renderRest()+renderBeach()+(typeof renderKeys==='function'?renderKeys():'')+renderHotels()+renderWater()+renderEsc()+renderCine()+renderNight()+renderLux()+renderEvents()+renderTransport()+renderBeforeFly()+renderExploreGrid()
+  document.getElementById('app').innerHTML=renderWeekRow()+renderRest()+renderBeach()+(typeof renderKeys==='function'?renderKeys():'')+renderHotels()+renderWater()+renderEsc()+renderCine()+renderNight()+renderLux()+renderEvents()+renderTransport()+renderBeforeFly()+renderExploreGrid()
     +'<div id="moreWrap"></div>';
   /* Velocidad: las fotos de fondo de todas las secciones pasan al motor perezoso en este mismo instante,
      antes de que el navegador calcule el diseño; si no, las pedía todas al abrir. */
@@ -13851,6 +13883,8 @@ if(document.fonts&&document.fonts.ready){ document.fonts.ready.then(function(){ 
     var _cams="go('sec-livecams');setTimeout(function(){var p=document.getElementById('mmcamPanel');if(p&&!p.classList.contains('open'))mmcamSection();},600);";
     var items=[
       {k:'week',  name:_mE?'Agenda':'What\u2019s On',            photo:'fotos/mm-mb-fillmore-letrero.jpg', onclick:"mmNewsGo('agenda');",  icoK:'events'},
+      {k:'hamaca',name:_mE?'Hamaca Mood':'Hammock Mood',       photo:'fotos/mm-larry-penny-camino-atardecer.jpg', onclick:"mmNewsGo('hamaca');", icoK:'sun'},
+      {k:'muelle',name:_mE?'El Muelle':'The Dock',              photo:'fotos/mm-dk-marina-pilotes.jpg',   onclick:"mmNewsGo('muelle');", icoK:'beach'},
       {k:'re',    name:'Casa & Coast',                         photo:'fotos/mm-week-brickell.jpg',       onclick:"mmNewsGo('casa');", icoK:'home'},
       {k:'keys',  name:_mE?'Los Cayos':'The Keys',             photo:'fotos/mm-keys-tiki-atardecer.jpg', onclick:"go('sec-keys');", icoK:'sun'},
       {k:'cams',  name:_mE?'Cámaras en vivo':'Live cams',      photo:'fotos/mm-mb-salvavidas-17st.jpg',  onclick:_cams,  icoK:'cam'},
@@ -13912,6 +13946,18 @@ if(document.fonts&&document.fonts.ready){ document.fonts.ready.then(function(){ 
       window._hpLoop=true; window._hpPos=0; window._hpPaused=false;
       track.addEventListener('mouseenter',function(){window._hpPaused=true;});
       track.addEventListener('mouseleave',function(){window._hpPaused=false;});
+      /* dic 2026: la tira también se mueve con el dedo. Al soltar, sigue sola a los pocos segundos.
+         Arrastrar no abre la tarjeta; tocar sin arrastrar, sí. */
+      (function(){
+        var sx=0,sp=0,drag=false,moved=false,resume=null;
+        function wrap(v){var T=window._hpTotal||1;v%=T;if(v<0)v+=T;return v;}
+        try{track.style.touchAction='pan-y';}catch(e){}
+        track.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'&&e.button!==0)return;drag=true;moved=false;sx=e.clientX;sp=window._hpPos||0;window._hpPaused=true;clearTimeout(resume);});
+        track.addEventListener('pointermove',function(e){if(!drag)return;var dx=e.clientX-sx;if(!moved&&Math.abs(dx)<8)return;moved=true;window._hpPos=wrap(sp-dx);track.style.transform='translateX(-'+window._hpPos+'px)';});
+        function end(){if(!drag)return;drag=false;clearTimeout(resume);resume=setTimeout(function(){window._hpPaused=false;},2600);}
+        track.addEventListener('pointerup',end);track.addEventListener('pointercancel',end);
+        track.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false;}},true);
+      })();
       (function tick(){
         var t=document.getElementById('hpTrack');
         if(t&&!window._hpPaused){
@@ -13948,6 +13994,8 @@ function mmHpFig(k){
     if(k==='keys')  out=n((typeof kyItems==='function'&&typeof kyActive==='function')?kyItems().filter(kyActive).length:0,'fichas','picks');
     if(k==='cams')  out='<i class="hp-live"></i>'+(ES?'EN VIVO':'LIVE');
     if(k==='news')  out='<i class="hp-live"></i>'+(ES?'HOY':'TODAY');
+    if(k==='hamaca')out=n((window.mmNewsAll||[]).filter(function(x){return x.hamaca}).length,'notas','stories');
+    if(k==='muelle')out=n((window.mmNewsAll||[]).filter(function(x){return x.muelle}).length,'notas','stories');
     if(k==='rest')  out=n((D.restaurants||[]).length,'lugares','places');
     if(k==='beach') out=n((D.beaches||[]).length,'playas','beaches');
     if(k==='night') out=n((D.nightlife||[]).length,'lugares','places');
@@ -22610,7 +22658,21 @@ function kyRenderSimilar(obj){
 <!-- ══ v2.0 · Home: Portada → puerta a News → Cómo moverse ══ -->
 <style id="mm20-css">
 #heroTicker,#sec-june,#juneTop,#sec-month,#sec-savedate,#sec-news,#sec-cc{display:none!important}
-#mmDoor{margin:0;padding:18px 16px 16px;background:linear-gradient(180deg,#FDF8F1 0%,#F7ECDD 100%);border-top:1px solid rgba(201,150,46,.38);border-bottom:1px solid rgba(201,150,46,.38);position:relative}
+/* dic 2026: la entrada a News es la tira de tarjetas de la portada; aquí queda solo la guía gratuita */
+#mmDoor .dr-top,#mmDoor .dr-stage,#mmDoor .dr-ix{display:none!important}
+#mmDoor .dr-guia2{margin-top:0!important;padding:4px!important}
+#sec-weekrow .wkr-row{display:flex;gap:12px;overflow-x:auto;padding:4px 22px 12px;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#sec-weekrow .wkr-row::-webkit-scrollbar{display:none}
+#sec-weekrow .wkr-c{appearance:none;flex:0 0 78%;max-width:310px;display:flex;align-items:center;gap:14px;text-align:left;background:#FFFDF8;border:1px solid rgba(14,27,48,.16);border-radius:18px;padding:14px 16px;cursor:pointer;scroll-snap-align:start;box-shadow:0 6px 18px rgba(14,27,48,.06);color:#0E1B30}
+#sec-weekrow .wkr-d{flex:0 0 54px;display:flex;flex-direction:column;align-items:center;gap:4px;padding-right:14px;border-right:1px solid rgba(14,27,48,.18)}
+#sec-weekrow .wkr-d i{font:400 .92rem/1 'Bebas Neue',sans-serif;font-style:normal;letter-spacing:.18em;color:#C93A25}
+#sec-weekrow .wkr-d b{font:900 1.95rem/1 'Playfair Display',serif;color:#0E1B30}
+#sec-weekrow .wkr-t{min-width:0;display:flex;flex-direction:column;gap:3px}
+#sec-weekrow .wkr-t em{font:400 .9rem/1.15 'Bebas Neue',sans-serif;font-style:normal;letter-spacing:.16em;color:#0B7C74;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#sec-weekrow .wkr-t em.ky{color:#1E7A46}
+#sec-weekrow .wkr-t strong{font:700 1.08rem/1.22 'Playfair Display',serif;color:#0B1526;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#sec-weekrow .wkr-t small{font:500 .86rem/1.3 'DM Sans',sans-serif;color:rgba(14,27,48,.68);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#mmDoor{margin:0;padding:8px 16px 8px;background:linear-gradient(180deg,#FDF8F1 0%,#F7ECDD 100%);border-top:1px solid rgba(201,150,46,.38);border-bottom:1px solid rgba(201,150,46,.38);position:relative}
 #mmDoor a,#mmDoor button{text-decoration:none!important;-webkit-tap-highlight-color:transparent}
 #mmDoor .dr-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
 #mmDoor .dr-brand{font:700 1.02rem 'Playfair Display',serif;color:#0E1B30;display:flex;align-items:center;gap:8px;letter-spacing:.005em}
