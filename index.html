@@ -790,7 +790,7 @@ html{font-size:17px;}
 /* Miami en Fotos polish */
 .ugc-grid{gap:6px!important;padding:0 16px 22px!important;}
 .ugc-cell{border-radius:14px!important;}
-.ugc-cell:first-child{grid-column:span 2;aspect-ratio:2/1;}
+.ugc-cell{aspect-ratio:4/5!important;display:block;}
 .ugc-cell img{transition:transform .35s;}
 .ugc-cell:active img{transform:scale(1.06);}
 .ugc-handle{font-size:.72rem!important;bottom:8px!important;left:10px!important;text-shadow:0 1px 6px rgba(0,0,0,.6);}
@@ -6568,25 +6568,23 @@ function mmPlayDrone(media){
 
 function renderUGC(){
   var L=typeof lang!=='undefined'?lang:'en';
+  var ES=L==='es';
   var photos=[
-    {url:'foto-south-beach-torre.jpg',handle:'@miamimagicapp'},
-    {url:'foto-palmas-doradas.jpg',handle:'@miamimagicapp'},
-    {url:'foto-ocean-drive-noche.jpg',handle:'@miamimagicapp'},
-    {url:'foto-atardecer-tropical.jpg',handle:'@miamimagicapp'},
-    {url:'foto-palmas-turquesa.jpg',handle:'@miamimagicapp'},
+    {url:'fotos/ig-larry-penny.jpg',post:'https://www.instagram.com/p/Df22L3PJXNG/',es:'Larry and Penny Thompson Park al atardecer',en:'Larry and Penny Thompson Park at sunset'},
+    {url:'fotos/ig-key-west-ley-seca.jpg',post:'https://www.instagram.com/p/Dgh6VS5JVlF/',es:'Key West y el fin de la ley seca',en:'Key West and the end of Prohibition'},
+    {url:'fotos/ig-voyager.jpg',post:'https://www.instagram.com/p/Df5YXiZmUOF/',es:'El año que despegó el Voyager nevó en Miami',en:'It snowed in Miami the year Voyager launched'}
   ];
   var grid=photos.map(function(p){
-    return '<div class="ugc-cell">'
-      +'<img src="'+p.url+'" loading="lazy" alt="Miami '+p.handle+'" style="width:100%;height:100%;object-fit:cover;">'
-      +'<div class="ugc-ov"></div>'
-      +'<div class="ugc-handle">'+p.handle+'</div>'
-      +'</div>';
+    var t=ES?p.es:p.en;
+    return '<a class="ugc-cell" href="'+p.post+'" target="_blank" rel="noopener" aria-label="'+t+(ES?' · ver en Instagram':' · view on Instagram')+'">'
+      +'<img src="'+p.url+'" loading="lazy" alt="'+t+'">'
+      +'</a>';
   }).join('');
   var shareText=L==='es'?'Síguenos en Instagram':'Follow us on Instagram';
   var seeMore=L==='es'?'Ver más →':'See more →';
   var title=L==='es'?'En Instagram':'On Instagram';
   var sub=L==='es'?'Instagram':'Instagram';
-  var tagLine=L==='es'?'Fotos de Miami Magic':'Photos by Miami Magic';
+  var tagLine=L==='es'?'Toca una publicación para verla':'Tap a post to open it';
   return '<section class="sec fade" id="sec-ugc">'
     +'<div class="sec-hd"><div class="sec-tt"><small>'+sub+'</small>'+title+'</div>'
     +'<a class="see-all" href="https://www.instagram.com/miamimagicapp/" target="_blank" rel="noopener">'+seeMore+'</a></div>'
