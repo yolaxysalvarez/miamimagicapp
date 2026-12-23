@@ -55,7 +55,16 @@ h1 em{font-style:italic;font-weight:700;color:var(--gold)}
 .st .n{font-size:12px;color:var(--teal);font-weight:700;margin-top:6px}
 .src{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:10px 2px;font-size:13.5px;color:var(--mut);text-decoration:none;border-bottom:1px solid var(--line)}
 .src>span:last-child{color:var(--coral);font-weight:700}
+.stats.four{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:720px){.stats.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .list{display:flex;flex-direction:column;gap:16px}
+.nw.cc{padding:0 0 8px}.nw.cc::before{display:none}
+.nw.cc .ph{display:block;aspect-ratio:16/9;background:#dfe7ea;overflow:hidden}
+.nw.cc .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.nw.cc .bd{padding:18px 20px 0}
+.nw.cc .nt a{color:inherit;text-decoration:none}
+.all{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;margin-top:6px;padding:12px 2px;font-size:15px;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.all>span:last-child{color:var(--coral)}
 .nw{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 20px 8px;box-shadow:0 10px 30px -18px rgba(14,27,48,.35);position:relative;overflow:hidden}
 .nw::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--teal)}
 .tag{font-family:"Bebas Neue",sans-serif;letter-spacing:.16em;font-size:14px;color:var(--teal);text-transform:uppercase}
@@ -114,7 +123,11 @@ var ILINK='<svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-lineca
 var IPHONE='<svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>';
 var IDM='<svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>';
 var ISHR='<svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4M8 8l4-4 4 4"/><path d="M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>';
-var D=null;
+var D=null,NW=null;
+function hoyNY(){try{return new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'})}catch(e){return new Date().toISOString().slice(0,10)}}
+function nurl(n){return (lang==='en'?'/news/':'/noticias/')+encodeURIComponent(n.id)}
+/* las notas de Casa & Coast salen de News: aquí no se escribe ninguna a mano */
+function casa(){var h=hoyNY(),now=Date.now();return (NW||[]).filter(function(n){if(!n||n.tema!=='casa'||!n.id)return false;var t=n.es||n.en;if(!t||!t.titulo)return false;if(n.vence&&n.vence<h)return false;if(n.publicada&&+new Date(n.publicada)>now)return false;return true}).sort(function(x,y){return String(y.publicada||y.fecha||'').localeCompare(String(x.publicada||x.fecha||''))}).slice(0,5)}
 function render(){
   document.documentElement.lang=lang;
   try{document.getElementById('close').setAttribute('aria-label',T('Cerrar','Close'))}catch(e){}
@@ -128,11 +141,20 @@ function render(){
     +'<h1>'+T('Real estate<br><em>esta semana</em>','Real estate<br><em>this week</em>')+'</h1>'
     +'<p class="sub">'+esc(F(D,'intro'))+'</p></section>';
   if(D.cifras&&D.cifras.length){
-    h+='<div class="h2"><b>'+T('EL MERCADO EN CIFRAS','THE MARKET IN NUMBERS')+'</b><span>'+esc(F(D,'cifras_mes'))+'</span></div><div class="stats">'
+    h+='<div class="h2"><b>'+T('EL MERCADO EN CIFRAS','THE MARKET IN NUMBERS')+'</b><span>'+esc(F(D,'cifras_mes'))+'</span></div><div class="stats'+(D.cifras.length===4?' four':'')+'">'
       +D.cifras.map(function(c){return '<div class="st"><div class="v">'+esc(c.v)+'</div><div class="l">'+esc(F(c,'l'))+'</div>'+(c.n?'<div class="n">'+esc(F(c,'n'))+'</div>':'')+'</div>'}).join('')+'</div>';
     if(D.cifras_url) h+='<a class="src" href="'+esc(D.cifras_url)+'" rel="noopener"><span>'+T('Fuente','Source')+' · '+esc(D.cifras_fuente||host(D.cifras_url))+'</span><span>↗</span></a>';
   }
-  if(D.noticias&&D.noticias.length){
+  var CC=casa();
+  if(CC.length){
+    h+='<div class="h2"><b>'+T('CASA &amp; COAST EN NEWS','CASA &amp; COAST IN NEWS')+'</b><span>'+T('Las notas más recientes','The latest stories')+'</span></div><div class="list">'
+      +CC.map(function(n){var t=lang==='es'?(n.es||n.en):(n.en||n.es),u=nurl(n),f=n.foto?String(n.foto):'',src=f?(/^https?:/.test(f)?f:'/fotos/m/'+f+'.webp'):'',full=f?(/^https?:/.test(f)?f:'/fotos/'+f):'';
+        return '<article class="nw cc" id="'+esc(n.id)+'">'+(src?'<a class="ph" href="'+u+'" tabindex="-1" aria-hidden="true"><img src="'+esc(src)+'" alt="" loading="lazy" style="object-position:'+esc(n.foto_pos||'50% 50%')+'" onerror="if(this.dataset.f!==\'1\'){this.dataset.f=\'1\';this.src=\''+esc(full)+'\'}"></a>':'')
+        +'<div class="bd"><div class="tag">'+esc(t.etiqueta||'Casa & Coast')+'</div><h2 class="nt"><a href="'+u+'">'+esc(t.titulo)+'</a></h2><p class="nd">'+gold(t.bajada||'')+'</p>'
+        +'<div class="rows"><a class="row" href="'+u+'"><span class="l">'+ILINK+'<span>'+T('Leer la nota','Read the story')+' · <b class="dom">Miami Magic News</b></span></span><span>→</span></a>'
+        +'<button class="row" type="button" onclick="share(\''+esc(n.id)+'\')"><span class="l">'+ISHR+'<span>'+T('Compartir','Share')+'</span></span><span>↗</span></button></div></div></article>'}).join('')+'</div>'
+      +'<a class="all" href="/noticias?s=casa'+(lang==='en'?'&lang=en':'')+'"><span>'+T('Todo Casa &amp; Coast en News','All of Casa &amp; Coast in News')+'</span><span>→</span></a>';
+  } else if(D.noticias&&D.noticias.length){
     h+='<div class="h2"><b>'+T('LAS NOTICIAS','THE NEWS')+'</b><span>'+D.noticias.length+' '+T('de esta semana','this week')+'</span></div><div class="list">'
       +D.noticias.map(function(n){return '<article class="nw" id="'+esc(n.id)+'"><div class="tag">'+esc(F(n,'tag'))+'</div><h2 class="nt">'+esc(F(n,'title'))+'</h2><p class="nd">'+gold(F(n,'desc'))+'</p>'
         +'<div class="rows"><a class="row" href="'+esc(n.url)+'" rel="noopener"><span class="l">'+ILINK+'<span>'+T('Leer la fuente','Read the source')+' · <b class="dom">'+esc(n.fuente||host(n.url))+'</b></span></span><span>↗</span></a>'
@@ -147,19 +169,21 @@ function render(){
       +(a.ig?'<a class="row" href="https://ig.me/m/'+esc(a.ig)+'" rel="noopener"><span class="l">'+IDM+'<span>'+T('Mensaje directo','Direct message')+' · @'+esc(a.ig)+'</span></span><span>↗</span></a>':'')
       +'</div><div class="lic">'+esc(a.oficina)+(a.licencia?' · Lic. '+esc(a.licencia):'')+'</div></section>';
   }
-  h+='<footer class="foot"><b>Miami Magic</b> · miamimagicapp.com<i>'+T('Donde vive Miami.','Where Miami lives.')+'</i></footer>';
+  h+='<footer class="foot"><b>Miami Magic</b> · miamimagicapp.com<i>'+T('Lo que mueve a Miami y los Cayos.','What moves Miami and the Keys.')+'</i></footer>';
   M.innerHTML=h;
   if(location.hash){var el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView({block:'center'});}
 }
 function share(id){
-  var n=null;(D&&D.noticias||[]).forEach(function(x){if(x.id===id)n=x});
-  var url='https://www.miamimagicapp.com/realestate.html'+(n?'#'+n.id:''), t=(n?F(n,'title'):T('Real estate esta semana','Real estate this week'))+' · Miami Magic';
+  var n=null,c=null;(D&&D.noticias||[]).forEach(function(x){if(x.id===id)n=x});(NW||[]).forEach(function(x){if(x.id===id)c=x});
+  var ct=c?(lang==='es'?(c.es||c.en):(c.en||c.es)):null;
+  var url=c?'https://www.miamimagicapp.com'+nurl(c):'https://www.miamimagicapp.com/realestate.html'+(n?'#'+n.id:''), t=(ct?ct.titulo:(n?F(n,'title'):T('Real estate esta semana','Real estate this week')))+' · Miami Magic';
   if(navigator.share){navigator.share({title:t,text:t,url:url}).catch(function(){});}
   else{try{navigator.clipboard.writeText(url);alert(T('Enlace copiado','Link copied'));}catch(x){prompt('',url);}}
 }
 try{ if(/[?&]inapp=1/.test(location.search) || (history.length<2 && !window.opener)) document.documentElement.classList.add('inapp'); }catch(e){}
 document.getElementById('close').onclick=function(){ try{ window.close(); }catch(e){} setTimeout(function(){ history.back(); },180); };
 fetch('/realestate.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){D=j;render();}).catch(function(){render();});
+fetch('/noticias-lite.json').then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.notas){NW=j.notas;if(D)render();}}).catch(function(){});
 </script>
 </body>
 </html>
