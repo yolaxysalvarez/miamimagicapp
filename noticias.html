@@ -1019,6 +1019,19 @@ body.sp-dk .sp-h .dk-r.hd>div,body.sp-dk .sp-h .dk-r em,body.sp-dk .sp-h .dk-t b
 body.sp-dk .sp-h .dk-r.hd>div:first-child{color:#FFC9BC}
 body.sp-dk .sp-h .dk-r>div{border-bottom-color:rgba(255,255,255,.28)}
 @media(max-width:760px){body.sp-dk .sp-h{min-height:0;padding:170px 12px 12px;gap:10px}body.sp-dk .sp-h .sp-bg{width:100%;opacity:1;-webkit-mask-image:none;mask-image:none}body.sp-dk .sp-h>div:not(.sp-x){padding:14px 16px 12px}body.sp-dk .sp-h .sp-x{background:rgba(9,32,52,.40);padding:10px 14px;justify-self:stretch}body.sp-dk .sp-h .sp-x .lkl{align-self:flex-start}}
+/* Hamaca Mood: el mismo cristal que El Muelle */
+body.sp-hm .sp-h{background:#3A2418;min-height:440px;align-items:end;padding:26px;border-radius:14px;gap:24px}
+body.sp-hm .sp-h .sp-bg{left:0;right:0;width:100%;opacity:1;-webkit-mask-image:none;mask-image:none;object-position:50% 50%}
+body.sp-hm .sp-h>div:not(.sp-x),body.sp-hm .sp-h .sp-x{background:rgba(46,24,12,.42);-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid rgba(255,255,255,.45);border-radius:16px;box-shadow:0 12px 30px -14px rgba(0,0,0,.5);text-shadow:0 1px 8px rgba(0,0,0,.35)}
+body.sp-hm .sp-h>div:not(.sp-x){padding:20px 24px 18px;max-width:640px;align-self:end}
+body.sp-hm .sp-h .sp-x{padding:12px 16px;margin-right:0;align-self:end;justify-self:end;height:auto;align-items:stretch;gap:10px}
+body.sp-hm .sp-h .sp-x .lkl{align-self:flex-end;color:#FFC9BC}
+body.sp-hm .sp-h .dkw{color:#fff}body.sp-hm .sp-h .dkw em{color:#A6E3F5}
+body.sp-hm .sp-h p{color:#fff;margin-top:10px}body.sp-hm .sp-h .sp-n{color:#D3EEF6}
+@media(max-width:760px){body.sp-hm .sp-h{min-height:0;padding:170px 12px 12px;gap:10px}body.sp-hm .sp-h .sp-bg{width:100%;opacity:1;-webkit-mask-image:none;mask-image:none}body.sp-hm .sp-h>div:not(.sp-x){padding:14px 16px 12px}body.sp-hm .sp-h .sp-x{background:rgba(46,24,12,.42);padding:10px 14px;justify-self:stretch}body.sp-hm .sp-h .sp-x .lkl{align-self:flex-start}}
+body.sp-hm .sp-h .sp-t,body.sp-hm .sp-h .hm-t{color:#fff}body.sp-hm .sp-h .sp-t em{color:#FFD0A8}
+body.sp-hm .sp-h .sp-sun{color:#FFD9C7;align-items:flex-start}body.sp-hm .sp-h .sp-sun b{color:#FFE2A6}
+body.sp-hm .sp-h .sp-x:has(.sp-sun:empty){display:none}
 /* seguimiento: evento que terminó y sigue dando contenido */
 #sig:empty{display:none}
 .sgw{margin:0 0 60px}
@@ -2270,9 +2283,9 @@ function VVgo2(){
   Q('#vAb').style.display=ab&&msOn?'':'none';
   /* el muelle */
   vvBox('vDk','vvd');
-  var dk=QA('#dkList .dk-it').slice(0,4).map(function(a){var l=a.querySelector('h4 a');return l?'<a class="vvd-c" href="'+esc(l.getAttribute('href'))+'"><span class="im">'+vvIm(a)+'</span><span class="tx"><i>'+esc(vvT(a,'.k'))+'</i><strong>'+esc(vvT(l))+'</strong><small>'+esc(vvT(a,'.meta'))+'</small></span></a>':''}).join('');
+  var dk=QA('#dkList .dk-it').slice(0,6).map(function(a){var l=a.querySelector('h4 a');return l?'<a class="vvd-c" href="'+esc(l.getAttribute('href'))+'"><span class="im">'+vvIm(a)+'</span><span class="tx"><i>'+esc(vvT(a,'.k'))+'</i><strong>'+esc(vvT(l))+'</strong><small>'+esc(vvT(a,'.meta'))+'</small></span></a>':''}).join('');
   var co=(Q('#dkCond')||{}).innerHTML||'',wv='<path d="M0 50 C 100 20, 200 80, 300 50 S 500 20, 600 50 S 800 80, 900 50 S 1100 20, 1200 50 V120 H0z"/>';
-  vvPut('vDk',dk?'<div class="vvd-bg"><img src="/fotos/mm-macarthur-atardecer.jpg" alt="" loading="lazy"><img src="/fotos/mm-keys-cheeca-amanecer-muelle.jpg" alt="" loading="lazy"></div><span class="vvd-z a">MIAMI</span><span class="vvd-z b">'+(en?'THE KEYS':'LOS CAYOS')+'</span><svg class="vvd-wv b" data-wv="-1" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#2C7F96">'+wv+'</svg><svg class="vvd-wv" data-wv="1" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#BFE6EF">'+wv+'</svg>'
+  vvPut('vDk',dk?'<div class="vvd-bg"><img class="a" src="/fotos/mm-brickell-bahia-noche.jpg" alt="" loading="lazy"><img class="b" src="/fotos/mm-keys-cheeca-amanecer-muelle.jpg" alt="" loading="lazy"></div><span class="vvd-z a">MIAMI</span><span class="vvd-z b">'+(en?'THE KEYS':'LOS CAYOS')+'</span><svg class="vvd-wv b" data-wv="-1" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#2C7F96">'+wv+'</svg><svg class="vvd-wv" data-wv="1" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" fill="#BFE6EF">'+wv+'</svg>'
     +'<div class="vvd-w"><div class="vvd-h"><div class="dk-vt" style="display:block;padding:0">'+dkw()+'</div><p>'+esc(vvT(Q('.dk-hd p')))+'</p><div><button type="button" data-prox="#dkMore">'+(en?'ALL THE DOCK →':'TODO EL MUELLE →')+'</button><a class="ap" href="https://www.miamimagicapp.com/?go=water">'+esc(t('dkapp'))+'</a></div></div>'+(co?'<div class="vvd-co">'+co+'</div>':'')+'<div class="vvd-s" id="vvdS">'+dk+'</div></div>':'');
   Q('#vDk').style.display=dk?'':'none';
   /* casa & coast */
@@ -2760,6 +2773,32 @@ body.vivo .ms-f .adv.vv-ad{display:flex}
 @media(max-width:820px){.vvab-c .q b[style]{font-size:var(--fm)}.vvab-c .q i{font-size:12px;letter-spacing:.06em}}
 .vvd{padding-bottom:104px}.vvd-wv{height:74px}.vvd-wv.b{height:70px;bottom:12px}.vvd-z{bottom:64px}
 @media(max-width:820px){.vvd{padding-bottom:84px}.vvd-z{bottom:56px}}
+/* El Muelle en portada (22 dic 2026): las dos fotos se funden sin línea en el medio; cabecera a la izquierda y seis notas a la derecha */
+.vvd-bg{display:block}
+.vvd-bg img{position:absolute;top:0;height:100%;width:62%;max-width:none;object-fit:cover}
+.vvd-bg img.a{left:0;-webkit-mask-image:linear-gradient(90deg,#000 62%,transparent 100%);mask-image:linear-gradient(90deg,#000 62%,transparent 100%)}
+.vvd-bg img.b{right:-22%;width:84%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 42%);mask-image:linear-gradient(90deg,transparent 0%,#000 42%)}
+.vvd-bg:before{background:linear-gradient(180deg,rgba(9,40,60,.46) 0%,rgba(8,30,48,.30) 45%,rgba(7,24,40,.70) 100%)}
+.vvd-c{background:rgba(9,30,46,.46);-webkit-backdrop-filter:none;backdrop-filter:none;border-color:rgba(255,255,255,.34)}
+.vvd-co{background:rgba(9,30,46,.40);border:1px solid rgba(255,255,255,.34);border-radius:14px;padding:10px 14px 4px;max-width:min(420px,100%);box-sizing:border-box}
+.vvd-co .dk-cond,.vvd-co .dk-t{max-width:none}.vvd-co .dk-t{grid-template-columns:minmax(0,1.55fr) repeat(2,minmax(0,.8fr)) minmax(0,1fr)}.vvd-co .dk-pl strong{font-size:16.5px}.vvd-co .dk-t b{font-size:18.5px}.vvd-co .dk-r>div{padding-left:8px}.vvd-co .dk-r>div:first-child{padding-left:0}
+.vvd-co .dk-t{border-top-color:rgba(255,255,255,.9)}.vvd-co .dk-pl strong{color:#fff}.vvd-co .dk-t b{color:#C4EEFB}
+.vvd-co .dk-r.hd>div,.vvd-co .dk-r em,.vvd-co .dk-t b u{color:rgba(255,255,255,.88)}.vvd-co .dk-r.hd>div:first-child{color:#FFC9BC}
+.vvd-co .dk-r>div{border-bottom-color:rgba(255,255,255,.26)}.vvd-co .dk-r:last-child>div{border-bottom:0}
+@media(min-width:1021px){
+ .vvd{padding-top:52px}
+ .vvd-w{display:grid;grid-template-columns:340px minmax(0,1fr);grid-template-areas:"h s" "c s";grid-template-rows:auto 1fr;gap:22px 38px;align-items:start;align-content:start}
+ .vvd-h{grid-area:h;display:block;margin:0}.vvd-h p{font-size:16.5px;max-width:none;margin:12px 0 14px;padding:0}
+ .vvd-h div{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:0}
+ .vvd-h .dk-vt{font-size:64px}
+ .vvd-co{grid-area:c;margin:0;max-width:none}
+ .vvd-s{grid-area:s;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;perspective:none}
+ .vvd-c,.vvd-c:nth-child(n){--z:0px;margin-top:0;transform:none}
+ .vvd-c .im{aspect-ratio:16/10}
+ .vvd-c .tx{padding:12px 14px 14px}.vvd-c .tx i{font-size:14px}.vvd-c .tx strong{font-size:17px;line-height:1.24;margin:4px 0 6px}.vvd-c .tx small{font-size:14px}
+ @media(hover:hover){.vvd-c:hover{transform:translateY(-4px)}}
+}
+@media(max-width:1020px){.vvd-h{grid-template-columns:minmax(0,1fr)}.vvd-h div{flex-wrap:wrap;gap:10px 22px}.vvd-bg img{width:100%}.vvd-bg img.b{width:150%;right:-50%}.vvd-bg img.a{-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent 62%);mask-image:linear-gradient(180deg,#000 40%,transparent 62%)}.vvd-bg img.b{-webkit-mask-image:linear-gradient(180deg,transparent 38%,#000 60%);mask-image:linear-gradient(180deg,transparent 38%,#000 60%)}}
 /* ══ un solo sistema de fichas: portada y agenda completa ══ */
 /* portada: carteles más compactos */
 .vva-c{width:184px}
