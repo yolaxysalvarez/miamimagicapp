@@ -1548,7 +1548,8 @@ function ph(n,cls){var s=img(n);return '<span class="ph '+(cls||'')+(n.foto_fit=
 function list(){
   var a=(ST.op||ST.dp?ALLN():(DATA.notas||[])).slice().sort(function(x,y){return FK(y).localeCompare(FK(x))});
   a=a.map(function(n,i){return [n,i]}).sort(function(p,q){var u=AR(p[0]),w=AR(q[0]);return u-w||p[1]-q[1]}).map(function(p){return p[0]});
-  if(ST.hamaca)return a.filter(function(n){return n.hamaca});
+  /* Hamaca Mood: la que lleva hamaca_abre abre la sección (una historia atemporal, elegida a mano) */
+  if(ST.hamaca)return a.filter(function(n){return n.hamaca}).map(function(n,i){return [n,i]}).sort(function(p,q){return ((p[0].hamaca_abre?0:1)-(q[0].hamaca_abre?0:1))||p[1]-q[1]}).map(function(p){return p[0]});
   if(ST.muelle)return a.filter(function(n){return n.muelle});
   if(ST.casa)return a.filter(function(n){return isCC(n)||n.cc});
   if(ST.ky)return a.filter(function(n){return n.scope==='cayos'||n.ambos});
