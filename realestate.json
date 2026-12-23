@@ -1,5 +1,5 @@
 {
-  "_como_usar": "Se actualiza cada lunes. realestate.html lee este archivo. Cada noticia lleva su fuente (url). Las cifras del mercado llevan el mes y la fuente, y el mes termina en \"· último dato publicado\" / \"· latest data published\". No escribas opiniones sobre temas políticos: solo qué es, qué cambia y qué dice cada lado. Desde el 22 dic 2026 la página muestra las notas de Casa & Coast tomadas de noticias.json (tema casa): las de 'noticias' aquí solo salen de respaldo si News no carga, así que no hace falta escribirlas. La hipoteca semanal de Freddie Mac va como cuarta cifra en 'cifras', con su fuente y fecha en 'n'.",
+  "_como_usar": "Se actualiza cada lunes. realestate.html lee este archivo. Cada noticia lleva su fuente (url). Las cifras del mercado llevan el mes y la fuente, y el mes empieza con el condado (\"Miami-Dade · \") y termina en \"· último dato publicado\" / \"· latest data published\". No escribas opiniones sobre temas políticos: solo qué es, qué cambia y qué dice cada lado. Desde el 22 dic 2026 la página muestra las notas de Casa & Coast tomadas de noticias.json (tema casa): las de 'noticias' aquí solo salen de respaldo si News no carga, así que no hace falta escribirlas. La hipoteca semanal de Freddie Mac va como cuarta cifra en 'cifras', con su fuente y fecha en 'n'.",
   "updated": "2026-12-21",
   "semana": "2026-12-21",
   "semana_fin": "2026-12-27",
@@ -7,8 +7,8 @@
   "cover_video": "https://www.miamimagicapp.com/videos/mm-drone-1496517307.mp4",
   "intro": "What is moving real estate in Miami and the Keys this week, in two minutes: the numbers, the news and what they mean for you.",
   "intro_es": "Lo que mueve el real estate de Miami y los Cayos esta semana, en dos minutos: las cifras, las noticias y qué significan para ti.",
-  "cifras_mes": "November 2026 · latest data published",
-  "cifras_mes_es": "Noviembre 2026 · último dato publicado",
+  "cifras_mes": "Miami-Dade · November 2026 · latest data published",
+  "cifras_mes_es": "Miami-Dade · Noviembre 2026 · último dato publicado",
   "cifras_fuente": "MIAMI REALTORS® + RWorld",
   "cifras_url": "https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html",
   "cifras": [
