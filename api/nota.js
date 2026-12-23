@@ -35,7 +35,7 @@ export default async function handler(req, res) {
     if (n) {
       const L = (en && n.en) ? n.en : n.es;
       const title = L.titulo || 'Miami Magic News';
-      const desc = L.bajada || 'Miami Magic News · Lo que mueve a Miami y los Cayos.';
+      const desc = L.bajada || 'Miami Magic News · Lo que mueve a Miami y Los Cayos.';
       const f = (en && n.foto_en) ? n.foto_en : n.foto;
       const img = f ? (/^https?:/.test(f) ? f : SITE + '/fotos/' + f.replace(/^\/?(fotos\/)?/, '')) : SITE + '/og-share.jpg';
       const url = SITE + (en ? '/news/' : '/noticias/') + id;
