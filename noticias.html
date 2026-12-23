@@ -2154,7 +2154,8 @@ function VVgo(){
     var byD=function(x,y){return vvD(y).localeCompare(vvD(x))},opn=SECN.filter(isOp).sort(byD)[0];
     var me=PT?(PT.mesa||[]).filter(function(x){return x&&x.id&&x.name&&x.es&&x.activo!==false}):[],mpt=me.filter(function(x){return x.patrocinado}),mre=me.filter(function(x){return !x.patrocinado}),m0=mpt[0]||(mre.length?mre[doy()%mre.length]:null);
     var vds=PT?(PT.videos||[]):[],v0=vds.length?vds[(doy()*3)%vds.length]:null;
-    var c1=VV.cu[1]||VV.cu[0],k1=VV.ky[1]||VV.ky[0],nFree=ev.filter(function(o){return o.f}).length;
+    var kyU={};[].slice.call(document.querySelectorAll('#duo .dc.ky .db a[href]'),0,1).concat([].slice.call(document.querySelectorAll('#duo .dc.ky .rw'),0,2)).forEach(function(x){kyU[x.getAttribute('href')]=1});[].forEach.call(document.querySelectorAll('#pzU a[href]'),function(x){kyU[x.getAttribute('href')]=1});/* la tarjeta de los Cayos del bento no repite la columna de los Cayos ni Lo último */
+    var c1=VV.cu[1]||VV.cu[0],k1=VV.ky.slice(1).filter(function(n){return !kyU[href(n)]})[0]||VV.ky[1]||VV.ky[0],nFree=ev.filter(function(o){return o.f}).length;
     /* ── bento ── */
     var T=[];
     if(c1)T.push('<a class="vvt t1 vph vv-rv" href="'+href(c1)+'"><span class="bg">'+vvImg(c1)+'</span><span class="vv-k w">'+esc(vvLab(c1))+'</span><b class="h">'+esc(F(c1).titulo)+'</b><p>'+esc(F(c1).bajada||'')+'</p><span class="vv-go" style="color:#F3D38A">'+(en?'READ IT':'LEER LA NOTA')+' →</span></a>');
@@ -2188,7 +2189,10 @@ function VVgo(){
     vvPut('vOr',oH.length>40?oH:'');
     /* ── en breve ── */
     vvBox('vTk','vvb','div');
-    var tk=[].slice.call(document.querySelectorAll('#mas .card'),0,8).map(function(c){var l=c.querySelector('h4 a'),e=c.querySelector('.eb');return l?'<a href="'+esc(l.getAttribute('href'))+'"><em>'+esc(vvTxt(e))+'</em>'+esc(l.textContent)+'</a>':''}).join('');
+    var inL={};[].forEach.call(document.querySelectorAll('#pzU a[href],#vs a[href],#vOr a[href],#vEd a[href]'),function(x){inL[x.getAttribute('href')]=1});(VV.st||[]).forEach(function(o){inL[href(o.n)]=1});/* En breve no repite lo que ya sale en Lo último, bajo la portada ni en Miami/Los Cayos */
+    var tk=[].filter.call(document.querySelectorAll('#mas .card'),function(c){var l=c.querySelector('h4 a');return l&&!inL[l.getAttribute('href')]}).slice(0,8).map(function(c){var l=c.querySelector('h4 a'),e=c.querySelector('.eb');return l?'<a href="'+esc(l.getAttribute('href'))+'"><em>'+esc(vvTxt(e))+'</em>'+esc(l.textContent)+'</a>':''}).join('');
+    /* si lo reciente ya está todo arriba, En breve sigue con las notas vigentes que aún no han salido en la portada */
+    if(!tk){var tkE=document.createElement('span');tk=(DATA.notas||[]).filter(function(n){return vvOk(n)&&PDOK(n)&&n!==lead&&!inL[href(n)]&&!n.hamaca&&!n.muelle&&n.serie!=='cartelera'&&n.tema!=='historia'&&!isOp(n)}).sort(byD).slice(0,8).map(function(n){tkE.innerHTML=eb(n);return '<a href="'+esc(href(n))+'"><em>'+esc(vvTxt(tkE))+'</em>'+esc(F(n).titulo)+'</a>'}).join('')}
     vvPut('vTk',tk?'<span class="vtg">'+(en?'IN BRIEF':'EN BREVE')+'</span><div class="tr">'+tk+'<span aria-hidden="true" style="display:contents">'+tk.replace(/<a /g,'<a tabindex="-1" ')+'</span></div>':'');
     document.getElementById('vTk').style.display=tk?'':'none';
     /* ── miami de antes ── */

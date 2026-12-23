@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo).",
-  "updated": "2026-12-22T15:48:00-05:00",
+  "updated": "2026-12-23T11:40:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -68,6 +68,113 @@
   ],
   "videos": [],
   "notas": [
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-23",
+      "autor": "Yolaxys Alvarez",
+      "publicada": "2026-12-23T11:25:00-05:00",
+      "id": "kaseya-center-juguetes-adebayo-toney-ninos",
+      "scope": "miami",
+      "tema": "deporte",
+      "vence": "2027-01-05",
+      "foto": "mm-kaseya-center-desde-pamm.jpg",
+      "foto_alt": "El Kaseya Center, con el centro de Miami detrás",
+      "foto_pie": "El Kaseya Center, en el centro de Miami. Foto: Miami Magic",
+      "foto_pie_en": "Kaseya Center, in downtown Miami. Photo: Miami Magic",
+      "fuentes": [
+        {
+          "n": "WSVN · la jornada de juguetes en el Kaseya Center",
+          "u": "https://wsvn.com/sports/college/miami-hurricanes/bam-adebayo-malachi-toney-toy-drive/"
+        },
+        {
+          "n": "WSVN · la pedida de matrimonio",
+          "u": "https://wsvn.com/news/local/miami-dade/toy-drive-marriage-proposal/"
+        }
+      ],
+      "es": {
+        "etiqueta": "COMUNIDAD",
+        "titulo": "Bam Adebayo y Malachi Toney reparten juguetes a cientos de niños en el Kaseya Center",
+        "bajada": "El capitán del HEAT practicó con ellos en la cancha, y una pareja de voluntarios salió comprometida.",
+        "toca": [],
+        "cuerpo": [
+          "Cientos de niños recibieron juguetes el martes 22 de diciembre en el Kaseya Center, donde el capitán del HEAT, Bam Adebayo, practicó con ellos los fundamentos del juego y el receptor de los Hurricanes Malachi Toney firmó camisetas. La campaña está reconocida por Guinness como la mayor de su tipo, [según WSVN](https://wsvn.com/sports/college/miami-hurricanes/bam-adebayo-malachi-toney-toy-drive/).",
+          "La idea, dijo Adebayo, es que esos momentos sean «de primera» para los niños.",
+          "El día dejó otra historia. Roger Rojas, voluntario en la jornada, le pidió matrimonio allí mismo a su novia, y ella aceptó; la pareja se había conocido en Miami, [contó el mismo canal](https://wsvn.com/news/local/miami-dade/toy-drive-marriage-proposal/)."
+        ]
+      },
+      "en": {
+        "etiqueta": "COMMUNITY",
+        "titulo": "Bam Adebayo and Malachi Toney hand out toys to hundreds of kids at Kaseya Center",
+        "bajada": "The HEAT captain ran drills with them on the court, and a volunteer couple left engaged.",
+        "toca": [],
+        "cuerpo": [
+          "Hundreds of children received toys on Tuesday, Dec. 22, at Kaseya Center, where HEAT captain Bam Adebayo worked on fundamentals with them and Hurricanes receiver Malachi Toney signed shirts. The drive is recognized by Guinness as the largest of its kind, [WSVN reported](https://wsvn.com/sports/college/miami-hurricanes/bam-adebayo-malachi-toney-toy-drive/).",
+          "The idea, Adebayo said, is to make those moments “top tier” for the kids.",
+          "The day left another story. Roger Rojas, a volunteer at the drive, proposed to his girlfriend on the spot, and she said yes; the couple had met in Miami, [the same station reported](https://wsvn.com/news/local/miami-dade/toy-drive-marriage-proposal/)."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-23",
+      "autor": "Yolaxys Alvarez",
+      "publicada": "2026-12-23T11:20:00-05:00",
+      "id": "optica-lopez-calle-ocho-edificio-despedida-celia-cruz",
+      "scope": "miami",
+      "tema": "ciudad",
+      "vence": "2027-01-10",
+      "foto": "mm-little-havana-mural-letras.jpg",
+      "foto_alt": "Mural con las letras Little Havana en La Pequeña Habana",
+      "foto_pie": "Mural en La Pequeña Habana. Foto: Miami Magic",
+      "foto_pie_en": "Mural in Little Havana. Photo: Miami Magic",
+      "fuentes": [
+        {
+          "n": "Miami Herald · el edificio de la Óptica López y El Fresco",
+          "u": "https://www.yahoo.com/news/us/articles/little-havana-landmark-marking-final-190521453.html"
+        },
+        {
+          "n": "El Fresco · despedida del 27 de diciembre",
+          "u": "https://www.elfrescomiami.com/"
+        }
+      ],
+      "es": {
+        "etiqueta": "CALLE OCHO",
+        "titulo": "El edificio donde Celia Cruz se hacía los lentes se despide de la Calle Ocho",
+        "bajada": "Fue la Óptica López durante 60 años. Hay despedida gratis antes de que empiece la obra de 116 apartamentos.",
+        "toca": [
+          "La despedida: domingo 27 de diciembre, de 4 a 10 p.m., en el 1340 SW 8th St. Gratis y para todas las edades.",
+          "La óptica sigue abierta, ahora en el 1231 SW 8th St.",
+          "En el terreno irá un edificio de 11 pisos con apartamentos de renta limitada."
+        ],
+        "cuerpo": [
+          "Durante 60 años, quien buscaba espejuelos en La Pequeña Habana iba al 1340 de la calle 8 del suroeste. Allí estuvo la Óptica López, un negocio de familia que había nacido en Cuba en 1929. Celia Cruz, amiga de los López, era paciente de la casa, y su estrella en el Paseo de la Fama de la Calle Ocho queda a unos pasos.",
+          "«Venían a Miami, se sentían en tierra extraña, y entonces iban al Versailles o a la Óptica López y se sentían en casa», [contó al Miami Herald](https://www.yahoo.com/news/us/articles/little-havana-landmark-marking-final-190521453.html) el artista Daniel Fila, que dirige El Fresco, la cooperativa de artistas que ocupa el edificio desde julio con un alquiler corto.",
+          "El final tiene fecha. La ciudad de Miami le compró la propiedad a la familia el año pasado, y la constructora NR Investments levantará allí Uni+Co, un edificio de 11 pisos. Tendrá 116 apartamentos de renta limitada, para hogares que ganan entre el 60% y el 140% del ingreso medio del condado, y comercios en la planta baja. Los trabajos en el terreno empiezan en enero de 2027 y la demolición viene poco después. La óptica, dirigida por el doctor Danny Lopez, ya atiende a una cuadra.",
+          "Antes hay fiesta. El domingo 27 de diciembre, desde las 4 p.m., El Fresco abre las puertas para decirle adiós al edificio con cine, DJ de vinilos, teatro y danza. La entrada es gratis."
+        ]
+      },
+      "en": {
+        "etiqueta": "CALLE OCHO",
+        "titulo": "The building where Celia Cruz got her glasses says goodbye to Calle Ocho",
+        "bajada": "It was Óptica López for 60 years. A free farewell comes before work starts on 116 apartments.",
+        "toca": [
+          "The farewell: Sunday, Dec. 27, 4 to 10 p.m., at 1340 SW 8th St. Free and all ages.",
+          "The optical shop is still open, now at 1231 SW 8th St.",
+          "An 11-story building with income-restricted apartments will rise on the lot."
+        ],
+        "cuerpo": [
+          "For 60 years, anyone looking for glasses in Little Havana went to 1340 SW Eighth Street. That was Óptica López, a family business born in Cuba in 1929. Celia Cruz, a friend of the López family, was a patient there, and her star on the Calle Ocho Walk of Fame sits a few steps away.",
+          "“They came to Miami, felt they were in a strange land, and then they went to Versailles or Óptica López and felt at home,” artist Daniel Fila [told the Miami Herald](https://www.yahoo.com/news/us/articles/little-havana-landmark-marking-final-190521453.html). He runs El Fresco, the artist co-op that has occupied the building since July on a short lease.",
+          "The end has a date. The city of Miami bought the property from the family last year, and developer NR Investments will build Uni+Co there, an 11-story building. It will have 116 income-restricted apartments, for households earning between 60% and 140% of the county’s median income, and ground-floor retail. Site work starts in January 2027 and demolition follows soon after. The optical shop, led by Dr. Danny Lopez, already sees patients a block away.",
+          "First comes a party. On Sunday, Dec. 27, from 4 p.m., El Fresco opens its doors to say goodbye to the building with film, vinyl DJs, theater and dance. Admission is free."
+        ]
+      },
+      "ultima": 3
+    },
     {
       "hamaca": false,
       "muelle": false,
@@ -198,7 +305,8 @@
           "Why has it not been built? The developer's engineers maintain that underground Florida Power & Light infrastructure prevents building it as designed. Moving those lines would cost between $5 million and $10 million, according to a preliminary estimate reported by [Political Cortadito](https://politicalcortadito.com/2026/12/14/miami-beach-pedestrian-bridge-david-suarez-developer-pay/). On the table is a $484,021 independent study that would take about 7 months; the commission did not vote on it, and the developer said it would not pay for it, according to Carpenter.",
           "The development agreement has a way out: City Attorney Ricardo Dopico explained that the developer could be released if it cannot obtain a building permit despite good-faith efforts. Meanwhile, a Five Park resident has already sued to have the bridge finished, and Mayor Steven Meiner mentioned another option: a pedestrian connection over the water, under the MacArthur Causeway bridge."
         ]
-      }
+      },
+      "ultima": 6
     },
     {
       "hamaca": false,
@@ -248,7 +356,8 @@
           "For weeks, all anyone could see of the place was the paper covering its windows. The restaurant took it down on Sunday, Dec. 20, and showed the dining room on [its Instagram account](https://www.instagram.com/ropaviejagables/): walls with scenes of old Havana and a glowing neon sign. In the same post it announced it would open the next day.",
           "Ropa Vieja presents itself with the motto \"Cuban Roots. Timeless Flavor\" and offers dine-in and delivery. As with any opening, it is worth calling before you go: hours in the first weeks tend to change."
         ]
-      }
+      },
+      "ultima": 8
     },
     {
       "hamaca": false,
@@ -261,7 +370,6 @@
       "scope": "cayos",
       "tema": "ruta",
       "vence": "2027-01-02",
-      "arriba": 1,
       "foto": "mm-keys-carretera-entre-aguas-aereo.jpg",
       "foto_alt": "Vista aérea de la Overseas Highway entre el mar en los Cayos",
       "foto_pie": "Foto de archivo: la Overseas Highway en los Cayos.",
@@ -308,7 +416,7 @@
           "If the trip is Miami to Key West, the stops worth making and the tolls are in [this guide](https://miamimagicapp.com/news/miami-key-west-en-auto-paradas-peajes)."
         ]
       },
-      "ultima": 4
+      "ultima": 5
     },
     {
       "hamaca": false,
@@ -367,8 +475,8 @@
           "How the city's businesses fared after the summit is in [this story](https://miamimagicapp.com/news/doral-negocios-despues-del-g20-marfil-bistro)."
         ]
       },
-      "ultima": 7,
-      "actualizada": "2026-12-22T20:45:00-05:00"
+      "actualizada": "2026-12-22T20:45:00-05:00",
+      "ultima": 9
     },
     {
       "hamaca": false,
@@ -490,7 +598,7 @@
           "If you'd rather have someone else serve dinner, here are the [Christmas Eve and Christmas Day tables](https://miamimagicapp.com/news/nochebuena-2026-donde-cenar-miami-cayos) in Miami and the Keys. And the weather for both days, with the rain on the night of the 24th, is in [the forecast](https://miamimagicapp.com/news/frente-frio-martes-15-diciembre-lluvia-miami-cayos)."
         ]
       },
-      "ultima": 3
+      "ultima": 2
     },
     {
       "hamaca": false,
@@ -502,7 +610,6 @@
       "id": "fontainebleau-juez-duenos-alquilan-por-su-cuenta-tresor-sorrento",
       "scope": "miami",
       "tema": "casa",
-      "ultima": 18,
       "foto": "mm-fontainebleau-edificio-palmas.jpg",
       "foto_mm": false,
       "foto_alt": "El hotel Fontainebleau visto entre palmas, con la piscina al frente",
@@ -563,7 +670,6 @@
       "id": "miami-beach-fin-de-ano-2027-orquesta-fuegos-supercar",
       "scope": "miami",
       "tema": "cultura",
-      "ultima": 5,
       "vence": "2027-01-02",
       "foto": "mm-mb-ocean-plaza.jpg",
       "foto_mm": true,
@@ -630,7 +736,6 @@
       "id": "miami-septima-ciudad-navidad-wallethub-hialeah-ultima",
       "scope": "miami",
       "tema": "curioso",
-      "ultima": 19,
       "foto": "mm-tropical-park-wonderland-arbol-dron.jpg",
       "foto_mm": false,
       "foto_alt": "Un árbol de Navidad iluminado entre paredes de luces, con gente caminando de noche",
@@ -685,7 +790,6 @@
       "id": "charlie-tortuga-verde-higgs-beach-turtle-hospital",
       "scope": "cayos",
       "tema": "mar",
-      "arriba": 2,
       "foto": "mm-keys-tortuga-01.jpg",
       "foto_mm": true,
       "foto_alt": "Una tortuga marina nada en un tanque de agua clara en los Cayos",
@@ -739,7 +843,6 @@
           "The Turtle Hospital has been rescuing, operating on and returning Keys turtles to the sea since 1986, and it can be visited; what it's like inside is in [this story](https://miamimagicapp.com/news/turtle-hospital-marathon-visita)."
         ]
       },
-      "ultima": 6,
       "actualizada": "2026-12-22T15:48:00-05:00"
     },
     {
@@ -823,8 +926,8 @@
           "SB 418 creates \"blue envelopes\" for drivers with autism, holding the license and a communication card for police. And Citizens must launch a clearinghouse that seeks private offers for its commercial policies, under SB 1028."
         ]
       },
-      "ultima": 9,
-      "actualizada": "2026-12-22T15:48:00-05:00"
+      "actualizada": "2026-12-22T15:48:00-05:00",
+      "ultima": 11
     },
     {
       "hamaca": false,
@@ -883,8 +986,7 @@
           "The week has plans for kids in Miami and the Keys: Zoo Lights and Christmas Wonderland stay lit on select nights, Miami City Ballet's Nutcracker dances through Sunday the 27th and the Sheriff's Animal Farm opens free that Sunday on Stock Island. They are in [this week's What's On](https://miamimagicapp.com/news/cartelera-semana-21-27-diciembre-tortuga-cascanueces-kwanzaa) and, with times and official links, in the [Agenda](https://miamimagicapp.com/events).",
           "A heads-up for outdoor plans: the weather shifts midweek, with rain on Christmas Eve and a much cooler Christmas; the forecast is in [this story](https://miamimagicapp.com/news/frente-frio-martes-15-diciembre-lluvia-miami-cayos)."
         ]
-      },
-      "ultima": 13
+      }
     },
     {
       "id": "alguacil-revisa-arresto-madre-bebe-hard-rock-hurricanes",
@@ -896,7 +998,6 @@
       "fecha": "2026-12-21",
       "publicada": "2026-12-21T11:05:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 8,
       "foto": "mm-hard-rock-stadium-techo.jpg",
       "foto_alt": "Techo del Hard Rock Stadium, en Miami Gardens",
       "foto_pie": "Hard Rock Stadium, Miami Gardens. Foto: Adobe Stock (uso editorial)",
@@ -944,7 +1045,8 @@
           "## What the sheriff said",
           "Cordero-Stutz said she understands the concern about \"the safety of the child\" and shares the public's desire to understand what happened. She gave no timeline for the review. CBS Miami's report does not say what prompted the stadium's request or whether the child was hurt."
         ]
-      }
+      },
+      "ultima": 12
     },
     {
       "id": "nochebuena-1873-key-west-serenatas-cubanas",
@@ -1017,7 +1119,6 @@
       "fecha": "2026-12-20",
       "publicada": "2026-12-20T22:06:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 17,
       "foto": "mm-keys-kw-old-town-aereo.jpg",
       "foto_mm": true,
       "foto_alt": "El Old Town de Key West visto desde el aire, con sus techos entre árboles",
@@ -1123,7 +1224,6 @@
       "fecha": "2026-12-20",
       "publicada": "2026-12-20T20:18:00-05:00",
       "autor": "Yolaxys Alvarez",
-      "ultima": 16,
       "foto": "mm-wynwood-pared-murales-sol.jpg",
       "foto_mm": true,
       "foto_alt": "Murales de colores en una pared de Wynwood, con un sol que hace de DJ",
@@ -1215,8 +1315,6 @@
       "scope": "cayos",
       "tema": "ciudad",
       "vence": "2027-01-07",
-      "ultima": 15,
-      "arriba": 3,
       "foto": "mm-kw-gallo-casa-archivo.jpg",
       "foto_mm": false,
       "foto_credito": "Dale McDonald Collection / Florida Keys History Center, Monroe County Public Library (CC BY 2.0)",
@@ -1273,7 +1371,8 @@
           "The green iguana is an invasive species under state law: captured ones are sold out of state under a permit or humanely euthanized, FWC Capt. Adam Garrison explained. Today a contractor removes them four times a month from Key West Cemetery and twice a month from the police station and Indigenous Park.",
           "Staff will return in January with costs, locations and recommendations for both species."
         ]
-      }
+      },
+      "arriba": 2
     },
     {
       "hamaca": false,
@@ -1289,10 +1388,10 @@
       "tema": "cultura",
       "serie": "cartelera",
       "vence": "2026-12-27",
-      "foto": "mm-keys-tortuga-02.jpg",
-      "foto_alt": "Una tortuga marina nada en una piscina de rehabilitación",
-      "foto_pie": "Una tortuga marina en rehabilitación en los Cayos. No es Charlie. Foto: Yoel Rivero Marín / Miami Magic.",
-      "foto_pie_en": "A sea turtle in rehab in the Keys. Not Charlie. Photo: Yoel Rivero Marín / Miami Magic.",
+      "foto": "mm-wonderland-cascanueces.jpg",
+      "foto_alt": "Cascanueces gigantes iluminados en Christmas Wonderland, en Tropical Park",
+      "foto_pie": "Cascanueces en Christmas Wonderland, en Tropical Park. Foto: Yoel Rivero Marín / Miami Magic.",
+      "foto_pie_en": "Nutcrackers at Christmas Wonderland in Tropical Park. Photo: Yoel Rivero Marín / Miami Magic.",
       "fuentes": [
         {
           "n": "Key West Citizen · La liberación de Charlie en Higgs Beach",
@@ -1333,21 +1432,22 @@
       ],
       "es": {
         "etiqueta": "CARTELERA",
-        "titulo": "Charlie volvió al mar y el Cascanueces se despide",
-        "bajada": "Una tortuga rehabilitada regresó al océano en Key West, Miami City Ballet baila sus últimas funciones del año y Kwanzaa empieza el sábado: la semana del 21 al 27 de diciembre en Miami y los Cayos.",
+        "titulo": "El Cascanueces se despide, Kwanzaa empieza y la Calle Ocho le dice adiós a un edificio",
+        "bajada": "Miami City Ballet baila sus últimas funciones del año, Kwanzaa empieza el sábado y El Fresco despide el edificio de la Óptica López: lo que queda de la semana de Navidad en Miami y los Cayos.",
         "toca": [
-          "Charlie, la tortuga verde rehabilitada, volvió al mar el lunes 21 frente a Key West.",
           "El Cascanueces de Miami City Ballet termina el domingo 27 en el Arsht Center.",
-          "Kwanzaa in the Gardens, el sábado 26 de 6:30 a 8:30 p.m., en Miami Gardens."
+          "Kwanzaa in the Gardens, el sábado 26 de 6:30 a 8:30 p.m., en Miami Gardens.",
+          "La despedida del edificio de la Óptica López, el domingo 27 de 4 a 10 p.m. en la Calle Ocho, es gratis."
         ],
         "cuerpo": [
-          "La semana de Navidad arranca en la arena. El lunes, en Key West, una tortuga que llegó enferma en junio vuelve al océano; en Miami, el Cascanueces entra en su última semana, las luces de temporada siguen encendidas y el sábado 26 empieza Kwanzaa.",
+          "La semana de Navidad arrancó en la arena, con una tortuga que volvió al océano en Key West, y termina entre despedidas: el Cascanueces baila sus últimas funciones, la Calle Ocho le dice adiós a un edificio con historia, las luces de temporada siguen encendidas y el sábado 26 empieza Kwanzaa.",
           "## En el agua",
           "Charlie, una tortuga verde juvenil que apareció flotando frente a Geiger Key en junio, sin poder sumergirse y cubierta de tumores de fibropapiloma, volvió al mar el lunes 21 frente a Key West, entre aplausos, [mostró WSVN 7News](https://wsvn.com/news/local/florida/green-sea-turtle-released-key-west/). El Turtle Hospital había convocado la liberación en Higgs Beach, [según el Key West Citizen](https://www.newsbreak.com/the-key-west-citizen-1591783/5076648523999-turtle-release-monday-at-higgs-beach); su historia está en [esta nota](https://miamimagicapp.com/noticias/charlie-tortuga-verde-higgs-beach-turtle-hospital).",
           "Del lunes al jueves, la goleta America 2.0 sale al anochecer por el puerto de Key West con [Cocoa and Carols](https://media.visitfloridakeys.com/a-tropical-twist-on-tradition-florida-keys--key-west-crank-up-the-holiday-cheer): 90 minutos de villancicos, chocolate caliente y galletas. El día de Navidad hay brunch a bordo de la misma goleta y del catamarán Argo Navis.",
           "## Luces y escena",
           "Miami City Ballet baila sus últimos Cascanueces del año en el [Arsht Center](https://www.arshtcenter.org): el martes 22 a las 7 p.m., el miércoles 23 a la 1 y a las 7, en Nochebuena a mediodía, el sábado 26 a las 2 y a las 7, y el domingo 27 a mediodía y a las 5. La historia de su versión con piña está en [Cultura](https://miamimagicapp.com/noticias/cascanueces-miami-pina-balanchine-clara).",
           "Kwanzaa empieza el sábado 26, y Miami Gardens lo recibe con [Kwanzaa in the Gardens](https://www.miamigardens-fl.gov/calendar.aspx?CID=27), de 6:30 a 8:30 p.m. en el Betty T. Ferguson Recreational Complex; cómo llegó la fiesta a Miami, en [Cultura](https://miamimagicapp.com/noticias/kwanzaa-miami-overtown-gardens-m-ensemble). Esa misma noche, Marcello Hernández, de Saturday Night Live, da una [función en español](https://casino.hardrock.com/hollywood/newsroom/2026/08/spanish-encore-show-added-for-marcello-hernandez-at-hard-rock-live-at-seminole-hard-rock-hotel-and-casino-in-hollywood-fla-saturday-dec-26-at-8-pm) a las 8 p.m. en Hard Rock Live, en Hollywood, y Willy Chirino canta en formato íntimo en el Flamingo Theater Bar de Brickell a las 8:30.",
+          "El domingo 27, de 4 a 10 p.m., la cooperativa de artistas [El Fresco](https://www.elfrescomiami.com/) despide gratis el edificio del 1340 SW 8th St, que fue la Óptica López durante 60 años, con cine, DJ de vinilos, teatro y danza; su historia está en [esta nota](https://miamimagicapp.com/noticias/optica-lopez-calle-ocho-edificio-despedida-celia-cruz).",
           "Siguen encendidos Christmas Wonderland en Tropical Park, Zoo Lights, NightGarden en Fairchild y, hasta el miércoles 23, Nights of Lights en Pinecrest Gardens, en noches seleccionadas.",
           "## En los Cayos",
           "El lunes 21, Isla Bella, en Marathon, celebra el solsticio con [Solstice in the Square](https://visitfloridakeys.com/plan-your-trip/plan-book/events/solstice-in-the-square-a-holiday-celebration-at-isla-bella-beach), de 4 a 7 p.m. El martes y el miércoles, la Truman Little White House abre de noche, de 6 a 8 p.m., con la casa decorada y las tarjetas navideñas de los presidentes, según [Visit Florida Keys](https://visitfloridakeys.com/plan-your-trip/plan-book/events/christmas-cheer-at-the-harry-s-truman-little-white-house). En Nochebuena, Santa recorre Marathon en caravana; la ruta está en [esta nota](https://miamimagicapp.com/noticias/marathon-santa-caravana-nochebuena-ruta-2026).",
@@ -1359,21 +1459,22 @@
       },
       "en": {
         "etiqueta": "WHAT'S ON",
-        "titulo": "Charlie is back in the sea, and the Nutcracker takes its last bows",
-        "bajada": "A rehabilitated turtle returned to the ocean in Key West, Miami City Ballet dances its last shows of the year and Kwanzaa begins Saturday: Dec. 21–27 in Miami and the Keys.",
+        "titulo": "The Nutcracker takes its last bows, Kwanzaa begins and Calle Ocho says goodbye to a building",
+        "bajada": "Miami City Ballet dances its last shows of the year, Kwanzaa begins Saturday and El Fresco bids farewell to the Óptica López building: what is left of Christmas week in Miami and the Keys.",
         "toca": [
-          "Charlie, the rehabilitated green sea turtle, returned to the sea Monday, Dec. 21, off Key West.",
           "Miami City Ballet's Nutcracker closes Sunday, Dec. 27, at the Arsht Center.",
-          "Kwanzaa in the Gardens is Saturday, Dec. 26, 6:30–8:30 p.m., in Miami Gardens."
+          "Kwanzaa in the Gardens is Saturday, Dec. 26, 6:30–8:30 p.m., in Miami Gardens.",
+          "The farewell to the Óptica López building, Sunday, Dec. 27, 4–10 p.m. on Calle Ocho, is free."
         ],
         "cuerpo": [
-          "Christmas week starts on the sand. On Monday in Key West, a turtle that came in sick in June goes back to the ocean; in Miami, the Nutcracker enters its final week, the season's lights stay on and Kwanzaa begins on Saturday the 26th.",
+          "Christmas week started on the sand, with a turtle returning to the ocean in Key West, and ends in farewells: the Nutcracker dances its last shows, Calle Ocho says goodbye to a building with history, the season's lights stay on and Kwanzaa begins on Saturday the 26th.",
           "## On the water",
           "Charlie, a juvenile green sea turtle found floating off Geiger Key in June, unable to dive and covered in fibropapilloma tumors, returned to the sea Monday, Dec. 21, off Key West, to applause, [WSVN 7News showed](https://wsvn.com/news/local/florida/green-sea-turtle-released-key-west/). The Turtle Hospital had called the release at Higgs Beach, [according to the Key West Citizen](https://www.newsbreak.com/the-key-west-citizen-1591783/5076648523999-turtle-release-monday-at-higgs-beach); his story is in [this piece](https://miamimagicapp.com/news/charlie-tortuga-verde-higgs-beach-turtle-hospital).",
           "Monday through Thursday, the schooner America 2.0 sails Key West Harbor at dusk for [Cocoa and Carols](https://media.visitfloridakeys.com/a-tropical-twist-on-tradition-florida-keys--key-west-crank-up-the-holiday-cheer): 90 minutes of carols, hot cocoa and cookies. On Christmas Day there is brunch aboard the same schooner and the Argo Navis catamaran.",
           "## Lights and stage",
           "Miami City Ballet dances its last Nutcrackers of the year at the [Arsht Center](https://www.arshtcenter.org): Tuesday, Dec. 22, at 7 p.m.; Wednesday the 23rd at 1 and 7; Christmas Eve at noon; Saturday the 26th at 2 and 7; and Sunday the 27th at noon and 5. The story of its version with a pineapple is in [Culture](https://miamimagicapp.com/news/cascanueces-miami-pina-balanchine-clara).",
           "Kwanzaa begins Saturday, Dec. 26, and Miami Gardens welcomes it with [Kwanzaa in the Gardens](https://www.miamigardens-fl.gov/calendar.aspx?CID=27), 6:30–8:30 p.m. at the Betty T. Ferguson Recreational Complex; how the holiday reached Miami is in [Culture](https://miamimagicapp.com/news/kwanzaa-miami-overtown-gardens-m-ensemble). That same night, Saturday Night Live's Marcello Hernández does a [show in Spanish](https://casino.hardrock.com/hollywood/newsroom/2026/08/spanish-encore-show-added-for-marcello-hernandez-at-hard-rock-live-at-seminole-hard-rock-hotel-and-casino-in-hollywood-fla-saturday-dec-26-at-8-pm) at 8 p.m. at Hard Rock Live in Hollywood, and Willy Chirino plays an intimate set at Brickell's Flamingo Theater Bar at 8:30.",
+          "On Sunday, Dec. 27, from 4 to 10 p.m., the artist co-op [El Fresco](https://www.elfrescomiami.com/) hosts a free farewell to the building at 1340 SW 8th St, home of Óptica López for 60 years, with film, vinyl DJs, theater and dance; its story is in [this note](https://miamimagicapp.com/news/optica-lopez-calle-ocho-edificio-despedida-celia-cruz).",
           "Christmas Wonderland at Tropical Park, Zoo Lights, NightGarden at Fairchild and, through Wednesday the 23rd, Nights of Lights at Pinecrest Gardens stay lit on select nights.",
           "## In the Keys",
           "On Monday, Dec. 21, Isla Bella in Marathon marks the solstice with [Solstice in the Square](https://visitfloridakeys.com/plan-your-trip/plan-book/events/solstice-in-the-square-a-holiday-celebration-at-isla-bella-beach), 4–7 p.m. Tuesday and Wednesday, the Truman Little White House opens in the evening, 6–8 p.m., with the house decorated and the presidents' holiday cards, according to [Visit Florida Keys](https://visitfloridakeys.com/plan-your-trip/plan-book/events/christmas-cheer-at-the-harry-s-truman-little-white-house). On Christmas Eve, Santa rides through Marathon in a caravan; the route is in [this story](https://miamimagicapp.com/news/marathon-santa-caravana-nochebuena-ruta-2026).",
@@ -1383,7 +1484,7 @@
           "Every plan, with its time and official link, is in the [Agenda](https://miamimagicapp.com/events)."
         ]
       },
-      "actualizada": "2026-12-22T15:48:00-05:00"
+      "actualizada": "2026-12-23T11:40:00-05:00"
     },
     {
       "hamaca": false,
@@ -1614,8 +1715,7 @@
           "Giannis Antetokounmpo finished with 30 points, 14 rebounds and 6 assists, shooting 13 of 18 from the field but only 4 of 12 at the line. Bam Adebayo and Pelle Larsson added 18 each, Adebayo with 10 rebounds, and Klay Thompson and Tim Hardaway Jr. chipped in 14. The HEAT scored 24 fast-break points, double their opponent. For Los Angeles, Keaton Wagler scored 20. Miami is back home this Sunday against Sacramento, per the [team schedule](https://www.nba.com/heat/schedule)."
         ]
       },
-      "vence": "2026-12-21",
-      "ultima": 56
+      "vence": "2026-12-21"
     },
     {
       "id": "cnn-planificacion-militar-posible-operacion-cuba",
@@ -1702,8 +1802,8 @@
       "foto_alt": "Una calle de La Habana con una bandera cubana en un balcón",
       "foto_pie": "Foto: JF Martin / Unsplash.",
       "foto_pie_en": "Photo: JF Martin / Unsplash.",
-      "ultima": 2,
-      "actualizada": "2026-12-22T20:35:00-05:00"
+      "actualizada": "2026-12-22T20:35:00-05:00",
+      "ultima": 4
     },
     {
       "id": "graduacion-record-miami-dade-monroe-2025-26",
@@ -1753,8 +1853,7 @@
       "foto_mm": false,
       "foto_alt": "Graduados con toga y birrete azules en una ceremonia",
       "foto_pie": "Foto: Ethan Gowans / Unsplash.",
-      "foto_pie_en": "Photo: Ethan Gowans / Unsplash.",
-      "ultima": 21
+      "foto_pie_en": "Photo: Ethan Gowans / Unsplash."
     },
     {
       "id": "aritzia-701-lincoln-road-edificio-saks-noli",
@@ -1789,7 +1888,7 @@
         ],
         "cuerpo": [
           "La marca canadiense de ropa Aritzia firmó para ocupar completo el edificio del 701 de Lincoln Road, de tres pisos y 28,000 pies cuadrados, que fue la casa original de Saks Fifth Avenue en Miami Beach, [anunció su dueño, Comras Company](https://www.citybiz.co/article/948248/comras-company-signs-aritzia-as-marquee-tenant-at-the-noli-district-marking-one-of-the-largest-retail-leases-on-lincoln-road/). Según la empresa, es el mayor contrato de tiendas en Lincoln Road en más de una década. La tienda de Saks cerró en 1979, y después el edificio tuvo a Forever 21 y a Akira.",
-          "Aritzia será la tienda principal de NoLi, por North Lincoln, el distrito de 150,000 pies cuadrados de tiendas, oficinas y espacios de ocio con el que Michael Comras quiere revivir el extremo norte del paseo. La marca no ha dado fecha de apertura."
+          "Aritzia será la tienda principal de NoLi, por North Lincoln, el distrito de 150,000 pies cuadrados de tiendas, oficinas y espacios de ocio con el que Michael Comras quiere revivir el extremo norte del paseo. La marca no ha dado fecha de apertura; Akira todavía ocupa el local. En el mismo paseo, Uniqlo abrió en noviembre en el 530 de Lincoln Road."
         ]
       },
       "en": {
@@ -1802,14 +1901,14 @@
         ],
         "cuerpo": [
           "Canadian fashion brand Aritzia signed to take the entire three-story, 28,000-square-foot building at 701 Lincoln Road, the original home of Saks Fifth Avenue in Miami Beach, [its owner, Comras Company, announced](https://www.citybiz.co/article/948248/comras-company-signs-aritzia-as-marquee-tenant-at-the-noli-district-marking-one-of-the-largest-retail-leases-on-lincoln-road/). According to the company, it is the largest retail lease on Lincoln Road in more than a decade. The Saks store closed in 1979, and the building later housed Forever 21 and Akira.",
-          "Aritzia will anchor NoLi, short for North Lincoln, the 150,000-square-foot district of shops, offices and leisure space Michael Comras hopes will revive the north end of the promenade. The brand has not announced an opening date."
+          "Aritzia will anchor NoLi, short for North Lincoln, the 150,000-square-foot district of shops, offices and leisure space Michael Comras hopes will revive the north end of the promenade. The brand has not announced an opening date; Akira still occupies the space. On the same promenade, Uniqlo opened in November at 530 Lincoln Road."
         ]
       },
       "foto_mm": false,
       "foto_alt": "Lincoln Road, en Miami Beach, con palmas y tiendas",
       "foto_pie": "Foto: Zoshua Colah / Unsplash.",
       "foto_pie_en": "Photo: Zoshua Colah / Unsplash.",
-      "ultima": 23
+      "actualizada": "2026-12-23T11:25:00-05:00"
     },
     {
       "id": "mia-falla-red-maletas-filas-viajes-fin-de-ano",
@@ -1895,8 +1994,8 @@
         ]
       },
       "vence": "2027-01-04",
-      "ultima": 1,
-      "actualizada": "2026-12-23T10:55:00-05:00"
+      "actualizada": "2026-12-23T10:55:00-05:00",
+      "ultima": 1
     },
     {
       "id": "doral-287g-ice-concejo-no-actua",
@@ -1950,8 +2049,7 @@
           "Doral’s council voted 3-2 Friday to take no action on the city’s 287(g) agreement with ICE, so the pact stays in force, at least for now, [WLRN reported](https://www.wlrn.org/government-politics/2026-12-18/doral-ice-immigration-287g-vote). Council members Maureen Porras and Rafael Pineyro voted no. Before the meeting, residents and groups such as the Florida Immigrant Coalition again called at a news conference for the city to leave the program.",
           "The debate had been stalled for months. In November, the Florida attorney general’s office warned Doral that walking away from the agreement without sufficient justification could be seen as a sanctuary policy banned by state law, [according to Miami New Times](https://www.miaminewtimes.com/news/florida-law-doral-ice-deal-immigration-40598918/). The same office later clarified that the law does not explicitly require cities to sign these agreements, [Florida Politics reported](https://floridapolitics.com/archives/838465-protesters-to-return-to-doral-city-hall-as-council-takes-up-ice-agreement/)."
         ]
-      },
-      "ultima": 20
+      }
     },
     {
       "id": "seven-mile-bridge-run-2027-inscripciones",
@@ -1997,7 +2095,7 @@
         ]
       },
       "vence": "2027-02-03",
-      "ultima": 24
+      "arriba": 4
     },
     {
       "id": "helada-1894-azahares-tren-flagler-miami",
@@ -2294,8 +2392,8 @@
         ]
       },
       "vence": "2026-12-31",
-      "ultima": 25,
-      "foto_pos": "50% 22%"
+      "foto_pos": "50% 22%",
+      "arriba": 3
     },
     {
       "id": "erika-ender-aprender-el-exito-libro-miami",
@@ -2493,7 +2591,6 @@
           "- Latitudes, Sunset Key: sea bass, grilled steak and scallops, 5 to 10 p.m."
         ]
       },
-      "ultima": 26,
       "ambos": true
     },
     {
@@ -2594,9 +2691,9 @@
           "Updated Dec. 22: Isla Bella serves its buffet on Christmas Day, not Christmas Eve, and the Flagler's buffet runs until 5 p.m."
         ]
       },
-      "ultima": 11,
       "ambos": true,
-      "actualizada": "2026-12-22T16:45:00-05:00"
+      "actualizada": "2026-12-22T16:45:00-05:00",
+      "ultima": 7
     },
     {
       "id": "deportes-hurricanes-playoff-texas-tech-messi-mvp-panthers-dolphins",
@@ -2752,7 +2849,6 @@
         ]
       },
       "vence": "2027-01-29",
-      "ultima": 32,
       "muelle_portada": true
     },
     {
@@ -2805,8 +2901,7 @@
           "A day after the G20 wrapped up, an unauthorized drone flew near Trump National Doral. “The U.S. Secret Service is aware of a reported drone incursion in Doral,” the agency said in a statement, adding that it is reviewing the case with federal, state and local partners, [Local 10](https://www.local10.com/news/local/2026/12/16/secret-service-investigating-reported-drone-incursion-in-doral/) reported. A crew from that station saw several agencies gathered around Northwest 12th Street, just off 82nd Avenue.",
           "There is no word on who was flying it or whether charges will follow. The agency reminded drone operators and pilots that they must follow the FAA’s temporary flight restrictions, which were still in effect in Doral after the summit, according to [CBS News Miami](https://www.cbsnews.com/miami/news/secret-service-unauthorized-drone-trump-national-doral-g20-summit-investigation/)."
         ]
-      },
-      "ultima": 27
+      }
     },
     {
       "id": "tesla-cybercab-beachwalk-miami-beach-geocerca",
@@ -2854,8 +2949,7 @@
           "Among joggers, strollers and bikes, a driverless Tesla showed up. A Cybercab entered Miami Beach’s Beachwalk at 15th Street and rolled to near Ocean Drive and 13th Street on Wednesday, Dec. 16, around 10 a.m., with no one hurt, police told [NBC6](https://www.nbcmiami.com/news/local/video-tesla-cybercab-miami-beach-beachwalk/3901439/). A cyclist got in front of it, stopped it and called authorities; a Tesla employee later drove it off the path across the sand.",
           "“This could’ve been tragic. Someone could’ve gotten struck by this vehicle,” police spokesman Christopher Bess said, adding that the city asked Tesla for a geofence so the car’s software excludes the Beachwalk. Tesla has been cooperative, according to Bess."
         ]
-      },
-      "ultima": 31
+      }
     },
     {
       "id": "cuba-combustible-estados-unidos-mayor-proveedor",
@@ -2907,8 +3001,7 @@
           "Nearly a year after Washington cut off oil to Cuba, most of the fuel reaching the island is American. “Today, the U.S. is the largest source of fuel to Cuba,” said John Kavulich, president of the U.S.-Cuba Trade and Economic Council, citing the latest export data, [Local 10](https://www.local10.com/espanol/2026/12/16/pese-al-bloqueo-del-gobierno-de-trump-eeuu-es-ahora-el-mayor-proveedor-de-combustible-de-cuba/) reported.",
           "Havana complains about that dependence, [OilPrice.com](https://oilprice.com/Energy/Energy-General/Cubas-Energy-Crisis-Turns-Into-a-Goldmine-for-US-Fuel-Exporters.html) reports, but the door remains open: an exemption to the restrictions allows sales to the island’s private businesses, and through that channel U.S. traders shipped more than $230 million in fuel through August, according to figures cited by the same outlet."
         ]
-      },
-      "ultima": 33
+      }
     },
     {
       "id": "visit-florida-keys-kara-franker-visit-lauderdale",
@@ -2956,8 +3049,7 @@
           "Visit Florida Keys is changing hands. Kara Franker, president and CEO of the Monroe County Tourist Development Council, told officials by email on Dec. 11 that her last meeting will be Jan. 14; she is going to lead Visit Lauderdale, in Fort Lauderdale, [Keys Weekly](https://keysweekly.com/42/florida-keys-tourism-chief-is-leaving-next-month-board-plans-national-search/) reported.",
           "She leaves with numbers on the rise: about 3 million hotel room nights sold, up 4.4% from 2025, and about $1.1 billion in room revenue. “Most of all, I am proud of what tourism gives back,” she said. Board chair Diane Schmidt said a succession plan is in place and hopes to post the job before the holidays, with a national search."
         ]
-      },
-      "ultima": 34
+      }
     },
     {
       "id": "camp-wesumkee-scout-key-parque-camping",
@@ -3007,8 +3099,7 @@
           "Since Hurricane Irma in 2017, Camp Wesumkee has been empty and its buildings have been falling apart. Monroe County, which deeded the land to Girl Scouts of Tropical Florida in the 1950s, wants it back: the agreement says it returns to the county if it stops being used for scouting, and the Girl Scouts cannot pay for repairs, county housing and real estate director Paunece Scull explained, according to [Keys Weekly](https://keysweekly.com/42/county-commissioners-pursue-camp-wesumkee-reacquisition-from-girl-scouts/).",
           "The idea is to tear down what remains and build a park with a picnic area, playground, sand volleyball, a bunkhouse, showers and 16 RV sites, paid for with tourist tax money and keeping the name. The Girl Scouts would get some exclusive weekends each year. Commissioner Michelle Lincoln stressed this is not about taking the site away, and a resident asked that nothing be signed until the title history is cleared up. The work could take two to three years."
         ]
-      },
-      "ultima": 37
+      }
     },
     {
       "id": "key-west-diesel-plant-bahama-village-museo",
@@ -3056,8 +3147,7 @@
           "The resolution to tear down the Diesel Plant came off the Key West City Commission’s Dec. 10 agenda, and with it the $1.5 million demolition. Ideas for a new life are gaining ground instead: the Key West Art & Historical Society wants an active role with a museum, a cafe and mixed-use space, and Mayor Sam Kaufman talks about a venue and a museum of Bahama Village history, ideally run by a nonprofit, the [Key West Citizen](https://www.keysnews.com/news/local/repurposing-the-diesel-plant/article_831e9238-15bf-4b87-8999-a89cbf397b75.html) reported.",
           "It will not be cheap. Just stabilizing the building and making it watertight would cost $6 million to $7 million, and turning it into a working space, $10 million to $15 million, according to city estimates. “It’s a multi-million, multi-year project,” Kaufman said, hoping the matter returns to the commission in February."
         ]
-      },
-      "ultima": 36
+      }
     },
     {
       "id": "monroe-prioridades-tallahassee-2027-agua-card-sound",
@@ -3107,8 +3197,7 @@
           "Before the legislative session starts, Monroe County has its list ready. The commission reviewed its Tallahassee priorities on Dec. 9: $20 million for water quality through the Florida Keys Stewardship Act, $5 million from Florida Forever to buy sensitive land, and the Florida Department of Transportation taking over Card Sound Road, a key evacuation route, the [Key West Citizen](https://www.keysnews.com/news/government/county-board-outlines-legislative-priorities-in-2027/article_cddb8dfa-d3e5-4b82-a958-fc23cb084536.html) reported.",
           "The list also reaches the wallets of people who live in the Keys: capping Citizens wind premium increases at 10% a year, raising its coverage limit and dropping mandatory flood insurance outside flood zones. The county also seeks money for affordable housing, local control over e-bike safety and protection of its growth rules as an Area of Critical State Concern."
         ]
-      },
-      "ultima": 38
+      }
     },
     {
       "id": "mia-veto-levine-cava-terminal-jets-privados-hotel",
@@ -3216,8 +3305,7 @@
           "The summit has left Doral, and some businesses are counting the cost. At Marfil Bistro, near the resort, all 62 reservations for those days were canceled. Owner Fidel Barreat told [CBS Miami](https://www.cbsnews.com/miami/news/g20-summit-ends-doral-businesses-security-closures-marfil-bistro-barreat-delegations-depart/) they took in about $20,000 the day before, $700 the next day and a single customer the day after. «How are they going to help us out?» he asked, calling for support from the city.",
           "Tuesday afternoon, Secret Service agents brought a van full of guests for lunch, and Barreat hopes they return. A few doors down, No Boundaries Sport did better: delegations rented bikes and shopped, according to owner Nicola Stasi."
         ]
-      },
-      "ultima": 29
+      }
     },
     {
       "id": "card-sound-bridge-paradas-filmacion-jueves-17",
@@ -3312,8 +3400,7 @@
         ]
       },
       "vence": "2026-12-25",
-      "ultima": 14,
-      "arriba": 4
+      "arriba": 1
     },
     {
       "id": "key-west-dia-memoria-personas-sin-hogar-18-diciembre",
@@ -3400,8 +3487,7 @@
           "Democratic Sen. Jon Ossoff released a report Tuesday, Dec. 15, on Alligator Alcatraz, the immigrant detention center that operated for 11 months in the Everglades and closed in June. According to [his office](https://www.ossoff.senate.gov/press-releases/sen-ossoffs-10-month-investigation-uncovers-credible-reports-of-torture-severe-human-rights-abuses-at-former-alligator-alcatraz-detention-facility/), the 10-month investigation gathered dozens of credible reports of torture and severe abuse, based on interviews, recordings and published reporting.",
           "The allegations fall into 9 categories, including punishment in a cage-like structure known as «the box», physical and verbal abuse, denial of medical care, pressure to sign self-deportation papers and lack of clean water and food. The report says DHS and ICE did not respond to a March letter from the senator. Ossoff calls for further investigation and reforms in Congress."
         ]
-      },
-      "ultima": 35
+      }
     },
     {
       "id": "heat-cae-memphis-113-106-clippers-viernes",
@@ -3539,8 +3625,7 @@
           "That same Tuesday, 2 U.S. officials confirmed to [CBS News](https://www.cbsnews.com/miami/news/u-s-troops-guantanamo-bay-training-cuba/) that the Pentagon plans to send hundreds of troops to train at the Guantánamo base in the coming weeks. According to those reports, no military operation has been ordered."
         ]
       },
-      "actualizada": "2026-12-22T20:40:00-05:00",
-      "ultima": 22
+      "actualizada": "2026-12-22T20:40:00-05:00"
     },
     {
       "id": "bocelli-canta-lideres-g20-mar-a-lago",
@@ -3607,8 +3692,7 @@
       "foto_alt": "Andrea Bocelli canta con chaqueta dorada en un escenario con orquesta y coro, con su rostro en las pantallas gigantes",
       "foto_pie": "Andrea Bocelli en concierto en el sur de Florida, en el FLA Live Arena de Sunrise, el 14 de febrero de 2023. Foto: Miami Magic.",
       "foto_pie_en": "Andrea Bocelli in concert in South Florida, at FLA Live Arena in Sunrise, on Feb. 14, 2023. Photo: Miami Magic.",
-      "foto_pos": "50% 45%",
-      "ultima": 39
+      "foto_pos": "50% 45%"
     },
     {
       "id": "g20-cena-trump-xi-doral-chips-china",
@@ -3664,8 +3748,7 @@
           "The trade truce between the two countries, which expires Jan. 10, doesn't appear in the Chinese readout, and neither government announced an extension. Hours earlier, U.S. Trade Representative Jamieson Greer had said it can be extended if things stay on the same path, [Reuters reported](https://www.nacionale.com/en/articles/is-us-china-trade-truce-extended-trump-january-10-deadline-what-it-covers). It was Trump and Xi's fourth meeting this year.",
           "What the summit left behind is in [The G20 closes in Doral with a declaration, but without Brazil](/noticias/g20-doral-cierra-declaracion-sin-brasil)."
         ]
-      },
-      "ultima": 40
+      }
     },
     {
       "id": "g20-doral-cierra-declaracion-sin-brasil",
@@ -3730,8 +3813,7 @@
           "At his final news conference, Trump called it the most consequential G20 ever and announced that Russia and Ukraine agreed to extend the holiday truce to cover Christmas, according to the [transcript](https://singjupost.com/full-transcript-of-president-trumps-g20-closing-press-conference-in-doral/). He also said Venezuela's government will release all of its political prisoners, «more than 1,000 people», and predicted change in Cuba, as [this story](/news/cuba-indulto-709-presos-navidad-trump-g20) explains. That night he dined with Xi Jinping; China's account of the dinner is in [this one](/noticias/g20-cena-trump-xi-doral-chips-china), and street changes are in [the summit guide](/noticias/g20-doral-lo-que-cambia-en-la-ciudad)."
         ]
       },
-      "actualizada": "2026-12-16T11:30",
-      "ultima": 41
+      "actualizada": "2026-12-16T11:30"
     },
     {
       "id": "g20-doral-declaracion-ruta-trump-caucaso-asia-central",
@@ -3783,8 +3865,7 @@
           "## What's left of the summit",
           "That afternoon brought more sessions and Trump's final news conference, and in the evening his dinner with Chinese President Xi Jinping, told in [this story](/noticias/g20-cena-trump-xi-doral-chips-china). Street changes in Doral are in [the summit guide](/noticias/g20-doral-lo-que-cambia-en-la-ciudad)."
         ]
-      },
-      "ultima": 42
+      }
     },
     {
       "id": "g20-vizcaya-conyuges-lideres-almuerzo",
@@ -3833,8 +3914,7 @@
           "For Vizcaya, it was one more chapter in a long list. The estate itself [recalled on social media](https://www.instagram.com/vizcaya_museum/) that it hosted President Ronald Reagan and Pope John Paul II in 1987, Queen Elizabeth II in 1991 and the hemisphere's leaders at the first Summit of the Americas in 1994. The story of the house James Deering built on the bay is in [Vizcaya, the villa Miami inherited](/noticias/vizcaya-villa-que-miami-heredo)."
         ]
       },
-      "foto_pos": "50% 15%",
-      "ultima": 44
+      "foto_pos": "50% 15%"
     },
     {
       "id": "vizcaya-sede-de-lideres-reagan-papa-reina-cumbre-americas-g20",
@@ -3906,8 +3986,7 @@
           "The biggest gathering came in December 1994, with the first Summit of the Americas. Bill Clinton brought 34 democratically elected leaders from across the hemisphere to Miami, [his presidential library records](https://www.clintonlibrary.gov/research/archives/finding-aids/1994-miami-summit-americas), and on Dec. 10 the first working session, on trade, was held at Vizcaya, where the president stepped out to speak to reporters at 11:30 a.m., according to [his White House archive](https://clintonwhitehouse6.archives.gov/1994/12/1994-12-10-president-remarks-on-summit-first-working-session.html). That same year, the estate was designated a National Historic Landmark.",
           "Thirty-two years later, the G20 came up the entrance drive again. Vizcaya itself, which opened as a public museum in 1953, [keeps each of those visits in its history](https://vizcaya.org/vizcaya-through-the-years/), and anyone who wants to tour it has the full guide in [Vizcaya, the villa Miami inherited](/noticias/vizcaya-villa-que-miami-heredo)."
         ]
-      },
-      "ultima": 43
+      }
     },
     {
       "id": "fpl-isaias-cargo-aprobado-factura-enero",
@@ -3971,8 +4050,7 @@
           "The charge applies to every FPL customer in Florida. It doesn't reach people who get power from another provider: in Miami-Dade, for example, City of Homestead customers are left out. In the Keys, power comes from Keys Energy Services and the Florida Keys Electric Cooperative, not FPL.",
           "When the first bill of the year arrives, it's worth setting it next to December's: that way you can see, line by line, how the account came out."
         ]
-      },
-      "ultima": 47
+      }
     },
     {
       "id": "devoluciones-regalos-navidad-plazos-estafas",
@@ -4052,8 +4130,7 @@
           "On Tuesday, Dec. 8, the Florida Retail Federation warned of fake AI-made ads and online stores, counterfeit merchandise and tampered gift cards, [Florida's Voice reported](https://flvoicenews.com/florida-retail-federation-warns-shoppers-of-holiday-scams-counterfeit-goods-and-gift-card-fraud/). The federation advises going straight to a store's known web address instead of clicking links in ads, emails or texts; being wary of prices that are too low; checking gift card packaging before buying and checking balances only through the website or phone number printed on the card; avoiding sellers who ask for wire transfers; and keeping receipts and confirmations. Anyone who falls for a scam can report it to the [Florida Attorney General's Office](https://www.myfloridalegal.com/) at 1-866-966-7226.",
           "The receipt, on paper or in your inbox, is still January's best ally. Kept with the gift box, it makes the return much simpler."
         ]
-      },
-      "ultima": 48
+      }
     },
     {
       "id": "solsticio-invierno-2026-miami-tardes-mas-largas",
@@ -4258,7 +4335,6 @@
           "This year, December's full moon, a supermoon [according to Popular Science](https://www.popsci.com/science/skygazing-guide-december-2026/), arrives Wednesday the 23rd at 8:28 p.m. On the night of the 24th it rises at 6:27 p.m., still 99% lit, [according to the U.S. Naval Observatory](https://aa.usno.navy.mil/data/RS_OneDay), just as many families sit down to eat. A nearly full moon over the city to go with the smell of roast pork and conversations in no hurry to end."
         ]
       },
-      "ultima": 50,
       "hm": 1
     },
     {
@@ -4357,8 +4433,7 @@
           "Anyone who lives inside one of the circles can count the birds in their yard or on their block that day and send the data to the coordinator. In urban areas, these home counts help record birds such as the ruby-throated hummingbird, the eastern screech-owl and the painted bunting, as well as introduced species like the red-whiskered bulbul.",
           "With December's cool mornings, all it takes is heading out early and looking up to discover how many birds spend the winter with us."
         ]
-      },
-      "ultima": 51
+      }
     },
     {
       "id": "velero-seven-mile-bridge-apagon-keys-energy",
@@ -4443,8 +4518,7 @@
           "In the Keys, [Monroe County](https://www.monroecounty-fl.gov/441/Derelict-and-Abandoned-Vessels) asks people to report a possible derelict boat to FWC dispatch at 888-404-3922. In Miami-Dade, [DERM](https://www.miamidade.gov/global/environment/code-compliance/derelict-vessels.page) takes those reports on that same line and at its environmental complaint desk, 305-372-6955. A timely call can prevent the next outage."
         ]
       },
-      "actualizada": "2026-12-15T09:05:00-05:00",
-      "ultima": 49
+      "actualizada": "2026-12-15T09:05:00-05:00"
     },
     {
       "id": "el-muelle-agua-despues-del-frente-desfiles-19-diciembre",
@@ -4615,8 +4689,7 @@
         ]
       },
       "foto_pos": "50% 55%",
-      "actualizada": "2026-12-15T07:30:00-05:00",
-      "ultima": 45
+      "actualizada": "2026-12-15T07:30:00-05:00"
     },
     {
       "id": "portmiami-791-millones-seis-muelles-cruceros",
@@ -4645,6 +4718,10 @@
         {
           "n": "Baird Maritime",
           "u": "https://www.bairdmaritime.com/shipping/ports/portmiami-cruise-berth-rebuild-approved"
+        },
+        {
+          "n": "Port Everglades · acuerdo con Royal Caribbean Group",
+          "u": "https://www.porteverglades.net/articles/post/port-everglades-and-royal-caribbean-group-extend-partnership-through-2030/"
         }
       ],
       "es": {
@@ -4659,7 +4736,8 @@
         "cuerpo": [
           "El puerto de cruceros con más pasajeros del mundo va a rehacer su frente de agua. La Comisión del condado Miami-Dade aprobó por unanimidad, el 8 de diciembre, un contrato de diseño y construcción de hasta $790.9 millones con OHLA USA para reconstruir y realinear seis muelles de cruceros del North Bulkhead, unos 7,168 pies de muro con más de medio siglo encima, según [Baird Maritime](https://www.bairdmaritime.com/shipping/ports/portmiami-cruise-berth-rebuild-approved).",
           "La obra se hará un muelle por temporada baja, durante unos seis años y medio, para no frenar las salidas. El muelle 1 debe estar sustancialmente terminado en diciembre de 2027, a tiempo para la Terminal G de Royal Caribbean, y el final del proyecto está previsto para junio de 2032, detalló [Baird Maritime](https://www.bairdmaritime.com/shipping/ports/portmiami-cruise-berth-rebuild-approved).",
-          "El precio llegó a calcularse en unos $1,200 millones antes de la negociación, explica el [memorando del condado](https://www.miamidade.gov/Apps/BOCC/GovAction/legislativeitem/262112), que fija un precio máximo garantizado de $739.5 millones y una vida útil de unos 75 años para el nuevo muro. Once subcontratistas del sur de Florida tendrán cerca de $339.7 millones del trabajo. La urgencia, según el mismo documento, tiene cifra: PortMiami superó los 10 millones de pasajeros de crucero en el año fiscal 2026, el máximo de su historia."
+          "El precio llegó a calcularse en unos $1,200 millones antes de la negociación, explica el [memorando del condado](https://www.miamidade.gov/Apps/BOCC/GovAction/legislativeitem/262112), que fija un precio máximo garantizado de $739.5 millones y una vida útil de unos 75 años para el nuevo muro. Once subcontratistas del sur de Florida tendrán cerca de $339.7 millones del trabajo. La urgencia, según el mismo documento, tiene cifra: PortMiami superó los 10 millones de pasajeros de crucero en el año fiscal 2026, el máximo de su historia.",
+          "Más al norte, Port Everglades también asegura su futuro. El puerto de Fort Lauderdale extendió hasta el 30 de septiembre de 2030 su acuerdo con Royal Caribbean Group, que garantiza 1.5 millones de movimientos de pasajeros al año, un 15% más, [informó el propio puerto](https://www.porteverglades.net/articles/post/port-everglades-and-royal-caribbean-group-extend-partnership-through-2030/). En el año fiscal 2026 recibió 5.38 millones de pasajeros de crucero, su récord."
         ]
       },
       "en": {
@@ -4674,11 +4752,12 @@
         "cuerpo": [
           "The world’s busiest cruise port is rebuilding its waterfront. The Miami-Dade County Commission unanimously approved, on Dec. 8, a design-build agreement worth up to $790.9 million with OHLA USA to rebuild and realign six cruise berths on the North Bulkhead, about 7,168 feet of wall more than half a century old, according to [Baird Maritime](https://www.bairdmaritime.com/shipping/ports/portmiami-cruise-berth-rebuild-approved).",
           "Work will go one berth per off-season over about six and a half years, so sailings continue. Berth 1 is due for substantial completion in December 2027, in time for Royal Caribbean’s Terminal G, and the project is set to finish in June 2032, [Baird Maritime](https://www.bairdmaritime.com/shipping/ports/portmiami-cruise-berth-rebuild-approved) reported.",
-          "The price was once estimated at about $1.2 billion before negotiations, the [county memo](https://www.miamidade.gov/Apps/BOCC/GovAction/legislativeitem/262112) explains, setting a guaranteed maximum price of $739.5 million and a service life of about 75 years for the new wall. Eleven South Florida subcontractors will handle about $339.7 million of the work. The urgency, per the same document, has a number: PortMiami topped 10 million cruise passengers in fiscal 2026, its highest ever."
+          "The price was once estimated at about $1.2 billion before negotiations, the [county memo](https://www.miamidade.gov/Apps/BOCC/GovAction/legislativeitem/262112) explains, setting a guaranteed maximum price of $739.5 million and a service life of about 75 years for the new wall. Eleven South Florida subcontractors will handle about $339.7 million of the work. The urgency, per the same document, has a number: PortMiami topped 10 million cruise passengers in fiscal 2026, its highest ever.",
+          "Farther north, Port Everglades is also locking in its future. The Fort Lauderdale port extended its agreement with Royal Caribbean Group through Sept. 30, 2030, guaranteeing 1.5 million passenger movements a year, 15% more, [the port announced](https://www.porteverglades.net/articles/post/port-everglades-and-royal-caribbean-group-extend-partnership-through-2030/). In fiscal 2026 it handled 5.38 million cruise passengers, its record."
         ]
       },
       "foto_pos": "50% 60%",
-      "ultima": 52
+      "actualizada": "2026-12-23T11:25:00-05:00"
     },
     {
       "id": "bomberos-miami-beach-transfusiones-de-sangre",
@@ -4919,8 +4998,7 @@
           "Monarch National drops 2.1% for about 68,100 policies, and American Traditions 1.4% for about 38,800. Foremost Property and Casualty cuts 1.9% for about 6,300 customers, and Safe Harbor also cuts 4.1% on about 10,500 rental and vacation home policies.",
           "A rate cut doesn't mean every bill drops by the same amount: the final price depends on coverage, deductible and the home. The thing to do is check the renewal against last year's."
         ]
-      },
-      "ultima": 53
+      }
     },
     {
       "id": "cartelera-semana-15-21-diciembre-luces-botes-solsticio",
@@ -5370,8 +5448,7 @@
           "The same meeting showed the other side of the problem: six schools that could close or merge next school year. Golden Glades and Myrtle Grove, in Miami Gardens, would move into Carol City Elementary; Carol City Middle would join Miami Carol City Senior; Lorah Park would split its students among three nearby elementary schools; Hammocks Middle would merge into Felix Varela Senior, and Southside Preparatory would become a K-12 school, according to [WLRN](https://www.wlrn.org/education/2026-12-16/miami-dade-county-public-schools-eyes-handful-of-schools-for-closures-reconfigurations). The board will vote on those changes in March."
         ]
       },
-      "actualizada": "2026-12-17T10:40:00-05:00",
-      "ultima": 28
+      "actualizada": "2026-12-17T10:40:00-05:00"
     },
     {
       "id": "g20-servicio-secreto-drones-cielo-cerrado",
@@ -5432,8 +5509,7 @@
           "For everyone else, the sky is closed. A Federal Aviation Administration notice bans all drone flights within 9 nautical miles of the summit area, from the ground up to 2,000 feet, through Dec. 16, and another closes a 2-nautical-mile circle over Trump National Doral to almost all aircraft from 8 a.m. to 5 p.m., according to a breakdown of the notices by [DroneXL](https://dronexl.co/2026/12/05/faa-g20-drone-ban-miami-doral-test-tfrs-start-sunday/). Official details are on the [FAA restrictions page](https://tfr.faa.gov/).",
           "Anyone who takes the risk faces counter-drone technology that can pull an unauthorized aircraft out of the sky; the agency demonstrated it on Friday, Dec. 11. The watch extends to hotels and other summit venues in Doral, downtown Miami and West Palm Beach, where leaders move at different times."
         ]
-      },
-      "ultima": 46
+      }
     },
     {
       "id": "key-west-naufragios-wreckers-ciudad-mas-rica",
@@ -5514,8 +5590,7 @@
           "More lights on the reef brought charts with them: starting in 1849, the Coast Survey spent more than 30 years mapping and marking the Keys' shoals, according to NOAA. Fewer ships ran aground, and cigars took over. From the 1830s, cigar makers arrived from Cuba, and by the late 1800s the island had nearly 150 factories rolling 100 million cigars a year, according to [the Keys tourism council](https://fla-keys.com/news/article/10786). That is another story, the Cuban cigar makers of Cayo Hueso, and we will tell it soon in Miami Magic News.",
           "Traces of that era are still in plain sight. The Oldest House, at 322 Duval Street, was home to wrecking captain Francis Watlington, and in Islamorada the Florida Keys History & Discovery Center, at 82100 Overseas Highway, has an exhibit on pirates, wreckers and salvagers, [according to the tourism council](https://fla-keys.com/keysvoices/?p=20225)."
         ]
-      },
-      "ultima": 54
+      }
     },
     {
       "id": "doral-historia-nombre-doris-alfred-kaskel",
@@ -7057,8 +7132,7 @@
           "For that landing in the Lostman’s River area he received a federal citation, and federal agents impounded the plane, [according to NBC6](https://www.nbcmiami.com/news/local/pilot-who-flew-over-cuba-arrested-in-florida-for-allegedly-assaulting-deputy-records-show/3900097/). No charges have been announced over the flight to Cuba."
         ]
       },
-      "actualizada": "2026-12-14T08:20:00-05:00",
-      "ultima": 55
+      "actualizada": "2026-12-14T08:20:00-05:00"
     },
     {
       "id": "wynwood-tigre-rosado-reda-mural-sin-nombre",
@@ -14759,8 +14833,7 @@
         }
       ],
       "actualizada": "2026-12-21T08:30:00-05:00",
-      "desarrollo": false,
-      "ultima": 12
+      "desarrollo": false
     },
     {
       "id": "impuestos-propiedad-bitcoin-miami-dade",
@@ -16225,8 +16298,7 @@
           "u": "https://www.miamidade.gov/global/transportation/metro-express-bus-rapid-transit-service.page"
         }
       ],
-      "actualizada": "2026-12-17T11:30:00-05:00",
-      "ultima": 30
+      "actualizada": "2026-12-17T11:30:00-05:00"
     },
     {
       "id": "key-west-oyster-fest-ostras",

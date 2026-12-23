@@ -1,6 +1,6 @@
 {
   "_como_usar": "Este archivo manda sobre la cartelera de la app, sin pasar por Apple. Lo que pongas aquí se suma o corrige lo que ya trae la app; lo que no toques se queda igual. Sube el archivo a GitHub y lo ven iPhone, Android y web la próxima vez que se abra la app. Cambia \"updated\" cada vez.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "semana": [
     {
       "id": "realestate-semana",
@@ -1312,6 +1312,28 @@
         "Family"
       ],
       "link": "https://visitfloridakeys.com/plan-your-trip/plan-book/events/make-a-lionfish-spine-pen-at-the-green-turtle-hammock-nature"
+    },
+    {
+      "id": "elfresco-despedida-1227",
+      "scope": "local",
+      "d": "2026-12-27",
+      "name": "Glimpse: Miami on Display — farewell to the Óptica López building",
+      "name_es": "Glimpse: Miami on Display, la despedida del edificio de la Óptica López",
+      "venue": "El Fresco · 1340 SW 8th St, Little Havana",
+      "venue_es": "El Fresco · 1340 SW 8th St, La Pequeña Habana",
+      "time": "Sun · 4–10 PM",
+      "time_es": "Dom · 4–10 PM",
+      "price": "Free",
+      "price_es": "Gratis",
+      "free": true,
+      "type": "Culture · Community",
+      "type_es": "Cultura · Comunidad",
+      "desc": "The El Fresco artist co-op says goodbye to the former Óptica López building before its demolition, with film, vinyl DJs, theater and dance. All ages.",
+      "desc_es": "La cooperativa de artistas El Fresco le dice adiós al antiguo edificio de la Óptica López antes de su demolición, con cine, DJ de vinilos, teatro y danza. Para todas las edades.",
+      "tags": [
+        "Culture"
+      ],
+      "link": "https://www.elfrescomiami.com/"
     }
   ],
   "mes": [
