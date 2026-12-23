@@ -231,6 +231,8 @@ button,a{cursor:pointer;}
 .sec-tt{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,3vw,2.4rem);font-weight:700;line-height:1.1;}
 .sec-tt small{display:flex;align-items:center;gap:10px;font-size:.99rem;font-family:'DM Sans',sans-serif;font-weight:800;color:var(--teal);letter-spacing:3.4px;text-transform:uppercase;margin-bottom:9px;}
 .sec-tt small::before{content:'';width:34px;height:3px;border-radius:0;background:var(--teal);flex-shrink:0;}
+/* dic 2026: sin la línea verde sobre cada título; el título de la sección basta y los bloques quedan más juntos */
+.sec-tt small{display:none!important}
 @keyframes pulse-dot-coral{
   0%{box-shadow:0 0 0 0 rgba(255,77,53,.55);}
   70%{box-shadow:0 0 0 6px rgba(255,77,53,0);}
@@ -8198,7 +8200,7 @@ function renderWeekRow(){
     return '<section class="sec fade" id="sec-weekrow">'
       +'<div class="sec-hd"><div class="sec-tt"><small><span class="eyebrow-dot-mini"></span>'+(ES?'Esta semana':'This week')+'</small>'+(ES?'Qué hacer en Miami y los Cayos':'What to do in Miami and the Keys')+'</div></div>'
       +'<div class="wkr-row">'+cards+'</div>'
-      +'<div class="ver-todos-wrap"><button class="ver-todos-btn" onclick="mmNewsGo(\'agenda\')">'+(ES?'Ver la Agenda':'See the calendar')+' ('+n+') →</button></div>'
+      +'<div class="ver-todos-wrap"><button class="ver-todos-btn" onclick="mmNewsGo(\'agenda\')">'+(ES?'Ver eventos':'See events')+' ('+n+') →</button></div>'
       +'</section>';
   }catch(e){ return ''; }
 }
@@ -10433,7 +10435,7 @@ var MM_ANUAL = [
 
 function renderEvents(){
   var L = typeof lang !== 'undefined' ? lang : 'en';
-  var title = L === 'es' ? 'Calendario de Miami' : 'Miami Events Calendar';
+  var title = L === 'es' ? 'Eventos anuales en Miami' : 'Annual events in Miami';
   var sub = L === 'es' ? 'Eventos anuales imperdibles' : 'Annual events you cannot miss';
 
   var annualEvents = MM_ANUAL;
