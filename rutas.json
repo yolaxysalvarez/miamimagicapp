@@ -1,0 +1,256 @@
+{
+  "_como_usar": "Rutas a pie del mapa de Miami Magic. La app lee este archivo al abrir, así que cambiar una foto, una parada o añadir una ruta NO necesita una versión nueva del iPhone. Cada ruta: id, ac (color), name/name_es, tt/tt_es (título del botón), cover (foto del botón), zone/zone_es (para el rótulo 'Foto de la zona'), dur, ico (trazo SVG), stops. Cada parada: nm, ll [lat, lon], ph (foto en /fotos), z:1 si la foto es de la zona y no del lugar, ds/ds_es.",
+  "updated": "2026-12-24",
+  "rutas": [
+    {
+      "id": "havana",
+      "ac": "#FF4D35",
+      "name": "Little Havana Walk",
+      "name_es": "Paseo por La Pequeña Habana",
+      "dur": "~2 h · 1.5 mi",
+      "ico": "<path d=\"M5.5 11h9.5v3.6a4.4 4.4 0 0 1-4.4 4.4H9.9a4.4 4.4 0 0 1-4.4-4.4V11z\"/><path d=\"M15 12.2h1.6a2.1 2.1 0 0 1 0 4.2H15\"/><path d=\"M8.2 7.6c0-1.4 1-1.4 1-2.8\"/><path d=\"M11.8 7.6c0-1.4 1-1.4 1-2.8\"/>",
+      "stops": [
+        {
+          "nm": "El Titan de Bronze",
+          "ll": [
+            25.766,
+            -80.2123
+          ],
+          "ph": "fotos/mm-little-havana-mural-letras.jpg",
+          "z": 1,
+          "ds": "Watch master torcedores hand-roll cigars the same way it was done in Havana. Ask for a fresh robusto.",
+          "ds_es": "Mira a los maestros torcedores enrollar tabacos a mano como en La Habana. Pide un robusto fresco."
+        },
+        {
+          "nm": "Cuban Memorial Boulevard",
+          "ll": [
+            25.7654,
+            -80.2164
+          ],
+          "ph": "fotos/mm-little-havana-mural-letras.jpg",
+          "z": 1,
+          "ds": "A quiet, moving tribute to Cuban exile history under a canopy of ceiba trees.",
+          "ds_es": "Un homenaje conmovedor a la historia del exilio cubano bajo las ceibas."
+        },
+        {
+          "nm": "Domino Park (Máximo Gómez)",
+          "ll": [
+            25.7657,
+            -80.2194
+          ],
+          "ph": "fotos/mm-little-havana-mural-letras.jpg",
+          "z": 1,
+          "ds": "The soul of Calle Ocho: veterans slamming dominoes since 1976. Free to watch, priceless to hear.",
+          "ds_es": "El alma de la Calle Ocho: veteranos jugando dominó desde 1976. Verlo es gratis, oírlo no tiene precio."
+        },
+        {
+          "nm": "Tower Theater",
+          "ll": [
+            25.7656,
+            -80.2197
+          ],
+          "ph": "fotos/mm-little-havana-mural-letras.jpg",
+          "z": 1,
+          "ds": "Opened in 1926, the art-deco cinema where exiles learned English watching subtitled films. Today it is a City of Miami cultural center with shows and events.",
+          "ds_es": "Abrió en 1926: el cine art déco donde los exiliados aprendieron inglés viendo películas subtituladas. Hoy es un centro cultural de la Ciudad de Miami, con funciones y eventos."
+        },
+        {
+          "nm": "Azúcar Ice Cream",
+          "ll": [
+            25.7658,
+            -80.2196
+          ],
+          "ph": "fotos/mm-little-havana-mural-letras.jpg",
+          "z": 1,
+          "ds": "Cuban-flavor ice cream that exists nowhere else: mamey, guarapo, café con leche.",
+          "ds_es": "Helados de sabores cubanos que no existen en ningún otro lugar: mamey, guarapo, café con leche."
+        },
+        {
+          "nm": "Ball & Chain",
+          "ll": [
+            25.7658,
+            -80.2199
+          ],
+          "ph": "fotos/mm-little-havana-mural-letras.jpg",
+          "z": 1,
+          "ds": "Legendary 1935 salsa bar. If the band is playing, the tour ends here — dancing.",
+          "ds_es": "Legendario bar de salsa de 1935. Si la banda está tocando, el tour termina aquí — bailando."
+        },
+        {
+          "nm": "Versailles",
+          "ll": [
+            25.7648,
+            -80.2527
+          ],
+          "ph": "fotos/mm-little-havana-mural-letras.jpg",
+          "z": 1,
+          "ds": "Grand finale, a short drive west along Calle Ocho (about 2 miles): a cafecito at the ventanita of the most famous Cuban restaurant in the world.",
+          "ds_es": "Gran final, a unos minutos en auto hacia el oeste por la Calle Ocho (unas 2 millas): un cafecito en la ventanita del restaurante cubano más famoso del mundo."
+        }
+      ],
+      "tt": "Little Havana",
+      "tt_es": "La Pequeña Habana",
+      "cover": "fotos/mm-little-havana-mural-letras.jpg",
+      "zone": "Little Havana",
+      "zone_es": "La Pequeña Habana"
+    },
+    {
+      "id": "wynwood",
+      "ac": "#00C9B1",
+      "name": "Wynwood Street Art Tour",
+      "name_es": "Tour de Arte Urbano en Wynwood",
+      "dur": "~1.5 h · 1 mi",
+      "ico": "<path d=\"M4.5 19.5l3-8 5 3 4-9 3 5\"/><circle cx=\"7.5\" cy=\"6.5\" r=\"2\"/>",
+      "stops": [
+        {
+          "nm": "Wynwood Walls",
+          "ll": [
+            25.8009,
+            -80.1992
+          ],
+          "ph": "fotos/mm-wynwood-kane-tymon-beastwalls.jpg",
+          "z": 1,
+          "ds": "The open-air museum that started it all — murals by the world's greatest street artists.",
+          "ds_es": "El museo al aire libre que lo empezó todo — murales de los mejores artistas urbanos del mundo."
+        },
+        {
+          "nm": "NW 23rd St Mural Alley",
+          "ll": [
+            25.7997,
+            -80.1998
+          ],
+          "ph": "fotos/mm-wynwood-pared-murales-sol.jpg",
+          "z": 1,
+          "ds": "The free streets around the Walls are a living gallery that changes every Art Basel.",
+          "ds_es": "Las calles alrededor de los Walls son una galería viva que cambia cada Art Basel."
+        },
+        {
+          "nm": "The Salty Donut",
+          "ll": [
+            25.7992,
+            -80.1961
+          ],
+          "ph": "fotos/mm-wynwood-letras-mural-morado.jpg",
+          "z": 1,
+          "ds": "Craft donuts worth the line — guava & cheese is the Miami move.",
+          "ds_es": "Donas artesanales que valen la fila — la de guayaba y queso es la movida Miami."
+        },
+        {
+          "nm": "Panther Coffee",
+          "ll": [
+            25.7999,
+            -80.1991
+          ],
+          "ph": "fotos/mm-wynwood-mural-tren-vias.jpg",
+          "z": 1,
+          "ds": "Wynwood's original specialty roaster. Order a Cuban-style cortadito, sit outside, people-watch.",
+          "ds_es": "El tostador original de Wynwood. Pide un cortadito, siéntate afuera y mira pasar el mundo."
+        },
+        {
+          "nm": "Museum of Graffiti",
+          "ll": [
+            25.8014,
+            -80.2006
+          ],
+          "ph": "fotos/mm-wynwood-edificio-msg-plataformas.jpg",
+          "z": 1,
+          "ds": "The world's first museum dedicated to graffiti history. Small, powerful, very Miami.",
+          "ds_es": "El primer museo del mundo dedicado a la historia del grafiti. Pequeño, potente, muy Miami."
+        },
+        {
+          "nm": "Cervecería La Tropical",
+          "ll": [
+            25.8007,
+            -80.1944
+          ],
+          "ph": "fotos/mm-la-tropical-silo.jpg",
+          "ds": "Finish with a Cuban beer reborn: the historic 1888 Havana brewery, revived in a tropical garden.",
+          "ds_es": "Termina con una cerveza cubana renacida: la histórica cervecería habanera de 1888, revivida en un jardín tropical."
+        }
+      ],
+      "tt": "Wynwood Street Art",
+      "tt_es": "Arte urbano en Wynwood",
+      "cover": "fotos/mm-wynwood-mural-robot-completo.jpg",
+      "zone": "Wynwood",
+      "zone_es": "Wynwood"
+    },
+    {
+      "id": "sobe",
+      "ac": "#FFD166",
+      "name": "South Beach and Art Deco",
+      "name_es": "South Beach y Art Déco",
+      "dur": "~2 h · 2 mi",
+      "ico": "<path d=\"M12 4a8.5 8.5 0 0 1 8.5 8.5H3.5A8.5 8.5 0 0 1 12 4z\"/><path d=\"M12 12.5V20\"/><path d=\"M9 20h6\"/>",
+      "stops": [
+        {
+          "nm": "South Pointe Park",
+          "ll": [
+            25.7645,
+            -80.133
+          ],
+          "ph": "fotos/mm-mb-playa-edificios.jpg",
+          "z": 1,
+          "ds": "Start where Miami Beach begins: cruise ships gliding past, fishermen on the pier, the whole skyline behind you.",
+          "ds_es": "Empieza donde nace Miami Beach: cruceros pasando, pescadores en el muelle y todo el skyline detrás."
+        },
+        {
+          "nm": "Ocean Drive Art Deco Row",
+          "ll": [
+            25.7785,
+            -80.1309
+          ],
+          "ph": "fotos/mm-mb-carlyle.jpg",
+          "ds": "The world's largest collection of Art Deco architecture — pastel hotels straight out of 1938.",
+          "ds_es": "La mayor colección de arquitectura Art Déco del mundo — hoteles pastel salidos de 1938."
+        },
+        {
+          "nm": "Art Deco Welcome Center",
+          "ll": [
+            25.7792,
+            -80.1308
+          ],
+          "ph": "fotos/mm-mb-art-deco-letrero.jpg",
+          "z": 1,
+          "ds": "Pop in for the story behind the neon: how preservationists saved this district in the 1980s.",
+          "ds_es": "Entra a conocer la historia detrás del neón: cómo salvaron este distrito en los años 80."
+        },
+        {
+          "nm": "Versace Mansion",
+          "ll": [
+            25.7818,
+            -80.1304
+          ],
+          "ph": "fotos/mm-mb-hotel-victor.jpg",
+          "z": 1,
+          "ds": "Casa Casuarina — the most photographed doorway in Florida.",
+          "ds_es": "Casa Casuarina — la puerta más fotografiada de la Florida."
+        },
+        {
+          "nm": "Lummus Park Beach",
+          "ll": [
+            25.781,
+            -80.129
+          ],
+          "ph": "fotos/mm-mb-salvavidas-13st.jpg",
+          "ds": "Kick off your shoes: white sand, lifeguard towers in candy colors, and that famous turquoise water.",
+          "ds_es": "Quítate los zapatos: arena blanca, casetas de salvavidas de colores y esa famosa agua turquesa."
+        },
+        {
+          "nm": "Lincoln Road",
+          "ll": [
+            25.7905,
+            -80.1355
+          ],
+          "ph": "fotos/us-lincoln-road-palmas.jpg",
+          "ds": "End on the pedestrian promenade — gelato, shopping and golden-hour people-watching.",
+          "ds_es": "Termina en la peatonal — gelato, compras y ambiente a la hora dorada."
+        }
+      ],
+      "tt": "South Beach & Art Deco",
+      "tt_es": "South Beach y Art Déco",
+      "cover": "fotos/mm-mb-calle-03.jpg",
+      "zone": "South Beach",
+      "zone_es": "South Beach"
+    }
+  ]
+}
