@@ -848,6 +848,23 @@ html{font-size:17px;}
 .f-love{display:flex;align-items:center;gap:8px;margin:14px 0 0;font:500 .9rem/1.3 'Playfair Display',serif;font-style:italic;color:rgba(255,255,255,.78)}
 .f-love svg{width:15px;height:15px;color:#FF6B4A;flex:0 0 auto}
 @media(max-width:900px){.f-love{justify-content:center}}
+/* ══ refinado general (dic 2026): bordes finos, sombras suaves en capas, vidrio en los controles ══ */
+html body .rcardh,html body .h-row .rcardh{border:1px solid rgba(14,27,48,.07)!important;outline:0!important;border-radius:24px!important;box-shadow:0 1px 2px rgba(14,27,48,.05),0 22px 40px -26px rgba(14,27,48,.42)!important;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s!important}
+@media(hover:hover){.rcardh:hover{transform:translateY(-5px)!important;box-shadow:0 1px 2px rgba(14,27,48,.05),0 30px 48px -24px rgba(14,27,48,.5)!important}}
+.rcardh:active{transform:scale(.988)!important}
+html body .rcardh-fav-btn{top:14px!important;right:14px!important;width:40px!important;height:40px!important;background:rgba(255,255,255,.9)!important;-webkit-backdrop-filter:blur(10px)!important;backdrop-filter:blur(10px)!important;border:1px solid rgba(255,255,255,.95)!important;color:#E0432B!important;box-shadow:0 8px 18px -6px rgba(8,15,30,.45)!important}
+html body .rcardh{background:#fff!important}html body .rcardh .rcardh-photo{border-radius:0!important}
+html[data-theme="dark"] body .rcardh{background:#0d1830!important}
+.mm-area-cap{max-width:calc(100% - 28px)!important}.mm-area-cap[style*="top"]{max-width:calc(100% - 78px)!important}
+html body .fav-card-btn,html body .wtr-fav,html body .tr-card-fav{background:rgba(255,255,255,.9)!important;border:1px solid rgba(255,255,255,.95)!important;color:#E0432B!important;box-shadow:0 8px 18px -6px rgba(8,15,30,.45)!important}
+html body .fav-card-btn.faved,html body .wtr-fav.faved,html body .tr-card-fav.faved{background:#FF4D35!important;border-color:#FF4D35!important;color:#fff!important}
+html body .rcardh-trip-btn{top:62px!important;right:18px!important;background:rgba(255,255,255,.82)!important;border:1px solid rgba(255,255,255,.95)!important;color:#0E1B30!important;box-shadow:0 6px 14px -6px rgba(8,15,30,.4)!important}
+html body .rcardh-trip-btn.saved{background:#12A06A!important;border-color:#12A06A!important;color:#fff!important}
+html body .rcardh-fav-btn.faved{background:#FF4D35!important;border-color:#FF4D35!important;color:#fff!important}
+.mm-area-cap{text-align:left;padding:6px 11px!important;border-radius:999px!important;background:rgba(14,27,48,.46)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.32);font-size:.62rem!important;letter-spacing:.13em!important;max-width:calc(100% - 78px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.see-all{border:1px solid rgba(255,77,53,.45)!important;background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:9px 17px!important;font-size:.82rem!important;box-shadow:0 8px 18px -12px rgba(255,77,53,.7),inset 0 1px 0 rgba(255,255,255,.9)}
+#sec-weekrow .wkr-c{border:1px solid rgba(14,27,48,.07)!important;border-radius:22px!important;box-shadow:0 1px 2px rgba(14,27,48,.04),0 18px 32px -24px rgba(14,27,48,.4)!important}
+.sec-tt{letter-spacing:-.005em}
 /* símbolo de la tarjeta (familia, mascotas): baja para no pisar el rótulo de la foto */
 .rcardh:has(.mm-area-cap) .bperk,.bcard:has(.mm-area-cap) .bperk{top:54px!important}
 .ugc-cell{aspect-ratio:4/5!important;display:block;}
