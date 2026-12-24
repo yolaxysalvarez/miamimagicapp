@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo).",
-  "updated": "2026-12-24T00:25:00-05:00",
+  "updated": "2026-12-24T08:50:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -68,6 +68,60 @@
   ],
   "videos": [],
   "notas": [
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-24",
+      "autor": "Yolaxys Alvarez",
+      "publicada": "2026-12-24T08:45:00-05:00",
+      "id": "heat-bailarina-emergencia-medica-medio-tiempo-kaseya",
+      "scope": "miami",
+      "tema": "deporte",
+      "vence": "2026-12-31",
+      "foto": "mm-heat-kaseya-noche.jpg",
+      "foto_alt": "Vista aérea del downtown de Miami al anochecer, con el Kaseya Center a la izquierda junto a la bahía",
+      "foto_pie": "El Kaseya Center, casa del HEAT. Foto: Miami Magic",
+      "foto_pie_en": "Kaseya Center, home of the HEAT. Photo: Miami Magic",
+      "fuentes": [
+        {
+          "n": "Miami HEAT · comunicado del equipo",
+          "u": "https://www.instagram.com/miamiheat/"
+        },
+        {
+          "n": "ESPN · lo ocurrido en la cancha",
+          "u": "https://www.espn.com/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency"
+        },
+        {
+          "n": "NBA · Bulls 143, HEAT 110 (23 de diciembre)",
+          "u": "https://www.nba.com/game/chi-vs-mia-0022600428"
+        }
+      ],
+      "es": {
+        "etiqueta": "HEAT",
+        "titulo": "Una bailarina del HEAT sufre una emergencia médica en el medio tiempo; el equipo informa que está despierta y alerta",
+        "bajada": "Ocurrió durante la presentación navideña del miércoles 23 de diciembre en el Kaseya Center.",
+        "toca": [],
+        "cuerpo": [
+          "Una integrante de las Miami HEAT Dancers sufrió una emergencia médica durante la presentación del medio tiempo del partido contra los Chicago Bulls, la noche del miércoles 23 de diciembre en el Kaseya Center. La bailarina «está despierta y alerta y se encuentra en evaluación», informó el equipo en un comunicado publicado en [sus redes](https://www.instagram.com/miamiheat/).",
+          "Sus compañeras fueron las primeras en asistirla, hasta que el personal de emergencias la retiró de la cancha en camilla. El HEAT agradeció a Miami Fire Rescue por actuar con rapidez y le dedicó sus pensamientos.",
+          "El equipo no ha dado a conocer su nombre ni la causa de la emergencia.",
+          "El partido siguió después del descanso y terminó 143-110 a favor de Chicago, [de acuerdo con la NBA](https://www.nba.com/game/chi-vs-mia-0022600428)."
+        ]
+      },
+      "en": {
+        "etiqueta": "HEAT",
+        "titulo": "A HEAT dancer has a medical emergency at halftime; the team says she is awake and alert",
+        "bajada": "It happened during the holiday performance on Wednesday, Dec. 23, at Kaseya Center.",
+        "toca": [],
+        "cuerpo": [
+          "A member of the Miami HEAT Dancers had a medical emergency during the halftime performance of the game against the Chicago Bulls on the night of Wednesday, Dec. 23, at Kaseya Center. The dancer “is awake and alert and is under evaluation,” the team said in a statement posted on [its social media](https://www.instagram.com/miamiheat/).",
+          "Her teammates were the first to tend to her, until emergency personnel took her off the court on a stretcher. The HEAT thanked Miami Fire Rescue for acting quickly and said its thoughts are with her.",
+          "The team has not released her name or the cause of the emergency.",
+          "The game resumed after the break and ended 143-110 in Chicago’s favor, [according to the NBA](https://www.nba.com/game/chi-vs-mia-0022600428)."
+        ]
+      }
+    },
     {
       "hamaca": true,
       "muelle": false,
@@ -1921,6 +1975,10 @@
       "foto_pie_en": "Hard Rock Stadium, Miami Gardens. Photo: Adobe Stock (editorial use)",
       "fuentes": [
         {
+          "n": "NBA · Bulls 143, HEAT 110 (23 de diciembre)",
+          "u": "https://www.nba.com/game/chi-vs-mia-0022600428"
+        },
+        {
           "n": "ESPN · HEAT 128, Bulls 122 (21 de diciembre)",
           "u": "https://www.espn.com/nba/recap?gameId=401910163"
         },
@@ -1976,18 +2034,18 @@
       "es": {
         "etiqueta": "DEPORTES",
         "titulo": "Los Hurricanes sobreviven en doble prórroga; el HEAT juega en Navidad",
-        "bajada": "Miami le ganó 35-33 a Texas Tech y va al Fiesta Bowl contra Utah. El HEAT ya suma 13 victorias seguidas en casa, y los Panthers cayeron 7-5 ante St. Louis.",
+        "bajada": "Miami le ganó 35-33 a Texas Tech y va al Fiesta Bowl contra Utah. El HEAT cayó 143-110 ante los Bulls y se quedó en 13 victorias seguidas en casa, y los Panthers cayeron 7-5 ante St. Louis.",
         "toca": [
           "Hurricanes: vencieron 35-33 a Texas Tech en doble prórroga; el 30 de diciembre juegan contra Utah, segundo de la llave, en el Fiesta Bowl.",
-          "HEAT: 20-9 y 13 victorias seguidas en casa tras ganarle 128-122 a los Bulls. Otra vez Chicago el miércoles 23 (7:30 p.m.), en Boston el día de Navidad (2:30 p.m., ABC/ESPN) y Hornets el domingo 27 (6 p.m.).",
+          "HEAT: 20-10 tras caer 143-110 con los Bulls el miércoles 23, la derrota que cortó en 13 su racha en casa. En Boston el día de Navidad (2:30 p.m., ABC/ESPN) y Hornets el domingo 27 (6 p.m.).",
           "Panthers: 21-11-5 tras perder 7-5 con St. Louis el lunes 21; reciben a Tampa Bay el sábado 26 (6 p.m.), en Sunrise.",
           "Dolphins: 1-13 tras caer 28-7 en Green Bay; reciben a los Chargers el domingo 27 a la 1 p.m., en el Hard Rock Stadium."
         ],
         "cuerpo": [
           "Los Hurricanes siguen vivos en el College Football Playoff. Le ganaron 35-33 a Texas Tech en doble prórroga el sábado 19 en el Hard Rock Stadium, y el 30 de diciembre se miden a Utah, segundo de la llave, en el Fiesta Bowl, [informó AP](https://sports.yahoo.com/college-football/articles/miami-beats-texas-tech-35-051007267.html).",
           "Texas Tech ganaba 20-17 con 45 segundos por jugar. Un pase corto de Darian Mensah que Javian Mallory convirtió en 26 yardas puso a Miami en posición para el gol de campo del empate, [según Saturday Down South](https://www.saturdaydownsouth.com/news/college-football/miami-wins-ot-thriller-over-texas-tech-hurricanes-will-face-utah-in-fiesta-bowl/). En la primera prórroga, Terrance Carter anotó para Texas Tech y Elija Lofton respondió con una carrera de 7 yardas. En la segunda, Mensah encontró a Cooper Barkate para el touchdown y a Malachi Toney para la conversión de dos puntos; Thomas Castellanos lanzó un touchdown en cuarta oportunidad, pero su pase de dos puntos cayó incompleto, [contó Yahoo Sports](https://sports.yahoo.com/college-football/live/college-football-playoff-miami-rebounds-to-beat-texas-tech-35-33-in-double-overtime-051125221.html).",
-          "## HEAT: 13 seguidas en casa, y Navidad en Boston",
-          "El HEAT sufrió para llegar a 13 victorias seguidas en casa. El lunes 21 le ganó 128-122 a Chicago en el Kaseya Center después de ir arriba 104-86 a diez minutos del final: los Bulls respondieron con una racha de 34-13 y se pusieron tres puntos por delante a 2:20 del cierre. Klay Thompson empató con el triple número 3,000 de su carrera, Davion Mitchell anotó la bandeja de la ventaja a 1:06 y Bam Adebayo taponó a Norman Powell, que terminó con 40 puntos, [según ESPN](https://www.espn.com/nba/recap?gameId=401910163). Adebayo y Giannis Antetokounmpo anotaron 24 cada uno y Pelle Larsson, 20. Miami queda con 20-9, un juego por delante de Filadelfia por el segundo puesto del Este, y ha ganado 20 de sus últimos 25 partidos tras empezar 0-4. El domingo 20 había vencido 119-107 a los Kings, con 33 puntos, 10 rebotes, 6 asistencias y 6 bloqueos de Antetokounmpo, una línea que nadie había logrado en la historia del HEAT, [según AP](https://wsvn.com/sports/miami-heat/giannis-antetokounmpo-bam-adebayo-lead-heat-to-12th-straight-home-win-119-107-over-kings/). Lo que queda de la semana: Chicago otra vez el miércoles 23 a las 7:30 p.m. en el Kaseya Center; el partido de Navidad en Boston, a las 2:30 p.m. por ABC y ESPN, y Charlotte el domingo 27 a las 6 p.m., de acuerdo con el [calendario de la NBA](https://www.nba.com/team/1610612748/schedule/).",
+          "## HEAT: la racha en casa termina en 13, y Navidad en Boston",
+          "La racha del HEAT en casa terminó en 13 victorias. El miércoles 23 Chicago se impuso 143-110 en el Kaseya Center: los Bulls, que ganaban 99-83 al cierre del tercer cuarto, anotaron 44 puntos en el último, con 25 de Buddy Hield desde la banca. Giannis Antetokounmpo sumó 28 para Miami, que queda con 20-10, [de acuerdo con la NBA](https://www.nba.com/game/chi-vs-mia-0022600428). Dos días antes el HEAT había sufrido para llegar a esa decimotercera victoria: el lunes 21 le ganó 128-122 a Chicago en el Kaseya Center después de ir arriba 104-86 a diez minutos del final: los Bulls respondieron con una racha de 34-13 y se pusieron tres puntos por delante a 2:20 del cierre. Klay Thompson empató con el triple número 3,000 de su carrera, Davion Mitchell anotó la bandeja de la ventaja a 1:06 y Bam Adebayo taponó a Norman Powell, que terminó con 40 puntos, [según ESPN](https://www.espn.com/nba/recap?gameId=401910163). Adebayo y Giannis Antetokounmpo anotaron 24 cada uno y Pelle Larsson, 20. El domingo 20 había vencido 119-107 a los Kings, con 33 puntos, 10 rebotes, 6 asistencias y 6 bloqueos de Antetokounmpo, una línea que nadie había logrado en la historia del HEAT, [según AP](https://wsvn.com/sports/miami-heat/giannis-antetokounmpo-bam-adebayo-lead-heat-to-12th-straight-home-win-119-107-over-kings/). Lo que queda de la semana: el partido de Navidad en Boston, a las 2:30 p.m. por ABC y ESPN, y Charlotte el domingo 27 a las 6 p.m., de acuerdo con el [calendario de la NBA](https://www.nba.com/team/1610612748/schedule/).",
           "## Panthers: siete goles en contra antes de la pausa",
           "Los Panthers perdieron 7-5 con St. Louis el lunes 21 en Sunrise, en un partido que cambió de dueño varias veces. Florida remontó un 4-2 con tres goles en ventaja numérica, de Sam Reinhart, Aleksander Barkov y Carter Verhaeghe, que puso el 5-4 al empezar el tercer periodo; Robert Thomas empató, Connor McMichael marcó el gol de la victoria a 4:08 del final y Colton Parayko cerró a puerta vacía, [según la NHL](https://www.nhl.com/news/st-louis-blues-florida-panthers-game-recap-december-21-2026). Matthew Tkachuk y Gustav Forsling habían anotado en el primer periodo. Florida queda con 21-11-5 y ve terminar una racha de seis partidos sumando puntos (4-0-2). El sábado 19 había goleado 4-1 a Calgary, según [ESPN](https://www.espn.com/nhl/recap?gameId=401892962). Tras la pausa de Navidad, recibe a Tampa Bay el sábado 26 a las 6 p.m.",
           "## Dolphins: los Chargers, en casa",
@@ -1998,18 +2056,18 @@
       "en": {
         "etiqueta": "SPORTS",
         "titulo": "The Hurricanes survive in double overtime; the HEAT play on Christmas",
-        "bajada": "Miami beat Texas Tech 35-33 and heads to the Fiesta Bowl against Utah. The HEAT have now won 13 straight at home, and the Panthers fell 7-5 to St. Louis.",
+        "bajada": "Miami beat Texas Tech 35-33 and heads to the Fiesta Bowl against Utah. The HEAT fell 143-110 to the Bulls, ending their home streak at 13, and the Panthers fell 7-5 to St. Louis.",
         "toca": [
           "Hurricanes: beat Texas Tech 35-33 in double overtime; on Dec. 30 they face No. 2 seed Utah in the Fiesta Bowl.",
-          "HEAT: 20-9 and 13 straight home wins after beating the Bulls 128-122. Chicago again Wednesday the 23rd (7:30 p.m.), at Boston on Christmas Day (2:30 p.m., ABC/ESPN) and Hornets Sunday the 27th (6 p.m.).",
+          "HEAT: 20-10 after a 143-110 loss to the Bulls on Wednesday the 23rd, which ended their home streak at 13. At Boston on Christmas Day (2:30 p.m., ABC/ESPN) and Hornets Sunday the 27th (6 p.m.).",
           "Panthers: 21-11-5 after a 7-5 loss to St. Louis on Monday the 21st; they host Tampa Bay Saturday the 26th (6 p.m.), in Sunrise.",
           "Dolphins: 1-13 after a 28-7 loss at Green Bay; they host the Chargers Sunday the 27th at 1 p.m., at Hard Rock Stadium."
         ],
         "cuerpo": [
           "The Hurricanes are still alive in the College Football Playoff. They beat Texas Tech 35-33 in double overtime on Saturday, Dec. 19, at Hard Rock Stadium, and on Dec. 30 they meet No. 2 seed Utah in the Fiesta Bowl, [AP reported](https://sports.yahoo.com/college-football/articles/miami-beats-texas-tech-35-051007267.html).",
           "Texas Tech led 20-17 with 45 seconds left. A short Darian Mensah pass that Javian Mallory turned into 26 yards set up the tying field goal, [according to Saturday Down South](https://www.saturdaydownsouth.com/news/college-football/miami-wins-ot-thriller-over-texas-tech-hurricanes-will-face-utah-in-fiesta-bowl/). In the first overtime, Terrance Carter scored for Texas Tech and Elija Lofton answered with a 7-yard run. In the second, Mensah found Cooper Barkate for the touchdown and Malachi Toney for the two-point conversion; Thomas Castellanos threw a fourth-down touchdown, but his two-point pass fell incomplete, [Yahoo Sports reported](https://sports.yahoo.com/college-football/live/college-football-playoff-miami-rebounds-to-beat-texas-tech-35-33-in-double-overtime-051125221.html).",
-          "## HEAT: 13 straight at home, and Christmas in Boston",
-          "The HEAT had to sweat for their 13th straight home win. On Monday the 21st they beat Chicago 128-122 at Kaseya Center after leading 104-86 with ten minutes left: the Bulls answered with a 34-13 run and went up three with 2:20 to play. Klay Thompson tied it with the 3,000th 3-pointer of his career, Davion Mitchell hit the go-ahead layup with 1:06 left and Bam Adebayo blocked Norman Powell, who finished with 40 points, [according to ESPN](https://www.espn.com/nba/recap?gameId=401910163). Adebayo and Giannis Antetokounmpo scored 24 each and Pelle Larsson added 20. Miami is 20-9, a game ahead of Philadelphia for second in the East, and has won 20 of its last 25 after an 0-4 start. On Sunday the 20th they had beaten the Kings 119-107 behind Antetokounmpo's 33 points, 10 rebounds, 6 assists and 6 blocks, a line never before posted in HEAT history, [according to AP](https://wsvn.com/sports/miami-heat/giannis-antetokounmpo-bam-adebayo-lead-heat-to-12th-straight-home-win-119-107-over-kings/). Still to come this week: Chicago again Wednesday the 23rd at 7:30 p.m. at Kaseya Center; the Christmas game in Boston at 2:30 p.m. on ABC and ESPN; and Charlotte on Sunday the 27th at 6 p.m., per the [NBA schedule](https://www.nba.com/team/1610612748/schedule/).",
+          "## HEAT: the home streak ends at 13, and Christmas in Boston",
+          "The HEAT’s home streak ended at 13 wins. On Wednesday the 23rd Chicago won 143-110 at Kaseya Center: the Bulls, up 99-83 after three quarters, scored 44 in the fourth, with 25 from Buddy Hield off the bench. Giannis Antetokounmpo had 28 for Miami, now 20-10, [according to the NBA](https://www.nba.com/game/chi-vs-mia-0022600428). Two days earlier the HEAT had to sweat for that 13th win: on Monday the 21st they beat Chicago 128-122 at Kaseya Center after leading 104-86 with ten minutes left: the Bulls answered with a 34-13 run and went up three with 2:20 to play. Klay Thompson tied it with the 3,000th 3-pointer of his career, Davion Mitchell hit the go-ahead layup with 1:06 left and Bam Adebayo blocked Norman Powell, who finished with 40 points, [according to ESPN](https://www.espn.com/nba/recap?gameId=401910163). Adebayo and Giannis Antetokounmpo scored 24 each and Pelle Larsson added 20. On Sunday the 20th they had beaten the Kings 119-107 behind Antetokounmpo's 33 points, 10 rebounds, 6 assists and 6 blocks, a line never before posted in HEAT history, [according to AP](https://wsvn.com/sports/miami-heat/giannis-antetokounmpo-bam-adebayo-lead-heat-to-12th-straight-home-win-119-107-over-kings/). Still to come this week: the Christmas game in Boston at 2:30 p.m. on ABC and ESPN; and Charlotte on Sunday the 27th at 6 p.m., per the [NBA schedule](https://www.nba.com/team/1610612748/schedule/).",
           "## Panthers: seven goals against before the break",
           "The Panthers lost 7-5 to St. Louis on Monday the 21st in Sunrise, in a game that changed hands several times. Florida erased a 4-2 deficit with three power-play goals, from Sam Reinhart, Aleksander Barkov and Carter Verhaeghe, who made it 5-4 early in the third; Robert Thomas tied it, Connor McMichael scored the winner with 4:08 left and Colton Parayko sealed it into an empty net, [according to the NHL](https://www.nhl.com/news/st-louis-blues-florida-panthers-game-recap-december-21-2026). Matthew Tkachuk and Gustav Forsling had scored in the first period. Florida is 21-11-5 and saw a six-game point streak (4-0-2) end. On Saturday the 19th it had beaten Calgary 4-1, according to [ESPN](https://www.espn.com/nhl/recap?gameId=401892962). After the Christmas break, it hosts Tampa Bay on Saturday the 26th at 6 p.m.",
           "## Dolphins: the Chargers, at home",
@@ -2017,7 +2075,7 @@
           "Every game, with its time and official link, is in the [Agenda](https://miamimagicapp.com/events)."
         ]
       },
-      "actualizada": "2026-12-22T15:48:00-05:00"
+      "actualizada": "2026-12-24T08:50:00-05:00"
     },
     {
       "hamaca": false,
