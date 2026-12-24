@@ -865,6 +865,20 @@ html body .rcardh-fav-btn.faved{background:#FF4D35!important;border-color:#FF4D3
 .see-all{border:1px solid rgba(255,77,53,.45)!important;background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:9px 17px!important;font-size:.82rem!important;box-shadow:0 8px 18px -12px rgba(255,77,53,.7),inset 0 1px 0 rgba(255,255,255,.9)}
 #sec-weekrow .wkr-c{border:1px solid rgba(14,27,48,.07)!important;border-radius:22px!important;box-shadow:0 1px 2px rgba(14,27,48,.04),0 18px 32px -24px rgba(14,27,48,.4)!important}
 .sec-tt{letter-spacing:-.005em}
+/* web: la banda de Instagram alineada con el resto, la cinta de cifras dentro de los márgenes y la franja del buscador flotante casi invisible */
+@media(min-width:901px){#sec-ugc{padding-left:max(28px,calc(112px - max(0px,(100vw - 1380px)/2)))!important;padding-right:28px!important}.mq-wrap{margin-left:max(112px,calc(28px + max(0px,(100vw - 1380px)/2)))!important;margin-right:calc(28px + max(0px,(100vw - 1380px)/2))!important;border-radius:16px}}
+.mq-wrap{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)}
+html body .mm-fsearch::before{background:linear-gradient(180deg,rgba(255,240,224,.62) 0%,rgba(255,240,224,.34) 55%,rgba(255,240,224,0) 100%)!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;height:92px!important}
+html[data-theme="dark"] body .mm-fsearch::before{background:linear-gradient(180deg,rgba(9,21,40,.6) 0%,rgba(9,21,40,0) 100%)!important}
+/* las otras familias de tarjetas (Botes, Lujo, Cruceros, Transporte, Explorar) con el mismo lenguaje: fondo claro, borde fino, sombra suave */
+html body .wtr-card{background:#fff!important;border:1px solid rgba(14,27,48,.07)!important;border-radius:24px!important;box-shadow:0 1px 2px rgba(14,27,48,.05),0 22px 40px -26px rgba(14,27,48,.42)!important;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s!important}
+html body .wtr-card .wtr-photo{border-radius:0!important}
+html[data-theme="dark"] body .wtr-card{background:#0b1526!important}
+@media(hover:hover){html body .wtr-card:hover{transform:translateY(-5px)!important;box-shadow:0 1px 2px rgba(14,27,48,.05),0 30px 48px -24px rgba(14,27,48,.5)!important}}
+html body .wtr-badge{top:14px!important;left:14px!important;padding:6px 11px!important;border-radius:999px!important;font:700 .62rem/1 'DM Sans',sans-serif!important;letter-spacing:.13em!important;box-shadow:0 8px 16px -8px rgba(224,67,43,.7)}
+html body .wtr-fav{top:14px!important;right:14px!important}
+html body .tr-card,html body .ap-opt.ap-opt-photo,html body .ap-sell-card{border:0!important;border-radius:22px!important;box-shadow:0 1px 2px rgba(14,27,48,.05),0 20px 36px -24px rgba(14,27,48,.5)!important;overflow:hidden}
+#sec-explore a,#sec-explore [onclick]{border-radius:20px!important;box-shadow:0 18px 32px -24px rgba(14,27,48,.5)}
 /* símbolo de la tarjeta (familia, mascotas): baja para no pisar el rótulo de la foto */
 .rcardh:has(.mm-area-cap) .bperk,.bcard:has(.mm-area-cap) .bperk{top:54px!important}
 .ugc-cell{aspect-ratio:4/5!important;display:block;}
