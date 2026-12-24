@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo).",
-  "updated": "2026-12-23T20:05:00-05:00",
+  "updated": "2026-12-24T00:25:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -5673,12 +5673,8 @@
       "foto_pie_en": "Ocean Drive in Miami Beach, one of the streets that flooded Friday night. Photo: Miami Magic.",
       "fuentes": [
         {
-          "n": "Servicio Nacional de Meteorología, oficina de Miami · Análisis del pronóstico (23 dic, 12:29 a.m.)",
+          "n": "Servicio Nacional de Meteorología, oficina de Miami · Análisis del pronóstico (24 dic, 12:07 a.m.)",
           "u": "https://forecast.weather.gov/product.php?site=NWS&issuedby=mfl&product=AFD&format=CI&version=1&glossary=1"
-        },
-        {
-          "n": "WSVN 7News · Calor y viento hasta Navidad (23 de diciembre)",
-          "u": "https://wsvn.com/weather-blog/warm-windy-leading-up-to-christmas/"
         },
         {
           "n": "Servicio Nacional de Meteorología · Aviso de inundación repentina para Miami Beach (18 dic, 10:30 p.m.)",
@@ -5691,44 +5687,83 @@
       ],
       "es": {
         "etiqueta": "EL TIEMPO",
-        "titulo": "Nochebuena con calor y tormentas al caer la noche; Navidad, casi 20 grados más fresca",
-        "bajada": "El frente llega la noche del 24 y pasa en la mañana del 25. Antes, un miércoles ventoso y caluroso.",
+        "titulo": "Nochebuena con calor y tormentas al caer la noche; Navidad, unos 20 grados más fresca",
+        "bajada": "El frente cruza la noche del 24 con lluvia casi segura y deja un 25 seco, ventoso y con máximas en los 60.",
         "toca": [
-          "Miércoles 23: ventoso, con ráfagas de 25 a 35 mph, unos 83 °F en Miami y solo chubascos aislados.",
-          "Nochebuena: de día casi seco, con unos 85 °F; los chubascos y las tormentas llegan después de la puesta del sol y siguen de noche. La cena, mejor bajo techo.",
-          "Navidad: la lluvia termina temprano; queda viento y máximas de 65 a 69 °F. El sábado amanece seco y las máximas vuelven a los 70.",
-          "Playas: riesgo alto de corrientes de resaca en toda la costa atlántica, al menos hasta el jueves."
+          "Nochebuena de día: calor, unos 85 °F en Miami, y apenas un 10% de probabilidad de lluvia; ráfagas de unas 25 mph por la tarde.",
+          "Nochebuena de noche: el frente cruza con chubascos y tormentas, con 90% de probabilidad en Miami. La cena, mejor bajo techo.",
+          "Navidad: seca y ventosa, con máxima de unos 63 °F en Miami tras una madrugada de 56. El fin de semana las máximas vuelven a los 70.",
+          "Playas y mar: riesgo alto de corrientes de resaca en la costa atlántica hasta la noche del 24; avisos para embarcaciones pequeñas hasta el viernes 25."
         ],
         "cuerpo": [
-          "La cena de Nochebuena en el patio necesita un plan B. El jueves 24 será caluroso, con unos 85 °F en Miami y poca lluvia de día, cerca de un 30% de probabilidad. Los chubascos, con tormentas incluidas, se forman al final de la tarde, probablemente después de la puesta del sol, y siguen durante la noche, [prevé la oficina de Miami del Servicio Nacional de Meteorología](https://forecast.weather.gov/product.php?site=NWS&issuedby=mfl&product=AFD&format=CI&version=1&glossary=1) en su análisis de la madrugada del miércoles. Puede haber inundaciones puntuales, no generalizadas.",
-          "El miércoles 23 es de viento: ráfagas de 25 a 35 mph, calor a mitad de los 80 y apenas chubascos aislados. En el mar, el Atlántico tiene olas de 4 a 7 pies y avisos para embarcaciones pequeñas, y el riesgo de corrientes de resaca es alto en todas las playas de esa costa al menos hasta el jueves.",
+          "La cena de Nochebuena en el patio necesita un plan B. El jueves 24 será caluroso y casi seco de día, con unos 85 °F en Miami y un 10% de probabilidad de lluvia; al caer la noche cruza un frente frío con chubascos y tormentas, y la probabilidad sube al 90%, [prevé la oficina de Miami del Servicio Nacional de Meteorología](https://forecast.weather.gov/product.php?site=NWS&issuedby=mfl&product=AFD&format=CI&version=1&glossary=1) en su análisis de las 12:07 a.m. del 24 de diciembre. Puede haber inundaciones puntuales, no generalizadas.",
+          "El viento acompaña toda la jornada: del sur-suroeste por la tarde, con ráfagas de unas 25 mph, y del noroeste detrás del frente, con ráfagas de hasta 35. En el mar rigen avisos para embarcaciones pequeñas hasta el viernes 25 y una vigilancia de vientos de temporal desde la noche del 24, y el riesgo de corrientes de resaca es alto en las playas del Atlántico hasta esa misma noche.",
           "## Una Navidad de abrigo ligero",
-          "El frente pasa en la mañana del viernes 25 y la lluvia termina temprano. Lo que queda es viento y un día mucho más fresco: máximas de 65 a 69 °F en el sureste de Florida, casi 20 grados por debajo de la víspera. El sábado 26 amanece seco; por la tarde y el domingo vuelven algunos chubascos débiles, con máximas en los 70.",
+          "El viernes 25 amanece con el frente ya al sur y un aire mucho más seco y fresco: en Miami, la madrugada baja a unos 56 °F y la máxima se queda en unos 63, unos 20 grados por debajo de la víspera, todavía con viento. El sábado 26 empieza seco; por la tarde y el domingo vuelven algunos chubascos débiles, con máximas de nuevo en los 70.",
           "## Lo que dejó el frente anterior",
           "La noche del viernes 18 terminó con agua en las calles de Miami Beach: el Servicio Nacional de Meteorología emitió un [aviso de inundación repentina](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930) para Miami Beach y Fisher Island, con 2 a 4 pulgadas caídas, y Virginia Key registró casi 9 pulgadas en el día, [informó Local 10](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/)."
         ]
       },
       "en": {
         "etiqueta": "WEATHER",
-        "titulo": "A warm Christmas Eve with storms after dark, then a Christmas Day nearly 20 degrees cooler",
-        "bajada": "The front arrives on the night of the 24th and passes on the morning of the 25th. Before that, a windy, warm Wednesday.",
+        "titulo": "A warm Christmas Eve with storms after dark, then a Christmas Day about 20 degrees cooler",
+        "bajada": "The front crosses on the night of the 24th with near-certain rain and leaves a dry, windy 25th with highs in the 60s.",
         "toca": [
-          "Wednesday the 23rd: windy, with gusts of 25 to 35 mph, about 83°F in Miami and only isolated showers.",
-          "Christmas Eve: nearly dry by day, around 85°F; showers and storms arrive after sunset and continue overnight. Dinner is better indoors.",
-          "Christmas Day: rain ends early; wind remains, with highs of 65 to 69°F. Saturday starts dry and highs return to the 70s.",
-          "Beaches: a high rip current risk along the entire Atlantic coast through at least Thursday."
+          "Christmas Eve by day: warm, around 85°F in Miami, with just a 10% chance of rain; gusts near 25 mph in the afternoon.",
+          "Christmas Eve night: the front crosses with showers and storms, a 90% chance in Miami. Dinner is better indoors.",
+          "Christmas Day: dry and windy, with a high near 63°F in Miami after an early-morning low of 56. Highs return to the 70s over the weekend.",
+          "Beaches and boating: a high rip current risk on the Atlantic coast through the night of the 24th; small craft advisories through Friday the 25th."
         ],
         "cuerpo": [
-          "Christmas Eve dinner on the patio needs a plan B. Thursday the 24th will be warm, around 85°F in Miami, with little rain by day, about a 30% chance. Showers, with embedded storms, form late in the day, likely after sunset, and continue through the night, [the National Weather Service's Miami office expects](https://forecast.weather.gov/product.php?site=NWS&issuedby=mfl&product=AFD&format=CI&version=1&glossary=1) in its early Wednesday discussion. Localized flooding is possible, not widespread.",
-          "Wednesday the 23rd is about wind: gusts of 25 to 35 mph, warmth in the mid-80s and only isolated showers. At sea, the Atlantic has 4-to-7-foot seas and small craft advisories, and the rip current risk is high at all beaches on that coast through at least Thursday.",
+          "Christmas Eve dinner on the patio needs a plan B. Thursday the 24th will be warm and nearly dry by day, around 85°F in Miami with a 10% chance of rain; after dark a cold front crosses with showers and storms and the chance rises to 90%, [the National Weather Service's Miami office expects](https://forecast.weather.gov/product.php?site=NWS&issuedby=mfl&product=AFD&format=CI&version=1&glossary=1) in its 12:07 a.m. discussion on Dec. 24. Localized flooding is possible, not widespread.",
+          "Wind runs through the whole day: from the south-southwest in the afternoon, with gusts near 25 mph, and from the northwest behind the front, with gusts up to 35. At sea, small craft advisories are in effect through Friday the 25th along with a gale watch from the night of the 24th, and the rip current risk is high at Atlantic beaches through that same night.",
           "## A light-jacket Christmas",
-          "The front passes on the morning of Friday the 25th and the rain ends early. What remains is wind and a much cooler day: highs of 65 to 69°F in southeast Florida, nearly 20 degrees below the day before. Saturday the 26th starts dry; a few weak showers return in the afternoon and on Sunday, with highs in the 70s.",
+          "Friday the 25th dawns with the front already to the south and much drier, cooler air: in Miami the early-morning low drops to about 56°F and the high stops near 63, about 20 degrees below the day before, with wind still blowing. Saturday the 26th starts dry; a few weak showers return in the afternoon and on Sunday, with highs back in the 70s.",
           "## What the last front left behind",
           "Friday night, Dec. 18, ended with water in the streets of Miami Beach: the National Weather Service issued a [flash flood warning](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930) for Miami Beach and Fisher Island, with 2 to 4 inches fallen, and Virginia Key recorded nearly 9 inches for the day, [Local 10 reported](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/)."
         ]
       },
-      "actualizada": "2026-12-23T10:15:00-05:00",
-      "vence": "2026-12-25"
+      "actualizada": "2026-12-24T00:25:00-05:00",
+      "vence": "2026-12-25",
+      "versiones": [
+        {
+          "desde": "2026-12-25T00:00:00-05:00",
+          "es": {
+            "titulo": "Navidad seca y ventosa, con máximas en los 60",
+            "bajada": "El pronóstico para el 25 de diciembre tras el frente de Nochebuena; el fin de semana vuelven los 70.",
+            "toca": [
+              "Viernes 25: sin lluvia, con viento y una máxima prevista de unos 63 °F en Miami; la madrugada, cerca de 56.",
+              "Mar: avisos para embarcaciones pequeñas hasta la tarde o la noche del 25, según la zona.",
+              "Fin de semana: el sábado 26 empieza seco; por la tarde y el domingo, algunos chubascos débiles y máximas en los 70."
+            ],
+            "cuerpo": [
+              "Para el viernes 25 de diciembre, la oficina de Miami del [Servicio Nacional de Meteorología](https://forecast.weather.gov/product.php?site=NWS&issuedby=mfl&product=AFD&format=CI&version=1&glossary=1) prevé un día seco, ventoso y mucho más fresco que la víspera: una máxima de unos 63 °F en Miami, unos 20 grados por debajo de los 85 previstos para Nochebuena, según su análisis de las 12:07 a.m. del 24 de diciembre.",
+              "El cambio lo trae el frente frío que estaba previsto para la noche del 24, con chubascos y tormentas. Detrás entra aire seco del noroeste, con ráfagas de hasta 35 mph. En el mar, los avisos para embarcaciones pequeñas se extienden hasta la tarde o la noche del 25, según la zona.",
+              "## El fin de semana",
+              "El sábado 26 empieza seco; por la tarde y el domingo vuelven algunos chubascos débiles, con máximas de nuevo en los 70.",
+              "## Lo que dejó el frente anterior",
+              "La noche del viernes 18 terminó con agua en las calles de Miami Beach: el Servicio Nacional de Meteorología emitió un [aviso de inundación repentina](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930) para Miami Beach y Fisher Island, con 2 a 4 pulgadas caídas, y Virginia Key registró casi 9 pulgadas en el día, [informó Local 10](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/)."
+            ]
+          },
+          "en": {
+            "titulo": "A dry, windy Christmas Day with highs in the 60s",
+            "bajada": "The forecast for Dec. 25 after the Christmas Eve front; highs return to the 70s over the weekend.",
+            "toca": [
+              "Friday the 25th: no rain, wind and a forecast high near 63°F in Miami; the early-morning low, about 56.",
+              "Boating: small craft advisories through the afternoon or evening of the 25th, depending on the zone.",
+              "Weekend: Saturday the 26th starts dry; a few weak showers in the afternoon and on Sunday, with highs in the 70s."
+            ],
+            "cuerpo": [
+              "For Friday, Dec. 25, the Miami office of the [National Weather Service](https://forecast.weather.gov/product.php?site=NWS&issuedby=mfl&product=AFD&format=CI&version=1&glossary=1) expects a dry, windy day much cooler than the one before: a high near 63°F in Miami, about 20 degrees below the 85 forecast for Christmas Eve, according to its 12:07 a.m. discussion on Dec. 24.",
+              "The change comes with the cold front that was forecast for the night of the 24th, with showers and storms. Behind it, dry air moves in from the northwest, with gusts up to 35 mph. At sea, small craft advisories run through the afternoon or evening of the 25th, depending on the zone.",
+              "## The weekend",
+              "Saturday the 26th starts dry; a few weak showers return in the afternoon and on Sunday, with highs back in the 70s.",
+              "## What the last front left behind",
+              "Friday night, Dec. 18, ended with water in the streets of Miami Beach: the National Weather Service issued a [flash flood warning](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930) for Miami Beach and Fisher Island, with 2 to 4 inches fallen, and Virginia Key recorded nearly 9 inches for the day, [Local 10 reported](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/)."
+            ]
+          }
+        }
+      ]
     },
     {
       "id": "heat-knicks-104-98-bulls-chicago-lunes",
