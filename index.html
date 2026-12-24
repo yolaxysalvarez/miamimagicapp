@@ -971,6 +971,33 @@ html[data-theme="dark"] body #sec-beach .rcardh .rcardh-photo::after{display:non
 .kyr-g em{font:700 .8rem/1 'DM Sans',sans-serif;font-style:normal;color:#B8841F}
 .kyr-g.on span b{color:#12805A}
 @media(min-width:901px){.kyr-hd{height:320px!important}.kyr-bar{justify-content:center;padding-left:20px}.kyr-ch-hd h3{font-size:1.9rem}.kyr-ch{margin-left:20px;padding-left:34px;padding-bottom:40px}.kyr-ch-hd{margin-left:-59px}.kyr-ch .ky-card{height:330px}}
+/* dic 2026 · Miami en Vivo sale del Home (una sola cámara no sostiene un bloque) */
+html body #sec-livecams{display:none!important}
+/* dic 2026 · Negocios recogidos: una puerta azul marino con filo dorado; el mosaico vive dentro */
+html body #sec-biz .bzd{position:relative;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 18px 18px 20px;border-radius:22px;background:linear-gradient(135deg,#0E1B30 0%,#16294A 100%);color:#fff;cursor:pointer;border:1px solid rgba(255,209,102,.28);box-shadow:0 18px 40px -24px rgba(14,27,48,.7);overflow:hidden;-webkit-tap-highlight-color:transparent}
+html body #sec-biz .bzd::before{content:'';position:absolute;left:0;top:16px;bottom:16px;width:3px;border-radius:0 3px 3px 0;background:linear-gradient(180deg,#FFD166,#E8A93B)}
+html body #sec-biz .bzd-tx{display:flex;flex-direction:column;gap:5px;min-width:0}
+html body #sec-biz .bzd-eb{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#FFD166}
+html body #sec-biz .bzd-tt{font-family:'Playfair Display',Georgia,serif;font-size:1.28rem;line-height:1.15;font-weight:700;letter-spacing:-.01em}
+html body #sec-biz .bzd-ln{font-size:.86rem;color:rgba(255,255,255,.82);line-height:1.3}
+html body #sec-biz .bzd-ln b{color:#FFD166;font-weight:800}
+html body #sec-biz .bzd-side{display:flex;flex-direction:column;align-items:flex-end;gap:12px;flex:0 0 auto}
+html body #sec-biz .bzd-avs{display:flex}
+html body #sec-biz .bzd-av{width:38px;height:38px;border-radius:50%;border:2px solid #16294A;background:#22375C center/cover no-repeat;margin-left:-11px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1px rgba(255,209,102,.35)}
+html body #sec-biz .bzd-av:first-child{margin-left:0}
+html body #sec-biz .bzd-av-lg{background:#0E1B30 var(--lg) center/68% no-repeat}
+html body #sec-biz .bzd-av-ic svg{width:18px;height:18px;color:#FFD166}
+html body #sec-biz .bzd-cta{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:700;letter-spacing:.04em;color:#FFD166}
+html body #sec-biz .bzd-cta svg{width:16px;height:16px;transition:transform .35s}
+html body #sec-biz .bzd-cta-b{display:none}
+html body #sec-biz.bzd-open .bzd-cta-a{display:none}
+html body #sec-biz.bzd-open .bzd-cta-b{display:inline}
+html body #sec-biz.bzd-open .bzd-cta svg{transform:rotate(180deg)}
+html body #sec-biz .bzd-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.4,0,.2,1)}
+html body #sec-biz.bzd-open .bzd-panel{grid-template-rows:1fr}
+html body #sec-biz .bzd-in{overflow:hidden;min-height:0}
+html body #sec-biz.bzd-open .bzd-in{padding-top:12px}
+@media(min-width:900px){html body #sec-biz .bzd{padding:24px 28px 24px 30px}html body #sec-biz .bzd-tt{font-size:1.6rem}html body #sec-biz .bzd-side{flex-direction:row;align-items:center;gap:22px}html body #sec-biz .bzd-av{width:44px;height:44px}}
 /* símbolo de la tarjeta (familia, mascotas): baja para no pisar el rótulo de la foto */
 .rcardh:has(.mm-area-cap) .bperk,.bcard:has(.mm-area-cap) .bperk{top:54px!important}
 .ugc-cell{aspect-ratio:4/5!important;display:block;}
@@ -7798,6 +7825,9 @@ document.addEventListener('DOMContentLoaded',function(){
 
 // ── NAVIGATION ──
 function go(id){
+  /* dic 2026 · Miami en Vivo ya no ocupa un bloque del Home: sus accesos abren el arrecife directo */
+  if(id==='sec-livecams'){ try{ var c0=(typeof mmCamCur!=='undefined'&&mmCamCur)||MM_CAMS_DEFAULT.cams[0]; mmCamSheet(c0.yid||'', c0.name||'Miami Live', c0.channel||''); }catch(e){} return; }
+  if(id==='sec-biz'){ try{ mmBizDoor(true); }catch(e){} }
   if(id==='sec-map'&&!_mapInited){
     setTimeout(function(){if(!_mapInited){_mapInited=true;initMap();}},300);
   }
@@ -12597,10 +12627,23 @@ function renderBiz(){
      viven dentro de su perfil. Una propiedad sin dueño sí sale como tarjeta. */
   var vis=MM_DIR.filter(function(b){ return !(b.agent_id && b.cover && mmBizOwner(b)); });
   if(!vis.length) return '';
-  var out='<section class="sec fade" id="sec-biz">'
-    +'<div class="sec-hd"><div class="sec-tt"><small><span class="eyebrow-dot-mini"></span>'
-    +(ES?'Negocios y profesionales':'Business & professionals')+'</small>'
-    +(ES?'Negocios de Miami y Los Cayos':'Miami & Keys business')+'</div></div>'
+  var md=function(u){ return (typeof mmMedia==='function')?mmMedia(u):u; };
+  var prosAll=vis.filter(function(b){ return !b.cover; });
+  var av=prosAll.slice(0,4).map(function(b){
+    return b.photo ? '<i class="bzd-av" style="background-image:url(\''+md(b.photo)+'\')"></i>'
+         : b.logo  ? '<i class="bzd-av bzd-av-lg" style="--lg:url(\''+(b.logo_dark||b.logo)+'\')"></i>'
+         : '<i class="bzd-av bzd-av-ic">'+bizIco(b.cat)+'</i>';
+  }).join('');
+  var nB=vis.length;
+  var out='<section class="sec fade'+(_bizOpen?' bzd-open':'')+'" id="sec-biz">'
+    +'<div class="bzd" role="button" tabindex="0" aria-expanded="'+(_bizOpen?'true':'false')+'" onclick="mmBizDoor()" onkeydown="if(event.key===\'Enter\')mmBizDoor()">'
+    +'<span class="bzd-tx"><span class="bzd-eb">'+(ES?'Negocios y profesionales':'Business & professionals')+'</span>'
+    +'<b class="bzd-tt">'+(ES?'Negocios de Miami y Los Cayos':'Miami & Keys business')+'</b>'
+    +'<span class="bzd-ln"><b>'+nB+'</b> '+(ES?(nB===1?'negocio local, a un toque':'negocios locales, a un toque'):(nB===1?'local business, one tap away':'local businesses, one tap away'))+'</span></span>'
+    +'<span class="bzd-side"><span class="bzd-avs">'+av+'</span>'
+    +'<span class="bzd-cta"><span class="bzd-cta-a">'+(ES?'Ver':'View')+'</span><span class="bzd-cta-b">'+(ES?'Cerrar':'Close')+'</span>'
+    +'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></span>'
+    +'</div><div class="bzd-panel"><div class="bzd-in">'
     +(function(){
       var pros=vis.filter(function(b){ return !b.cover; }), casas=vis.filter(function(b){ return b.cover; });
       var w=pros.filter(function(b){ return b.destacado; })[0]||pros.filter(function(b){ return b.id==='yy1'; })[0]||pros[0];
@@ -12611,8 +12654,16 @@ function renderBiz(){
   out+='<div class="biz-note">'+(ES
     ?'\u00bfTienes un negocio en Miami? <a href="https://www.miamimagicdirectory.com" rel="noopener" onclick="openInAppSheet(this.href,this.textContent);return false;">Aparece aqu\u00ed \u2192</a>'
     :'Run a Miami business? <a href="https://www.miamimagicdirectory.com" rel="noopener" onclick="openInAppSheet(this.href,this.textContent);return false;">Get listed here \u2192</a>')
-    +'</div></section>';
+    +'</div></div></div></section>';
   return out;
+}
+var _bizOpen=false;
+/* Abre o recoge el bloque de Negocios (force=true: solo abrir) */
+function mmBizDoor(force){
+  var s=document.getElementById('sec-biz'); if(!s) return;
+  _bizOpen = force===true ? true : !_bizOpen;
+  s.classList.toggle('bzd-open',_bizOpen);
+  var d=s.querySelector('.bzd'); if(d) d.setAttribute('aria-expanded',_bizOpen?'true':'false');
 }
 function mmBizMount(){
   var el=document.getElementById('bizTop'); if(!el) return;
@@ -13474,7 +13525,7 @@ function build(){
     })();
   }
   try{ renderAirports(); }catch(e){}   /* prepara las tarjetas de Antes de Volar; los aeropuertos ahora van dentro de Transporte */
-  document.getElementById('app').innerHTML=renderIndex()+renderWeekRow()+renderRest()+renderBeach()+(typeof renderKeys==='function'?renderKeys():'')+renderHotels()+renderWater()+renderEsc()+renderCine()+renderNight()+renderLux()+renderEvents()+renderTransport()+renderBeforeFly()+renderExploreGrid()
+  document.getElementById('app').innerHTML=renderIndex()+renderWeekRow()+renderRest()+renderBeach()+renderHotels()+(typeof renderKeys==='function'?renderKeys():'')+renderWater()+renderEsc()+renderCine()+renderNight()+renderLux()+renderEvents()+renderTransport()+renderBeforeFly()+renderExploreGrid()
     +'<div id="moreWrap"></div>';
   /* Velocidad: las fotos de fondo de todas las secciones pasan al motor perezoso en este mismo instante,
      antes de que el navegador calcule el diseño; si no, las pedía todas al abrir. */

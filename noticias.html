@@ -232,6 +232,10 @@ html.in-app .bk{display:none}
 @media(max-width:760px){.bk{display:none}
   .bk2{display:inline-flex;align-items:center;gap:1px;flex:none;margin-right:-2px;text-decoration:none;color:var(--coral-d)}
   .bk2 svg{width:13px;height:13px;flex:none}.bk2 img{width:34px;height:34px;border-radius:9px;display:block}
+  /* dic 2026 · volver a la app: cápsula visible (flecha + palma), no una flechita suelta */
+  .bk2{gap:1px;padding:3px;margin-right:-5px;border-radius:12px;background:#fff;border:1px solid rgba(217,72,43,.38);box-shadow:0 6px 16px -10px rgba(14,27,48,.5);-webkit-tap-highlight-color:transparent}
+  .bk2 svg{width:15px;height:15px;stroke-width:3}.bk2 img{width:26px;height:26px;border-radius:8px}
+  .bk2:active{transform:scale(.96)}
   html:not(.in-app) .mast>img{display:none}html.in-app .bk2{display:none}
   html:not(.in-app) .hdr-in{justify-content:flex-start;column-gap:7px}html:not(.in-app) .mast{margin-right:auto}}
 @media(min-width:1201px){.bk{padding:0 10px 0 6px;font-size:13.5px;gap:3px}.tabs .dk-pill{margin-left:6px}}
