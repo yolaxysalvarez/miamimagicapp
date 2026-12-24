@@ -912,6 +912,8 @@ html[data-theme="dark"] body .wtr-card .wtr-fade::after{display:none}
 /* Playas: la foto cierra con la misma línea que Botes y Cruceros */
 html body #sec-beach .rcardh .rcardh-photo::after{content:'';position:absolute;left:0;right:0;bottom:-1px;top:auto;width:auto;height:22px;z-index:1;opacity:1;transform:none;animation:none;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 22' preserveAspectRatio='none'%3E%3Cpath d='M0 22V19C120 19 228 13 300 0V22Z' fill='%23fff'/%3E%3C/svg%3E") no-repeat center/100% 100%}
 html[data-theme="dark"] body #sec-beach .rcardh .rcardh-photo::after{display:none}
+.m-row-web.mm-live .m-row-webtx{font-size:.95em}
+.m-live-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#E0432B;margin-right:7px;vertical-align:1px;box-shadow:0 0 0 3px rgba(224,67,43,.16)}
 /* símbolo de la tarjeta (familia, mascotas): baja para no pisar el rótulo de la foto */
 .rcardh:has(.mm-area-cap) .bperk,.bcard:has(.mm-area-cap) .bperk{top:54px!important}
 .ugc-cell{aspect-ratio:4/5!important;display:block;}
@@ -6816,6 +6818,41 @@ function mmAddrRow(addr,ico){
     +'<svg class="m-row-go" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>'
   +'</a>';
 }
+/* PLAYAS EN VIVO — solo fuentes oficiales de cada ciudad, verificadas una por una (23 dic 2026).
+   yt: transmisión de YouTube cuyo dueño permite insertarla (se ve dentro de la ficha, como el arrecife).
+   cam: página oficial con la cámara de esa playa. cond: parte oficial diario de los salvavidas (banderas).
+   Playa sin cámara propia = sin fila. Si una fuente se cae, se borra su línea aquí. */
+var MM_BEACH_LIVE={
+  b14:{yt:'cmkAbDUEoyA', by:'Hollywood', by_es:'Hollywood'},
+  b6:{cam:'https://sibfl.gov/Parks-Recreation/Beach/Beach-Cam-and-Conditions', both:1, by:'Sunny Isles', by_es:'Sunny Isles'},
+  b12:{cam:'https://www.miamibeachfl.gov/city-hall/fire/ocean-rescue/1st-street-live-webcam/', cond:'https://www.miamibeachfl.gov/city-hall/fire/ocean-rescue/currentbeachconditions/', by:'Miami Beach', by_es:'Miami Beach'},
+  b1:{cond:'https://www.miamibeachfl.gov/city-hall/fire/ocean-rescue/currentbeachconditions/', by:'Miami Beach', by_es:'Miami Beach'},
+  b13:{cond:'https://www.miamibeachfl.gov/city-hall/fire/ocean-rescue/currentbeachconditions/', by:'Miami Beach', by_es:'Miami Beach'},
+  b18:{cond:'https://www.miamibeachfl.gov/city-hall/fire/ocean-rescue/currentbeachconditions/', by:'Miami Beach', by_es:'Miami Beach'},
+  b9:{cond:'https://www.miamibeachfl.gov/city-hall/fire/ocean-rescue/currentbeachconditions/', by:'Miami Beach', by_es:'Miami Beach'}
+};
+function mmBeachLiveRows(o){
+  var d=o&&MM_BEACH_LIVE[o.id]; if(!d) return '';
+  var ES=(typeof lang!=='undefined'&&lang==='es'), by=ES?(d.by_es||d.by):d.by;
+  var go='<svg class="m-row-go" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>';
+  var icCam='<svg class="m-row-webico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 10l5-3v10l-5-3z"/><rect x="3" y="6" width="12" height="12" rx="2.5"/></svg>';
+  var icFlag='<svg class="m-row-webico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4c5-2 7 2 13 0v9c-6 2-8-2-13 0"/></svg>';
+  var nm=String(((ES&&o.name_es)?o.name_es:o.name)||'').replace(/'/g,'');
+  var out='';
+  if(d.yt){
+    out+='<a class="m-row m-row-web mm-live" href="https://www.youtube.com/watch?v='+d.yt+'" onclick="event.preventDefault();event.stopPropagation();try{mmTrack(\'beach_cam\',\''+o.id+'\')}catch(e){};mmCamSheet(\''+d.yt+'\',\''+nm+'\')">'
+      +icCam+'<span class="m-row-webtx"><b class="m-live-dot"></b>'+(ES?'C\u00e1mara en vivo':'Live cam')+' <i>\u00b7 '+by+'</i></span>'+go+'</a>';
+  }
+  if(d.cam){
+    out+='<a class="m-row m-row-web mm-live" href="'+d.cam+'" target="_blank" rel="noopener" onclick="event.stopPropagation();try{mmTrack(\'beach_cam\',\''+o.id+'\')}catch(e){}">'
+      +icCam+'<span class="m-row-webtx"><b class="m-live-dot"></b>'+(d.both?(ES?'C\u00e1mara y banderas':'Live cam and flags'):(ES?'C\u00e1mara en vivo':'Live cam'))+' <i>\u00b7 '+by+'</i></span>'+go+'</a>';
+  }
+  if(d.cond){
+    out+='<a class="m-row m-row-web mm-live" href="'+d.cond+'" target="_blank" rel="noopener" onclick="event.stopPropagation();try{mmTrack(\'beach_cond\',\''+o.id+'\')}catch(e){}">'
+      +icFlag+'<span class="m-row-webtx">'+(ES?'Banderas de hoy':'Today\u2019s flags')+' <i>\u00b7 '+by+'</i></span>'+go+'</a>';
+  }
+  return out;
+}
 function mmWebRow(link,label){
   /* Fila de texto al estilo de la direcci\u00f3n: [icono] Etiqueta \u00b7 dominio \u2197 */
   var es=(typeof lang!=='undefined'&&lang==='es');
@@ -6858,7 +6895,7 @@ function setModalBtn(link,label){
   btn.style.display='none'; /* su regla: nada de botones inmensos */
   try{
     var rows=document.getElementById('mRows');
-    var old=rows&&rows.querySelector('.m-row-web:not(.mm-off)'); if(old) old.parentNode.removeChild(old);
+    var old=rows&&rows.querySelector('.m-row-web:not(.mm-off):not(.mm-live)'); if(old) old.parentNode.removeChild(old);
     var off=rows&&rows.querySelector('.mm-off');
     if(off && hasLink && (off.getAttribute('href')||'').replace(/\/$/,'')===String(link).replace(/\/$/,'')){ off.parentNode.removeChild(off); off=null; }
     if(hasLink && rows){ if(off) off.insertAdjacentHTML('beforebegin', mmWebRow(link,label)); else rows.insertAdjacentHTML('beforeend', mmWebRow(link,label)); }
@@ -7130,6 +7167,7 @@ function openItemModal(obj,type,link,btnLabel){
       +(obj.fee?'<div class="m-row"> '+n(obj.fee,obj.fee_es)+'</div>':'');
     link=link||obj.link||'';
     rows+=mmVideoRow(obj);
+    try{ rows+=mmBeachLiveRows(obj); }catch(e){}
     btnLabel=btnLabel||t.mapsBtn; setModalImg(obj.bg,obj.emoji,obj.id);
   } else if(type==='museum'){
     cat=n(obj.cat,obj.cat_es); title=n(obj.name,obj.name_es); desc=n(obj.desc,obj.desc_es);
