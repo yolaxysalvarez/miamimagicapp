@@ -808,6 +808,7 @@ html{font-size:17px;}
 #sec-livecams .tw-bar-wrap::before{display:none}
 #sec-beforefly{padding-top:0!important;border-top:0!important;margin-top:-6px}#sec-beforefly::before{display:none!important}
 .ugc-cell{aspect-ratio:4/5!important;display:block;}
+@media(min-width:901px){.ugc-grid{grid-template-columns:repeat(5,1fr)!important;gap:14px!important}}
 @media(max-width:900px){.ugc-grid{display:flex!important;gap:10px!important;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:16px;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:0 16px 22px!important;}.ugc-grid::-webkit-scrollbar{display:none;}.ugc-cell{flex:0 0 58%;max-width:270px;scroll-snap-align:start;}}
 .ugc-cell img{transition:transform .35s;}
 .ugc-cell:active img{transform:scale(1.06);}
@@ -6588,6 +6589,7 @@ function renderUGC(){
   var L=typeof lang!=='undefined'?lang:'en';
   var ES=L==='es';
   var photos=[
+    {url:'fotos/ig-cafe-305.jpg',post:'https://www.instagram.com/p/Dgu_bsTJQ9m/',es:'En Miami, 3:05 es una hora, un código de área y un café',en:'In Miami, 3:05 is a time, an area code and a coffee'},
     {url:'fotos/ig-larry-penny.jpg',post:'https://www.instagram.com/p/Df22L3PJXNG/',es:'Larry and Penny Thompson Park al atardecer',en:'Larry and Penny Thompson Park at sunset'},
     {url:'fotos/ig-key-west-ley-seca.jpg',post:'https://www.instagram.com/p/Dgh6VS5JVlF/',es:'Key West y el fin de la ley seca',en:'Key West and the end of Prohibition'},
     {url:'fotos/ig-voyager.jpg',post:'https://www.instagram.com/p/Df5YXiZmUOF/',es:'El año que despegó el Voyager nevó en Miami',en:'It snowed in Miami the year Voyager launched'},
