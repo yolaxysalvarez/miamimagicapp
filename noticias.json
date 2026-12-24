@@ -1,5 +1,5 @@
 {
-  "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo).",
+  "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo.",
   "updated": "2026-12-24T08:50:00-05:00",
   "ultima_hora": {
     "activa": false,
@@ -5760,7 +5760,8 @@
           "El viernes 25 amanece con el frente ya al sur y un aire mucho más seco y fresco: en Miami, la madrugada baja a unos 56 °F y la máxima se queda en unos 63, unos 20 grados por debajo de la víspera, todavía con viento. El sábado 26 empieza seco; por la tarde y el domingo vuelven algunos chubascos débiles, con máximas de nuevo en los 70.",
           "## Lo que dejó el frente anterior",
           "La noche del viernes 18 terminó con agua en las calles de Miami Beach: el Servicio Nacional de Meteorología emitió un [aviso de inundación repentina](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930) para Miami Beach y Fisher Island, con 2 a 4 pulgadas caídas, y Virginia Key registró casi 9 pulgadas en el día, [informó Local 10](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/)."
-        ]
+        ],
+        "corto": "Nochebuena con calor y tormentas; Navidad, 20 grados más fresca"
       },
       "en": {
         "etiqueta": "WEATHER",
@@ -5779,7 +5780,8 @@
           "Friday the 25th dawns with the front already to the south and much drier, cooler air: in Miami the early-morning low drops to about 56°F and the high stops near 63, about 20 degrees below the day before, with wind still blowing. Saturday the 26th starts dry; a few weak showers return in the afternoon and on Sunday, with highs back in the 70s.",
           "## What the last front left behind",
           "Friday night, Dec. 18, ended with water in the streets of Miami Beach: the National Weather Service issued a [flash flood warning](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930) for Miami Beach and Fisher Island, with 2 to 4 inches fallen, and Virginia Key recorded nearly 9 inches for the day, [Local 10 reported](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/)."
-        ]
+        ],
+        "corto": "A warm Christmas Eve with storms; Christmas, 20 degrees cooler"
       },
       "actualizada": "2026-12-24T00:25:00-05:00",
       "vence": "2026-12-25",
@@ -5801,7 +5803,8 @@
               "El sábado 26 empieza seco; por la tarde y el domingo vuelven algunos chubascos débiles, con máximas de nuevo en los 70.",
               "## Lo que dejó el frente anterior",
               "La noche del viernes 18 terminó con agua en las calles de Miami Beach: el Servicio Nacional de Meteorología emitió un [aviso de inundación repentina](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930) para Miami Beach y Fisher Island, con 2 a 4 pulgadas caídas, y Virginia Key registró casi 9 pulgadas en el día, [informó Local 10](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/)."
-            ]
+            ],
+            "corto": "Navidad seca y ventosa, con máximas en los 60"
           },
           "en": {
             "titulo": "A dry, windy Christmas Day with highs in the 60s",
@@ -5818,7 +5821,8 @@
               "Saturday the 26th starts dry; a few weak showers return in the afternoon and on Sunday, with highs back in the 70s.",
               "## What the last front left behind",
               "Friday night, Dec. 18, ended with water in the streets of Miami Beach: the National Weather Service issued a [flash flood warning](https://govonestop.com/nws/florida-severe-flash-flood-warning-effective-12182026-1930) for Miami Beach and Fisher Island, with 2 to 4 inches fallen, and Virginia Key recorded nearly 9 inches for the day, [Local 10 reported](https://www.local10.com/news/local/2026/12/18/flash-flood-warning-issued-for-parts-of-miami-beach/)."
-            ]
+            ],
+            "corto": "A dry, windy Christmas Day with highs in the 60s"
           }
         }
       ]
