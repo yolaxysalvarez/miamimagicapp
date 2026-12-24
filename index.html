@@ -807,6 +807,47 @@ html{font-size:17px;}
 [data-theme="dark"] .mmidx-q,[data-theme="dark"] .mmidx-lb{color:#fff}
 #sec-livecams .tw-bar-wrap::before{display:none}
 #sec-beforefly{padding-top:0!important;border-top:0!important;margin-top:-6px}#sec-beforefly::before{display:none!important}
+/* Instagram: banda propia con tarjetas tipo publicación (dic 2026) */
+#sec-ugc{padding-left:14px!important;padding-right:14px!important}
+.igz{position:relative;border-radius:30px;padding:22px 0 20px;background:linear-gradient(135deg,#FFE9DC 0%,#FFF4EA 46%,#FFE3EC 100%);box-shadow:0 22px 50px -30px rgba(131,58,180,.45),inset 0 0 0 1px rgba(255,255,255,.8);overflow:hidden}
+.igz::before{content:'';position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#833ab4,#fd1d1d 52%,#fcb045)}
+.igz-hd{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 18px 16px}
+.igz-t{display:flex;align-items:center;gap:12px;min-width:0}
+.igz-ic{flex:0 0 auto;width:46px;height:46px;border-radius:15px;display:flex;align-items:center;justify-content:center;color:#fff;background:linear-gradient(135deg,#833ab4 0%,#fd1d1d 55%,#fcb045 100%);box-shadow:0 10px 20px -8px rgba(253,29,29,.55)}
+.igz-ic svg{width:25px;height:25px}
+.igz-t b{display:block;font:700 1.28rem/1.1 'Playfair Display',serif;color:#0E1B30}
+.igz-t span{display:block;margin-top:3px;font:600 .86rem/1 'DM Sans',sans-serif;color:rgba(14,27,48,.62)}
+.igz-fw{flex:0 0 auto;padding:11px 20px;border-radius:999px;font:700 .88rem/1 'DM Sans',sans-serif;color:#fff;text-decoration:none;background:#0E1B30;box-shadow:0 8px 18px -8px rgba(14,27,48,.6)}
+.igz-row{display:flex;gap:14px;overflow-x:auto;padding:4px 18px 10px;scroll-snap-type:x proximity;scroll-padding-left:18px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.igz-row::-webkit-scrollbar{display:none}
+.igc{flex:0 0 64%;max-width:270px;display:flex;flex-direction:column;scroll-snap-align:start;border-radius:22px;background:#fff;text-decoration:none;box-shadow:0 16px 30px -18px rgba(14,27,48,.42),0 1px 0 rgba(255,255,255,.9) inset;overflow:hidden;transition:transform .3s cubic-bezier(.4,0,.2,1),box-shadow .3s}
+.igc-ph{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#f1e6d8}
+.igc-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.igc-ig{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;background:rgba(14,27,48,.38);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.5)}
+.igc-ig svg{width:18px;height:18px}
+.igc-tx{display:flex;flex-direction:column;gap:6px;padding:14px 16px 16px}
+.igc-tx em{font:700 .7rem/1 'DM Sans',sans-serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:#E0432B}
+.igc.ky .igc-tx em{color:#12835A}
+.igc-tx b{font:700 1.02rem/1.25 'Playfair Display',serif;color:#0E1B30;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:3.75em}
+.igc-tx u{margin-top:2px;font:700 .82rem/1 'DM Sans',sans-serif;text-decoration:none;color:#0E1B30;opacity:.72}
+.igc:active{transform:scale(.985)}
+@media(hover:hover){.igc:hover{transform:translateY(-4px);box-shadow:0 24px 40px -20px rgba(14,27,48,.5)}.igc:hover .igc-ph img{transform:scale(1.05)}}
+@media(min-width:901px){#sec-ugc{padding-left:28px!important;padding-right:28px!important}.igz{padding:30px 0 28px}.igz-hd{padding:4px 30px 20px}.igz-t b{font-size:1.9rem}.igz-ic{width:56px;height:56px;border-radius:18px}.igz-row{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;overflow:visible;padding:4px 30px 6px}.igc{max-width:none}.igc-tx b{font-size:1.06rem}}
+/* filtros del mapa: el mismo vidrio claro del índice */
+#mapFilters .rcat-ico{background:linear-gradient(155deg,rgba(255,255,255,.78) 0%,rgba(255,255,255,.34) 100%);-webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6);border:1px solid rgba(255,255,255,.95);box-shadow:0 10px 24px -10px rgba(11,27,51,.28),0 2px 6px rgba(11,27,51,.06),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -10px 16px -10px color-mix(in srgb,var(--rc-ac,#FF4D35) 22%,transparent);border-radius:20px}
+#mapFilters .rcat-ico svg{stroke-width:1.8}
+#mapFilters .rcat-tile[data-cat="night"]{--rc-ac:#C9962E}
+#mapFilters .rcat-lbl{color:#0E1B30;font-weight:700;letter-spacing:.07em}
+#mapFilters .rcat-tile.on .rcat-ico{background:linear-gradient(150deg,var(--rc-ac),color-mix(in srgb,var(--rc-ac) 70%,#0E1B30));border-color:rgba(255,255,255,.7);color:#fff;box-shadow:0 12px 24px -8px color-mix(in srgb,var(--rc-ac) 60%,transparent),inset 0 1px 0 rgba(255,255,255,.45)}
+#mapFilters .rcat-tile.on .rcat-lbl{color:var(--rc-ac)}
+/* etiqueta de las tarjetas: letra fina y espaciada, sin pastilla gris */
+.rcardh-badge{background:none!important;border:0!important;padding:0 0 0 30px!important;border-radius:0!important;position:relative;font:700 .68rem/1.2 'DM Sans',sans-serif!important;letter-spacing:.16em!important;color:#C8432B!important;max-width:100%!important}
+.rcardh-badge::before{content:'';position:absolute;left:0;top:50%;width:20px;height:1.5px;background:#C9962E;border-radius:2px}
+.rcardh-badge.pro{color:#8A6A12!important}
+/* firma del pie */
+.f-love{display:flex;align-items:center;gap:8px;margin:14px 0 0;font:500 .9rem/1.3 'Playfair Display',serif;font-style:italic;color:rgba(255,255,255,.78)}
+.f-love svg{width:15px;height:15px;color:#FF6B4A;flex:0 0 auto}
+@media(max-width:900px){.f-love{justify-content:center}}
 .ugc-cell{aspect-ratio:4/5!important;display:block;}
 @media(min-width:901px){.ugc-grid{grid-template-columns:repeat(5,1fr)!important;gap:14px!important}}
 @media(max-width:900px){.ugc-grid{display:flex!important;gap:10px!important;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:16px;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:0 16px 22px!important;}.ugc-grid::-webkit-scrollbar{display:none;}.ugc-cell{flex:0 0 58%;max-width:270px;scroll-snap-align:start;}}
@@ -4427,6 +4468,7 @@ html body .twx-pill{font-size:.78rem!important}
       <div>
         <div class="f-logo"><span class="fm">MIAMI</span><span class="fstar"></span><span class="fg">MAGIC</span></div>
         <p class="f-tag" id="fTag"></p>
+        <p class="f-love"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg><span data-en="Made with love in Miami and the Keys" data-es="Hecho con amor en Miami y Los Cayos">Hecho con amor en Miami y Los Cayos</span></p>
         <div class="f-cred"><div class="f-cred-eyebrow" id="fDevLbl"></div><div class="f-cred-row"><span class="f-cred-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M5 20V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v14"/><path d="M15 10h3a2 2 0 0 1 2 2v8"/><path d="M3 20h18"/><path d="M8 8h2M8 12h2M8 16h2"/></svg></span><span>Y &amp; Y Entertainment Corp</span></div><div class="f-cred-row"><span class="f-cred-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7.5 8 6 8-6"/></svg></span><span><a href="mailto:contacto@miamimagicapp.com">contacto@miamimagicapp.com</a></span></div><div class="f-cred-row"><span class="f-cred-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M6 6l3.5 3.5M18 6l-3.5 3.5M6 18l3.5-3.5M18 18l-3.5-3.5"/></svg></span><span><a href="mailto:contacto@miamimagicapp.com?subject=Miami Magic Support">Help and Support · Ayuda y Soporte</a></span></div><div class="f-cred-made"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="width:12px;height:12px"><path d="M12 20.5C6.5 16.5 3 13 3 9.3 3 6.4 5.2 4.5 7.7 4.5c1.7 0 3.2.9 4.3 2.4 1.1-1.5 2.6-2.4 4.3-2.4 2.5 0 4.7 1.9 4.7 4.8 0 3.7-3.5 7.2-9 11.2z"/></svg><span>Designed &amp; produced in Miami · Diseñada y producida en Miami</span></div></div>
         <div style="display:flex;gap:14px;margin-top:16px;flex-wrap:wrap">
           <a href="https://www.instagram.com/miamimagicapp/" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:7px;color:#fff;text-decoration:none;font-size:.82rem;font-weight:600;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);padding:9px 15px;border-radius:8px">
@@ -6589,32 +6631,26 @@ function renderUGC(){
   var L=typeof lang!=='undefined'?lang:'en';
   var ES=L==='es';
   var photos=[
-    {url:'fotos/ig-cafe-305.jpg',post:'https://www.instagram.com/p/Dgu_bsTJQ9m/',es:'En Miami, 3:05 es una hora, un código de área y un café',en:'In Miami, 3:05 is a time, an area code and a coffee'},
-    {url:'fotos/ig-larry-penny.jpg',post:'https://www.instagram.com/p/Df22L3PJXNG/',es:'Larry and Penny Thompson Park al atardecer',en:'Larry and Penny Thompson Park at sunset'},
-    {url:'fotos/ig-key-west-ley-seca.jpg',post:'https://www.instagram.com/p/Dgh6VS5JVlF/',es:'Key West y el fin de la ley seca',en:'Key West and the end of Prohibition'},
-    {url:'fotos/ig-voyager.jpg',post:'https://www.instagram.com/p/Df5YXiZmUOF/',es:'El año que despegó el Voyager nevó en Miami',en:'It snowed in Miami the year Voyager launched'},
-    {url:'fotos/ig-boca-chita.jpg',post:'https://www.instagram.com/p/DgIYkInJbsv/',es:'Boca Chita, Stiltsville y Key Biscayne',en:'Boca Chita, Stiltsville and Key Biscayne'}
+    {url:'fotos/ig-cafe-305.jpg',kes:'Cafecito',ken:'Cafecito',post:'https://www.instagram.com/p/Dgu_bsTJQ9m/',es:'En Miami, 3:05 es una hora, un código de área y un café',en:'In Miami, 3:05 is a time, an area code and a coffee'},
+    {url:'fotos/ig-larry-penny.jpg',kes:'Atardecer',ken:'Sunset',post:'https://www.instagram.com/p/Df22L3PJXNG/',es:'Larry and Penny Thompson Park al atardecer',en:'Larry and Penny Thompson Park at sunset'},
+    {url:'fotos/ig-key-west-ley-seca.jpg',ky:1,kes:'Key West',ken:'Key West',post:'https://www.instagram.com/p/Dgh6VS5JVlF/',es:'Key West y el fin de la ley seca',en:'Key West and the end of Prohibition'},
+    {url:'fotos/ig-voyager.jpg',kes:'Historia',ken:'History',post:'https://www.instagram.com/p/Df5YXiZmUOF/',es:'El año que despegó el Voyager nevó en Miami',en:'It snowed in Miami the year Voyager launched'},
+    {url:'fotos/ig-boca-chita.jpg',kes:'En el agua',ken:'On the water',post:'https://www.instagram.com/p/DgIYkInJbsv/',es:'Boca Chita, Stiltsville y Key Biscayne',en:'Boca Chita, Stiltsville and Key Biscayne'}
   ];
+  var IG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.9"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>';
   var grid=photos.map(function(p){
-    var t=ES?p.es:p.en;
-    return '<a class="ugc-cell" href="'+p.post+'" target="_blank" rel="noopener" aria-label="'+t+(ES?' · ver en Instagram':' · view on Instagram')+'">'
-      +'<img src="'+p.url+'" loading="lazy" alt="'+t+'">'
+    var t=ES?p.es:p.en, k=ES?p.kes:p.ken;
+    return '<a class="igc'+(p.ky?' ky':'')+'" href="'+p.post+'" target="_blank" rel="noopener" aria-label="'+t+(ES?' · ver en Instagram':' · view on Instagram')+'">'
+      +'<span class="igc-ph"><img src="'+p.url+'" loading="lazy" alt=""><i class="igc-ig">'+IG+'</i></span>'
+      +'<span class="igc-tx"><em>'+k+'</em><b>'+t+'</b><u>'+(ES?'Ver en Instagram':'View on Instagram')+' <span aria-hidden="true">\u2197</span></u></span>'
       +'</a>';
   }).join('');
-  var shareText=L==='es'?'Síguenos en Instagram':'Follow us on Instagram';
-  var seeMore=L==='es'?'Ver más →':'See more →';
-  var title=L==='es'?'En Instagram':'On Instagram';
-  var sub=L==='es'?'Instagram':'Instagram';
-  var tagLine=L==='es'?'Toca una publicación para verla':'Tap a post to open it';
+  var title=ES?'En Instagram':'On Instagram';
   return '<section class="sec fade" id="sec-ugc">'
-    +'<div class="sec-hd"><div class="sec-tt"><small>'+sub+'</small>'+title+'</div>'
-    +'<a class="see-all" href="https://www.instagram.com/miamimagicapp/" target="_blank" rel="noopener">'+seeMore+'</a></div>'
-    +'<div class="ugc-grid">'+grid+'</div>'
-    +'<div style="text-align:center;padding:4px 16px 24px;">'
-    +'<a href="https://www.instagram.com/miamimagicapp/" target="_blank" rel="noopener" '
-    +'style="display:inline-flex;align-items:center;gap:9px;padding:13px 28px;border-radius:50px;background:linear-gradient(135deg,#833ab4 0%,#fd1d1d 50%,#fcb045 100%);color:#fff;font-size:.94rem;font-weight:700;text-decoration:none;">'
-    +'@miamimagicapp</a>'
-    +'<div style="margin-top:10px;font-size:.84rem;font-weight:600;color:#8a8178;">'+tagLine+'</div>'
+    +'<div class="igz">'
+    +'<div class="igz-hd"><div class="igz-t"><i class="igz-ic">'+IG+'</i><div><b>'+title+'</b><span>@miamimagicapp</span></div></div>'
+    +'<a class="igz-fw" href="https://www.instagram.com/miamimagicapp/" target="_blank" rel="noopener">'+(ES?'Seguir':'Follow')+'</a></div>'
+    +'<div class="igz-row">'+grid+'</div>'
     +'</div></section>';
 }
 
@@ -13177,6 +13213,7 @@ function build(){
   var sgEl=document.getElementById('sGo');if(sgEl)sgEl.textContent=t.sgo;
   var el_lg=document.getElementById('langTxt');if(el_lg)el_lg.textContent=t.langTxt;
   document.getElementById('fTag').textContent=t.fTag;
+  try{var _fl=document.querySelector('.f-love span');if(_fl)_fl.textContent=_fl.getAttribute(lang==='es'?'data-es':'data-en');}catch(e){}
   document.getElementById('fDevLbl').textContent=t.fDevLbl;
   document.getElementById('fEx').textContent=t.fEx;
   document.getElementById('fCo').textContent=t.fCo;
@@ -14075,6 +14112,15 @@ if(document.fonts&&document.fonts.ready){ document.fonts.ready.then(function(){ 
         function end(){if(!drag)return;drag=false;clearTimeout(resume);resume=setTimeout(function(){window._hpPaused=false;},2600);}
         track.addEventListener('pointerup',end);track.addEventListener('pointercancel',end);
         track.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false;}},true);
+        /* desliza sin presionar: rueda horizontal o dos dedos en el trackpad */
+        var wT=null;
+        track.addEventListener('wheel',function(e){var dx=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:(e.shiftKey?e.deltaY:0);if(!dx)return;e.preventDefault();window._hpPaused=true;window._hpPos=wrap((window._hpPos||0)+dx);track.style.transform='translateX(-'+window._hpPos+'px)';clearTimeout(wT);wT=setTimeout(function(){window._hpPaused=false;},2200);},{passive:false});
+        /* inercia: al soltar el dedo sigue un poco y frena sola */
+        var lx=0,lt=0,vx=0,raf=null;
+        track.addEventListener('pointermove',function(e){if(!drag)return;var n=performance.now();if(lt){var dt=n-lt;if(dt>0)vx=.7*vx+.3*((lx-e.clientX)/dt);}lx=e.clientX;lt=n;});
+        track.addEventListener('pointerdown',function(e){cancelAnimationFrame(raf);vx=0;lt=0;lx=e.clientX;});
+        function glide(){if(Math.abs(vx)<.02){return;}window._hpPos=wrap((window._hpPos||0)+vx*16);track.style.transform='translateX(-'+window._hpPos+'px)';vx*=.94;raf=requestAnimationFrame(glide);}
+        track.addEventListener('pointerup',function(){if(moved&&Math.abs(vx)>.05){window._hpPaused=true;raf=requestAnimationFrame(glide);}});
       })();
       (function tick(){
         var t=document.getElementById('hpTrack');
