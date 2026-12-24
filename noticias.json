@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo).",
-  "updated": "2026-12-23T11:40:00-05:00",
+  "updated": "2026-12-23T19:20:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -68,6 +68,294 @@
   ],
   "videos": [],
   "notas": [
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "autor": "Yolaxys Alvarez",
+      "fecha": "2026-12-26",
+      "publicada": "2026-12-26T05:00:00-05:00",
+      "id": "fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west",
+      "scope": "miami",
+      "tema": "ciudad",
+      "ambos": true,
+      "vence": "2027-01-01",
+      "foto": "mm-brickell-bahia-noche.jpg",
+      "foto_mm": true,
+      "foto_alt": "Los edificios de Brickell iluminados de noche, vistos desde la bahía de Biscayne",
+      "foto_pie": "Brickell de noche, desde la bahía de Biscayne. Foto: Miami Magic.",
+      "foto_pie_en": "Brickell at night, from Biscayne Bay. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "The Countdown Miami · Bayfront Park",
+          "u": "https://thecountdownmiami.com/2027/"
+        },
+        {
+          "n": "Miami-Dade County · Servicios durante las fiestas (16 de diciembre)",
+          "u": "https://www.miamidade.gov/global/news-item.page?Mduid_news=news1576162482576403"
+        },
+        {
+          "n": "Florida Keys & Key West · Fin de Año",
+          "u": "https://visitfloridakeys.com/plan-your-trip/plan-book/insiders-guide/NewYearsEveDrops"
+        },
+        {
+          "n": "Ciudad de Miami Beach · Programa de las fiestas",
+          "u": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/"
+        }
+      ],
+      "es": {
+        "etiqueta": "FIN DE AÑO",
+        "titulo": "Fin de Año sin pagar entrada: dónde ver los fuegos en Miami y Los Cayos",
+        "bajada": "Bayfront Park, dos puntos de Miami Beach y las tres bajadas de Key West, a la misma medianoche. El Metrorail y el Metromover circulan hasta las 2 a.m.",
+        "toca": [
+          "Bayfront Park abre a las 5 p.m. del jueves 31; la entrada general es gratis con reserva.",
+          "En Miami Beach hay fuegos a las 11:59 p.m. en Lummus Park y a medianoche en Collins Park.",
+          "Metrorail y Metromover circulan hasta las 2 a.m.; los estacionamientos del Metrorail abren hasta las 3."
+        ],
+        "cuerpo": [
+          "La medianoche del jueves 31 de diciembre se enciende en tres puntos de Miami a la vez, y en ninguno se paga entrada. El más grande es [The Countdown Miami](https://thecountdownmiami.com/2027/), en Bayfront Park: abre a las 5 p.m. y tiene en cartel a Afrojack, Sean Paul, Mario, Oscar D'León y Wilfrido Vargas, con fuegos artificiales sobre la bahía de Biscayne a la medianoche. La entrada general es gratis con reserva en la página del evento. No se permiten sillas plegables, sí mantas y coches de bebé, y ningún boleto incluye estacionamiento.",
+          "## En la playa",
+          "Miami Beach reparte la noche en dos. Orchestra Miami toca en la arena de Collins Park desde las 8 p.m. y cierra con fuegos a medianoche; Ocean Drive lanza los suyos a las 11:59 p.m. desde Lummus Park. El programa completo, con los autobuses gratis de esa noche, está en [esta nota](https://miamimagicapp.com/noticias/miami-beach-fin-de-ano-2027-orquesta-fuegos-supercar).",
+          "## En Los Cayos",
+          "Key West no baja una bola: baja una concha, un zapato rojo y una pirata, las tres a medianoche y a pocas cuadras una de otra. Dónde pararse para verlas, en [esta nota](https://miamimagicapp.com/noticias/key-west-fin-de-ano-2026-concha-zapato-rojo-pirata). Más arriba en la cadena de islas, los fuegos acompañan casi siempre a una cena con reserva, como la de Isla Bella, en Marathon, o la de Bungalows, en Key Largo, según [la oficina de turismo de Los Cayos](https://visitfloridakeys.com/plan-your-trip/plan-book/insiders-guide/NewYearsEveDrops).",
+          "## Para ir y volver",
+          "El condado alarga el servicio esa noche: Metrorail y Metromover circulan hasta las 2 a.m., con trenes de las líneas Verde y Naranja cada 30 minutos. Los últimos salen de Government Center cerca de las 2, después de esa hora ya no se puede entrar a las estaciones, y los estacionamientos del Metrorail quedan abiertos hasta las 3 a.m., [informó Miami-Dade](https://www.miamidade.gov/global/news-item.page?Mduid_news=news1576162482576403). El Metromover es gratis y tiene una estación junto a Bayfront Park.",
+          "Lo que abre y lo que cierra el 31 y el 1 está en [esta guía](https://miamimagicapp.com/noticias/fin-de-ano-2026-que-abre-que-cierra-31-diciembre-1-enero). Y para quien prefiere la medianoche sentado, [las cenas del 31](https://miamimagicapp.com/noticias/fin-de-ano-2026-cenas-miami-cayos)."
+        ]
+      },
+      "en": {
+        "etiqueta": "NEW YEAR'S EVE",
+        "titulo": "New Year's Eve with no cover: where to watch the fireworks in Miami and the Keys",
+        "bajada": "Bayfront Park, two spots in Miami Beach and Key West's three drops, all at the same midnight. Metrorail and Metromover run until 2 a.m.",
+        "toca": [
+          "Bayfront Park opens at 5 p.m. on Thursday the 31st; general admission is free with an RSVP.",
+          "Miami Beach has fireworks at 11:59 p.m. in Lummus Park and at midnight in Collins Park.",
+          "Metrorail and Metromover run until 2 a.m.; Metrorail parking stays open until 3."
+        ],
+        "cuerpo": [
+          "Midnight on Thursday, December 31 lights up in three parts of Miami at once, and none of them charges admission. The biggest is [The Countdown Miami](https://thecountdownmiami.com/2027/) at Bayfront Park: doors open at 5 p.m. and the lineup has Afrojack, Sean Paul, Mario, Oscar D'León and Wilfrido Vargas, with fireworks over Biscayne Bay at midnight. General admission is free with an RSVP on the event page. Folding chairs are not allowed, blankets and strollers are, and no ticket includes parking.",
+          "## On the beach",
+          "Miami Beach splits the night in two. Orchestra Miami plays on the sand at Collins Park from 8 p.m. and closes with fireworks at midnight; Ocean Drive launches its own at 11:59 p.m. from Lummus Park. The full program, with that night's free buses, is in [this story](https://miamimagicapp.com/noticias/miami-beach-fin-de-ano-2027-orquesta-fuegos-supercar).",
+          "## In the Keys",
+          "Key West doesn't drop a ball: it drops a conch shell, a red shoe and a pirate wench, all three at midnight and a few blocks apart. Where to stand to see them is in [this story](https://miamimagicapp.com/noticias/key-west-fin-de-ano-2026-concha-zapato-rojo-pirata). Farther up the island chain, fireworks almost always come with a reserved dinner, like the one at Isla Bella in Marathon or Bungalows in Key Largo, according to [the Keys tourism office](https://visitfloridakeys.com/plan-your-trip/plan-book/insiders-guide/NewYearsEveDrops).",
+          "## Getting there and back",
+          "The county extends service that night: Metrorail and Metromover run until 2 a.m., with Green and Orange Line trains every 30 minutes. The last ones leave Government Center at about 2, no one can enter the stations after that hour, and Metrorail parking stays open until 3 a.m., [Miami-Dade said](https://www.miamidade.gov/global/news-item.page?Mduid_news=news1576162482576403). Metromover is free and has a station next to Bayfront Park.",
+          "What's open and closed on the 31st and the 1st is in [this guide](https://miamimagicapp.com/noticias/fin-de-ano-2026-que-abre-que-cierra-31-diciembre-1-enero). And for those who would rather be seated at midnight, [the dinners on the 31st](https://miamimagicapp.com/noticias/fin-de-ano-2026-cenas-miami-cayos)."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "autor": "Yolaxys Alvarez",
+      "fecha": "2026-12-26",
+      "publicada": "2026-12-26T05:00:00-05:00",
+      "id": "fin-de-ano-2026-que-abre-que-cierra-31-diciembre-1-enero",
+      "scope": "miami",
+      "tema": "ciudad",
+      "vence": "2027-01-01",
+      "foto": "mm-metrorail-brickell.jpg",
+      "foto_mm": true,
+      "foto_alt": "Un tren del Metrorail sobre su vía elevada, con edificios de Brickell al fondo",
+      "foto_pie": "El Metrorail, en Brickell. La noche del 31 circula hasta las 2 a.m.",
+      "foto_pie_en": "Metrorail in Brickell. On the night of the 31st it runs until 2 a.m.",
+      "fuentes": [
+        {
+          "n": "Miami-Dade County · Servicios durante las fiestas (16 de diciembre)",
+          "u": "https://www.miamidade.gov/global/news-item.page?Mduid_news=news1576162482576403"
+        },
+        {
+          "n": "Yahoo Shopping · Horarios de tiendas el 1 de enero de 2027",
+          "u": "https://shopping.yahoo.com/general/article/new-years-day-2027-store-hours-when-do-best-buy-the-home-depot-target-walmart-and-other-retailers-open-151851866.html"
+        }
+      ],
+      "es": {
+        "etiqueta": "TU CIUDAD",
+        "titulo": "Qué abre y qué cierra el 31 de diciembre y el 1 de enero: el Metrorail circula hasta las 2 a.m.",
+        "bajada": "El viernes 1 cierran las oficinas del condado, las bibliotecas, los bancos y el correo. La basura sí se recoge en Miami-Dade.",
+        "toca": [
+          "Jueves 31: Metrorail y Metromover hasta las 2 a.m.; Metrobus, con horario de día laborable.",
+          "Viernes 1: cierran oficinas del condado, bibliotecas, bancos y correo. La basura se recoge como siempre.",
+          "Costco, Sam's Club, Aldi y Trader Joe's cierran el 1; Walmart abre de 6 a.m. a 11 p.m."
+        ],
+        "cuerpo": [
+          "El último día del año es, para casi todo, un jueves normal: las oficinas atienden, el Metrobus y MetroConnect circulan con su horario de día laborable y las tiendas abren, muchas con el cierre adelantado. Lo que cambia es la noche, y el día siguiente.",
+          "## Jueves 31: la noche",
+          "Metrorail y Metromover extienden el servicio hasta las 2 a.m., con trenes de las líneas Verde y Naranja cada 30 minutos. Los últimos salen de Government Center cerca de las 2; pasada esa hora no se puede entrar a las estaciones del Metrorail, y sus estacionamientos quedan abiertos hasta las 3 a.m., de acuerdo con [el aviso del condado](https://www.miamidade.gov/global/news-item.page?Mduid_news=news1576162482576403).",
+          "## Viernes 1: lo que cierra",
+          "Las oficinas de Miami-Dade y las bibliotecas públicas cierran. Los parques abren en su horario de siempre, del amanecer al atardecer, aunque con las oficinas cerradas, y dentro de ellos no se permiten fuegos artificiales. El centro de adopción de mascotas cierra y reabre el sábado 2. La basura se recoge como cualquier viernes. Metrorail y Metromover circulan con horario de fin de semana; Metrobus y MetroConnect, con el de domingo.",
+          "Por ser feriado federal, tampoco abren los bancos, el correo ni la bolsa.",
+          "## Las tiendas",
+          "El 1 de enero cierran Costco, Sam's Club, Aldi y Trader Joe's. Walmart abre de 6 a.m. a 11 p.m., y Target y Home Depot también atienden, según [el recuento de Yahoo Shopping](https://shopping.yahoo.com/general/article/new-years-day-2027-store-hours-when-do-best-buy-the-home-depot-target-walmart-and-other-retailers-open-151851866.html). En Publix el horario cambia de una tienda a otra, así que conviene confirmar la tuya antes de salir.",
+          "Dónde ver los fuegos y cómo volver a casa, en [esta nota](https://miamimagicapp.com/noticias/fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west)."
+        ]
+      },
+      "en": {
+        "etiqueta": "YOUR CITY",
+        "titulo": "What's open and closed on December 31 and January 1: Metrorail runs until 2 a.m.",
+        "bajada": "On Friday the 1st, county offices, libraries, banks and post offices close. Trash is still collected in Miami-Dade.",
+        "toca": [
+          "Thursday the 31st: Metrorail and Metromover until 2 a.m.; Metrobus on a weekday schedule.",
+          "Friday the 1st: county offices, libraries, banks and post offices close. Trash is collected as usual.",
+          "Costco, Sam's Club, Aldi and Trader Joe's close on the 1st; Walmart opens 6 a.m. to 11 p.m."
+        ],
+        "cuerpo": [
+          "The last day of the year is, for almost everything, an ordinary Thursday: offices are open, Metrobus and MetroConnect run on a weekday schedule and stores open, many closing early. What changes is the night, and the day after.",
+          "## Thursday the 31st: the night",
+          "Metrorail and Metromover extend service until 2 a.m., with Green and Orange Line trains every 30 minutes. The last ones leave Government Center at about 2; after that hour no one can enter Metrorail stations, and their parking facilities stay open until 3 a.m., according to [the county's notice](https://www.miamidade.gov/global/news-item.page?Mduid_news=news1576162482576403).",
+          "## Friday the 1st: what closes",
+          "Miami-Dade offices and public libraries close. Parks keep their usual hours, sunrise to sunset, though their offices are closed, and fireworks are not allowed inside them. The pet adoption center closes and reopens Saturday the 2nd. Trash is collected like any Friday. Metrorail and Metromover run on a weekend schedule; Metrobus and MetroConnect, on a Sunday schedule.",
+          "Because it is a federal holiday, banks, post offices and the stock market are closed too.",
+          "## Stores",
+          "On January 1, Costco, Sam's Club, Aldi and Trader Joe's close. Walmart opens from 6 a.m. to 11 p.m., and Target and Home Depot are open as well, according to [Yahoo Shopping's roundup](https://shopping.yahoo.com/general/article/new-years-day-2027-store-hours-when-do-best-buy-the-home-depot-target-walmart-and-other-retailers-open-151851866.html). At Publix, hours vary from store to store, so check yours before heading out.",
+          "Where to watch the fireworks and how to get home is in [this story](https://miamimagicapp.com/noticias/fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west)."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "autor": "Yolaxys Alvarez",
+      "fecha": "2026-12-26",
+      "publicada": "2026-12-26T05:00:00-05:00",
+      "id": "key-west-fin-de-ano-2026-concha-zapato-rojo-pirata",
+      "scope": "cayos",
+      "tema": "eventos",
+      "vence": "2027-01-01",
+      "foto": "mm-keys-kw-faro-atardecer.jpg",
+      "foto_mm": true,
+      "foto_alt": "El faro de Key West al atardecer visto desde el aire, entre árboles y casas de madera del barrio antiguo",
+      "foto_pie": "El barrio antiguo de Key West, al atardecer. Foto: Miami Magic.",
+      "foto_pie_en": "Key West's Old Town at sunset. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Florida Keys & Key West · Fin de Año en Los Cayos",
+          "u": "https://visitfloridakeys.com/plan-your-trip/plan-book/insiders-guide/NewYearsEveDrops"
+        }
+      ],
+      "es": {
+        "etiqueta": "FIN DE AÑO",
+        "titulo": "Key West despide el año con una concha, un zapato rojo y una pirata",
+        "bajada": "Tres bajadas a la misma medianoche, a pocas cuadras una de otra, y fuegos sobre el agua más arriba, en Marathon y Key Largo.",
+        "toca": [
+          "Jueves 31, a medianoche: la concha en Sloppy Joe's (201 Duval St), el zapato rojo en Bourbon St. Pub (724 Duval St) y la pirata en Schooner Wharf Bar (202 William St).",
+          "Las tres se ven desde la calle.",
+          "Si bajas en auto, sal con tiempo: la US 1 se atasca en tres tramos."
+        ],
+        "cuerpo": [
+          "En Key West, la bola de Times Square tiene tres sustitutas, y todas bajan a la medianoche del jueves 31. Frente a Sloppy Joe's, en el 201 de Duval Street, desciende una concha gigante después de una noche de música en vivo. Unas cuadras más arriba, en Bourbon St. Pub, lo que baja hacia la calle es un enorme zapato rojo de tacón. Y en el puerto histórico, una pirata desciende por el mástil de un velero frente a Schooner Wharf Bar, de acuerdo con [la oficina de turismo de Los Cayos](https://visitfloridakeys.com/plan-your-trip/plan-book/insiders-guide/NewYearsEveDrops).",
+          "## Más arriba en la cadena",
+          "Fuera de Key West, la medianoche casi siempre viene con una cena reservada. Isla Bella y Hawks Cay, en Marathon, la cierran con fuegos sobre el agua; Bungalows, en Key Largo, los anuncia frente a la playa, y en Islamorada los ofrece Three Waters. Hay bajadas menos conocidas: una estrella de mar en Playa Largo, en Key Largo, y un ancla en Lighthouse Kitchen + Bar, en Marathon. La misma guía advierte que algunos programas de este año seguían por confirmar, así que conviene llamar antes de salir.",
+          "Los tres tramos donde se atasca la carretera están en [esta nota](https://miamimagicapp.com/noticias/cayos-us1-trafico-navidad-ano-nuevo-alguacil-ramsay), y las mesas del 31, en [esta otra](https://miamimagicapp.com/noticias/fin-de-ano-2026-cenas-miami-cayos)."
+        ]
+      },
+      "en": {
+        "etiqueta": "NEW YEAR'S EVE",
+        "titulo": "Key West rings out the year with a conch shell, a red shoe and a pirate wench",
+        "bajada": "Three drops at the same midnight, a few blocks apart, and fireworks over the water farther up, in Marathon and Key Largo.",
+        "toca": [
+          "Thursday the 31st at midnight: the conch shell at Sloppy Joe's (201 Duval St), the red shoe at Bourbon St. Pub (724 Duval St) and the pirate wench at Schooner Wharf Bar (202 William St).",
+          "All three can be seen from the street.",
+          "If you're driving down, leave early: US 1 backs up in three stretches."
+        ],
+        "cuerpo": [
+          "In Key West, the Times Square ball has three stand-ins, and they all come down at midnight on Thursday the 31st. Outside Sloppy Joe's, at 201 Duval Street, a giant conch shell descends after a night of live music. A few blocks up, at Bourbon St. Pub, what comes down toward the street is an enormous red high heel. And at the Historic Seaport, a pirate wench descends a tall ship's mast at Schooner Wharf Bar, according to [the Keys tourism office](https://visitfloridakeys.com/plan-your-trip/plan-book/insiders-guide/NewYearsEveDrops).",
+          "## Farther up the chain",
+          "Outside Key West, midnight almost always comes with a reserved dinner. Isla Bella and Hawks Cay, in Marathon, end theirs with fireworks over the water; Bungalows, in Key Largo, lists them on the beach, and in Islamorada Three Waters offers them. There are lesser-known drops too: a starfish at Playa Largo in Key Largo and an anchor at Lighthouse Kitchen + Bar in Marathon. The same guide notes that some of this year's programs were still pending confirmation, so call before you go.",
+          "The three stretches where the highway backs up are in [this story](https://miamimagicapp.com/noticias/cayos-us1-trafico-navidad-ano-nuevo-alguacil-ramsay), and the tables for the 31st are in [this one](https://miamimagicapp.com/noticias/fin-de-ano-2026-cenas-miami-cayos)."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "autor": "Yolaxys Alvarez",
+      "fecha": "2026-12-27",
+      "publicada": "2026-12-27T05:00:00-05:00",
+      "id": "cartelera-semana-28-diciembre-3-enero-fuegos-chirino-superautos",
+      "scope": "miami",
+      "tema": "cultura",
+      "serie": "cartelera",
+      "vence": "2027-01-03",
+      "foto": "mm-miami-skyline-atardecer-macarthur.jpg",
+      "foto_mm": true,
+      "foto_alt": "El perfil de edificios de Miami al atardecer, visto desde el MacArthur Causeway",
+      "foto_pie": "Miami al atardecer, desde el MacArthur Causeway. Foto: Miami Magic.",
+      "foto_pie_en": "Miami at sunset, from the MacArthur Causeway. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "The Countdown Miami · Bayfront Park",
+          "u": "https://thecountdownmiami.com/2027/"
+        },
+        {
+          "n": "Florida Keys & Key West · Fin de Año",
+          "u": "https://visitfloridakeys.com/plan-your-trip/plan-book/insiders-guide/NewYearsEveDrops"
+        },
+        {
+          "n": "Florida State Parks · First Day Hike en Bill Baggs",
+          "u": "https://www.floridastateparks.org/events/first-day-hike-2027-roots-and-routes"
+        },
+        {
+          "n": "Ciudad de Miami Beach · Programa de las fiestas",
+          "u": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/"
+        },
+        {
+          "n": "NBA · Calendario del Miami HEAT",
+          "u": "https://www.nba.com/team/1610612748/schedule/"
+        }
+      ],
+      "es": {
+        "etiqueta": "CARTELERA",
+        "titulo": "El año termina con fuegos gratis, Willy Chirino en Redland y una caminata el día 1",
+        "bajada": "Maroon 5 el lunes, las bajadas de Key West el jueves y superautos en Ocean Drive el sábado: la última semana de 2026 en Miami y Los Cayos.",
+        "toca": [
+          "Jueves 31: fuegos gratis en Bayfront Park, Miami Beach y Key West.",
+          "Viernes 1: caminata guiada en Bill Baggs, de 10 a 11:30 a.m.",
+          "Christmas Wonderland y NightGarden cierran el domingo 3."
+        ],
+        "cuerpo": [
+          "La semana tiene una sola noche grande y varios planes alrededor: los últimos conciertos del año, las luces de temporada que se apagan el domingo y un 1 de enero que empieza caminando.",
+          "## Antes del 31",
+          "El lunes 28, Maroon 5 toca a las 8 p.m. en Hard Rock Live, en Hollywood, y M Ensemble celebra Kwanzaa de 6 a 11 p.m. en el Sandrell Rivers Theater, con entradas desde $30.65. Los Panthers reciben a Nashville ese lunes y a Buffalo el miércoles 30, las dos veces a las 7 p.m., en Sunrise. Zoo Lights se despide el miércoles 30.",
+          "En Key West, el martes 29 y el miércoles 30 se abren por dentro las casas históricas del Key West Home Tours, de 1 a 4 p.m., por $55; y el miércoles a las 6 p.m. se enciende [la kinara de Bayview Park](https://miamimagicapp.com/noticias/kwanzaa-kinara-bayview-park-key-west-30-diciembre), con entrada libre.",
+          "## La última noche",
+          "Bayfront Park, Collins Park y Ocean Drive lanzan fuegos sin cobrar entrada, y Key West baja su concha, su zapato rojo y su pirata; todo está en [la guía de Fin de Año](https://miamimagicapp.com/noticias/fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west). En Redland, Willy Chirino estrena Mainstreet Acres con concierto, cena, barra abierta y brindis, de 8 p.m. a 2 a.m.; información y reservaciones en el 305-222-2226.",
+          "## El año nuevo",
+          "El viernes 1, de 10 a 11:30 a.m., hay caminata guiada de Año Nuevo en [Bill Baggs Cape Florida State Park](https://www.floridastateparks.org/events/first-day-hike-2027-roots-and-routes), en Key Biscayne. Esa tarde, de 6 a 7:30, jóvenes del Miami Beach Classical Music Festival tocan en Lummus Park, en la calle 12 y Ocean Drive. El sábado 2 vuelve Supercar Saturday, con más de 100 autos exóticos a lo largo de Ocean Drive, entre las calles 5 y 13.",
+          "El domingo 3 es el último día de Christmas Wonderland, en Tropical Park, y de NightGarden, en Fairchild. La villa navideña de arena de Casa Marina, en Key West, sigue hasta el 11 de enero.",
+          "## En casa",
+          "El HEAT pasa la semana de gira: juega en Dallas el martes 29, en Oklahoma City el jueves 31 y en New Orleans el sábado 2, y vuelve al Kaseya Center el martes 5 contra Memphis.",
+          "Cada plan, su horario y enlace oficial, en la [Agenda](https://miamimagicapp.com/eventos)."
+        ]
+      },
+      "en": {
+        "etiqueta": "WHAT'S ON",
+        "titulo": "The year ends with free fireworks, Willy Chirino in Redland and a hike on day one",
+        "bajada": "Maroon 5 on Monday, Key West's drops on Thursday and supercars on Ocean Drive on Saturday: the last week of 2026 in Miami and the Keys.",
+        "toca": [
+          "Thursday the 31st: free fireworks at Bayfront Park, Miami Beach and Key West.",
+          "Friday the 1st: guided hike at Bill Baggs, 10 to 11:30 a.m.",
+          "Christmas Wonderland and NightGarden close on Sunday the 3rd."
+        ],
+        "cuerpo": [
+          "The week has one big night and several plans around it: the last concerts of the year, the seasonal lights that go dark on Sunday and a January 1 that starts on foot.",
+          "## Before the 31st",
+          "On Monday the 28th, Maroon 5 plays at 8 p.m. at Hard Rock Live in Hollywood, and M Ensemble celebrates Kwanzaa from 6 to 11 p.m. at the Sandrell Rivers Theater, with tickets from $30.65. The Panthers host Nashville that Monday and Buffalo on Wednesday the 30th, both at 7 p.m., in Sunrise. Zoo Lights ends on Wednesday the 30th.",
+          "In Key West, on Tuesday the 29th and Wednesday the 30th the Key West Home Tours open historic houses from 1 to 4 p.m. for $55; and on Wednesday at 6 p.m. [the kinara at Bayview Park](https://miamimagicapp.com/noticias/kwanzaa-kinara-bayview-park-key-west-30-diciembre) is lit, free to attend.",
+          "## The last night",
+          "Bayfront Park, Collins Park and Ocean Drive launch fireworks with no admission, and Key West lowers its conch shell, its red shoe and its pirate wench; it's all in [the New Year's Eve guide](https://miamimagicapp.com/noticias/fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west). In Redland, Willy Chirino opens Mainstreet Acres with a concert, dinner, open bar and a toast, from 8 p.m. to 2 a.m.; information and reservations at 305-222-2226.",
+          "## The new year",
+          "On Friday the 1st, from 10 to 11:30 a.m., there is a guided New Year's hike at [Bill Baggs Cape Florida State Park](https://www.floridastateparks.org/events/first-day-hike-2027-roots-and-routes) on Key Biscayne. That evening, from 6 to 7:30, young musicians from the Miami Beach Classical Music Festival play in Lummus Park, at 12th Street and Ocean Drive. On Saturday the 2nd Supercar Saturday returns, with more than 100 exotic cars along Ocean Drive between 5th and 13th streets.",
+          "Sunday the 3rd is the last day of Christmas Wonderland at Tropical Park and NightGarden at Fairchild. The holiday sand village at Casa Marina in Key West stays until January 11.",
+          "## At home",
+          "The HEAT spend the week on the road: they play in Dallas on Tuesday the 29th, in Oklahoma City on Thursday the 31st and in New Orleans on Saturday the 2nd, and return to the Kaseya Center on Tuesday the 5th against Memphis.",
+          "Every plan, with its time and official link, is in the [Agenda](https://miamimagicapp.com/eventos)."
+        ]
+      }
+    },
     {
       "hamaca": false,
       "muelle": false,
@@ -778,7 +1066,8 @@
           "Hialeah closes the table with 27.88 points. Elsewhere in Florida, Tampa is 21st, Jacksonville 61st and St. Petersburg 78th. New York, first for traditions and fun, ended up 19th: on costs it is last of the 100, the same table shows.",
           "WalletHub, a personal finance site, measures each city within its limits, without its metro area, using data that ranges from Christmas tree farms and bakeries per capita to donations and prices."
         ]
-      }
+      },
+      "vence": "2026-12-26"
     },
     {
       "hamaca": false,
@@ -1426,8 +1715,8 @@
           "u": "https://www.nba.com/team/1610612748/schedule/"
         },
         {
-          "n": "Miami & Beaches · Dolphins vs. Chargers",
-          "u": "https://www.miamiandbeaches.com/event/miami-dolphins-vs-los-angeles-chargers/18725"
+          "n": "Miami Dolphins · Calendario",
+          "u": "https://www.miamidolphins.com/schedule/"
         }
       ],
       "es": {
@@ -1540,8 +1829,8 @@
           "u": "https://www.nfl.com/games/chargers-at-dolphins-2026-reg-16"
         },
         {
-          "n": "Miami & Beaches · Dolphins vs. Chargers",
-          "u": "https://www.miamiandbeaches.com/event/miami-dolphins-vs-los-angeles-chargers/18725"
+          "n": "Miami Dolphins · Calendario",
+          "u": "https://www.miamidolphins.com/schedule/"
         },
         {
           "n": "Yahoo Sports · Packers 28, Dolphins 7",
@@ -1574,7 +1863,7 @@
           "## Panthers: siete goles en contra antes de la pausa",
           "Los Panthers perdieron 7-5 con St. Louis el lunes 21 en Sunrise, en un partido que cambió de dueño varias veces. Florida remontó un 4-2 con tres goles en ventaja numérica, de Sam Reinhart, Aleksander Barkov y Carter Verhaeghe, que puso el 5-4 al empezar el tercer periodo; Robert Thomas empató, Connor McMichael marcó el gol de la victoria a 4:08 del final y Colton Parayko cerró a puerta vacía, [según la NHL](https://www.nhl.com/news/st-louis-blues-florida-panthers-game-recap-december-21-2026). Matthew Tkachuk y Gustav Forsling habían anotado en el primer periodo. Florida queda con 21-11-5 y ve terminar una racha de seis partidos sumando puntos (4-0-2). El sábado 19 había goleado 4-1 a Calgary, según [ESPN](https://www.espn.com/nhl/recap?gameId=401892962). Tras la pausa de Navidad, recibe a Tampa Bay el sábado 26 a las 6 p.m.",
           "## Dolphins: los Chargers, en casa",
-          "Los Dolphins perdieron 28-7 en Green Bay el domingo 20, su octava derrota seguida, y quedaron con 1-13, [según Yahoo Sports](https://sports.yahoo.com/nfl/articles/instant-analysis-green-bay-packers-210000534.html). El domingo 27 reciben a los Chargers, que llegan con 2-12, a la 1 p.m. en el Hard Rock Stadium, con transmisión de FOX, según la [NFL](https://www.nfl.com/games/chargers-at-dolphins-2026-reg-16) y [Miami & Beaches](https://www.miamiandbeaches.com/event/miami-dolphins-vs-los-angeles-chargers/18725).",
+          "Los Dolphins perdieron 28-7 en Green Bay el domingo 20, su octava derrota seguida, y quedaron con 1-13, [según Yahoo Sports](https://sports.yahoo.com/nfl/articles/instant-analysis-green-bay-packers-210000534.html). El domingo 27 reciben a los Chargers, que llegan con 2-12, a la 1 p.m. en el Hard Rock Stadium, con transmisión de FOX, según la [NFL](https://www.nfl.com/games/chargers-at-dolphins-2026-reg-16) y [el calendario de los Dolphins](https://www.miamidolphins.com/schedule/).",
           "Cada partido, con su hora y enlace oficial, en la [Agenda](https://miamimagicapp.com/eventos)."
         ]
       },
@@ -1596,7 +1885,7 @@
           "## Panthers: seven goals against before the break",
           "The Panthers lost 7-5 to St. Louis on Monday the 21st in Sunrise, in a game that changed hands several times. Florida erased a 4-2 deficit with three power-play goals, from Sam Reinhart, Aleksander Barkov and Carter Verhaeghe, who made it 5-4 early in the third; Robert Thomas tied it, Connor McMichael scored the winner with 4:08 left and Colton Parayko sealed it into an empty net, [according to the NHL](https://www.nhl.com/news/st-louis-blues-florida-panthers-game-recap-december-21-2026). Matthew Tkachuk and Gustav Forsling had scored in the first period. Florida is 21-11-5 and saw a six-game point streak (4-0-2) end. On Saturday the 19th it had beaten Calgary 4-1, according to [ESPN](https://www.espn.com/nhl/recap?gameId=401892962). After the Christmas break, it hosts Tampa Bay on Saturday the 26th at 6 p.m.",
           "## Dolphins: the Chargers, at home",
-          "The Dolphins lost 28-7 at Green Bay on Sunday, Dec. 20, their eighth straight defeat, and are 1-13, [according to Yahoo Sports](https://sports.yahoo.com/nfl/articles/instant-analysis-green-bay-packers-210000534.html). On Sunday the 27th they host the Chargers, who arrive at 2-12, at 1 p.m. at Hard Rock Stadium on FOX, according to the [NFL](https://www.nfl.com/games/chargers-at-dolphins-2026-reg-16) and [Miami & Beaches](https://www.miamiandbeaches.com/event/miami-dolphins-vs-los-angeles-chargers/18725).",
+          "The Dolphins lost 28-7 at Green Bay on Sunday, Dec. 20, their eighth straight defeat, and are 1-13, [according to Yahoo Sports](https://sports.yahoo.com/nfl/articles/instant-analysis-green-bay-packers-210000534.html). On Sunday the 27th they host the Chargers, who arrive at 2-12, at 1 p.m. at Hard Rock Stadium on FOX, according to the [NFL](https://www.nfl.com/games/chargers-at-dolphins-2026-reg-16) and [the Dolphins' schedule](https://www.miamidolphins.com/schedule/).",
           "Every game, with its time and official link, is in the [Agenda](https://miamimagicapp.com/events)."
         ]
       },
@@ -20129,5 +20418,79 @@
   "updated_at": "2026-12-22T16:50:00-05:00",
   "_portada_cultura": "Portada de News: 'portada_cultura': true pone esa nota como la historia de Cultura que rota en la portada (junto a la principal y a una de los Cayos). Va en una sola nota a la vez; si ninguna lo tiene, sale la nota de cultura más reciente. Conviene una foto abierta, que no sea el detalle de una obra.",
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
-  "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano."
+  "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano.",
+  "_relevo": "Relevo de portada con fecha: desde 'desde' y hasta 'hasta', la página borra ultima, arriba, destacada, hm y portada_cultura de todas las notas y aplica solo lo que diga 'orden' (id → campos). Sirve para dejar listo un cambio de portada (p. ej. el de después de Navidad). Mientras esté vigente manda sobre lo escrito en cada nota: para cambiar el orden a mano en esos días, edítalo aquí o borra 'relevo'. Pasado 'hasta', vuelve a mandar lo que diga cada nota.",
+  "relevo": {
+    "desde": "2026-12-26T05:00:00-05:00",
+    "hasta": "2027-01-02T05:00:00-05:00",
+    "orden": {
+      "fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west": {
+        "destacada": true
+      },
+      "fin-de-ano-2026-que-abre-que-cierra-31-diciembre-1-enero": {
+        "ultima": 1
+      },
+      "mia-falla-red-maletas-filas-viajes-fin-de-ano": {
+        "ultima": 2
+      },
+      "cayos-us1-trafico-navidad-ano-nuevo-alguacil-ramsay": {
+        "ultima": 3
+      },
+      "leyes-florida-1-enero-2027-homestead-voto-cripto": {
+        "ultima": 4
+      },
+      "optica-lopez-calle-ocho-edificio-despedida-celia-cruz": {
+        "ultima": 5
+      },
+      "cnn-planificacion-militar-posible-operacion-cuba": {
+        "ultima": 6
+      },
+      "miami-beach-puente-five-park-calle-5-exige-construir": {
+        "ultima": 7
+      },
+      "ropa-vieja-coral-gables-restaurante-cubano-abre": {
+        "ultima": 8
+      },
+      "fin-de-ano-2026-cenas-miami-cayos": {
+        "ultima": 9
+      },
+      "raskin-pide-cuentas-g20-doral-trump-cacahuetes": {
+        "ultima": 10
+      },
+      "devoluciones-regalos-navidad-plazos-estafas": {
+        "ultima": 12
+      },
+      "key-west-fin-de-ano-2026-concha-zapato-rojo-pirata": {
+        "arriba": 1
+      },
+      "kwanzaa-kinara-bayview-park-key-west-30-diciembre": {
+        "arriba": 2
+      },
+      "key-west-gallinero-250000-taller-gallinas-iguanas": {
+        "arriba": 3
+      },
+      "seven-mile-bridge-run-2027-inscripciones": {
+        "arriba": 4
+      },
+      "miami-beach-fin-de-ano-2027-orquesta-fuegos-supercar": {
+        "portada_cultura": true
+      },
+      "orange-bowl-parade-biscayne-nochevieja-junior-orange-bowl": {
+        "hm": 1,
+        "hamaca": true
+      },
+      "wynwood-historia-de-fabrica-a-murales": {
+        "hm": 2
+      },
+      "mallory-square-atardecer-key-west": {
+        "hm": 3
+      },
+      "vizcaya-villa-que-miami-heredo": {
+        "hm": 4
+      },
+      "dade-collier-aeropuerto-vuelve-a-recibir-aviones-alligator-alcatraz": {
+        "ultima": 11
+      }
+    }
+  }
 }

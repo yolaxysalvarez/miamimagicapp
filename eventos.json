@@ -1334,6 +1334,71 @@
         "Culture"
       ],
       "link": "https://www.elfrescomiami.com/"
+    },
+    {
+      "id": "fdh-billbaggs-0101",
+      "scope": "local",
+      "d": "2027-01-01",
+      "name": "First Day Hike: Roots and Routes",
+      "name_es": "Caminata de Año Nuevo: Roots and Routes",
+      "venue": "Bill Baggs Cape Florida State Park · 1200 Crandon Blvd, Key Biscayne",
+      "venue_es": "Bill Baggs Cape Florida State Park · 1200 Crandon Blvd, Key Biscayne",
+      "time": "Fri · 10:00–11:30 AM",
+      "time_es": "Vie · 10:00–11:30 AM",
+      "price": "See official site",
+      "price_es": "Ver sitio oficial",
+      "type": "Outdoors",
+      "type_es": "Aire libre",
+      "desc": "A guided New Year's Day walk at Bill Baggs, part of the First Day Hikes held in state parks across the country.",
+      "desc_es": "Caminata guiada del 1 de enero en Bill Baggs, parte de los First Day Hikes que se hacen en parques estatales de todo el país.",
+      "tags": [
+        "Outdoors"
+      ],
+      "link": "https://www.floridastateparks.org/events/first-day-hike-2027-roots-and-routes"
+    },
+    {
+      "id": "mb-lummus-concert-0101",
+      "scope": "local",
+      "d": "2027-01-01",
+      "name": "New Year's Day concert in Lummus Park",
+      "name_es": "Concierto de Año Nuevo en Lummus Park",
+      "venue": "Lummus Park · 12th St and Ocean Drive, Miami Beach",
+      "venue_es": "Lummus Park · calle 12 y Ocean Drive, Miami Beach",
+      "time": "Fri · 6:00–7:30 PM",
+      "time_es": "Vie · 6:00–7:30 PM",
+      "price": "Free",
+      "price_es": "Gratis",
+      "free": true,
+      "type": "Concert",
+      "type_es": "Concierto",
+      "desc": "Young musicians and alumni of the Miami Beach Classical Music Festival play outdoors on the first evening of the year.",
+      "desc_es": "Jóvenes y exalumnos del Miami Beach Classical Music Festival tocan al aire libre la primera tarde del año.",
+      "tags": [
+        "Music"
+      ],
+      "link": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/"
+    },
+    {
+      "id": "mb-supercar-0102",
+      "scope": "local",
+      "d": "2027-01-02",
+      "name": "Supercar Saturday on Ocean Drive",
+      "name_es": "Supercar Saturday en Ocean Drive",
+      "venue": "Ocean Drive, 5th to 13th St · Miami Beach",
+      "venue_es": "Ocean Drive, entre las calles 5 y 13 · Miami Beach",
+      "time": "Sat · all day",
+      "time_es": "Sáb · todo el día",
+      "price": "Free",
+      "price_es": "Gratis",
+      "free": true,
+      "type": "Cars",
+      "type_es": "Autos",
+      "desc": "More than 100 exotic cars lined up along a mile of Ocean Drive.",
+      "desc_es": "Más de 100 autos exóticos a lo largo de una milla de Ocean Drive.",
+      "tags": [
+        "Family"
+      ],
+      "link": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/"
     }
   ],
   "mes": [
