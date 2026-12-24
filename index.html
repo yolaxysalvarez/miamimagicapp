@@ -879,6 +879,28 @@ html body .wtr-badge{top:14px!important;left:14px!important;padding:6px 11px!imp
 html body .wtr-fav{top:14px!important;right:14px!important}
 html body .tr-card,html body .ap-opt.ap-opt-photo,html body .ap-sell-card{border:0!important;border-radius:22px!important;box-shadow:0 1px 2px rgba(14,27,48,.05),0 20px 36px -24px rgba(14,27,48,.5)!important;overflow:hidden}
 #sec-explore a,#sec-explore [onclick]{border-radius:20px!important;box-shadow:0 18px 32px -24px rgba(14,27,48,.5)}
+.marh{display:none;margin:2px 0 18px}
+.marh.on{display:block}
+.marh-in{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr;gap:14px;padding:18px 18px 44px;border-radius:24px;background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(255,255,255,.74));border:1px solid rgba(14,27,48,.07);box-shadow:0 1px 2px rgba(14,27,48,.05),0 22px 40px -28px rgba(14,27,48,.42),inset 0 1px 0 #fff;color:var(--ac,#12A06A)}
+.marh-ola{position:absolute;left:0;right:0;bottom:0;width:100%;height:56px;pointer-events:none;overflow:hidden}
+.marh-olag{animation:marhOla 16s linear infinite}
+.mq-off .marh-olag{animation-play-state:paused}
+@keyframes marhOla{from{transform:translateX(0)}to{transform:translateX(-150px)}}
+@media(prefers-reduced-motion:reduce){.marh-olag{animation:none}}
+.marh-tx{position:relative;min-width:0}
+.marh-tx em{display:flex;align-items:center;gap:8px;font:700 .66rem/1 'DM Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;font-style:normal;color:var(--ac)}
+.marh-tx em::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 4px color-mix(in srgb,var(--ac) 18%,transparent)}
+.marh-tx strong{display:block;margin-top:9px;font:700 1.62rem/1.08 'Playfair Display',Georgia,serif;color:#0E1B30;letter-spacing:-.01em}
+.marh-tx p{margin:7px 0 0;font:500 .92rem/1.42 'DM Sans',sans-serif;color:rgba(14,27,48,.72);max-width:44ch}
+.marh-ds{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.marh-d{padding:11px 6px 10px;border-radius:16px;background:rgba(255,255,255,.7);border:1px solid rgba(14,27,48,.06);text-align:center}
+.marh-d b{display:block;font:700 1.36rem/1 'DM Sans',sans-serif;color:#B8841F;letter-spacing:-.01em}
+.marh-d b i{font:600 .7rem/1 'DM Sans',sans-serif;font-style:normal;margin-left:3px;color:rgba(184,132,31,.85)}
+.marh-d span{display:block;margin-top:6px;font:600 .68rem/1 'DM Sans',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:rgba(14,27,48,.6)}
+.marh small{position:absolute;left:18px;right:18px;bottom:12px;font:500 .69rem/1.2 'DM Sans',sans-serif;color:rgba(14,27,48,.58);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(min-width:901px){.marh{margin:4px 28px 24px}.marh-in{grid-template-columns:1fr auto;align-items:center;gap:36px;padding:26px 32px 52px}.marh-tx strong{font-size:2rem}.marh-ds{grid-template-columns:repeat(3,128px);gap:12px}.marh-d{padding:16px 8px 14px}.marh-d b{font-size:1.7rem}.marh small{left:32px;bottom:16px}}
+[data-theme="dark"] .marh-in{background:linear-gradient(180deg,rgba(18,30,52,.92),rgba(18,30,52,.78));border-color:rgba(255,255,255,.08)}
+[data-theme="dark"] .marh-tx strong{color:#fff}[data-theme="dark"] .marh-tx p,[data-theme="dark"] .marh small,[data-theme="dark"] .marh-d span{color:rgba(255,255,255,.7)}[data-theme="dark"] .marh-d{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.08)}
 /* símbolo de la tarjeta (familia, mascotas): baja para no pisar el rótulo de la foto */
 .rcardh:has(.mm-area-cap) .bperk,.bcard:has(.mm-area-cap) .bperk{top:54px!important}
 .ugc-cell{aspect-ratio:4/5!important;display:block;}
@@ -11906,8 +11928,43 @@ function mmMarqueeFill(el, seq){
   tr.innerHTML=half+half;
   tr.style.animationDuration=Math.max(14, Math.round((seqW*k)/70))+'s';
 }
+var _mmSeaNow=null;
+/* El mar ahora: un panel fijo con veredicto, tres cifras y una ola que crece con el oleaje. Sustituye a la cinta que corría. */
 function mmSeaTVPaint(){
   var el=document.getElementById('seaStrip');
+  if(!el) return;
+  var d=_mmSeaNow;
+  if(!d||(d.ft==null&&d.wind==null)){ el.innerHTML=''; el.classList.remove('on'); return; }
+  var ES=(typeof lang!=='undefined'&&lang==='es');
+  var lv = d.ft==null ? -1 : (d.ft>=3.5||(d.wind!=null&&d.wind>=20)) ? 2 : (d.ft>=1.5||(d.wind!=null&&d.wind>=12)) ? 1 : 0;
+  var head = lv<0 ? (ES?'En la costa':'On the coast')
+    : lv===0 ? (ES?'Mar en calma':'Calm seas')
+    : lv===1 ? (ES?'Mar moderado':'Moderate seas')
+    : (ES?'Mar picado':'Choppy seas');
+  var tip = lv<0 ? ''
+    : lv===0 ? (ES?'Condiciones favorables para pesca, vela y mar abierto.':'Favorable conditions for fishing, sailing and open water.')
+    : lv===1 ? (ES?'Se disfruta más en la bahía: kayak, manglar y paseos protegidos.':'Better enjoyed in the bay: kayaks, mangroves and sheltered cruises.')
+    : (ES?'Día para verlo desde la orilla. Consulta al operador antes de salir.':'A day to watch from shore. Check with your operator before heading out.');
+  if(d.rain!=null&&d.rain>=60) tip+=(ES?' Lluvia probable hoy.':' Rain likely today.');
+  var ac = lv===2?'#FF4D35':lv===1?'#E0A21A':'#12A06A';
+  var amp=Math.max(3,Math.min(20,(d.ft==null?1:d.ft)*5.5));
+  function ola(a,ph,y){ var p='M0 '+y; for(var x=0;x<=1200;x+=20){ p+=' L'+x+' '+(y+Math.sin((x/1200)*Math.PI*8+ph)*a).toFixed(1); } return p+' L1200 60 L0 60 Z'; }
+  function dato(v,u,l){ return '<div class="marh-d"><b>'+v+'<i>'+u+'</i></b><span>'+l+'</span></div>'; }
+  var ds='';
+  if(d.ft!=null) ds+=dato(d.ft.toFixed(1),'ft',ES?'Oleaje':'Waves');
+  if(d.wind!=null) ds+=dato(Math.round(d.wind),'mph',ES?'Viento':'Wind');
+  if(d.rain!=null) ds+=dato(d.rain,'%',ES?'Lluvia hoy':'Rain today');
+  el.style.setProperty('--ac',ac);
+  el.classList.add('on');
+  el.innerHTML='<div class="marh-in">'
+    +'<svg class="marh-ola" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true"><g class="marh-olag"><path d="'+ola(amp,0,30)+'" fill="currentColor" opacity=".10"/><path d="'+ola(amp*.7,1.6,38)+'" fill="currentColor" opacity=".14"/></g></svg>'
+    +'<div class="marh-tx"><em>'+(ES?'El mar ahora':'The sea right now')+'</em><strong>'+head+'</strong>'+(tip?'<p>'+tip+'</p>':'')+'</div>'
+    +'<div class="marh-ds">'+ds+'</div>'
+    +'<small>'+(ES?'Orientativo · Miami · actualizado ':'For guidance · Miami · updated ')+d.at+' · Open-Meteo</small>'
+    +'</div>';
+}
+function mmSeaTVPaintOld(){
+  var el=null;
   if(!el||!_mmSeaTV.length) return;
   var seq=_mmSeaTV.map(function(it){
     return '<div class="mq-item"><span class="mq-dot"></span>'
@@ -12026,6 +12083,11 @@ function seaLoad(){
       }
     }
     _mmSeaTV=out; _mmSeaIdx=0;
+    (function(){ var r=null,w=null,n=new Date(),h=n.getHours(),mi=n.getMinutes();
+      try{ r=s.daily.precipitation_probability_max[0]; }catch(e){}
+      try{ w=s.current.windspeed_10m; }catch(e){}
+      _mmSeaNow={ft:(wv!=null?wv*3.28084:null),wind:w,rain:r,at:((h%12)||12)+':'+(mi<10?'0':'')+mi+' '+(h>=12?'PM':'AM')};
+    })();
     if(!out.length){ el.innerHTML=''; return; }
     mmSeaTVStart();
     try{ mmSeaWidget(m,s,ES); }catch(e){}
@@ -13094,7 +13156,7 @@ function renderWater(){
     : 'Fishing licenses are included on charters. To fish from shore or a pier, visitors need a Florida license (~$17 for 3 days, Fish|Hunt FL app).';
   var loadTx = ES?'Consultando condiciones…':'Checking conditions…';
   return '<section class="sec fade" id="sec-water">'+sHdr('water')
-    +'<div class="sea-strip" id="seaStrip"><div class="sea-load">'+loadTx+'</div></div>'
+    +'<div class="marh" id="seaStrip"></div>'
     +'<div class="h-row" id="water-hrow">'+cards+'</div>'
     +'</section>';
 }
@@ -13381,7 +13443,7 @@ function updateHMLabels(){
 function toggleLang(){
   lang = lang==='en' ? 'es' : 'en';
   try{ accLangPaint(lang); }catch(e){}
-  activeFlt='all'; _dbCache=null; closeSearch(); build(); try{setTimeout(seaLoad,300);}catch(e){} if(window.__mmHideBoot) setTimeout(window.__mmHideBoot, 400); setTimeout(function(){socRenderRail();socApplyLang();amigoApplyLang();try{heroApplyLang();}catch(e){}try{accApplyLang();}catch(e){}if(document.getElementById('amigoFocusBar')&&document.getElementById('amigoFocusBar').style.display==='flex')amigoFocusBarFill();},400);
+  activeFlt='all'; _dbCache=null; closeSearch(); build(); try{mmSeaTVPaint();}catch(e){} try{setTimeout(seaLoad,300);}catch(e){} if(window.__mmHideBoot) setTimeout(window.__mmHideBoot, 400); setTimeout(function(){socRenderRail();socApplyLang();amigoApplyLang();try{heroApplyLang();}catch(e){}try{accApplyLang();}catch(e){}if(document.getElementById('amigoFocusBar')&&document.getElementById('amigoFocusBar').style.display==='flex')amigoFocusBarFill();},400);
   var stat = document.getElementById('langToggleStat');
   if(stat) stat.textContent = lang==='es' ? 'ES ✓' : 'EN';
   var lbl = document.getElementById('langToggleLabel');
