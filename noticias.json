@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo).",
-  "updated": "2026-12-23T19:20:00-05:00",
+  "updated": "2026-12-23T20:05:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -68,6 +68,134 @@
   ],
   "videos": [],
   "notas": [
+    {
+      "hamaca": true,
+      "muelle": false,
+      "destacada": false,
+      "autor": "Yolaxys Alvarez",
+      "fecha": "2026-12-24",
+      "publicada": "2026-12-24T06:00:00-05:00",
+      "id": "el-25-en-miami-recalentado-pan-con-lechon-cafecito-paseo",
+      "scope": "miami",
+      "tema": "cultura",
+      "vence": "2026-12-26",
+      "hm": 1,
+      "ambos": true,
+      "foto": "mm-kb-crandon-palmar.jpg",
+      "foto_mm": true,
+      "foto_alt": "Cocoteros sobre la arena de Crandon Park, en Key Biscayne, en un día de sol",
+      "foto_pie": "Cocoteros en Crandon Park, en Key Biscayne. Foto: Miami Magic.",
+      "foto_pie_en": "Coconut palms at Crandon Park, on Key Biscayne. Photo: Miami Magic.",
+      "foto_pos": "50% 60%",
+      "es": {
+        "etiqueta": "TRADICIONES",
+        "titulo": "El arte del 25 en Miami: recalentado, cafecito y un paseo junto al agua",
+        "bajada": "El día después de la Nochebuena tiene su propio ritual, y casi todo ocurre sin prisa.",
+        "toca": [
+          "Casi todos los supermercados cierran el 25: lo que haga falta se compra el 24.",
+          "Metrorail, Metrobus y Metromover circulan el 25 con horario de domingo."
+        ],
+        "cuerpo": [
+          "En Miami, la Navidad se celebra la noche del 24; el 25 se administra. La casa amanece con olor a lechón, alguien cuela el primer café antes de que nadie lo pida, y el día entero se organiza alrededor de una palabra que no necesita traducción: recalentado.",
+          "## El pan con lechón",
+          "El lechón de anoche vuelve hoy entre dos mitades de pan cubano, con su mojo y su cebolla, y hay quien defiende que así sabe mejor. El congrí pasa por la sartén, la yuca se dora y los turrones siguen sobre la mesa como si nadie los hubiera tocado. No hay menú ni horario: hay turnos frente a la nevera.",
+          "## El cafecito",
+          "La colada del 25 se reparte en vasitos y dura lo que dura la sobremesa, que ese día empieza en el desayuno. Conviene tener el café en casa, porque casi todos los supermercados cierran; los horarios están en [esta guía](https://miamimagicapp.com/noticias/navidad-2026-que-abre-que-cierra-miami-supermercados-transporte).",
+          "## El paseo",
+          "A media tarde llega la parte que salva el día: salir a caminar junto al agua para bajar la cena. Sirve cualquier orilla, desde el paseo de la bahía en el downtown hasta la arena de Key Biscayne o el muelle de Mallory Square, en Key West, donde [el atardecer se aplaude](https://miamimagicapp.com/noticias/mallory-square-atardecer-key-west). Quien deje el auto en casa tiene Metrorail, Metrobus y Metromover, con horario de domingo.",
+          "De dónde viene esa mesa larga, en [la noche del lechón](https://miamimagicapp.com/noticias/nochebuena-miami-lechon-caja-china-historia). Y cómo era este día hace un siglo, en [la Navidad de 1926](https://miamimagicapp.com/noticias/navidad-1926-miami-hace-un-siglo-huracan-royal-palm-arbol)."
+        ]
+      },
+      "en": {
+        "etiqueta": "TRADITIONS",
+        "titulo": "The art of the 25th in Miami: leftovers, cafecito and a walk by the water",
+        "bajada": "The day after Nochebuena has a ritual of its own, and almost all of it happens without hurry.",
+        "toca": [
+          "Almost every supermarket closes on the 25th: buy what you need on the 24th.",
+          "Metrorail, Metrobus and Metromover run on a Sunday schedule on the 25th."
+        ],
+        "cuerpo": [
+          "In Miami, Christmas is celebrated on the night of the 24th; the 25th is managed. The house wakes up smelling of roast pork, someone brews the first coffee before anyone asks, and the whole day is arranged around a word that needs no translation: recalentado.",
+          "## The pan con lechón",
+          "Last night's pork returns today between two halves of Cuban bread, with its mojo and its onion, and some insist it tastes better this way. The congrí goes through the pan, the yuca gets browned and the turrones stay on the table as if no one had touched them. There is no menu and no schedule: there are turns at the fridge.",
+          "## The cafecito",
+          "The colada of the 25th is poured into tiny cups and lasts as long as the after-meal talk, which that day begins at breakfast. Keep coffee at home, because almost every supermarket closes; the hours are in [this guide](https://miamimagicapp.com/noticias/navidad-2026-que-abre-que-cierra-miami-supermercados-transporte).",
+          "## The walk",
+          "By mid-afternoon comes the part that saves the day: a walk by the water to work off dinner. Any shore will do, from the baywalk downtown to the sand on Key Biscayne or the pier at Mallory Square in Key West, where [the sunset gets applause](https://miamimagicapp.com/noticias/mallory-square-atardecer-key-west). Those who leave the car at home have Metrorail, Metrobus and Metromover, on a Sunday schedule.",
+          "Where that long table comes from is in [the night of the lechón](https://miamimagicapp.com/noticias/nochebuena-miami-lechon-caja-china-historia). And what this day was like a century ago, in [Christmas 1926](https://miamimagicapp.com/noticias/navidad-1926-miami-hace-un-siglo-huracan-royal-palm-arbol)."
+        ]
+      }
+    },
+    {
+      "hamaca": true,
+      "muelle": false,
+      "destacada": false,
+      "autor": "Yolaxys Alvarez",
+      "fecha": "2026-12-23",
+      "publicada": "2026-12-23T20:05:00-05:00",
+      "id": "navidad-1926-miami-hace-un-siglo-huracan-royal-palm-arbol",
+      "scope": "miami",
+      "tema": "historia",
+      "vence": "2026-12-27",
+      "hm": 2,
+      "foto": "fk-pigeon-key-tren-1926.jpg",
+      "foto_mm": false,
+      "foto_alt": "Fotografía en blanco y negro de la vía del tren sobre un puente que llega a un cayo, en 1926",
+      "foto_pie": "La vía del ferrocarril de Flagler llegando a Pigeon Key, en 1926. Foto: State Archives of Florida, Florida Memory.",
+      "foto_pie_en": "Flagler's railway approaching Pigeon Key, 1926. Photo: State Archives of Florida, Florida Memory.",
+      "fuentes": [
+        {
+          "n": "Miami History (Casey Piket) · El downtown de Miami en octubre de 1926",
+          "u": "https://www.miami-history.com/p/miamis-business-district-october-1926"
+        },
+        {
+          "n": "Miami Springs Historical Society (Ken Wilde) · El primer árbol de Navidad oficial",
+          "u": "https://www.newsbreak.com/news/5071912374573-our-city-s-first-official-christmas-tree-by-ken-wilde"
+        },
+        {
+          "n": "South Dade News Leader · La Navidad en el sur de Dade de antes",
+          "u": "http://www.southdadenewsleader.com/news/florida_city/christmas-in-early-south-dade/article_72e0b258-8f6d-11e4-bdda-93c306da294b.html"
+        },
+        {
+          "n": "Florida Historical Quarterly, vol. 59 · Los primeros inviernos de Miami",
+          "u": "https://stars.library.ucf.edu/cgi/viewcontent.cgi?article=3594&context=fhq"
+        }
+      ],
+      "es": {
+        "etiqueta": "HISTORIA",
+        "titulo": "La Navidad de hace un siglo: Miami cantó villancicos tres meses después del huracán",
+        "bajada": "En diciembre de 1926 la ciudad esperaba a sus visitantes de invierno sin el hotel que la había hecho famosa, mientras un barrio recién nacido plantaba su primer árbol.",
+        "toca": [
+          "El árbol de 1926 se plantó en lo que hoy es Miami Springs; su museo de historia está en el 501 de East Drive."
+        ],
+        "cuerpo": [
+          "Hace exactamente un siglo, Miami llegó a la Navidad con los andamios puestos. El huracán del 17 y 18 de septiembre de 1926 había pasado por encima del downtown, y una ciudad que vivía de recibir gente en invierno tenía tres meses para volver a parecerse a su postal.",
+          "El alcalde Edward C. Romfh no esperó ni una semana. Seis días después de la tormenta prometió que los visitantes encontrarían la misma ciudad hospitalaria de siempre y anunció una recuperación de récord, con buena temporada incluida, cuenta el historiador Casey Piket en [Miami History](https://www.miami-history.com/p/miamis-business-district-october-1926). La temporada era el negocio: desde que [el tren de Henry Flagler](https://miamimagicapp.com/noticias/helada-1894-azahares-tren-flagler-miami) llegó en 1896, el invierno traía a quienes escapaban del frío, y la fiesta arrancaba en diciembre.",
+          "Esa Navidad faltó el salón principal. El Royal Palm, el hotel que Flagler levantó junto al río Miami y que fue el centro social de aquellos inviernos, quedó tan dañado que no volvió a abrir; empezaron a desmontarlo en 1928.",
+          "## Un árbol al oeste",
+          "Mientras el downtown se remendaba, un barrio que apenas tenía nombre hacía lo contrario de desmontar. El 15 de diciembre de 1926, un grupo coral plantó el primer árbol de Navidad comunitario de Country Club Estates, junto al quiosco de música de Circle Park, y volvió en Nochebuena para cantar villancicos a su alrededor, según [la Miami Springs Historical Society](https://www.newsbreak.com/news/5071912374573-our-city-s-first-official-christmas-tree-by-ken-wilde). Country Club Estates es hoy Miami Springs.",
+          "Más al sur, la costumbre ya tenía nombre propio. En Redland y en Homestead, a la celebración entera la llamaban «dar un árbol de Navidad»; el Rotary de Homestead presentó el suyo en 1925, en un solar junto al ayuntamiento, recoge el [South Dade News Leader](http://www.southdadenewsleader.com/news/florida_city/christmas-in-early-south-dade/article_72e0b258-8f6d-11e4-bdda-93c306da294b.html).",
+          "Cien años después el árbol se enciende frente a la bahía y la cena es de lechón, pero el motivo del viaje sigue siendo el mismo invierno. Cómo se celebra hoy, en [la noche del lechón](https://miamimagicapp.com/noticias/nochebuena-miami-lechon-caja-china-historia)."
+        ]
+      },
+      "en": {
+        "etiqueta": "HISTORY",
+        "titulo": "Christmas a century ago: Miami sang carols three months after the hurricane",
+        "bajada": "In December 1926 the city waited for its winter visitors without the hotel that had made it famous, while a newborn neighborhood planted its first tree.",
+        "toca": [
+          "The 1926 tree was planted in what is now Miami Springs; its history museum is at 501 East Drive."
+        ],
+        "cuerpo": [
+          "Exactly a century ago, Miami reached Christmas with the scaffolding still up. The hurricane of September 17 and 18, 1926 had passed over downtown, and a city that lived on welcoming people in winter had three months to look like its postcard again.",
+          "Mayor Edward C. Romfh did not wait even a week. Six days after the storm he promised visitors would find the same hospitable city as always and announced a record comeback, good season included, historian Casey Piket writes in [Miami History](https://www.miami-history.com/p/miamis-business-district-october-1926). The season was the business: ever since [Henry Flagler's train](https://miamimagicapp.com/noticias/helada-1894-azahares-tren-flagler-miami) arrived in 1896, winter brought those escaping the cold, and the festivities began in December.",
+          "That Christmas the main ballroom was missing. The Royal Palm, the hotel Flagler built beside the Miami River and the social center of those winters, was so badly damaged it never reopened; dismantling began in 1928.",
+          "## A tree to the west",
+          "While downtown was being patched up, a neighborhood that barely had a name was doing the opposite of dismantling. On December 15, 1926, a choral group planted the first community Christmas tree in Country Club Estates, by the bandstand in Circle Park, and returned on Christmas Eve to sing carols around it, according to [the Miami Springs Historical Society](https://www.newsbreak.com/news/5071912374573-our-city-s-first-official-christmas-tree-by-ken-wilde). Country Club Estates is today Miami Springs.",
+          "Farther south, the custom already had a name of its own. In Redland and Homestead, the whole celebration was called \"giving a Christmas tree\"; Homestead's Rotary presented its own in 1925, on a lot beside the town hall, the [South Dade News Leader](http://www.southdadenewsleader.com/news/florida_city/christmas-in-early-south-dade/article_72e0b258-8f6d-11e4-bdda-93c306da294b.html) recounts.",
+          "A hundred years later the tree is lit by the bay and dinner is roast pork, but the reason for the trip is still the same winter. How it is celebrated today is in [the night of the lechón](https://miamimagicapp.com/noticias/nochebuena-miami-lechon-caja-china-historia)."
+        ]
+      }
+    },
     {
       "hamaca": false,
       "muelle": false,
@@ -4624,7 +4752,7 @@
           "This year, December's full moon, a supermoon [according to Popular Science](https://www.popsci.com/science/skygazing-guide-december-2026/), arrives Wednesday the 23rd at 8:28 p.m. On the night of the 24th it rises at 6:27 p.m., still 99% lit, [according to the U.S. Naval Observatory](https://aa.usno.navy.mil/data/RS_OneDay), just as many families sit down to eat. A nearly full moon over the city to go with the smell of roast pork and conversations in no hurry to end."
         ]
       },
-      "hm": 1
+      "hm": 3
     },
     {
       "id": "conteo-navideno-aves-miami-cayos-christmas-bird-count",
@@ -7327,7 +7455,7 @@
           "More than a century after that contest, the walls keep changing: every Art Week leaves [new signatures](/noticias/wynwood-firmas-nuevas-artistas-art-week) in the neighborhood."
         ]
       },
-      "hm": 2
+      "hm": 4
     },
     {
       "id": "piloto-la-habana-mylrea-desaparecido-everglades",
@@ -8302,7 +8430,7 @@
         ]
       },
       "actualizada": "2026-12-02T08:25:00-05:00",
-      "hm": 4
+      "hm": 6
     },
     {
       "hamaca": false,
@@ -18430,7 +18558,7 @@
           "u": "https://www.sunsetcelebration.org/visitor-info/"
         }
       ],
-      "hm": 3
+      "hm": 5
     },
     {
       "id": "turtle-hospital-marathon-visita",
