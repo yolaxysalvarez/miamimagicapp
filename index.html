@@ -6818,12 +6818,14 @@ function mmAddrRow(addr,ico){
     +'<svg class="m-row-go" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg>'
   +'</a>';
 }
-/* PLAYAS EN VIVO — solo fuentes oficiales de cada ciudad, verificadas una por una (23 dic 2026).
-   yt: transmisión de YouTube cuyo dueño permite insertarla (se ve dentro de la ficha, como el arrecife).
+/* EN VIVO EN LA FICHA (playas, Cayos, botes) — fuentes oficiales o del propio lugar, verificadas una por una (23 dic 2026).
+   yts: transmisiones de YouTube cuyo dueño permite insertarlas (se ven dentro de la ficha, como el arrecife). Si el dueño reinicia la transmisión, el id cambia: se actualiza aquí.
    cam: página oficial con la cámara de esa playa. cond: parte oficial diario de los salvavidas (banderas).
    Playa sin cámara propia = sin fila. Si una fuente se cae, se borra su línea aquí. */
 var MM_BEACH_LIVE={
-  b14:{yt:'cmkAbDUEoyA', by:'Hollywood', by_es:'Hollywood'},
+  b14:{yts:[{id:'cmkAbDUEoyA',l:'Live cam',l_es:'C\u00e1mara en vivo'},{id:'pcPwY5Qg594',l:'Beach Theatre live',l_es:'Teatro en vivo'}], by:'Hollywood', by_es:'Hollywood'},
+  'ky-robbies':{yts:[{id:'zfSst64NFcE',l:'Tarpon dock live',l_es:'Muelle en vivo'},{id:'bZJUN1nf5sM',l:'Underwater live',l_es:'Bajo el agua en vivo'}], by:'Robbie\u2019s', by_es:'Robbie\u2019s'},
+  w4:{yts:[{id:'rzvpoOjp1AA',l:'Biscayne Bay live',l_es:'Bah\u00eda en vivo'}], by:'YachtWay', by_es:'YachtWay'},
   b6:{cam:'https://sibfl.gov/Parks-Recreation/Beach/Beach-Cam-and-Conditions', both:1, by:'Sunny Isles', by_es:'Sunny Isles'},
   b12:{cam:'https://www.miamibeachfl.gov/city-hall/fire/ocean-rescue/1st-street-live-webcam/', cond:'https://www.miamibeachfl.gov/city-hall/fire/ocean-rescue/currentbeachconditions/', by:'Miami Beach', by_es:'Miami Beach'},
   b1:{cond:'https://www.miamibeachfl.gov/city-hall/fire/ocean-rescue/currentbeachconditions/', by:'Miami Beach', by_es:'Miami Beach'},
@@ -6839,10 +6841,11 @@ function mmBeachLiveRows(o){
   var icFlag='<svg class="m-row-webico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4c5-2 7 2 13 0v9c-6 2-8-2-13 0"/></svg>';
   var nm=String(((ES&&o.name_es)?o.name_es:o.name)||'').replace(/'/g,'');
   var out='';
-  if(d.yt){
-    out+='<a class="m-row m-row-web mm-live" href="https://www.youtube.com/watch?v='+d.yt+'" onclick="event.preventDefault();event.stopPropagation();try{mmTrack(\'beach_cam\',\''+o.id+'\')}catch(e){};mmCamSheet(\''+d.yt+'\',\''+nm+'\')">'
-      +icCam+'<span class="m-row-webtx"><b class="m-live-dot"></b>'+(ES?'C\u00e1mara en vivo':'Live cam')+' <i>\u00b7 '+by+'</i></span>'+go+'</a>';
-  }
+  (d.yts||[]).forEach(function(y){
+    var lb=ES?(y.l_es||y.l):y.l;
+    out+='<a class="m-row m-row-web mm-live" href="https://www.youtube.com/watch?v='+y.id+'" onclick="event.preventDefault();event.stopPropagation();try{mmTrack(\'beach_cam\',\''+o.id+'\')}catch(e){};mmCamSheet(\''+y.id+'\',\''+nm+'\')">'
+      +icCam+'<span class="m-row-webtx"><b class="m-live-dot"></b>'+lb+' <i>\u00b7 '+by+'</i></span>'+go+'</a>';
+  });
   if(d.cam){
     out+='<a class="m-row m-row-web mm-live" href="'+d.cam+'" target="_blank" rel="noopener" onclick="event.stopPropagation();try{mmTrack(\'beach_cam\',\''+o.id+'\')}catch(e){}">'
       +icCam+'<span class="m-row-webtx"><b class="m-live-dot"></b>'+(d.both?(ES?'C\u00e1mara y banderas':'Live cam and flags'):(ES?'C\u00e1mara en vivo':'Live cam'))+' <i>\u00b7 '+by+'</i></span>'+go+'</a>';
@@ -7167,7 +7170,6 @@ function openItemModal(obj,type,link,btnLabel){
       +(obj.fee?'<div class="m-row"> '+n(obj.fee,obj.fee_es)+'</div>':'');
     link=link||obj.link||'';
     rows+=mmVideoRow(obj);
-    try{ rows+=mmBeachLiveRows(obj); }catch(e){}
     btnLabel=btnLabel||t.mapsBtn; setModalImg(obj.bg,obj.emoji,obj.id);
   } else if(type==='museum'){
     cat=n(obj.cat,obj.cat_es); title=n(obj.name,obj.name_es); desc=n(obj.desc,obj.desc_es);
@@ -7358,6 +7360,7 @@ function openItemModal(obj,type,link,btnLabel){
   if(obj && typeof rows==='string'){
     if(obj.photo_url && rows.indexOf('mm-vid')<0 && typeof mmVideoRow==='function') rows+=mmVideoRow(obj);
     if(obj.photos && obj.photos.length && rows.indexOf('mm-gal')<0) rows+=mmGalleryRow(obj);
+    try{ if(rows.indexOf('mm-live')<0) rows+=mmBeachLiveRows(obj); }catch(e){}
   }
   // Show fun fact/tip if available (World Cup facts etc.) — uses its own element so it never
   // touches #mTip's internal mTipLbl/mTipTxt children, which openConcertModal relies on.
@@ -11867,6 +11870,7 @@ function openWaterModal(id){
      '<div class="mw-row">'+miSvg('pin',15)+'<span>'+(ES&&w.where_es?w.where_es:w.where)+'</span></div>'
     +'<div class="mw-row">'+miSvg('price',15)+'<span>'+(ES&&w.price_es?w.price_es:w.price)+'</span></div>'
     +'<div class="mw-row">'+miSvg('clock',15)+'<span>'+(ES&&w.when_es?w.when_es:w.when)+'</span></div>';
+  try{ document.getElementById('mwRows').insertAdjacentHTML('beforeend', mmBeachLiveRows(w)); }catch(e){}
   var ofEl=document.getElementById('mwOfertas');
   if(ofEl){ var ofH=''; try{ ofH=mmOfertasHTML(w.id); }catch(e){}
             ofEl.innerHTML=ofH; ofEl.style.display=ofH?'block':'none'; }
