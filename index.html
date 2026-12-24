@@ -909,6 +909,9 @@ html body .tr-card,html body .ap-opt.ap-opt-photo,html body .ap-sell-card{border
 html body .wtr-card .wtr-fade::after{content:'';position:absolute;left:0;right:0;bottom:131px;height:22px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 22' preserveAspectRatio='none'%3E%3Cpath d='M0 22V19C120 19 228 13 300 0V22Z' fill='%23fff'/%3E%3C/svg%3E") no-repeat center/100% 100%}
 @media(min-width:900px){html body .wtr-card .wtr-fade::after{bottom:139px}}
 html[data-theme="dark"] body .wtr-card .wtr-fade::after{display:none}
+/* Playas: la foto cierra con la misma línea que Botes y Cruceros */
+html body #sec-beach .rcardh .rcardh-photo::after{content:'';position:absolute;left:0;right:0;bottom:-1px;top:auto;width:auto;height:22px;z-index:1;opacity:1;transform:none;animation:none;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 22' preserveAspectRatio='none'%3E%3Cpath d='M0 22V19C120 19 228 13 300 0V22Z' fill='%23fff'/%3E%3C/svg%3E") no-repeat center/100% 100%}
+html[data-theme="dark"] body #sec-beach .rcardh .rcardh-photo::after{display:none}
 /* símbolo de la tarjeta (familia, mascotas): baja para no pisar el rótulo de la foto */
 .rcardh:has(.mm-area-cap) .bperk,.bcard:has(.mm-area-cap) .bperk{top:54px!important}
 .ugc-cell{aspect-ratio:4/5!important;display:block;}
