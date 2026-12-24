@@ -22894,6 +22894,7 @@ function kyModal(obj){
   if(kyT(obj,'hrs')) rows+='<div class="m-row">'+(typeof miSvg==='function'?miSvg('clock',13):'')+' '+kyEsc(kyT(obj,'hrs'))+'</div>';
   if(obj.rating) rows+='<div class="m-row"> '+obj.rating+'/5'+(obj.rev?' ('+Number(obj.rev).toLocaleString('en-US')+(lang==='es'?' reseñas)':' reviews)'):'')+(obj.price?' · '+mmPrice(obj.price):'')+'</div>';
   if(obj.phone) rows+='<a class="m-row" href="tel:'+obj.phone.replace(/[^+\d]/g,'')+'" onclick="event.stopPropagation()">'+(es?'Llamar':'Call')+' · '+kyEsc(obj.phone)+'</a>';
+  try{ rows+=mmBeachLiveRows(obj); }catch(e){}
   var tip=kyT(obj,'tip');
   if(tip) rows+='<div class="ky-tipbox"><b>'+(es?'Dato de local':'Local tip')+'</b>'+kyEsc(tip)+'</div>';
   if(obj.video) rows+='<div class="ky-vid"><video src="'+kyM(obj.video)+'" poster="'+kyM(obj.video.replace(/\.mp4$/,'.jpg'))+'" muted autoplay loop playsinline preload="metadata"></video></div>';
