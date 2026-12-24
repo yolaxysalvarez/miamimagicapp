@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="description" content="Tu guía insider de Miami y Los Cayos · Your insider guide to Miami and the Keys. 300+ lugares curados, cámaras en vivo, tours a pie y joyas ocultas. EN/ES · Gratis.">
+<meta name="description" content="Tu guía insider de Miami y Los Cayos · Your insider guide to Miami and the Keys. 300+ lugares curados, el arrecife en vivo, tours a pie y joyas ocultas. EN/ES · Gratis.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Miami Magic">
 <meta property="og:title" content="Miami Magic · Tu guía de Miami y Los Cayos · Your guide to Miami and the Keys">
-<meta property="og:description" content="300+ lugares curados · Cámaras en vivo · Tours a pie · Joyas ocultas · EN/ES · Gratis">
+<meta property="og:description" content="300+ lugares curados · Arrecife en vivo · Tours a pie · Joyas ocultas · EN/ES · Gratis">
 <meta property="og:url" content="https://www.miamimagicapp.com/">
 <meta property="og:image" content="https://www.miamimagicapp.com/og-share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Miami Magic · Tu guía de Miami y Los Cayos · Your guide to Miami and the Keys">
-<meta name="twitter:description" content="300+ lugares curados · Cámaras en vivo · Tours a pie · Joyas ocultas · EN/ES · Gratis">
+<meta name="twitter:description" content="300+ lugares curados · Arrecife en vivo · Tours a pie · Joyas ocultas · EN/ES · Gratis">
 <meta name="twitter:image" content="https://www.miamimagicapp.com/og-share.jpg">
 
 <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
@@ -53,7 +53,7 @@
     "en",
     "es"
    ],
-   "description": "Bilingual guide to Miami and the Florida Keys: restaurants, hotels, beaches, events, live cams and local news.",
+   "description": "Bilingual guide to Miami and the Florida Keys: restaurants, hotels, beaches, events, a live reef cam and local news.",
    "publisher": {
     "@id": "https://www.miamimagicapp.com/#org"
    }
@@ -13342,7 +13342,7 @@ function build(){
   
   // marquee
   const _mqE=(typeof lang!=='undefined'&&lang==='es');const _mqC=function(k,f){try{var v=(D[k]||[]).length;return v?String(v):f;}catch(e){return f;}};
-  const mqItems=_mqE?[_mqC('restaurants','99')+' Restaurantes',_mqC('hotels','92')+' Hoteles',_mqC('beaches','18')+' Playas',_mqC('theaters','12')+' Teatros',_mqC('museums','11')+' Museos',_mqC('nightlife','25')+' Vida nocturna',(typeof MM_WATER!=='undefined'?MM_WATER.length:20)+' Botes y pesca','14 C\u00e1maras en vivo','Sobrevuela Miami','Tours a pie','Biling\u00fce EN/ES','Negocios de Miami y Los Cayos']:[_mqC('restaurants','99')+' Restaurants',_mqC('hotels','92')+' Hotels',_mqC('beaches','18')+' Beaches',_mqC('theaters','12')+' Theaters',_mqC('museums','11')+' Museums',_mqC('nightlife','25')+' Nightlife Spots',(typeof MM_WATER!=='undefined'?MM_WATER.length:20)+' On the Water','14 Live Cams','Fly Over Miami','Walking Tours','Bilingual EN/ES','Miami & Keys Business'];
+  const mqItems=_mqE?[_mqC('restaurants','99')+' Restaurantes',_mqC('hotels','92')+' Hoteles',_mqC('beaches','18')+' Playas',_mqC('theaters','12')+' Teatros',_mqC('museums','11')+' Museos',_mqC('nightlife','25')+' Vida nocturna',(typeof MM_WATER!=='undefined'?MM_WATER.length:20)+' Botes y pesca','Arrecife en vivo','Sobrevuela Miami','Tours a pie','Biling\u00fce EN/ES','Negocios de Miami y Los Cayos']:[_mqC('restaurants','99')+' Restaurants',_mqC('hotels','92')+' Hotels',_mqC('beaches','18')+' Beaches',_mqC('theaters','12')+' Theaters',_mqC('museums','11')+' Museums',_mqC('nightlife','25')+' Nightlife Spots',(typeof MM_WATER!=='undefined'?MM_WATER.length:20)+' On the Water','Live Reef Cam','Fly Over Miami','Walking Tours','Bilingual EN/ES','Miami & Keys Business'];
   const mqs=mqItems.map(q=>'<div class="mq-item"><span class="mq-dot"></span><span class="mq-n">'+q.split(' ')[0]+'</span> '+q.split(' ').slice(1).join(' ')+'</div>').join('');
   /* Su nota (sep 2026): este marquee de conteos competía con la banda
      de restaurantes. Ahora vive justo antes de "Explore more" — el HTML
@@ -14148,7 +14148,7 @@ if(document.fonts&&document.fonts.ready){ document.fonts.ready.then(function(){ 
       {k:'muelle',name:_mE?'El Muelle':'The Dock',              photo:'fotos/mm-dk-marina-pilotes.jpg',   onclick:"mmNewsGo('muelle');", icoK:'beach'},
       {k:'re',    name:'Casa & Coast',                         photo:'fotos/mm-week-brickell.jpg',       onclick:"mmNewsGo('casa');", icoK:'home'},
       {k:'keys',  name:_mE?'Los Cayos':'The Keys',             photo:'fotos/mm-keys-tiki-atardecer.jpg', onclick:"go('sec-keys');", icoK:'sun'},
-      {k:'cams',  name:_mE?'Cámaras en vivo':'Live cams',      photo:'fotos/mm-mb-salvavidas-17st.jpg',  onclick:_cams,  icoK:'cam'},
+      {k:'cams',  name:_mE?'Arrecife en vivo':'Live reef cam',      photo:'fotos/mm-mb-salvavidas-17st.jpg',  onclick:_cams,  icoK:'cam'},
       {k:'rest',  name:_mE?'Restaurantes':'Restaurants',       photo:'fotos/mm-rusty-1.jpg',             onclick:"go('sec-rest');", icoK:'food'},
       {k:'beach', name:_mE?'Playas':'Beaches',                 photo:'fotos/mm-mb-playa-lincoln.jpg',    onclick:"go('sec-beach');", icoK:'beach'},
       {k:'night', name:_mE?'Vida nocturna':'Nightlife',        photo:'fotos/mm-n9.jpg',                  onclick:"go('sec-night');", icoK:'night'},
