@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo.",
-  "updated": "2026-12-25T22:50:00-05:00",
+  "updated": "2026-12-25T23:25:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -172,6 +172,59 @@
         "corto": "High rip current risk at the beaches"
       },
       "ultima": 0.5
+    },
+    {
+      "id": "miccosukee-festival-arte-indigena-26-27-diciembre-everglades",
+      "scope": "miami",
+      "tema": "cultura",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-25",
+      "publicada": "2026-12-25T23:25:00-05:00",
+      "vence": "2026-12-27",
+      "autor": "Yolaxys Alvarez",
+      "foto": "everglades-parque-nacional-aerea.jpg",
+      "foto_alt": "Vista aérea de los Everglades, con canales de agua entre la hierba",
+      "foto_pie": "Los Everglades, la zona donde está el Miccosukee Indian Village. Imagen de archivo: Adobe Stock.",
+      "foto_pie_en": "The Everglades, the area where the Miccosukee Indian Village is located. File image: Adobe Stock.",
+      "foto_mm": false,
+      "fuentes": [
+        {
+          "n": "Miccosukee Casino & Resort · programa del Miccosukee Indian Arts & Crafts Festival 2026",
+          "u": "https://miccosukee.com/events/miccosukee-indian-arts-crafts-festival-2026/"
+        }
+      ],
+      "es": {
+        "etiqueta": "CULTURA",
+        "titulo": "El festival de arte indígena Miccosukee llega a los Everglades el 26 y 27 de diciembre",
+        "bajada": "Danza, música, artesanías, comida nativa y demostraciones con caimanes en el Miccosukee Indian Village, sobre el Tamiami Trail.",
+        "toca": [
+          "Sábado 26 y domingo 27 de diciembre, de 10:00 a.m. a 5:00 p.m., en el Miccosukee Indian Village: US 41 (Tamiami Trail), milla 36.",
+          "No hace falta reservar. Cada entrada vale para un solo día; los menores de 5 años entran gratis, y mayores de 60, maestros, socorristas, militares y miembros de la Tribu Seminole pagan $15 con identificación.",
+          "Estacionamiento gratis en el recinto y transporte gratuito desde el Miccosukee Casino & Resort.",
+          "La señal de celular puede fallar en la zona: guarda las entradas en el teléfono antes de salir."
+        ],
+        "cuerpo": [
+          "El Miccosukee Indian Village, en plena ruta de los Everglades, recibe el Miccosukee Indian Arts & Crafts Festival: un mercado de artesanías con comida nativa, narración de historias, actividades para niños, un desfile de moda miccosukee y demostraciones con caimanes, de acuerdo con el [programa publicado por Miccosukee Casino & Resort](https://miccosukee.com/events/miccosukee-indian-arts-crafts-festival-2026/).",
+          "En el escenario están anunciados Joe Tohonnie Jr. y los White Mountain Apache Crown Dancers; Joe Rainey, cantante de powwow ojibwe de la nación Red Lake; los Native Pride Dancers, que dirige Larry Yazzie, de la nación Meskwaki, y la Ameyal Mexican Cultural Organization. Los organizadores advierten que las presentaciones y sus horarios pueden cambiar sin aviso."
+        ]
+      },
+      "en": {
+        "etiqueta": "CULTURE",
+        "titulo": "The Miccosukee Indigenous arts festival comes to the Everglades on Dec. 26 and 27",
+        "bajada": "Dance, music, crafts, Native food and alligator demonstrations at the Miccosukee Indian Village, on the Tamiami Trail.",
+        "toca": [
+          "Saturday, Dec. 26, and Sunday, Dec. 27, from 10:00 a.m. to 5:00 p.m., at the Miccosukee Indian Village: U.S. 41 (Tamiami Trail), Mile Marker 36.",
+          "No reservations needed. Each ticket is good for one day; children under 5 are free, and seniors 60+, teachers, first responders, military and Seminole Tribe members pay $15 with ID.",
+          "Free parking on site and a complimentary shuttle from Miccosukee Casino & Resort.",
+          "Cell service can be spotty in the area: save your tickets to your phone before you leave."
+        ],
+        "cuerpo": [
+          "The Miccosukee Indian Village, on the road through the Everglades, hosts the Miccosukee Indian Arts & Crafts Festival: a crafts market with Native food, storytelling, children's activities, a Miccosukee fashion show and alligator demonstrations, according to the [program published by Miccosukee Casino & Resort](https://miccosukee.com/events/miccosukee-indian-arts-crafts-festival-2026/).",
+          "Announced for the stage are Joe Tohonnie Jr. and the White Mountain Apache Crown Dancers; Joe Rainey, an Ojibwe powwow singer from the Red Lake Nation; the Native Pride Dancers, led by Larry Yazzie of the Meskwaki Nation; and the Ameyal Mexican Cultural Organization. Organizers note that performances and schedules may change without notice."
+        ]
+      }
     },
     {
       "hamaca": false,
@@ -20826,6 +20879,9 @@
       },
       "cuatro-torres-miami-techo-1049-pies-cipriani-waldorf-888-citadel": {
         "arriba": 1
+      },
+      "miccosukee-festival-arte-indigena-26-27-diciembre-everglades": {
+        "ultima": 1.5
       }
     }
   }
