@@ -69,6 +69,67 @@
   "videos": [],
   "notas": [
     {
+      "id": "resaca-riesgo-alto-playas-26-diciembre-tras-frente-navidad",
+      "scope": "miami",
+      "tema": "ciudad",
+      "destacada": false,
+      "fecha": "2026-12-25",
+      "publicada": "2026-12-25T22:05:00-05:00",
+      "vence": "2026-12-26",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-mb-salvavidas-17st.jpg",
+      "foto_alt": "Torre de salvavidas de la calle 17 en Miami Beach, con un cartel sobre corrientes de resaca",
+      "foto_pie": "La torre de salvavidas de la calle 17, en Miami Beach, con su cartel sobre las corrientes de resaca. Foto de archivo: Miami Magic.",
+      "foto_pie_en": "The 17th Street lifeguard tower in Miami Beach, with its rip current sign. File photo: Miami Magic.",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "Servicio Nacional de Meteorología, oficina de Miami · Análisis del pronóstico (25 dic, 2:18 p.m.)",
+          "u": "https://forecast.weather.gov/product.php?site=MFL&product=AFD&issuedby=MFL"
+        },
+        {
+          "n": "Servicio Nacional de Meteorología, oficina de Key West · Análisis del pronóstico (25 dic, 8:51 p.m.)",
+          "u": "https://forecast.weather.gov/product.php?site=KEY&issuedby=KEY&product=AFD&format=TXT"
+        },
+        {
+          "n": "Servicio Nacional de Meteorología · Seguridad ante corrientes de resaca",
+          "u": "https://www.weather.gov/safety/ripcurrent"
+        }
+      ],
+      "es": {
+        "etiqueta": "EL TIEMPO",
+        "titulo": "Riesgo alto de resaca en las playas tras el frente de Navidad",
+        "bajada": "El aviso cubre la costa de Miami-Dade, Broward y Palm Beach hasta la noche del sábado 26 de diciembre, un día seco y con máximas en los 70.",
+        "toca": [
+          "Antes de entrar al agua, mira la bandera de la torre de salvavidas: la roja indica peligro alto.",
+          "Si una corriente te arrastra, no nades contra ella: flota, nada en paralelo a la orilla y pide ayuda con la mano.",
+          "En bote: el aviso para embarcaciones pequeñas sigue hasta las 7:00 p.m. del sábado 26 en aguas del Atlántico y hasta la 1:00 p.m. en la bahía de Biscayne. En Los Cayos rige hasta la mañana del sábado y puede extenderse."
+        ],
+        "cuerpo": [
+          "El frente frío que enfrió la Navidad dejó el mar revuelto. La oficina de Miami del [Servicio Nacional de Meteorología](https://forecast.weather.gov/product.php?site=MFL&product=AFD&issuedby=MFL) mantiene el riesgo alto de corrientes de resaca en la costa de Miami-Dade, Broward y Palm Beach hasta la noche del sábado 26 de diciembre, de acuerdo con su análisis de las 2:18 p.m. del viernes 25. Ese día la agencia reportaba mar de 8 a 14 pies en aguas del Atlántico.",
+          "El sábado, en cambio, invita a salir. El mismo pronóstico anticipa máximas en los 70 en toda la zona, un viento que afloja hasta unas 10 mph lejos de la costa y una probabilidad de lluvia casi nula. Con ese tiempo la orilla se llena, y de ahí el aviso: estas corrientes, advierte la agencia en su [guía de seguridad](https://www.weather.gov/safety/ripcurrent), pueden arrastrar mar adentro incluso a quien nada bien. Lo indicado es bañarse donde haya salvavidas.",
+          "En Los Cayos, la [oficina de Key West](https://forecast.weather.gov/product.php?site=KEY&issuedby=KEY&product=AFD&format=TXT) espera una madrugada con mínimas cerca de 60 °F y un sábado unos 10 grados más cálido que el viernes, cuando el termómetro se quedó entre 60 y 65. El viento cede despacio y pueden caer algunos chubascos débiles.",
+          "Para el domingo 27, las dos oficinas anuncian otro frente, más débil: en Miami, con temperaturas algo por debajo de lo normal y posibles chubascos; en Los Cayos, con un repunte breve del viento."
+        ]
+      },
+      "en": {
+        "etiqueta": "WEATHER",
+        "titulo": "High rip current risk at the beaches after the Christmas front",
+        "bajada": "The statement covers the coast of Miami-Dade, Broward and Palm Beach through the evening of Saturday, Dec. 26, a dry day with highs in the 70s.",
+        "toca": [
+          "Before going in, check the flag on the lifeguard tower: red means high hazard.",
+          "If a current pulls you out, don't swim against it: float, swim parallel to shore and wave for help.",
+          "Boaters: the Small Craft Advisory continues until 7:00 p.m. Saturday, Dec. 26, in Atlantic waters and until 1:00 p.m. on Biscayne Bay. In the Keys it runs through Saturday morning and may be extended."
+        ],
+        "cuerpo": [
+          "The cold front that chilled Christmas left the sea churned up. The Miami office of the [National Weather Service](https://forecast.weather.gov/product.php?site=MFL&product=AFD&issuedby=MFL) is keeping a high risk of rip currents on the coast of Miami-Dade, Broward and Palm Beach through the evening of Saturday, Dec. 26, according to its discussion issued at 2:18 p.m. Friday, Dec. 25. That day the agency reported seas of 8 to 14 feet in Atlantic waters.",
+          "Saturday, on the other hand, is a day to be outside. The same forecast calls for highs in the 70s across the area, winds easing to about 10 mph away from the coast and a near-zero chance of rain. That weather fills the shoreline, hence the warning: these currents, the agency says in its [safety guide](https://www.weather.gov/safety/ripcurrent), can sweep even strong swimmers out to sea. The advice is to swim where there are lifeguards.",
+          "In the Keys, the [Key West office](https://forecast.weather.gov/product.php?site=KEY&issuedby=KEY&product=AFD&format=TXT) expects overnight lows near 60°F and a Saturday about 10 degrees warmer than Friday, when temperatures peaked in the low to mid 60s. Winds ease slowly and a few light showers are possible.",
+          "For Sunday, Dec. 27, both offices call for another, weaker front: in Miami, with slightly below-normal temperatures and a chance of showers; in the Keys, with a brief increase in wind."
+        ]
+      }
+    },
+    {
       "hamaca": false,
       "muelle": false,
       "destacada": false,
