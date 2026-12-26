@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo.",
-  "updated": "2026-12-25T22:45:00-05:00",
+  "updated": "2026-12-25T22:50:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -151,7 +151,8 @@
           "El sábado, en cambio, invita a salir. El mismo pronóstico anticipa máximas en los 70 en toda la zona, un viento que afloja hasta unas 10 mph lejos de la costa y una probabilidad de lluvia casi nula. Con ese tiempo la orilla se llena, y de ahí el aviso: estas corrientes, advierte la agencia en su [guía de seguridad](https://www.weather.gov/safety/ripcurrent), pueden arrastrar mar adentro incluso a quien nada bien. Lo indicado es bañarse donde haya salvavidas.",
           "En Los Cayos, la [oficina de Key West](https://forecast.weather.gov/product.php?site=KEY&issuedby=KEY&product=AFD&format=TXT) espera una madrugada con mínimas cerca de 60 °F y un sábado unos 10 grados más cálido que el viernes, cuando el termómetro se quedó entre 60 y 65. El viento cede despacio y pueden caer algunos chubascos débiles.",
           "Para el domingo 27, las dos oficinas anuncian otro frente, más débil: en Miami, con temperaturas algo por debajo de lo normal y posibles chubascos; en Los Cayos, con un repunte breve del viento."
-        ]
+        ],
+        "corto": "Riesgo alto de resaca en las playas"
       },
       "en": {
         "etiqueta": "WEATHER",
@@ -167,7 +168,8 @@
           "Saturday, on the other hand, is a day to be outside. The same forecast calls for highs in the 70s across the area, winds easing to about 10 mph away from the coast and a near-zero chance of rain. That weather fills the shoreline, hence the warning: these currents, the agency says in its [safety guide](https://www.weather.gov/safety/ripcurrent), can sweep even strong swimmers out to sea. The advice is to swim where there are lifeguards.",
           "In the Keys, the [Key West office](https://forecast.weather.gov/product.php?site=KEY&issuedby=KEY&product=AFD&format=TXT) expects overnight lows near 60°F and a Saturday about 10 degrees warmer than Friday, when temperatures peaked in the low to mid 60s. Winds ease slowly and a few light showers are possible.",
           "For Sunday, Dec. 27, both offices call for another, weaker front: in Miami, with slightly below-normal temperatures and a chance of showers; in the Keys, with a brief increase in wind."
-        ]
+        ],
+        "corto": "High rip current risk at the beaches"
       },
       "ultima": 0.5
     },
@@ -1115,7 +1117,7 @@
       "id": "navidad-2026-que-abre-que-cierra-miami-supermercados-transporte",
       "scope": "miami",
       "tema": "ciudad",
-      "vence": "2026-12-25",
+      "vence": "2026-12-24",
       "foto": "mm-metromover-estacion.jpg",
       "foto_mm": true,
       "foto_alt": "Un vagón del Metromover llega a una estación elevada entre torres del downtown de Miami",
@@ -1353,7 +1355,7 @@
           "WalletHub, a personal finance site, measures each city within its limits, without its metro area, using data that ranges from Christmas tree farms and bakeries per capita to donations and prices."
         ]
       },
-      "vence": "2026-12-26"
+      "vence": "2026-12-24"
     },
     {
       "hamaca": false,
@@ -20749,7 +20751,7 @@
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano.",
   "_relevo": "Relevo de portada con fecha: desde 'desde' y hasta 'hasta', la página borra ultima, arriba, destacada, hm y portada_cultura de todas las notas y aplica solo lo que diga 'orden' (id → campos). Sirve para dejar listo un cambio de portada (p. ej. el de después de Navidad). Mientras esté vigente manda sobre lo escrito en cada nota: para cambiar el orden a mano en esos días, edítalo aquí o borra 'relevo'. Pasado 'hasta', vuelve a mandar lo que diga cada nota.",
   "relevo": {
-    "desde": "2026-12-26T05:00:00-05:00",
+    "desde": "2026-12-25T22:30:00-05:00",
     "hasta": "2027-01-02T05:00:00-05:00",
     "orden": {
       "fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west": {
