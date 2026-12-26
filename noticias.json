@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo.",
-  "updated": "2026-12-24T08:50:00-05:00",
+  "updated": "2026-12-25T22:45:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -69,6 +69,47 @@
   "videos": [],
   "notas": [
     {
+      "id": "heat-celtics-navidad-2026-derrota-131-85-td-garden",
+      "scope": "miami",
+      "tema": "deporte",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-25",
+      "publicada": "2026-12-25T22:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "foto": "mm-downtown-desde-pamm-kaseya.jpg",
+      "foto_alt": "El downtown de Miami visto desde el PAMM, con el Kaseya Center junto a la bahía",
+      "foto_pie": "El Kaseya Center, casa del HEAT, visto desde el PAMM. El partido de Navidad se jugó en Boston. Foto de archivo: Miami Magic.",
+      "foto_pie_en": "Kaseya Center, home of the HEAT, seen from PAMM. The Christmas game was played in Boston. File photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Miami HEAT · resumen del partido en Boston (25 de diciembre)",
+          "u": "https://www.nba.com/heat/game/0022600011-heat-vs-celtics-boston-ma-12-25-2026"
+        }
+      ],
+      "es": {
+        "etiqueta": "HEAT",
+        "titulo": "Boston vence al HEAT 131-85 en el partido de Navidad",
+        "bajada": "Los Celtics ganaron por 46 puntos en el TD Garden y sumaron su undécima victoria seguida. Para Miami es la segunda derrota consecutiva.",
+        "cuerpo": [
+          "El HEAT perdió 131-85 ante los Boston Celtics la tarde del viernes 25 de diciembre en el TD Garden, en el partido de Navidad entre los dos primeros de la Conferencia Este. Boston llegó a mandar por 50 puntos, y el [resumen del equipo](https://www.nba.com/heat/game/0022600011-heat-vs-celtics-boston-ma-12-25-2026) lo registra como la segunda derrota seguida de Miami, después de la del miércoles 23 contra Chicago.",
+          "Jayson Tatum anotó 30 puntos y repartió 9 asistencias en tres cuartos, y los Celtics encestaron 21 triples en 47 intentos camino de su undécima victoria consecutiva. Por Miami, Giannis Antetokounmpo terminó con 21 puntos y Bam Adebayo, con 10; nadie más del equipo llegó a los dobles dígitos.",
+          "El marcador se abrió pronto: 33-24 al cierre del primer cuarto, 60-41 al descanso y 93-59 al final del tercero. El HEAT queda con marca de 20-11."
+        ]
+      },
+      "en": {
+        "etiqueta": "HEAT",
+        "titulo": "Boston beats the HEAT 131-85 in the Christmas game",
+        "bajada": "The Celtics won by 46 points at TD Garden for their 11th straight victory. For Miami it is a second consecutive loss.",
+        "cuerpo": [
+          "The HEAT lost 131-85 to the Boston Celtics on the afternoon of Friday, Dec. 25, at TD Garden, in the Christmas game between the top two teams in the Eastern Conference. Boston led by as many as 50 points, and the [team's recap](https://www.nba.com/heat/game/0022600011-heat-vs-celtics-boston-ma-12-25-2026) records it as Miami's second straight loss, after Wednesday's against Chicago.",
+          "Jayson Tatum scored 30 points with 9 assists in three quarters, and the Celtics made 21 of 47 three-pointers on the way to their 11th consecutive win. For Miami, Giannis Antetokounmpo finished with 21 points and Bam Adebayo with 10; no one else on the team reached double figures.",
+          "The game opened up early: 33-24 after the first quarter, 60-41 at halftime and 93-59 after three. The HEAT are now 20-11."
+        ]
+      }
+    },
+    {
       "id": "resaca-riesgo-alto-playas-26-diciembre-tras-frente-navidad",
       "scope": "miami",
       "tema": "ciudad",
@@ -127,7 +168,8 @@
           "In the Keys, the [Key West office](https://forecast.weather.gov/product.php?site=KEY&issuedby=KEY&product=AFD&format=TXT) expects overnight lows near 60°F and a Saturday about 10 degrees warmer than Friday, when temperatures peaked in the low to mid 60s. Winds ease slowly and a few light showers are possible.",
           "For Sunday, Dec. 27, both offices call for another, weaker front: in Miami, with slightly below-normal temperatures and a chance of showers; in the Keys, with a brief increase in wind."
         ]
-      }
+      },
+      "ultima": 0.5
     },
     {
       "hamaca": false,
@@ -364,7 +406,8 @@
           "## Para ir y volver",
           "El condado alarga el servicio esa noche: Metrorail y Metromover circulan hasta las 2 a.m., con trenes de las líneas Verde y Naranja cada 30 minutos. Los últimos salen de Government Center cerca de las 2, después de esa hora ya no se puede entrar a las estaciones, y los estacionamientos del Metrorail quedan abiertos hasta las 3 a.m., [informó Miami-Dade](https://www.miamidade.gov/global/news-item.page?Mduid_news=news1576162482576403). El Metromover es gratis y tiene una estación junto a Bayfront Park.",
           "Lo que abre y lo que cierra el 31 y el 1 está en [esta guía](https://miamimagicapp.com/noticias/fin-de-ano-2026-que-abre-que-cierra-31-diciembre-1-enero). Y para quien prefiere la medianoche sentado, [las cenas del 31](https://miamimagicapp.com/noticias/fin-de-ano-2026-cenas-miami-cayos)."
-        ]
+        ],
+        "corto": "Fuegos de Fin de Año gratis en Miami y Los Cayos"
       },
       "en": {
         "etiqueta": "NEW YEAR'S EVE",
@@ -384,7 +427,8 @@
           "## Getting there and back",
           "The county extends service that night: Metrorail and Metromover run until 2 a.m., with Green and Orange Line trains every 30 minutes. The last ones leave Government Center at about 2, no one can enter the stations after that hour, and Metrorail parking stays open until 3 a.m., [Miami-Dade said](https://www.miamidade.gov/global/news-item.page?Mduid_news=news1576162482576403). Metromover is free and has a station next to Bayfront Park.",
           "What's open and closed on the 31st and the 1st is in [this guide](https://miamimagicapp.com/noticias/fin-de-ano-2026-que-abre-que-cierra-31-diciembre-1-enero). And for those who would rather be seated at midnight, [the dinners on the 31st](https://miamimagicapp.com/noticias/fin-de-ano-2026-cenas-miami-cayos)."
-        ]
+        ],
+        "corto": "Free New Year's Eve fireworks in Miami and the Keys"
       }
     },
     {
@@ -20776,6 +20820,9 @@
       },
       "dade-collier-aeropuerto-vuelve-a-recibir-aviones-alligator-alcatraz": {
         "ultima": 11
+      },
+      "resaca-riesgo-alto-playas-26-diciembre-tras-frente-navidad": {
+        "ultima": 0.5
       }
     }
   }
