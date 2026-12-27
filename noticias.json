@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo.",
-  "updated": "2026-12-26T21:20:00-05:00",
+  "updated": "2026-12-27T00:45:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -805,9 +805,195 @@
       "hamaca": false,
       "muelle": false,
       "destacada": false,
+      "fecha": "2026-12-27",
+      "publicada": "2026-12-27T00:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "portada_desde": "2026-12-28",
+      "id": "semana-deportiva-hurricanes-fiesta-bowl-utah-panthers-dolphins-bills",
+      "scope": "miami",
+      "tema": "deporte",
+      "vence": "2027-01-03",
+      "foto": "mm-amerant-plaza.jpg",
+      "foto_mm": true,
+      "foto_alt": "La entrada del Amerant Bank Arena, casa de los Florida Panthers",
+      "foto_pie": "El Amerant Bank Arena, en Sunrise. Los Panthers juegan tres veces en casa esta semana. Foto: Miami Magic.",
+      "foto_pie_en": "Amerant Bank Arena, in Sunrise. The Panthers play three home games this week. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "AP vía ABC News · Miami y Utah, en el Fiesta Bowl",
+          "u": "https://abcnews.com/Sports/wireStory/6-miami-fl-2-utah-meet-fiesta-bowl-139076271"
+        },
+        {
+          "n": "FBSchedules · Cuartos y semifinales del College Football Playoff",
+          "u": "https://fbschedules.com/college-football-playoff-2026-quarterfinal-matchups-schedule-set/"
+        },
+        {
+          "n": "NHL · Panthers 4, Lightning 1",
+          "u": "https://www.nhl.com/panthers/news/recap-panthers-score-three-power-play-goals-in-win-over-rival-lightning"
+        },
+        {
+          "n": "AP vía ABC News · Panthers 4, Lightning 1",
+          "u": "https://abcnews.com/Sports/wireStory/panthers-roll-past-lightning-4-1-penalty-laden-139191147"
+        },
+        {
+          "n": "ESPN · Calendario de los Panthers",
+          "u": "https://www.espn.com/nhl/team/schedule/_/name/fla"
+        },
+        {
+          "n": "NHL · Canadiens en Florida, 2 de enero",
+          "u": "https://www.nhl.com/gamecenter/mtl-vs-fla/2027/01/02/2026020656"
+        },
+        {
+          "n": "NFL · Calendario de los Dolphins",
+          "u": "https://www.nfl.com/schedules/2026/by-team/miami-dolphins"
+        },
+        {
+          "n": "NBA · HEAT en Boston, 25 de diciembre",
+          "u": "https://www.nba.com/heat/game/0022600011-heat-vs-celtics-boston-ma-12-25-2026"
+        },
+        {
+          "n": "NBA · Calendario del Miami HEAT",
+          "u": "https://www.nba.com/team/1610612748/schedule/"
+        },
+        {
+          "n": "Inter Miami CF · Calendario 2027",
+          "u": "https://www.intermiamicf.com/news/inter-miami-cf-s-2027-mls-sprint-season-schedule-unveiled"
+        }
+      ],
+      "es": {
+        "etiqueta": "DEPORTES",
+        "titulo": "Los Hurricanes se juegan la semifinal contra el invicto Utah; los Panthers, tres veces en casa",
+        "bajada": "Miami enfrenta a Utah el miércoles 30 en el Fiesta Bowl. Los Panthers llegan tras ganarle 4-1 a Tampa Bay, los Dolphins cierran su temporada en casa ante Buffalo y el HEAT pasa la semana de gira.",
+        "toca": [
+          "Hurricanes: miércoles 30, 7:30 p.m., contra Utah (13-0) en el Fiesta Bowl, en Glendale, Arizona, por TNT y truTV. El ganador va al Sugar Bowl, el 15 de enero.",
+          "Panthers: 22-11-5; Nashville el lunes 28 y Buffalo el miércoles 30, a las 7 p.m., y Montreal el sábado 2, en Sunrise.",
+          "Dolphins: último partido en casa de la temporada, contra Buffalo, el domingo 3 a la 1 p.m. (CBS), en el Hard Rock Stadium."
+        ],
+        "cuerpo": [
+          "Los Hurricanes están a un partido de la semifinal del College Football Playoff. El miércoles 30, a las 7:30 p.m. (hora de Miami), se miden a Utah, que llega invicto (13-0), en el Fiesta Bowl, en el State Farm Stadium de Glendale, Arizona, con transmisión de TNT y truTV. Miami llega con 12-2 y con Darian Mensah en su mejor año: 4,330 yardas de pase, 38 touchdowns y solo 4 intercepciones; Malachi Toney suma 1,269 yardas y 13 touchdowns de recepción, [según AP](https://abcnews.com/Sports/wireStory/6-miami-fl-2-utah-meet-fiesta-bowl-139076271).",
+          "Si gana, Miami no jugará la semifinal en casa. El ganador del Fiesta Bowl va al Sugar Bowl, el viernes 15 de enero en el Caesars Superdome de New Orleans, contra el que salga del Cotton Bowl entre Iowa y Notre Dame. La otra semifinal, el Orange Bowl del jueves 14 en el Hard Rock Stadium, enfrenta a los ganadores del Peach Bowl y del Rose Bowl, [según el cuadro del Playoff](https://fbschedules.com/college-football-playoff-2026-quarterfinal-matchups-schedule-set/).",
+          "## Panthers: tres en casa y una visita a Nashville",
+          "Los Panthers volvieron de la pausa de Navidad ganándole 4-1 a Tampa Bay el sábado 26 en Sunrise, con tres goles en ventaja numérica: Sam Reinhart, Brady Tkachuk, que llegó a 500 puntos en su carrera, y Brad Marchand; Carter Verhaeghe marcó el otro y Jacob Markstrom detuvo 15 de 16 tiros. Florida queda con 22-11-5, a dos puntos del primer lugar de la División Atlántica, [según la NHL](https://www.nhl.com/panthers/news/recap-panthers-score-three-power-play-goals-in-win-over-rival-lightning). Matthew Tkachuk dio tres asistencias, y entre los dos equipos sumaron 141 minutos de castigo, la cifra más alta en un partido de la NHL esta temporada, [informó AP](https://abcnews.com/Sports/wireStory/panthers-roll-past-lightning-4-1-penalty-laden-139191147).",
+          "La semana: Nashville el lunes 28 y Buffalo el miércoles 30, las dos veces a las 7 p.m. en el Amerant Bank Arena; el viernes 1 visitan a los Predators en Nashville y el sábado 2 vuelven a Sunrise para recibir a Montreal, según [ESPN](https://www.espn.com/nhl/team/schedule/_/name/fla) y [la NHL](https://www.nhl.com/gamecenter/mtl-vs-fla/2027/01/02/2026020656).",
+          "## Dolphins: la despedida del Hard Rock",
+          "Los Dolphins llegaron a la semana 16 con 1-13 y ocho derrotas seguidas, y el domingo 27 recibían a los Chargers. El domingo 3 de enero, a la 1 p.m., juegan contra Buffalo su último partido de la temporada en el Hard Rock Stadium, con transmisión de CBS; la temporada termina la semana siguiente en New England, con fecha y hora por fijar, según el [calendario de la NFL](https://www.nfl.com/schedules/2026/by-team/miami-dolphins).",
+          "## HEAT: de gira hasta el año nuevo",
+          "El HEAT cayó 131-85 en Boston el día de Navidad, su segunda derrota seguida, y quedó con 20-11, según [la NBA](https://www.nba.com/heat/game/0022600011-heat-vs-celtics-boston-ma-12-25-2026). Después de recibir a Charlotte el domingo 27, sale de gira: Dallas el martes 29 a las 8 p.m. (NBC y Peacock), Oklahoma City el jueves 31 a las 8 p.m. y New Orleans el sábado 2 a las 7 p.m. Vuelve al Kaseya Center el martes 5 contra Memphis, de acuerdo con el [calendario de la NBA](https://www.nba.com/team/1610612748/schedule/).",
+          "Inter Miami sigue de vacaciones: la temporada 2027 empieza el 19 de febrero en el Nu Stadium, contra el FC Cincinnati, según [el club](https://www.intermiamicf.com/news/inter-miami-cf-s-2027-mls-sprint-season-schedule-unveiled).",
+          "Cada partido, con su hora y enlace oficial, en la [Agenda](https://miamimagicapp.com/eventos)."
+        ]
+      },
+      "en": {
+        "etiqueta": "SPORTS",
+        "titulo": "The Hurricanes play for a semifinal spot against unbeaten Utah; the Panthers are home three times",
+        "bajada": "Miami faces Utah on Wednesday the 30th in the Fiesta Bowl. The Panthers come off a 4-1 win over Tampa Bay, the Dolphins close their home season against Buffalo and the HEAT spend the week on the road.",
+        "toca": [
+          "Hurricanes: Wednesday the 30th, 7:30 p.m., vs. Utah (13-0) in the Fiesta Bowl in Glendale, Arizona, on TNT and truTV. The winner goes to the Sugar Bowl on Jan. 15.",
+          "Panthers: 22-11-5; Nashville on Monday the 28th and Buffalo on Wednesday the 30th, at 7 p.m., and Montreal on Saturday the 2nd, in Sunrise.",
+          "Dolphins: last home game of the season, vs. Buffalo, Sunday the 3rd at 1 p.m. (CBS), at Hard Rock Stadium."
+        ],
+        "cuerpo": [
+          "The Hurricanes are one game from a College Football Playoff semifinal. On Wednesday the 30th at 7:30 p.m. Miami time, they face unbeaten Utah (13-0) in the Fiesta Bowl at State Farm Stadium in Glendale, Arizona, on TNT and truTV. Miami is 12-2, with Darian Mensah in his best year: 4,330 passing yards, 38 touchdowns and just 4 interceptions; Malachi Toney has 1,269 receiving yards and 13 touchdowns, [according to AP](https://abcnews.com/Sports/wireStory/6-miami-fl-2-utah-meet-fiesta-bowl-139076271).",
+          "If it wins, Miami won't play its semifinal at home. The Fiesta Bowl winner goes to the Sugar Bowl, on Friday, Jan. 15, at the Caesars Superdome in New Orleans, against the winner of the Cotton Bowl between Iowa and Notre Dame. The other semifinal, the Orange Bowl on Thursday the 14th at Hard Rock Stadium, pairs the Peach Bowl and Rose Bowl winners, [per the Playoff bracket](https://fbschedules.com/college-football-playoff-2026-quarterfinal-matchups-schedule-set/).",
+          "## Panthers: three at home and a trip to Nashville",
+          "The Panthers came back from the Christmas break with a 4-1 win over Tampa Bay on Saturday the 26th in Sunrise, with three power-play goals: Sam Reinhart, Brady Tkachuk, who reached 500 career points, and Brad Marchand; Carter Verhaeghe scored the other and Jacob Markstrom stopped 15 of 16 shots. Florida is 22-11-5, two points behind first place in the Atlantic Division, [according to the NHL](https://www.nhl.com/panthers/news/recap-panthers-score-three-power-play-goals-in-win-over-rival-lightning). Matthew Tkachuk had three assists, and the teams combined for 141 penalty minutes, the most in any NHL game this season, [AP reported](https://abcnews.com/Sports/wireStory/panthers-roll-past-lightning-4-1-penalty-laden-139191147).",
+          "The week: Nashville on Monday the 28th and Buffalo on Wednesday the 30th, both at 7 p.m. at Amerant Bank Arena; on Friday the 1st they visit the Predators in Nashville, and on Saturday the 2nd they're back in Sunrise to host Montreal, per [ESPN](https://www.espn.com/nhl/team/schedule/_/name/fla) and [the NHL](https://www.nhl.com/gamecenter/mtl-vs-fla/2027/01/02/2026020656).",
+          "## Dolphins: goodbye to Hard Rock",
+          "The Dolphins reached Week 16 at 1-13 with eight straight losses, and hosted the Chargers on Sunday the 27th. On Sunday, Jan. 3, at 1 p.m., they play Buffalo in their last game of the season at Hard Rock Stadium, on CBS; the season ends the following week in New England, with date and time to be set, per the [NFL schedule](https://www.nfl.com/schedules/2026/by-team/miami-dolphins).",
+          "## HEAT: on the road into the new year",
+          "The HEAT lost 131-85 in Boston on Christmas Day, their second straight loss, and fell to 20-11, according to [the NBA](https://www.nba.com/heat/game/0022600011-heat-vs-celtics-boston-ma-12-25-2026). After hosting Charlotte on Sunday the 27th, they hit the road: Dallas on Tuesday the 29th at 8 p.m. (NBC and Peacock), Oklahoma City on Thursday the 31st at 8 p.m. and New Orleans on Saturday the 2nd at 7 p.m. They return to the Kaseya Center on Tuesday the 5th against Memphis, per the [NBA schedule](https://www.nba.com/team/1610612748/schedule/).",
+          "Inter Miami is still on break: the 2027 season starts Feb. 19 at Nu Stadium against FC Cincinnati, according to [the club](https://www.intermiamicf.com/news/inter-miami-cf-s-2027-mls-sprint-season-schedule-unveiled).",
+          "Every game, with its time and official link, is in the [Agenda](https://miamimagicapp.com/events)."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-27",
+      "publicada": "2026-12-27T00:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "portada_desde": "2026-12-28",
+      "id": "king-mango-strut-2027-weird-cup-coconut-grove-3-enero",
+      "scope": "miami",
+      "tema": "cultura",
+      "serie": "",
+      "portada_cultura": true,
+      "vence": "2027-01-03",
+      "foto": "mm-historia-orange-bowl-parade-grand-marshal.jpg",
+      "foto_mm": false,
+      "foto_alt": "Una carroza blanca y naranja con el letrero Grand Marshal desfila de noche frente a gradas llenas en el Orange Bowl Parade",
+      "foto_pie": "La carroza del gran mariscal en el Orange Bowl Parade, el desfile del que se burló el King Mango Strut desde 1982. Foto: State Archives of Florida, Florida Memory.",
+      "foto_pie_en": "The grand marshal's float in the Orange Bowl Parade, the parade the King Mango Strut has spoofed since 1982. Photo: State Archives of Florida, Florida Memory.",
+      "fuentes": [
+        {
+          "n": "WLRN · El King Mango Strut parodia el Mundial",
+          "u": "https://www.wlrn.org/arts-culture/2026-12-11/43rd-annual-king-mango-strut-to-parody-world-cup-frenzy-next-month"
+        },
+        {
+          "n": "Miami & Beaches · King Mango Strut Parade",
+          "u": "https://www.miamiandbeaches.com/event/king-mango-strut-parade/79"
+        },
+        {
+          "n": "Miami New Times · Los fundadores del Strut",
+          "u": "https://www.miaminewtimes.com/?p=40355628"
+        },
+        {
+          "n": "UPI · Archivo, 28 de diciembre de 1984",
+          "u": "https://www.upi.com/Archives/1984/12/28/TRASHDANCING/4497473058000/"
+        }
+      ],
+      "es": {
+        "etiqueta": "CULTURA",
+        "titulo": "El desfile que nació porque no dejaron desfilar a una banda de caracolas",
+        "corto": "El King Mango Strut se burla del Mundial",
+        "bajada": "El King Mango Strut sale por edición 43 el domingo 3 en Coconut Grove, y este año se ríe de la fiebre del Mundial. Empezó como parodia del gran desfile del Orange Bowl, que ya no existe.",
+        "toca": [
+          "Domingo 3 de enero, de 2 a 6 p.m.; el desfile sale a las 2 desde Commodore Plaza y Main Highway. Gratis y para todas las edades.",
+          "El tema: «The Weird Cup 2027: A Kick in the Balls», una sátira del Mundial que Miami vivió el verano pasado.",
+          "Las calles cierran desde las 10 a.m.; hay valet gratis para bicicletas de 12 a 5:30 p.m. en el patio de la iglesia St. Stephen's."
+        ],
+        "cuerpo": [
+          "A principios de los años 80, Glenn Terry y Bill Dobson tenían una banda de bajo presupuesto, la Merry Mango Marching Band, que tocaba con caracolas. Los organizadores del Orange Bowl Parade, el gran desfile de fin de año de Miami, la rechazaron, y ellos respondieron con un desfile propio, [cuenta el Miami New Times](https://www.miaminewtimes.com/?p=40355628). Fue en 1982, en Coconut Grove, y lo llamaron King Mango Strut, como parodia del King Orange Jamboree, [según Miami & Beaches](https://www.miamiandbeaches.com/event/king-mango-strut-parade/79).",
+          "En 1984 la agencia UPI lo describía como «una burla desinhibida de desfile, antes del Orange Bowl», que hacía «su tambaleo de cuatro cuadras», [según su archivo](https://www.upi.com/Archives/1984/12/28/TRASHDANCING/4497473058000/). El desfile del que se burlaba, transmitido a todo el país durante décadas, acabó cancelado; [aquí está su historia](https://miamimagicapp.com/noticias/orange-bowl-parade-biscayne-nochevieja-junior-orange-bowl). El mango siguió en la calle.",
+          "## La Copa más rara",
+          "Cada año, disfraces y carrozas hechas en casa se ríen de los titulares del año. Para 2027, el tema es «The Weird Cup 2027: A Kick in the Balls», una sátira de la fiebre del Mundial que vivió Miami el verano pasado. «Es nuestra versión satírica de ese evento», dijo Carl Levin, presidente del King Mango Strut, a [WLRN](https://www.wlrn.org/arts-culture/2026-12-11/43rd-annual-king-mango-strut-to-parody-world-cup-frenzy-next-month). El cartel es del muralista del Grove David «DaveL» Lavernia, y los organizadores esperan a más de 10,000 personas.",
+          "## El recorrido y la fiesta",
+          "El desfile sale a las 2 p.m. de Commodore Plaza y Main Highway, gira por Grand Avenue a la altura de CocoWalk y vuelve a Commodore Plaza, donde sigue la fiesta. Las calles cierran desde las 10 a.m., y Bike Coconut Grove ofrece valet gratis para bicicletas de 12 a 5:30 p.m. en el patio de la iglesia episcopal St. Stephen's, [según Miami & Beaches](https://www.miamiandbeaches.com/event/king-mango-strut-parade/79).",
+          "Después tocan School of Rock y Roadkill en Commodore Plaza, y Afrobeta y Miamibloco en Fuller Street. Quien quiera desfilar o ayudar puede inscribirse gratis en [la página del Strut](https://kingmangostrut.org/participate-2), recuerda WLRN.",
+          "Cada plan, su horario y enlace oficial, en la [Agenda](https://miamimagicapp.com/eventos)."
+        ]
+      },
+      "en": {
+        "etiqueta": "CULTURE",
+        "titulo": "The parade born because a conch-shell band wasn't allowed to march",
+        "corto": "The King Mango Strut takes on the World Cup",
+        "bajada": "The King Mango Strut steps off for the 43rd time on Sunday the 3rd in Coconut Grove, and this year it laughs at the World Cup frenzy. It began as a spoof of the big Orange Bowl parade, which no longer exists.",
+        "toca": [
+          "Sunday, Jan. 3, 2–6 p.m.; the parade steps off at 2 from Commodore Plaza and Main Highway. Free and for all ages.",
+          "The theme: \"The Weird Cup 2027: A Kick in the Balls,\" a satire of the World Cup Miami lived through last summer.",
+          "Streets close from 10 a.m.; free bike valet runs noon to 5:30 p.m. in the courtyard of St. Stephen's church."
+        ],
+        "cuerpo": [
+          "In the early '80s, Glenn Terry and Bill Dobson had a low-budget band, the Merry Mango Marching Band, that played conch shells. Organizers of the Orange Bowl Parade, Miami's big year-end parade, turned it away, and the pair answered with a parade of their own, [Miami New Times recounts](https://www.miaminewtimes.com/?p=40355628). That was 1982, in Coconut Grove, and they called it the King Mango Strut, a spoof of the King Orange Jamboree, [according to Miami & Beaches](https://www.miamiandbeaches.com/event/king-mango-strut-parade/79).",
+          "In 1984 UPI described it as \"an uninhibited pre-Orange Bowl mockery of a parade\" doing \"its four-block stumble,\" [according to its archive](https://www.upi.com/Archives/1984/12/28/TRASHDANCING/4497473058000/). The parade it mocked, broadcast nationwide for decades, was eventually canceled; [here is its story](https://miamimagicapp.com/news/orange-bowl-parade-biscayne-nochevieja-junior-orange-bowl). The mango stayed on the street.",
+          "## The weirdest Cup",
+          "Every year, costumes and homemade floats poke fun at the year's headlines. For 2027 the theme is \"The Weird Cup 2027: A Kick in the Balls,\" a satire of the World Cup frenzy Miami lived through last summer. \"It's our satirical take on that event,\" King Mango Strut president Carl Levin told [WLRN](https://www.wlrn.org/arts-culture/2026-12-11/43rd-annual-king-mango-strut-to-parody-world-cup-frenzy-next-month). The poster is by Grove muralist David \"DaveL\" Lavernia, and organizers expect more than 10,000 people.",
+          "## The route and the party",
+          "The parade steps off at 2 p.m. from Commodore Plaza and Main Highway, turns onto Grand Avenue at CocoWalk and loops back to Commodore Plaza, where the party continues. Streets close from 10 a.m., and Bike Coconut Grove offers free bike valet from noon to 5:30 p.m. in the courtyard of St. Stephen's Episcopal Church, [according to Miami & Beaches](https://www.miamiandbeaches.com/event/king-mango-strut-parade/79).",
+          "Afterward, School of Rock and Roadkill play on Commodore Plaza, and Afrobeta and Miamibloco on Fuller Street. Anyone who wants to march or volunteer can sign up free on [the Strut's page](https://kingmangostrut.org/participate-2), WLRN notes.",
+          "Every plan, with its time and official link, is in the [Agenda](https://miamimagicapp.com/events)."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
       "autor": "Yolaxys Alvarez",
       "fecha": "2026-12-27",
-      "publicada": "2026-12-27T05:00:00-05:00",
+      "publicada": "2026-12-27T00:45:00-05:00",
       "id": "cartelera-semana-28-diciembre-3-enero-fuegos-chirino-superautos",
       "scope": "miami",
       "tema": "cultura",
@@ -838,56 +1024,81 @@
         {
           "n": "NBA · Calendario del Miami HEAT",
           "u": "https://www.nba.com/team/1610612748/schedule/"
+        },
+        {
+          "n": "Arsht Center · Salute to Vienna",
+          "u": "https://www.arshtcenter.org/tickets/2026-2027/live-at-knight/salute-to-vienna-new-years-concert/"
+        },
+        {
+          "n": "Miami & Beaches · King Mango Strut",
+          "u": "https://www.miamiandbeaches.com/event/king-mango-strut-parade/79"
+        },
+        {
+          "n": "NFL · Calendario de los Dolphins",
+          "u": "https://www.nfl.com/schedules/2026/by-team/miami-dolphins"
+        },
+        {
+          "n": "Florida Keys & Key West · Hemingway in a Funny Way",
+          "u": "https://visitfloridakeys.com/plan-your-trip/plan-book/events/hemingway-in-a-funny-way-at-comedy-key-west"
+        },
+        {
+          "n": "Florida Keys & Key West · First Fridays on Fleming",
+          "u": "https://visitfloridakeys.com/plan-your-trip/plan-book/events/first-fridays-on-fleming"
         }
       ],
       "es": {
         "etiqueta": "CARTELERA",
         "titulo": "El año termina con fuegos gratis, Willy Chirino en Redland y una caminata el día 1",
-        "bajada": "Maroon 5 el lunes, las bajadas de Key West el jueves y superautos en Ocean Drive el sábado: la última semana de 2026 en Miami y Los Cayos.",
+        "bajada": "Maroon 5 el lunes, las bajadas de Key West el jueves, superautos en Ocean Drive el sábado y el King Mango Strut el domingo: la última semana de 2026 en Miami y Los Cayos.",
         "toca": [
           "Jueves 31: fuegos gratis en Bayfront Park, Miami Beach y Key West.",
           "Viernes 1: caminata guiada en Bill Baggs, de 10 a 11:30 a.m.",
-          "Christmas Wonderland y NightGarden cierran el domingo 3."
+          "Domingo 3: King Mango Strut en Coconut Grove a las 2 p.m., gratis; y último día de Christmas Wonderland y NightGarden."
         ],
         "cuerpo": [
-          "La semana tiene una sola noche grande y varios planes alrededor: los últimos conciertos del año, las luces de temporada que se apagan el domingo y un 1 de enero que empieza caminando.",
+          "La semana tiene una sola noche grande y varios planes alrededor: los últimos conciertos del año, las luces de temporada que se apagan el domingo y un año nuevo que empieza caminando y termina su primer fin de semana con un desfile que se ríe de todo.",
           "## Antes del 31",
-          "El lunes 28, Maroon 5 toca a las 8 p.m. en Hard Rock Live, en Hollywood, y M Ensemble celebra Kwanzaa de 6 a 11 p.m. en el Sandrell Rivers Theater, con entradas desde $30.65. Los Panthers reciben a Nashville ese lunes y a Buffalo el miércoles 30, las dos veces a las 7 p.m., en Sunrise. Zoo Lights se despide el miércoles 30.",
-          "En Key West, el martes 29 y el miércoles 30 se abren por dentro las casas históricas del Key West Home Tours, de 1 a 4 p.m., por $55; y el miércoles a las 6 p.m. se enciende [la kinara de Bayview Park](https://miamimagicapp.com/noticias/kwanzaa-kinara-bayview-park-key-west-30-diciembre), con entrada libre.",
+          "El lunes 28, Maroon 5 toca a las 8 p.m. en Hard Rock Live, en Hollywood, y M Ensemble celebra Kwanzaa de 6 a 11 p.m. en el Sandrell Rivers Theater, con entradas desde $30.65. Zoo Lights se despide el miércoles 30.",
           "## La última noche",
-          "Bayfront Park, Collins Park y Ocean Drive lanzan fuegos sin cobrar entrada, y Key West baja su concha, su zapato rojo y su pirata; todo está en [la guía de Fin de Año](https://miamimagicapp.com/noticias/fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west). En Redland, Willy Chirino estrena Mainstreet Acres con concierto, cena, barra abierta y brindis, de 8 p.m. a 2 a.m.; información y reservaciones en el 305-222-2226.",
+          "Bayfront Park, Collins Park y Ocean Drive lanzan fuegos sin cobrar entrada; todo está en [la guía de Fin de Año](https://miamimagicapp.com/noticias/fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west). En Redland, Willy Chirino estrena Mainstreet Acres con concierto, cena, barra abierta y brindis, de 8 p.m. a 2 a.m.; información y reservaciones en el 305-222-2226.",
           "## El año nuevo",
-          "El viernes 1, de 10 a 11:30 a.m., hay caminata guiada de Año Nuevo en [Bill Baggs Cape Florida State Park](https://www.floridastateparks.org/events/first-day-hike-2027-roots-and-routes), en Key Biscayne. Esa tarde, de 6 a 7:30, jóvenes del Miami Beach Classical Music Festival tocan en Lummus Park, en la calle 12 y Ocean Drive. El sábado 2 vuelve Supercar Saturday, con más de 100 autos exóticos a lo largo de Ocean Drive, entre las calles 5 y 13.",
-          "El domingo 3 es el último día de Christmas Wonderland, en Tropical Park, y de NightGarden, en Fairchild. La villa navideña de arena de Casa Marina, en Key West, sigue hasta el 11 de enero.",
+          "El viernes 1, de 10 a 11:30 a.m., hay caminata guiada de Año Nuevo en [Bill Baggs Cape Florida State Park](https://www.floridastateparks.org/events/first-day-hike-2027-roots-and-routes), en Key Biscayne. Esa tarde, de 6 a 7:30, jóvenes del Miami Beach Classical Music Festival tocan en Lummus Park, en la calle 12 y Ocean Drive. El sábado 2 vuelve Supercar Saturday, con más de 100 autos exóticos a lo largo de Ocean Drive, entre las calles 5 y 13, y esa noche, a las 8, la Strauss Symphony of America toca valses y polkas de Johann Strauss hijo en [Salute to Vienna](https://www.arshtcenter.org/tickets/2026-2027/live-at-knight/salute-to-vienna-new-years-concert/), en el Arsht Center, con entradas de $58.50 a $128.70.",
+          "El domingo 3, a las 2 p.m., sale de Commodore Plaza el [King Mango Strut](https://www.miamiandbeaches.com/event/king-mango-strut-parade/79), el desfile satírico de Coconut Grove, que este año se burla de la fiebre del Mundial; es gratis y la historia de cómo nació está en [esta nota](https://miamimagicapp.com/noticias/king-mango-strut-2027-weird-cup-coconut-grove-3-enero). Ese domingo es también el último día de Christmas Wonderland, en Tropical Park, y de NightGarden, en Fairchild.",
+          "## En los Cayos",
+          "En Key West, el martes 29 y el miércoles 30 se abren por dentro las casas históricas del Key West Home Tours, de 1 a 4 p.m., por $55; el miércoles a las 5:30 p.m., [Hemingway in a Funny Way](https://visitfloridakeys.com/plan-your-trip/plan-book/events/hemingway-in-a-funny-way-at-comedy-key-west) cuenta en una hora de comedia el lado gracioso del escritor, en Comedy Key West, y a las 6 se enciende [la kinara de Bayview Park](https://miamimagicapp.com/noticias/kwanzaa-kinara-bayview-park-key-west-30-diciembre), con entrada libre.",
+          "La medianoche del 31, Key West baja su concha, su zapato rojo y su pirata, como cuenta [esta nota](https://miamimagicapp.com/noticias/key-west-fin-de-ano-2026-concha-zapato-rojo-pirata), e Isla Bella, en Marathon, cierra el año con fuegos sobre el agua. El viernes 1, de 6 a 9 p.m., [First Fridays on Fleming](https://visitfloridakeys.com/plan-your-trip/plan-book/events/first-fridays-on-fleming) llena Fleming Street de galerías, artesanos y música. La villa navideña de arena de Casa Marina sigue hasta el 11 de enero.",
           "## En casa",
-          "El HEAT pasa la semana de gira: juega en Dallas el martes 29, en Oklahoma City el jueves 31 y en New Orleans el sábado 2, y vuelve al Kaseya Center el martes 5 contra Memphis.",
+          "Los Panthers reciben a Nashville el lunes 28 y a Buffalo el miércoles 30, las dos veces a las 7 p.m., y a Montreal el sábado 2, en Sunrise. Los Dolphins juegan su último partido en casa de la temporada el domingo 3 a la 1 p.m., contra Buffalo, en el Hard Rock Stadium. El HEAT pasa la semana de gira y vuelve al Kaseya Center el martes 5, contra Memphis. La semana deportiva completa, en [esta nota](https://miamimagicapp.com/noticias/semana-deportiva-hurricanes-fiesta-bowl-utah-panthers-dolphins-bills).",
           "Cada plan, su horario y enlace oficial, en la [Agenda](https://miamimagicapp.com/eventos)."
         ]
       },
       "en": {
         "etiqueta": "WHAT'S ON",
         "titulo": "The year ends with free fireworks, Willy Chirino in Redland and a hike on day one",
-        "bajada": "Maroon 5 on Monday, Key West's drops on Thursday and supercars on Ocean Drive on Saturday: the last week of 2026 in Miami and the Keys.",
+        "bajada": "Maroon 5 on Monday, Key West's drops on Thursday, supercars on Ocean Drive on Saturday and the King Mango Strut on Sunday: the last week of 2026 in Miami and the Keys.",
         "toca": [
           "Thursday the 31st: free fireworks at Bayfront Park, Miami Beach and Key West.",
           "Friday the 1st: guided hike at Bill Baggs, 10 to 11:30 a.m.",
-          "Christmas Wonderland and NightGarden close on Sunday the 3rd."
+          "Sunday the 3rd: the King Mango Strut in Coconut Grove at 2 p.m., free; and the last day of Christmas Wonderland and NightGarden."
         ],
         "cuerpo": [
-          "The week has one big night and several plans around it: the last concerts of the year, the seasonal lights that go dark on Sunday and a January 1 that starts on foot.",
+          "The week has one big night and several plans around it: the last concerts of the year, the seasonal lights that go dark on Sunday and a new year that starts on foot and closes its first weekend with a parade that laughs at everything.",
           "## Before the 31st",
-          "On Monday the 28th, Maroon 5 plays at 8 p.m. at Hard Rock Live in Hollywood, and M Ensemble celebrates Kwanzaa from 6 to 11 p.m. at the Sandrell Rivers Theater, with tickets from $30.65. The Panthers host Nashville that Monday and Buffalo on Wednesday the 30th, both at 7 p.m., in Sunrise. Zoo Lights ends on Wednesday the 30th.",
-          "In Key West, on Tuesday the 29th and Wednesday the 30th the Key West Home Tours open historic houses from 1 to 4 p.m. for $55; and on Wednesday at 6 p.m. [the kinara at Bayview Park](https://miamimagicapp.com/noticias/kwanzaa-kinara-bayview-park-key-west-30-diciembre) is lit, free to attend.",
+          "On Monday the 28th, Maroon 5 plays at 8 p.m. at Hard Rock Live in Hollywood, and M Ensemble celebrates Kwanzaa from 6 to 11 p.m. at the Sandrell Rivers Theater, with tickets from $30.65. Zoo Lights ends on Wednesday the 30th.",
           "## The last night",
-          "Bayfront Park, Collins Park and Ocean Drive launch fireworks with no admission, and Key West lowers its conch shell, its red shoe and its pirate wench; it's all in [the New Year's Eve guide](https://miamimagicapp.com/noticias/fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west). In Redland, Willy Chirino opens Mainstreet Acres with a concert, dinner, open bar and a toast, from 8 p.m. to 2 a.m.; information and reservations at 305-222-2226.",
+          "Bayfront Park, Collins Park and Ocean Drive launch fireworks with no admission; it's all in [the New Year's Eve guide](https://miamimagicapp.com/news/fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west). In Redland, Willy Chirino opens Mainstreet Acres with a concert, dinner, open bar and a toast, from 8 p.m. to 2 a.m.; information and reservations at 305-222-2226.",
           "## The new year",
-          "On Friday the 1st, from 10 to 11:30 a.m., there is a guided New Year's hike at [Bill Baggs Cape Florida State Park](https://www.floridastateparks.org/events/first-day-hike-2027-roots-and-routes) on Key Biscayne. That evening, from 6 to 7:30, young musicians from the Miami Beach Classical Music Festival play in Lummus Park, at 12th Street and Ocean Drive. On Saturday the 2nd Supercar Saturday returns, with more than 100 exotic cars along Ocean Drive between 5th and 13th streets.",
-          "Sunday the 3rd is the last day of Christmas Wonderland at Tropical Park and NightGarden at Fairchild. The holiday sand village at Casa Marina in Key West stays until January 11.",
+          "On Friday the 1st, from 10 to 11:30 a.m., there is a guided New Year's hike at [Bill Baggs Cape Florida State Park](https://www.floridastateparks.org/events/first-day-hike-2027-roots-and-routes) on Key Biscayne. That evening, from 6 to 7:30, young musicians from the Miami Beach Classical Music Festival play in Lummus Park, at 12th Street and Ocean Drive. On Saturday the 2nd Supercar Saturday returns, with more than 100 exotic cars along Ocean Drive between 5th and 13th streets, and that night at 8 the Strauss Symphony of America plays Johann Strauss Jr. waltzes and polkas at [Salute to Vienna](https://www.arshtcenter.org/tickets/2026-2027/live-at-knight/salute-to-vienna-new-years-concert/), at the Arsht Center, with tickets from $58.50 to $128.70.",
+          "On Sunday the 3rd at 2 p.m., Coconut Grove's satirical parade, the [King Mango Strut](https://www.miamiandbeaches.com/event/king-mango-strut-parade/79), steps off from Commodore Plaza, this year mocking Miami's World Cup fever; it's free, and how it was born is in [this story](https://miamimagicapp.com/news/king-mango-strut-2027-weird-cup-coconut-grove-3-enero). That Sunday is also the last day of Christmas Wonderland at Tropical Park and NightGarden at Fairchild.",
+          "## In the Keys",
+          "In Key West, on Tuesday the 29th and Wednesday the 30th the Key West Home Tours open historic houses from 1 to 4 p.m. for $55; on Wednesday at 5:30 p.m., [Hemingway in a Funny Way](https://visitfloridakeys.com/plan-your-trip/plan-book/events/hemingway-in-a-funny-way-at-comedy-key-west) spends an hour on the funny side of the writer at Comedy Key West, and at 6 [the kinara at Bayview Park](https://miamimagicapp.com/news/kwanzaa-kinara-bayview-park-key-west-30-diciembre) is lit, free to attend.",
+          "At midnight on the 31st, Key West lowers its conch shell, its red shoe and its pirate wench, as [this story](https://miamimagicapp.com/news/key-west-fin-de-ano-2026-concha-zapato-rojo-pirata) tells, and Isla Bella in Marathon ends the year with fireworks over the water. On Friday the 1st, from 6 to 9 p.m., [First Fridays on Fleming](https://visitfloridakeys.com/plan-your-trip/plan-book/events/first-fridays-on-fleming) fills Fleming Street with galleries, artisans and music. Casa Marina's holiday sand village stays until January 11.",
           "## At home",
-          "The HEAT spend the week on the road: they play in Dallas on Tuesday the 29th, in Oklahoma City on Thursday the 31st and in New Orleans on Saturday the 2nd, and return to the Kaseya Center on Tuesday the 5th against Memphis.",
-          "Every plan, with its time and official link, is in the [Agenda](https://miamimagicapp.com/eventos)."
+          "The Panthers host Nashville on Monday the 28th and Buffalo on Wednesday the 30th, both at 7 p.m., and Montreal on Saturday the 2nd, in Sunrise. The Dolphins play their last home game of the season on Sunday the 3rd at 1 p.m., against Buffalo, at Hard Rock Stadium. The HEAT spend the week on the road and return to the Kaseya Center on Tuesday the 5th against Memphis. The full sports week is in [this story](https://miamimagicapp.com/news/semana-deportiva-hurricanes-fiesta-bowl-utah-panthers-dolphins-bills).",
+          "Every plan, with its time and official link, is in the [Agenda](https://miamimagicapp.com/events)."
         ]
-      }
+      },
+      "portada_desde": "2026-12-28"
     },
     {
       "hamaca": false,
@@ -2440,7 +2651,6 @@
       "scope": "miami",
       "tema": "cultura",
       "serie": "",
-      "portada_cultura": true,
       "vence": "2026-12-28",
       "foto": "mm-miami-skyline-atardecer-macarthur.jpg",
       "foto_alt": "El perfil de edificios de Miami al atardecer, visto desde el MacArthur Causeway",
@@ -21082,6 +21292,9 @@
       },
       "mount-sinai-hospital-15-pisos-calle-ocho-silver-court-pequena-habana": {
         "ultima": 4.5
+      },
+      "king-mango-strut-2027-weird-cup-coconut-grove-3-enero": {
+        "portada_cultura": true
       }
     }
   }
