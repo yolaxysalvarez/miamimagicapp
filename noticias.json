@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo.",
-  "updated": "2026-12-25T23:25:00-05:00",
+  "updated": "2026-12-26T21:20:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -223,6 +223,197 @@
         "cuerpo": [
           "The Miccosukee Indian Village, on the road through the Everglades, hosts the Miccosukee Indian Arts & Crafts Festival: a crafts market with Native food, storytelling, children's activities, a Miccosukee fashion show and alligator demonstrations, according to the [program published by Miccosukee Casino & Resort](https://miccosukee.com/events/miccosukee-indian-arts-crafts-festival-2026/).",
           "Announced for the stage are Joe Tohonnie Jr. and the White Mountain Apache Crown Dancers; Joe Rainey, an Ojibwe powwow singer from the Red Lake Nation; the Native Pride Dancers, led by Larry Yazzie of the Meskwaki Nation; and the Ameyal Mexican Cultural Organization. Organizers note that performances and schedules may change without notice."
+        ]
+      }
+    },
+    {
+      "id": "ocean-drive-sin-autos-hasta-18-enero-2027-calle-5-14-place",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-26",
+      "publicada": "2026-12-26T21:20:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "vence": "2027-01-18",
+      "foto": "mm-mb-leslie.jpg",
+      "foto_alt": "El hotel Leslie, amarillo y blanco, con mesas de café bajo los toldos en Ocean Drive",
+      "foto_pie": "El hotel Leslie, en la cuadra 1200 de Ocean Drive. Foto: Miami Magic",
+      "foto_pie_en": "The Leslie hotel, on the 1200 block of Ocean Drive. Photo: Miami Magic",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "Ciudad de Miami Beach · Ocean Drive se convierte en paseo peatonal por las fiestas",
+          "u": "https://www.miamibeachfl.gov/wp-content/uploads/2026/12/Ocean-Drive-Transforms-into-a-Pedestrian-Promenade-for-the-Holidays.pdf"
+        },
+        {
+          "n": "Miami Design Preservation League · Art Deco Weekend",
+          "u": "https://artdecoweekend.org/"
+        }
+      ],
+      "es": {
+        "etiqueta": "MIAMI BEACH",
+        "titulo": "Ocean Drive queda sin autos hasta el 18 de enero",
+        "corto": "Ocean Drive, sin autos hasta el 18 de enero",
+        "bajada": "Miami Beach cerró al tráfico el tramo entre la calle 5 y 14th Place. Más de 30 cafés sacan sus mesas a la calle.",
+        "toca": [
+          "El tramo cerrado: Ocean Drive, de la calle 5 a 14th Place.",
+          "El cierre termina el lunes 18 de enero a las 10 p.m.",
+          "Música en vivo y programación de fiestas en las cuadras 500, 1100, 1200 y 1300.",
+          "Si vas en auto, no se entra a Ocean Drive por ese tramo: toca estacionar en otra calle y llegar a pie."
+        ],
+        "cuerpo": [
+          "Ocean Drive es desde el 24 de diciembre un paseo para caminar. La ciudad de Miami Beach cerró al tráfico la avenida entre la calle 5 y 14th Place, y la mantendrá así casi un mes, de la Navidad al fin de semana largo de enero.",
+          "El anuncio municipal habla de más comedor al aire libre, música en vivo y actividades para familias. Con el programa «A Taste of Ocean Drive», más de 30 cafés extienden sus mesas sobre la calle, frente a los hoteles Art Deco y al parque Lummus.",
+          "El cierre empata con el Art Deco Weekend, que llega a su edición número 50 del 15 al 17 de enero. El festival lo organiza la Miami Design Preservation League desde 1977, y ocupa esas mismas cuadras con autos clásicos, recorridos de arquitectura y conciertos."
+        ]
+      },
+      "en": {
+        "etiqueta": "MIAMI BEACH",
+        "titulo": "Ocean Drive stays car-free through Jan. 18",
+        "corto": "Ocean Drive, car-free through Jan. 18",
+        "bajada": "Miami Beach closed the stretch between 5th Street and 14th Place to traffic. More than 30 cafés are moving tables onto the street.",
+        "toca": [
+          "The closed stretch: Ocean Drive, from 5th Street to 14th Place.",
+          "The closure ends Monday, Jan. 18, at 10 p.m.",
+          "Live music and holiday programming on the 500, 1100, 1200 and 1300 blocks.",
+          "If you drive, you can't enter Ocean Drive along that stretch: park on another street and walk over."
+        ],
+        "cuerpo": [
+          "Ocean Drive has been a walking promenade since Dec. 24. The city of Miami Beach closed the avenue to traffic between 5th Street and 14th Place and will keep it that way for almost a month, from Christmas to the long weekend in January.",
+          "The city's announcement promises more outdoor dining, live music and family activities. Under the “A Taste of Ocean Drive” program, more than 30 cafés are extending their tables onto the street, facing the Art Deco hotels and Lummus Park.",
+          "The closure runs into Art Deco Weekend, which reaches its 50th edition Jan. 15–17. The Miami Design Preservation League has organized the festival since 1977, and it fills those same blocks with classic cars, architecture tours and concerts."
+        ]
+      }
+    },
+    {
+      "id": "tren-miami-nueva-york-silver-meteor-diario-silver-star-2-marzo-2027",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-26",
+      "publicada": "2026-12-26T21:20:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "vence": "2027-03-02",
+      "foto": "mm-tren-miami-nueva-york-mapa-es.jpg",
+      "foto_en": "mm-tren-miami-nueva-york-mapa-en.jpg",
+      "foto_alt": "Mapa de la costa este con las dos rutas de tren entre Miami y Nueva York",
+      "foto_pie": "Las rutas del Silver Meteor y del Silver Star entre Miami y Nueva York. Ilustración: Miami Magic.",
+      "foto_pie_en": "The Silver Meteor and Silver Star routes between Miami and New York. Illustration: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Amtrak · regreso del Silver Star y del Capitol Limited (21 de diciembre de 2026)",
+          "u": "https://media.amtrak.com/2026/12/amtrak-to-resume-full-new-york-florida-and-chicago-washington-services/"
+        },
+        {
+          "n": "Amtrak · estación de Miami",
+          "u": "https://www.greatamericanstations.com/stations/miami-fl-mia/"
+        }
+      ],
+      "es": {
+        "etiqueta": "TRANSPORTE",
+        "titulo": "Miami tiene un tren diario a Nueva York, y el 2 de marzo tendrá dos",
+        "corto": "Miami tendrá dos trenes diarios a Nueva York",
+        "bajada": "Sale a las 7:05 a.m. de una estación junto a Hialeah y llega a Manhattan al día siguiente. Amtrak restablece ahora el Silver Star, suspendido desde 2024.",
+        "toca": [
+          "La estación: 8303 NW 37th Avenue, Miami.",
+          "El Silver Meteor sale todos los días a las 7:05 a.m. y llega a Nueva York a la mañana siguiente, antes de las 11:00.",
+          "De regreso, sale de Nueva York a las 2:30 p.m. y llega a Miami a las 6:59 p.m. del día siguiente.",
+          "Para en Hollywood, Fort Lauderdale, Deerfield Beach, Delray Beach, West Palm Beach y Orlando, entre otras estaciones.",
+          "El Silver Star hace sus primeras salidas el martes 2 de marzo de 2027.",
+          "Quien tenga pasaje en el Floridian a partir del 1 de marzo puede cambiarlo o pedir el reembolso."
+        ],
+        "cuerpo": [
+          "Amtrak anunció el 21 de diciembre que el Silver Star vuelve a circular entre Nueva York y Miami a partir del 2 de marzo de 2027. Con él, la ciudad recupera su segundo tren diario hacia el noreste: el primero, el Silver Meteor, nunca dejó de salir.",
+          "Ese tren corre desde 1939 y tarda unas 28 horas en llegar a Manhattan. Parte de una estación que Amtrak abrió en 1978 al borde de Hialeah, lejos del Downtown, y quizá por eso pasa inadvertido para muchos en Miami.",
+          "El Silver Star estaba suspendido desde noviembre de 2024. La empresa lo fundió entonces con otro servicio para crear el Floridian, que une Chicago con Miami en dos noches y 2,065 millas, mientras duraban las obras de los túneles del East River, en Nueva York. Según [el comunicado de Amtrak](https://media.amtrak.com/2026/12/amtrak-to-resume-full-new-york-florida-and-chicago-washington-services/), esos trabajos ya están lo bastante avanzados para volver a los dos trenes.",
+          "El Silver Star recorre 1,510 millas en una sola noche, con coches cama Viewliner y coche comedor con cocina a bordo. Su ruta se desvía por Tampa y Lakeland, que recuperan así el viaje directo a Nueva York."
+        ]
+      },
+      "en": {
+        "etiqueta": "TRANSPORTATION",
+        "titulo": "Miami has one daily train to New York, and on March 2 it will have two",
+        "corto": "Miami to get two daily trains to New York",
+        "bajada": "It leaves at 7:05 a.m. from a station next to Hialeah and reaches Manhattan the following day. Amtrak is now restoring the Silver Star, suspended since 2024.",
+        "toca": [
+          "The station: 8303 NW 37th Avenue, Miami.",
+          "The Silver Meteor leaves every day at 7:05 a.m. and arrives in New York the next morning, before 11:00.",
+          "Coming back, it leaves New York at 2:30 p.m. and arrives in Miami at 6:59 p.m. the next day.",
+          "It stops in Hollywood, Fort Lauderdale, Deerfield Beach, Delray Beach, West Palm Beach and Orlando, among other stations.",
+          "The Silver Star makes its first departures on Tuesday, March 2, 2027.",
+          "Anyone holding a Floridian ticket for March 1 or later can rebook or ask for a refund."
+        ],
+        "cuerpo": [
+          "Amtrak announced on Dec. 21 that the Silver Star will run again between New York and Miami starting March 2, 2027. With it, the city gets back its second daily train to the Northeast: the first, the Silver Meteor, never stopped running.",
+          "That train has run since 1939 and takes about 28 hours to reach Manhattan. It leaves from a station Amtrak opened in 1978 on the edge of Hialeah, far from Downtown, which may be why many people in Miami overlook it.",
+          "The Silver Star had been suspended since November 2024. The company merged it with another service to create the Floridian, which links Chicago and Miami in two nights and 2,065 miles, while work continued on the East River tunnels in New York. According to [Amtrak's release](https://media.amtrak.com/2026/12/amtrak-to-resume-full-new-york-florida-and-chicago-washington-services/), that work is now far enough along to return to two trains.",
+          "The Silver Star covers 1,510 miles in a single night, with Viewliner sleeping cars and a dining car with meals prepared on board. Its route swings through Tampa and Lakeland, which regain a direct ride to New York."
+        ]
+      }
+    },
+    {
+      "id": "mount-sinai-hospital-15-pisos-calle-ocho-silver-court-pequena-habana",
+      "scope": "miami",
+      "tema": "ciudad",
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-26",
+      "publicada": "2026-12-26T21:20:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "vence": "2027-02-15",
+      "foto": "mm-calle-ocho-arboles.jpg",
+      "foto_alt": "La Calle Ocho bajo los árboles, con autos estacionados y comercios a los lados",
+      "foto_pie": "La Calle Ocho, en La Pequeña Habana. Foto: Miami Magic",
+      "foto_pie_en": "Calle Ocho, in Little Havana. Photo: Miami Magic",
+      "foto_mm": true,
+      "fuentes": [
+        {
+          "n": "Miami Herald · los planos que Mount Sinai presentó a la ciudad de Miami",
+          "u": "https://www.yahoo.com/news/us/articles/mount-sinai-plans-build-hospital-105703529.html"
+        },
+        {
+          "n": "Becker's Hospital Review · declaración de Mount Sinai",
+          "u": "https://www.beckershospitalreview.com/capital/floridas-mount-sinai-medical-center-eyes-mobile-home-park-site-for-miami-hospital/"
+        }
+      ],
+      "es": {
+        "etiqueta": "LA PEQUEÑA HABANA",
+        "titulo": "Mount Sinai proyecta un hospital de 15 pisos en la Calle Ocho",
+        "corto": "Mount Sinai proyecta un hospital en la Calle Ocho",
+        "bajada": "Iría en el terreno de Silver Court, el parque de casas móviles donde aún viven unas 30 familias. La compra no se ha cerrado y el plan no tiene fechas.",
+        "toca": [
+          "El terreno: Silver Court, 3170 SW 8th Street, de unos 9.5 acres.",
+          "Primera fase: un centro de emergencias y un edificio de consultorios en la esquina de la calle 8 y 31st Court del suroeste.",
+          "Segunda fase: una torre de 15 pisos y dos garajes, de cuatro y seis pisos.",
+          "Falta la revisión de zonificación de la ciudad y el voto de la comisión de Miami."
+        ],
+        "cuerpo": [
+          "Mount Sinai Medical Center pidió a la ciudad de Miami una designación de plan de área especial para levantar un hospital sobre Silver Court, el parque de casas móviles del 3170 de la calle 8 del suroeste. Los planos, [revelados por el Miami Herald](https://www.yahoo.com/news/us/articles/mount-sinai-plans-build-hospital-105703529.html), dibujan una torre de vidrio de 15 pisos y no incluyen calendario de obras.",
+          "El proyecto iría por etapas. Primero, un centro de emergencias y un edificio de consultorios; después, la torre, con sala de emergencias, rehabilitación, centro de la mujer, seis pisos de hospitalización y cirugía, clínica ambulatoria y cuidados intensivos. En el borde sur aparece un edificio rotulado como futura residencia para mayores, sin que conste si llegará a construirse.",
+          "Nada de eso es firme todavía. Mount Sinai tiene un contrato de compra con el dueño del parque, pero [ha dicho](https://www.beckershospitalreview.com/capital/floridas-mount-sinai-medical-center-eyes-mobile-home-park-site-for-miami-hospital/) que solo cerrará cuando reciba el terreno vacío y que la planificación está en su etapa más temprana. En Silver Court quedan unas 30 familias de las más de 200 que vivían allí en marzo, cuando se anunció el cierre; varios residentes demandaron al propietario, que niega haber violado la ley estatal sobre el cierre de estos parques.",
+          "El comisionado Ralph Rosado, en cuyo distrito está el terreno, condiciona su apoyo a que el proyecto incluya un número importante de viviendas asequibles. La solicitud presentada no menciona ninguna, según el diario."
+        ]
+      },
+      "en": {
+        "etiqueta": "LITTLE HAVANA",
+        "titulo": "Mount Sinai plans a 15-story hospital on Calle Ocho",
+        "corto": "Mount Sinai plans a hospital on Calle Ocho",
+        "bajada": "It would rise on the Silver Court site, the mobile home park where about 30 families still live. The sale hasn't closed and the plan has no dates.",
+        "toca": [
+          "The site: Silver Court, 3170 SW 8th Street, about 9.5 acres.",
+          "Phase one: an emergency center and a medical office building at the corner of SW Eighth Street and 31st Court.",
+          "Phase two: a 15-story tower and two parking garages, four and six stories tall.",
+          "Still ahead: the city's zoning review and a vote by the Miami commission."
+        ],
+        "cuerpo": [
+          "Mount Sinai Medical Center has asked the city of Miami for a special area plan designation to build a hospital on Silver Court, the mobile home park at 3170 SW Eighth Street. The plans, [first reported by the Miami Herald](https://www.yahoo.com/news/us/articles/mount-sinai-plans-build-hospital-105703529.html), show a 15-story glass tower and include no construction timeline.",
+          "The project would come in stages. First, an emergency center and a medical office building; then the tower, with an emergency room, rehabilitation, a women's center, six floors of medical and surgical units, an outpatient clinic and intensive care. On the southern edge sits a building labeled as future senior living, with no indication of whether it will be built.",
+          "None of it is final yet. Mount Sinai has a purchase contract with the park's owner, but [has said](https://www.beckershospitalreview.com/capital/floridas-mount-sinai-medical-center-eyes-mobile-home-park-site-for-miami-hospital/) it will close only once the land is delivered vacant and that planning is at its earliest stage. About 30 families remain at Silver Court out of more than 200 who lived there in March, when the closure was announced; several residents sued the owner, who denies violating the state law on closing such parks.",
+          "Commissioner Ralph Rosado, whose district includes the site, has made his support conditional on a significant number of affordable housing units. The application as filed mentions none, the newspaper reported."
         ]
       }
     },
@@ -20882,6 +21073,15 @@
       },
       "miccosukee-festival-arte-indigena-26-27-diciembre-everglades": {
         "ultima": 1.5
+      },
+      "ocean-drive-sin-autos-hasta-18-enero-2027-calle-5-14-place": {
+        "ultima": 1.2
+      },
+      "tren-miami-nueva-york-silver-meteor-diario-silver-star-2-marzo-2027": {
+        "ultima": 3.2
+      },
+      "mount-sinai-hospital-15-pisos-calle-ocho-silver-court-pequena-habana": {
+        "ultima": 4.5
       }
     }
   }
