@@ -1,9 +1,9 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo.",
-  "updated": "2026-12-28T08:20:00-05:00",
+  "updated": "2026-12-28T09:36:00-05:00",
   "ultima_hora": {
     "activa": true,
-    "nota": "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre",
+    "nota": "regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre",
     "es": "El régimen cubano rompe relaciones diplomáticas con Estados Unidos, anunció su canciller, Bruno Rodríguez, de uniforme militar desde el Hotel Nacional de La Habana · Fijará un plazo para la salida del personal diplomático estadounidense · Suspende los vuelos de repatriación de migrantes cubanos · Niega cualquier contacto con Washington «antes, durante y después» del ataque · Estados Unidos atacó en la madrugada instalaciones militares en el puerto de La Habana · La FAA prohíbe a los aviones de EE.UU. volar sobre Cuba hasta las 2:00 p.m. · Trump tiene prevista una conferencia de prensa a las 9:30 a.m.",
     "en": "The Cuban regime breaks diplomatic relations with the United States, its foreign minister, Bruno Rodríguez, announced in military uniform from Havana's Hotel Nacional · It will set a deadline for U.S. diplomatic staff to leave · It suspends repatriation flights for Cuban migrants · It denies any contact with Washington \"before, during and after\" the strike · The U.S. struck military facilities at the Port of Havana before dawn · FAA bars U.S. aircraft from Cuban airspace until 2:00 p.m. · Trump expected to hold a news conference at 9:30 a.m.",
     "desde": "2026-12-28T09:24:00-05:00",
@@ -73,8 +73,78 @@
       "muelle": false,
       "destacada": false,
       "fecha": "2026-12-28",
+      "publicada": "2026-12-28T09:36:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre",
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "mm-cuba-libertad-calle.jpg",
+      "foto_mm": false,
+      "foto_alt": "La palabra LIBERTAD pintada en una calle de adoquines frente a un edificio colonial con una bandera cubana en su arco",
+      "foto_pie": "«Libertad», escrito en una calle de Cuba frente a un edificio colonial. Foto: Miami Magic.",
+      "foto_pie_en": "\"Libertad\" (freedom), written on a street in Cuba in front of a colonial building. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Semana · El anuncio de la ruptura",
+          "u": "https://www.semana.com/politica/articulo/ministro-de-relaciones-exteriores-de-cuba-anuncia-la-ruptura-de-relaciones-diplomaticas-con-estados-unidos/202638/"
+        },
+        {
+          "n": "El Heraldo · El plazo para el personal estadounidense",
+          "u": "https://www.elheraldo.co/mundo/2026/12/28/cuba-rompe-relaciones-con-ee-uu-y-ordena-la-salida-del-personal-estadounidense-del-territorio/"
+        },
+        {
+          "n": "Cubanos por el Mundo · El hilo de Díaz-Canel en X",
+          "u": "https://cubanosporelmundo.com/diaz-canel-ataque-orden-de-combate-11j/"
+        },
+        {
+          "n": "EFE vía El Nacional · El exilio en Miami",
+          "u": "https://elnacional.com.do/mundo/grito-cuba-libre-exilio-cubano-celebra-miami-ataque-trump-isla_589809.html"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "El régimen cubano rompe relaciones diplomáticas con Estados Unidos",
+        "corto": "El régimen cubano rompe relaciones con Estados Unidos",
+        "bajada": "Lo anunció el canciller Bruno Rodríguez, de uniforme militar, desde el Hotel Nacional de La Habana. Fijará un plazo para que salga el personal diplomático estadounidense y suspende los vuelos de devolución de migrantes.",
+        "toca": [
+          "Vuelos de devolución de migrantes: quedan suspendidos, anunció el canciller. Son los vuelos con que Estados Unidos devuelve a la isla a cubanos deportados.",
+          "Embajada de Estados Unidos en La Habana: su personal diplomático tendrá un plazo para salir de Cuba. La fecha no se anunció.",
+          "Lo que no dijo: qué pasará con los trámites consulares, ni cómo está el herido que el régimen reportó en la madrugada."
+        ],
+        "cuerpo": [
+          "El régimen cubano rompió el lunes 28 de diciembre las relaciones diplomáticas con Estados Unidos, unas siete horas después del ataque al puerto de La Habana. [Lo anunció su canciller, Bruno Rodríguez](https://www.semana.com/politica/articulo/ministro-de-relaciones-exteriores-de-cuba-anuncia-la-ruptura-de-relaciones-diplomaticas-con-estados-unidos/202638/), que compareció vestido de uniforme militar en el Hotel Nacional, ante la prensa acreditada por el propio régimen.",
+          "Rodríguez informó que se fijará «un plazo perentorio» para que el personal diplomático estadounidense [salga de Cuba](https://www.elheraldo.co/mundo/2026/12/28/cuba-rompe-relaciones-con-ee-uu-y-ordena-la-salida-del-personal-estadounidense-del-territorio/) y que quedan suspendidos los vuelos de devolución de migrantes cubanos previstos en los acuerdos migratorios. Negó que haya habido conversaciones con Washington «antes, durante o después» del ataque y sostuvo que una medida diplomática no puede considerarse una escalada.",
+          "Sobre lo atacado, no negó que hubiera material militar: dijo que en esas instalaciones no había ninguno «de carácter ofensivo dirigido a atacar el territorio de los Estados Unidos». Del herido, respondió que no tenía datos. Convocó a una marcha en La Habana a las 3:00 p.m. y reclamó reuniones urgentes de la Asamblea General y del Consejo de Seguridad de la ONU.",
+          "Miguel Díaz-Canel no compareció. Solo se ha pronunciado por escrito, en [un hilo en X](https://cubanosporelmundo.com/diaz-canel-ataque-orden-de-combate-11j/) publicado cuatro horas después del ataque. El canciller aseguró que él y Raúl Castro «están aquí en Cuba».",
+          "Rodríguez llamó también a los cubanos que viven fuera de la isla a «movilizarse en defensa de la patria». En Miami, el exilio lleva desde la madrugada en la calle, pero celebrando: gritos de «¡Cuba libre!», bocinas y banderas frente al Versailles, en La Pequeña Habana, [reportó la agencia EFE](https://elnacional.com.do/mundo/grito-cuba-libre-exilio-cubano-celebra-miami-ataque-trump-isla_589809.html). Lo que se sabe del ataque está [en esta nota](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre)."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "The Cuban regime breaks diplomatic relations with the United States",
+        "corto": "Cuban regime breaks relations with the U.S.",
+        "bajada": "Foreign Minister Bruno Rodríguez announced it in military uniform from Havana's Hotel Nacional. The regime will set a deadline for U.S. diplomatic staff to leave and is suspending migrant return flights.",
+        "toca": [
+          "Migrant return flights: suspended, the foreign minister announced. These are the flights the United States uses to send deported Cubans back to the island.",
+          "U.S. Embassy in Havana: its diplomatic staff will be given a deadline to leave Cuba. No date was announced.",
+          "What he did not say: what happens to consular services, or the condition of the person the regime reported injured before dawn."
+        ],
+        "cuerpo": [
+          "The Cuban regime broke diplomatic relations with the United States on Monday, Dec. 28, about seven hours after the strike on the Port of Havana. [Its foreign minister, Bruno Rodríguez, announced it](https://www.semana.com/politica/articulo/ministro-de-relaciones-exteriores-de-cuba-anuncia-la-ruptura-de-relaciones-diplomaticas-con-estados-unidos/202638/), appearing in military uniform at the Hotel Nacional before the press accredited by the regime itself.",
+          "Rodríguez said \"a firm deadline\" will be set for U.S. diplomatic staff to [leave Cuba](https://www.elheraldo.co/mundo/2026/12/28/cuba-rompe-relaciones-con-ee-uu-y-ordena-la-salida-del-personal-estadounidense-del-territorio/) and that the return flights for Cuban migrants under the migration accords are suspended. He denied there were any talks with Washington \"before, during or after\" the strike and argued that a diplomatic measure cannot be considered an escalation.",
+          "On what was hit, he did not deny there was military material: he said those facilities held none \"of an offensive nature aimed at attacking the territory of the United States.\" Asked about the injured person, he said he had no details. He called a march in Havana for 3:00 p.m. and demanded urgent meetings of the U.N. General Assembly and Security Council.",
+          "Miguel Díaz-Canel did not appear. He has spoken only in writing, in [a thread on X](https://cubanosporelmundo.com/diaz-canel-ataque-orden-de-combate-11j/) posted four hours after the strike. The foreign minister said he and Raúl Castro \"are here in Cuba.\"",
+          "Rodríguez also called on Cubans living abroad to \"mobilize in defense of the homeland.\" In Miami, exiles have been in the streets since before dawn, but celebrating: chants of \"¡Cuba libre!\", car horns and flags outside Versailles, in Little Havana, [the EFE news agency reported](https://elnacional.com.do/mundo/grito-cuba-libre-exilio-cubano-celebra-miami-ataque-trump-isla_589809.html). What is known about the strike is [in this story](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre)."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-28",
       "publicada": "2026-12-28T06:58:00-05:00",
-      "actualizada": "2026-12-28T07:59:00-05:00",
+      "actualizada": "2026-12-28T09:36:00-05:00",
       "autor": "Yolaxys Alvarez",
       "id": "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre",
       "scope": "miami",
@@ -133,11 +203,12 @@
         "corto": "Estados Unidos ataca el puerto de La Habana",
         "bajada": "Trump anunció en la madrugada del 28 de diciembre un «ataque de precisión» contra el programa de drones y misiles del régimen. La Habana reporta un herido y Miami salió a la calle.",
         "toca": [
-          "Comparecencias del lunes 28: el canciller cubano, Bruno Rodríguez, convocó a la prensa extranjera en el Hotel Nacional de La Habana a las 8:00 a.m., hora de Miami (9:00 a.m. en Cuba). Trump tiene prevista una conferencia de prensa a las 9:30 a.m. desde Mar-a-Lago.",
+          "Lo último: el régimen cubano rompió relaciones diplomáticas con Estados Unidos, anunció su canciller. Trump tiene prevista una conferencia de prensa a las 9:30 a.m. desde Mar-a-Lago.",
           "Vuelos: American Airlines canceló sus 24 vuelos del lunes 28 hacia y desde Cuba tras el cierre del espacio aéreo de la isla. Antes de salir al aeropuerto, confirma con tu aerolínea.",
           "Lo que falta por confirmar: no hay verificación independiente de los daños. Lo que se sabe viene de Washington y de La Habana."
         ],
         "cuerpo": [
+          "Actualización: el régimen cubano [rompió relaciones diplomáticas con Estados Unidos](/noticias/regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre) horas después del ataque.",
           "Estados Unidos atacó en la madrugada del lunes 28 de diciembre una instalación militar y un astillero naval en el puerto de La Habana. Lo anunció el presidente Donald Trump en su red Truth Social: dijo que ordenó un «ataque de precisión» para eliminar el programa de drones y misiles ofensivos de Cuba, que la operación fue un éxito y que, si la isla responde, enfrentará un golpe mucho más fuerte, [según su mensaje](https://truthsocial.com/@realDonaldTrump/117862674195337436).",
           "La operación empezó hacia las 2 a.m. Aviones F-35 dispararon desde fuera del espacio aéreo cubano contra 4 naves de almacenamiento donde, según Washington, se guardaban drones de ataque aéreos y anfibios, [informó CBS News Miami](https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/). Dos funcionarios estadounidenses la describieron a esa cadena como una acción limitada, sin más ataques previstos. Trump la siguió desde Mar-a-Lago con el secretario de Estado, Marco Rubio, y el secretario de Guerra, Pete Hegseth, quien escribió que su país no tolerará esas armas al alcance de sus costas.",
           "El régimen confirmó el ataque. Su cancillería lo llamó «un acto de agresión injustificado» y una violación de la Carta de las Naciones Unidas, [según su declaración](https://www.infodefensa.com/texto-diario/mostrar/6146821/cuba-tacha-agresion-injustificada-ataque-estados-unidos-contra-puerto-habana), y reportó un herido y un incendio limitado, [de acuerdo con el parte oficial](https://www.laestrella.com.pa/mundo/america/diaz-canel-advierte-que-cuba-respondera-con-fuerza-a-cualquier-nueva-agresion-de-estados-unidos-PJ28210870). Miguel Díaz-Canel sostuvo que Cuba no dará pretextos para una escalada militar, pero que responderá con firmeza a cualquier agresión, [reportó la agencia EFE](https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html).",
@@ -151,11 +222,12 @@
         "corto": "The United States strikes the Port of Havana",
         "bajada": "Trump announced a \"precision strike\" before dawn on Dec. 28 against the regime's drone and missile program. Havana reports one person injured, and Miami took to the streets.",
         "toca": [
-          "Monday the 28th briefings: Cuban Foreign Minister Bruno Rodríguez called the foreign press to the Hotel Nacional in Havana at 8:00 a.m. Miami time (9:00 a.m. in Cuba). Trump is expected to hold a news conference at 9:30 a.m. from Mar-a-Lago.",
+          "Latest: the Cuban regime broke diplomatic relations with the United States, its foreign minister announced. Trump is expected to hold a news conference at 9:30 a.m. from Mar-a-Lago.",
           "Flights: American Airlines canceled its 24 flights to and from Cuba on Monday the 28th after the island's airspace was closed. Check with your airline before heading to the airport.",
           "Still unconfirmed: there is no independent verification of the damage. What is known comes from Washington and from Havana."
         ],
         "cuerpo": [
+          "Update: the Cuban regime [broke diplomatic relations with the United States](/news/regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre) hours after the strike.",
           "The United States struck a military facility and a naval shipyard in the Port of Havana before dawn on Monday, Dec. 28. President Donald Trump announced it on his Truth Social network: he said he ordered a \"precision strike\" to eliminate Cuba's offensive drone and missile program, that the operation was a success and that, if the island responds, it will face a much more powerful blow, [according to his post](https://truthsocial.com/@realDonaldTrump/117862674195337436).",
           "The operation began around 2 a.m. F-35 jets fired from outside Cuban airspace at 4 warehouse units where, according to Washington, aerial and amphibious attack drones were stored, [CBS News Miami reported](https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/). Two U.S. officials described it to that network as a limited action, with no further strikes planned. Trump followed it from Mar-a-Lago with Secretary of State Marco Rubio and Secretary of War Pete Hegseth, who wrote that his country will not tolerate such weapons within reach of its shores.",
           "The regime confirmed the strike. Its foreign ministry called it \"an unjustified act of aggression\" and a violation of the United Nations Charter, [according to its statement](https://www.infodefensa.com/texto-diario/mostrar/6146821/cuba-tacha-agresion-injustificada-ataque-estados-unidos-contra-puerto-habana), and reported one person injured and a limited fire, [per the official account](https://www.laestrella.com.pa/mundo/america/diaz-canel-advierte-que-cuba-respondera-con-fuerza-a-cualquier-nueva-agresion-de-estados-unidos-PJ28210870). Miguel Díaz-Canel said Cuba will give no pretexts for a military escalation but will respond firmly to any aggression, [the EFE news agency reported](https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html).",
@@ -21487,8 +21559,11 @@
     "desde": "2026-12-25T22:30:00-05:00",
     "hasta": "2027-01-02T05:00:00-05:00",
     "orden": {
-      "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre": {
+      "regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre": {
         "destacada": true
+      },
+      "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre": {
+        "ultima": 0.3
       },
       "fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west": {
         "ultima": 0.4
