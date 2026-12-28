@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo.",
-  "updated": "2026-12-28T07:52:00-05:00",
+  "updated": "2026-12-28T07:59:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -74,6 +74,7 @@
       "destacada": false,
       "fecha": "2026-12-28",
       "publicada": "2026-12-28T06:58:00-05:00",
+      "actualizada": "2026-12-28T07:59:00-05:00",
       "autor": "Yolaxys Alvarez",
       "id": "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre",
       "scope": "miami",
@@ -96,6 +97,10 @@
         {
           "n": "Donald Trump en Truth Social · El anuncio del ataque (28 de diciembre)",
           "u": "https://truthsocial.com/@realDonaldTrump/117862674195337436"
+        },
+        {
+          "n": "Noticias Telemundo · La convocatoria del canciller cubano y la conferencia de Trump",
+          "u": "https://www.telemundo.com/noticias/noticias-telemundo/internacional/live-blog/cuba-ataque-eeuu-lo-ultimo-rcna616714"
         },
         {
           "n": "CBS News Miami · La operación y la reacción en el sur de Florida",
@@ -128,6 +133,7 @@
         "corto": "Estados Unidos ataca el puerto de La Habana",
         "bajada": "Trump anunció en la madrugada del 28 de diciembre un «ataque de precisión» contra el programa de drones y misiles del régimen. La Habana reporta un herido y Miami salió a la calle.",
         "toca": [
+          "Comparecencias del lunes 28: el canciller cubano, Bruno Rodríguez, convocó a la prensa extranjera en el Hotel Nacional de La Habana a las 8:00 a.m., hora de Miami (9:00 a.m. en Cuba). Trump tiene prevista una conferencia de prensa a las 9:30 a.m. desde Mar-a-Lago.",
           "Vuelos: American Airlines canceló sus 24 vuelos del lunes 28 hacia y desde Cuba tras el cierre del espacio aéreo de la isla. Antes de salir al aeropuerto, confirma con tu aerolínea.",
           "Lo que falta por confirmar: no hay verificación independiente de los daños. Lo que se sabe viene de Washington y de La Habana."
         ],
@@ -145,6 +151,7 @@
         "corto": "The United States strikes the Port of Havana",
         "bajada": "Trump announced a \"precision strike\" before dawn on Dec. 28 against the regime's drone and missile program. Havana reports one person injured, and Miami took to the streets.",
         "toca": [
+          "Monday the 28th briefings: Cuban Foreign Minister Bruno Rodríguez called the foreign press to the Hotel Nacional in Havana at 8:00 a.m. Miami time (9:00 a.m. in Cuba). Trump is expected to hold a news conference at 9:30 a.m. from Mar-a-Lago.",
           "Flights: American Airlines canceled its 24 flights to and from Cuba on Monday the 28th after the island's airspace was closed. Check with your airline before heading to the airport.",
           "Still unconfirmed: there is no independent verification of the damage. What is known comes from Washington and from Havana."
         ],
