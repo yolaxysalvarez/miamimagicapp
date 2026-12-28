@@ -73,6 +73,60 @@
       "muelle": false,
       "destacada": false,
       "fecha": "2026-12-28",
+      "publicada": "2026-12-28T13:58:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "ermita-caridad-rosario-por-cuba-28-diciembre",
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "mm-ermita-virgen-altar.jpg",
+      "foto_mm": false,
+      "foto_alt": "La imagen de la Virgen de la Caridad en el altar de la Ermita de la Caridad, en Miami",
+      "foto_pie": "La imagen de la Virgen de la Caridad en el altar de la Ermita, en Miami. Foto: Miami Magic.",
+      "foto_pie_en": "The image of Our Lady of Charity on the altar of the Ermita shrine in Miami. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Santuario Nacional de Nuestra Señora de la Caridad",
+          "u": "https://ermita.org/"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "La Ermita de la Caridad convoca a un rosario por Cuba a las 7:00 p.m.",
+        "corto": "La Ermita convoca a un rosario por Cuba a las 7:00 p.m.",
+        "bajada": "El santuario de la patrona de Cuba, frente a la bahía de Biscayne, está abierto para quien quiera ir a rezar tras el ataque de Estados Unidos en La Habana.",
+        "toca": [
+          "Rosario por Cuba: el 28 de diciembre a las 7:00 p.m., en la Ermita de la Caridad.",
+          "Dónde: 3609 South Miami Avenue, en Coconut Grove, Miami.",
+          "Antes y después: el santuario está abierto durante el día para rezar."
+        ],
+        "cuerpo": [
+          "La Ermita de la Caridad rezará un rosario por Cuba el 28 de diciembre a las 7:00 p.m. Lo anunció un sacerdote del santuario desde su malecón, horas después de que Estados Unidos [atacó instalaciones militares](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) en el puerto de La Habana.",
+          "El santuario permanece abierto para quien quiera acercarse a rezar. Desde la mañana han llegado cubanos a pedir por la isla y por una Cuba libre.",
+          "La Ermita es el Santuario Nacional de Nuestra Señora de la Caridad, la patrona de Cuba. Lo levantó el exilio cubano a orillas de la bahía de Biscayne, y su edificio mira hacia la isla."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "The Ermita de la Caridad shrine calls a rosary for Cuba at 7:00 p.m.",
+        "corto": "The Ermita calls a rosary for Cuba at 7:00 p.m.",
+        "bajada": "The shrine of Cuba's patron saint, on Biscayne Bay, is open to anyone who wants to pray after the U.S. strike in Havana.",
+        "toca": [
+          "Rosary for Cuba: December 28 at 7:00 p.m., at the Ermita de la Caridad.",
+          "Where: 3609 South Miami Avenue, in Coconut Grove, Miami.",
+          "Before and after: the shrine is open during the day for prayer."
+        ],
+        "cuerpo": [
+          "The Ermita de la Caridad will pray a rosary for Cuba on December 28 at 7:00 p.m. A priest of the shrine announced it from its seawall, hours after the United States [struck military facilities](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) at the Port of Havana.",
+          "The shrine remains open to anyone who wants to come and pray. Cubans have been arriving since the morning to pray for the island and for a free Cuba.",
+          "The Ermita is the National Shrine of Our Lady of Charity, the patron saint of Cuba. Cuban exiles built it on the shore of Biscayne Bay, and the building faces the island."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-28",
       "publicada": "2026-12-28T12:16:00-05:00",
       "autor": "Yolaxys Alvarez",
       "id": "alguaciles-monroe-miami-dade-sin-amenaza-cayos-miami-ataque-cuba-28-diciembre",
@@ -21712,7 +21766,7 @@
     "hasta": "2027-01-02T05:00:00-05:00",
     "orden": {
       "trump-preparado-llegar-hasta-el-final-regimen-cubano-mar-a-lago-28-diciembre": {"destacada": true}, "regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre": {"ultima": 0.2},
-      "alguaciles-monroe-miami-dade-sin-amenaza-cayos-miami-ataque-cuba-28-diciembre": {"ultima": 0.1}, "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre": {
+      "ermita-caridad-rosario-por-cuba-28-diciembre": {"ultima": 0.05}, "alguaciles-monroe-miami-dade-sin-amenaza-cayos-miami-ataque-cuba-28-diciembre": {"ultima": 0.1}, "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre": {
         "ultima": 0.3
       },
       "fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west": {
