@@ -1,6 +1,6 @@
 {
  "_como_usar": "Este archivo cambia los lugares de la guía sin pasar por Apple. Funciona por id: si el id YA EXISTE, corrige solo los campos que pongas y el resto se queda igual; si el id es NUEVO y lleva \"name\", AÑADE el lugar a su sección; \"active\": false lo quita de la guía sin borrarlo de aquí. Sube el archivo a GitHub y lo ven iPhone, Android y web la próxima vez que se abra la app. Cambia 'updated' cada vez.",
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "_campos": "Los más usados: photo_url (el video de YouTube de la ficha), hrs y hrs_es (horario), addr (dirección), price ($ a $$$$), link (sitio web), desc y desc_es (la descripción), pnote y pnote_es (el aviso en amarillo). Solo para lugares nuevos: zone (little-havana, brickell, south-beach…), photo (fotos/….jpg para la tarjeta) y top (true = sale primero). Foto que no es del lugar: ilus (true = la tarjeta lleva el rótulo \"Foto ilustrativa\"; se usa cuando la foto es de un plato parecido, no del restaurante) y photo_src (de dónde salió, solo para nosotros). area_photo (\"Downtown\") pone el rótulo \"Foto de la zona\".",
  "_secciones": "restaurantes, hoteles, noche, playas, museos, lugares, teatros, parques, compras, cafes, ninos, galerias, excursiones, conciertos, estadios, botes, lujo, cruceros, cines, aeropuertos",
  "_app": {
@@ -49,6 +49,15 @@
   },
   "r17": {
    "photo_url": "https://youtu.be/KwmdPgm_azI"
+  },
+  "r95": {
+   "photo": "fotos/mm-marabu-salon.jpg",
+   "photos": [
+    "fotos/mm-marabu-salon.jpg",
+    "fotos/mm-marabu-cocteles.jpg",
+    "fotos/mm-marabu-costillas.jpg",
+    "fotos/mm-marabu-arroz-frito.jpg"
+   ]
   },
   "r101": {
    "photo_url": "https://youtu.be/CnK5f6k62Fk",
