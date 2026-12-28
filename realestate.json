@@ -1,8 +1,8 @@
 {
   "_como_usar": "Se actualiza cada lunes. realestate.html lee este archivo. Cada noticia lleva su fuente (url). Las cifras del mercado llevan el mes y la fuente, y el mes empieza con el condado (\"Miami-Dade · \") y termina en \"· último dato publicado\" / \"· latest data published\". No escribas opiniones sobre temas políticos: solo qué es, qué cambia y qué dice cada lado. Desde el 22 dic 2026 la página muestra las notas de Casa & Coast tomadas de noticias.json (tema casa): las de 'noticias' aquí solo salen de respaldo si News no carga, así que no hace falta escribirlas. La hipoteca semanal de Freddie Mac va como cuarta cifra en 'cifras', con su fuente y fecha en 'n'. 'cayos' es el bloque de Los Cayos (condado de Monroe): los datos salen de la página de Redfin del condado, que suma todos los tipos de vivienda y da el precio como mediana de tres meses; se actualiza a mano con una captura verificada, y si no hay dato nuevo se deja el mes que tenga.",
-  "updated": "2026-12-21",
-  "semana": "2026-12-21",
-  "semana_fin": "2026-12-27",
+  "updated": "2026-12-28",
+  "semana": "2026-12-28",
+  "semana_fin": "2027-01-03",
   "cover": "https://www.miamimagicapp.com/fotos/mm-week-brickell.jpg",
   "cover_video": "https://www.miamimagicapp.com/videos/mm-drone-1496517307.mp4",
   "intro": "What is moving real estate in Miami and the Keys this week, in two minutes: the numbers, the news and what they mean for you.",
@@ -34,11 +34,11 @@
       "n_es": "5.5 meses en las casas"
     },
     {
-      "v": "7.15%",
+      "v": "7.21%",
       "l": "30-year fixed mortgage, U.S. average",
       "l_es": "hipoteca fija a 30 años, promedio en EE. UU.",
-      "n": "Freddie Mac · Dec 17",
-      "n_es": "Freddie Mac · 17 dic"
+      "n": "Freddie Mac · Dec 24",
+      "n_es": "Freddie Mac · 24 dic"
     }
   ],
   "noticias": [
@@ -54,13 +54,13 @@
       "url": "https://www.miamidadepa.gov/pa/file-online.asp"
     },
     {
-      "id": "re-hipoteca-dic17",
+      "id": "re-hipoteca-dic24",
       "tag": "Mortgage",
       "tag_es": "Hipoteca",
-      "title": "The 30-year mortgage eases to 7.15%",
-      "title_es": "La hipoteca a 30 años baja a 7.15%",
-      "desc": "That was the average as of Dec. 17, down from 7.23% the week before, according to Freddie Mac's weekly survey. A year ago it averaged 6.21%. The 15-year loan averaged 6.55%.",
-      "desc_es": "Ese fue el promedio al 17 de diciembre, frente al 7.23% de la semana anterior, según la encuesta semanal de Freddie Mac. Hace un año estaba en 6.21%. El préstamo a 15 años promedió 6.55%.",
+      "title": "The 30-year mortgage rises to 7.21%",
+      "title_es": "La hipoteca a 30 años sube a 7.21%",
+      "desc": "That was the average as of Dec. 24, up from 7.15% the week before, according to Freddie Mac's weekly survey. A year ago it averaged 6.18%. The 15-year loan averaged 6.59%.",
+      "desc_es": "Ese fue el promedio al 24 de diciembre, frente al 7.15% de la semana anterior, según la encuesta semanal de Freddie Mac. Hace un año estaba en 6.18%. El préstamo a 15 años promedió 6.59%.",
       "fuente": "Freddie Mac",
       "url": "https://www.freddiemac.com/pmms"
     },
