@@ -2160,6 +2160,8 @@ function VVgo(){
     var byD=function(x,y){return vvD(y).localeCompare(vvD(x))},opn=SECN.filter(isOp).sort(byD)[0];
     var me=PT?(PT.mesa||[]).filter(function(x){return x&&x.id&&x.name&&x.es&&x.activo!==false}):[],mpt=me.filter(function(x){return x.patrocinado}),mre=me.filter(function(x){return !x.patrocinado}),m0=mpt[0]||(mre.length?mre[doy()%mre.length]:null);
     var vds=PT?(PT.videos||[]):[],v0=vds.length?vds[(doy()*3)%vds.length]:null;
+    /* el video del bento no repite el restaurante de La Mesa */
+    if(v0&&m0){var vSame=function(v){return (m0.yid&&v.yid===m0.yid)||String(v[L]||v.es||'').toLowerCase()===String(m0.name||'').toLowerCase()};if(vSame(v0)){var vAlt=vds.filter(function(v){return v&&v.yid&&!vSame(v)});v0=vAlt.length?vAlt[(doy()*3)%vAlt.length]:null;}}
     var kyU={};[].slice.call(document.querySelectorAll('#duo .dc.ky .db a[href]'),0,1).concat([].slice.call(document.querySelectorAll('#duo .dc.ky .rw'),0,2)).forEach(function(x){kyU[x.getAttribute('href')]=1});[].forEach.call(document.querySelectorAll('#pzU a[href]'),function(x){kyU[x.getAttribute('href')]=1});/* la tarjeta de los Cayos del bento no repite la columna de los Cayos ni Lo último */
     var c1=VV.cu[1]||VV.cu[0],k1=VV.ky.slice(1).filter(function(n){return !kyU[href(n)]})[0]||VV.ky[1]||VV.ky[0],nFree=ev.filter(function(o){return o.f}).length;
     /* ── bento ── */
