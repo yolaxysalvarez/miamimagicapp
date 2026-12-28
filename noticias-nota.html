@@ -90,6 +90,10 @@ h1{font-family:var(--pf);font-weight:900;font-size:52px;line-height:1.06;letter-
 .gal figure:first-child .gi{aspect-ratio:16/9}
 .gal img{width:100%;height:100%;object-fit:cover}
 .gal figcaption{font-size:14px;color:var(--mut);margin-top:6px}
+/* documento completo (captura de un mensaje): se ve entero, sin recortar */
+.gal figure.doc{grid-column:1/-1;max-width:560px;width:100%;margin:0 auto}
+.gal figure.doc .gi{aspect-ratio:auto;background:#fff;border:1px solid #E6DCCB}
+.gal figure.doc img{height:auto;object-fit:contain;display:block}
 .src{margin:36px 0 26px;padding-top:18px;border-top:2px solid var(--ink)}
 .src h5,.op h5,.rel h5{font-family:var(--bb);font-weight:400;font-size:20px;letter-spacing:.16em;margin-bottom:12px}
 .src li{list-style:none;font-size:17px;margin-bottom:8px;padding-left:16px;position:relative}
@@ -306,7 +310,7 @@ function render(){
   cu.forEach(function(p,k){if(k===midK)h+=midH;h+=(p==='::btc'?btcT():p.slice(0,6)==='::img '?gfx(p.slice(6)):p.slice(0,8)==='::video '?vfig(p.slice(8)):p.slice(0,3)==='## '?'<h3 class="q">'+esc(p.slice(3))+'</h3>':p.slice(0,2)==='- '?((k&&String(cu[k-1]).slice(0,2)==='- '?'':'<ul class="lst">')+'<li>'+hn(p.slice(2))+'</li>'+(String(cu[k+1]||'').slice(0,2)==='- '?'':'</ul>')):'<p>'+hn(p)+'</p>');if(k===at-1&&to.length)h+='</div><div class="toca"><b>'+t('toca')+'</b><ul>'+to.map(function(x,j){return '<li><i>'+(j+1)+'</i><span>'+hn(x)+'</span></li>'}).join('')+'</ul></div><div class="body">'});
   h+='</div>';
   if(N.actualizada)h+='<p class="upd">'+(N.desarrollo?'<i></i>':'')+upd()+(N.desarrollo?(L==='en'?' — This story is developing and will be updated.':' — Esta noticia está en desarrollo y se seguirá actualizando.'):'')+'</p>';
-  if(N.galeria&&N.galeria.length){h+='<div class="gal">'+N.galeria.map(function(g){var src=/^https?:|^\//.test(g.f)?g.f:'/fotos/'+g.f;var cap=(g[L]||g.es||'');return '<figure><span class="gi"><img src="'+esc(src)+'" alt="'+esc(cap)+'" loading="lazy">'+(g.mm===false?'':'<span class="wm">MIAMI MAGIC</span>')+'</span>'+(cap?'<figcaption>'+esc(cap)+'</figcaption>':'')+'</figure>'}).join('')+'</div>'}
+  if(N.galeria&&N.galeria.length){h+='<div class="gal">'+N.galeria.map(function(g){var src=/^https?:|^\//.test(g.f)?g.f:'/fotos/'+g.f;var cap=(g[L]||g.es||'');return '<figure'+(g.doc?' class="doc"':'')+'><span class="gi"><img src="'+esc(src)+'" alt="'+esc(cap)+'" loading="lazy">'+(g.mm===false?'':'<span class="wm">MIAMI MAGIC</span>')+'</span>'+(cap?'<figcaption>'+esc(cap)+'</figcaption>':'')+'</figure>'}).join('')+'</div>'}
   if(N.fuentes&&N.fuentes.length)h+='<div class="src"><h5>'+t('fuentes')+'</h5><ul>'+N.fuentes.map(function(f){return '<li>'+(f.u?'<a href="'+esc(f.u)+'" target="_blank" rel="noopener">'+esc(f.n)+'</a>':esc(f.n))+'</li>'}).join('')+'</ul></div>';
   if(N.actualizada&&F('nota_act'))h+='<p class="upd">'+t('act')+' '+fd(N.actualizada)+' · '+esc(F('nota_act'))+'</p>';
   var u=encodeURIComponent(url()),tt=encodeURIComponent(ti);

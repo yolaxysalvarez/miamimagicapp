@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo.",
-  "updated": "2026-12-28T06:58:00-05:00",
+  "updated": "2026-12-28T07:52:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -83,6 +83,15 @@
       "foto_alt": "Un aparato gris de forma alargada sobre un remolque, dentro de una nave industrial con ventanales",
       "foto_pie": "Imagen difundida por Donald Trump en Truth Social junto al anuncio del ataque. Según su mensaje, muestra armas del régimen; no ha sido verificada de forma independiente.",
       "foto_pie_en": "Image released by Donald Trump on Truth Social with the announcement of the strike. According to his post, it shows the regime's weapons; it has not been independently verified.",
+      "galeria": [
+        {
+          "f": "cuba-trump-truth-social-mensaje-completo-28-dic-2026.jpg",
+          "mm": false,
+          "doc": true,
+          "es": "El mensaje completo de Donald Trump en Truth Social, publicado el 28 de diciembre de 2026 a las 2:08 a. m. Captura: Miami Magic News.",
+          "en": "Donald Trump's full statement on Truth Social, posted December 28, 2026, at 2:08 a.m. Screenshot: Miami Magic News."
+        }
+      ],
       "fuentes": [
         {
           "n": "Donald Trump en Truth Social · El anuncio del ataque (28 de diciembre)",
