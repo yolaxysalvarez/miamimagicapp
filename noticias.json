@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo.",
-  "updated": "2026-12-28T00:55:00-05:00",
+  "updated": "2026-12-28T01:14:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -68,6 +68,187 @@
   ],
   "videos": [],
   "notas": [
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-28",
+      "autor": "Yolaxys Alvarez",
+      "scope": "miami",
+      "tema": "casa",
+      "publicada": "2026-12-28T01:12:00-05:00",
+      "id": "comprar-casa-2027-hipoteca-prestamo-conforme-homestead-citizens",
+      "ambos": true,
+      "foto": "mm-casa-jardin-lirios.jpg",
+      "foto_mm": true,
+      "foto_alt": "Lirios rosados junto a los troncos de unas palmas, frente a una casa blanca",
+      "foto_pie": "El jardín de una casa en Miami. Foto: Miami Magic.",
+      "foto_pie_en": "The garden of a home in Miami. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Freddie Mac · Encuesta semanal de tasas hipotecarias",
+          "u": "https://www.freddiemac.com/pmms"
+        },
+        {
+          "n": "FHFA · Límite de préstamo conforme para 2027",
+          "u": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027"
+        },
+        {
+          "n": "Departamento de Ingresos de Florida · Boletín PTO 26-21, Enmienda 3",
+          "u": "https://floridarevenue.com/property/Documents/PTO_BUL_26-21.pdf"
+        },
+        {
+          "n": "MIAMI REALTORS · Ventas de noviembre de 2026",
+          "u": "https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html"
+        }
+      ],
+      "es": {
+        "etiqueta": "CASA & COAST",
+        "titulo": "Comprar casa en 2027: los 4 números que hay que saber",
+        "bajada": "La hipoteca volvió a subir, el préstamo conforme llega a $855,400 y el homestead triplica su exención para quien ya vivía en Florida.",
+        "toca": [
+          "Hipoteca: 7.21% de promedio a 30 años. Hace un año era 6.18%.",
+          "Préstamo conforme: hasta $855,400 en Miami-Dade y $1,035,000 en Los Cayos.",
+          "Homestead: hasta $150,000 de exención en los impuestos no escolares para quien era residente permanente de Florida el 31 de diciembre de 2026.",
+          "Citizens: toda póliza con viento que empiece o se renueve en 2027 necesita un seguro de inundación aparte."
+        ],
+        "cuerpo": [
+          "La tasa fija a 30 años cerró el año en alza: promedió 7.21% en la semana del 24 de diciembre, frente al 7.15% de la anterior, de acuerdo con [la encuesta semanal de Freddie Mac](https://www.freddiemac.com/pmms).",
+          "Llevado a una casa, el número pesa. Con el precio mediano de $700,000 que [reportó MIAMI REALTORS](https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html) para las unifamiliares de Miami-Dade en noviembre y un 20% de entrada, el préstamo sería de $560,000. A 7.21%, el pago de capital e intereses ronda los $3,805 al mes; con la tasa de hace un año serían unos $3,423. La cuenta no incluye impuestos ni seguro.",
+          "Ese préstamo cabe en el nuevo límite conforme, el tope de las hipotecas que pueden comprar Fannie Mae y Freddie Mac; por encima de ese monto el préstamo pasa a ser jumbo. La Agencia Federal de Financiamiento de la Vivienda [lo fijó en $855,400](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027) para 2027 en la mayor parte del país, $22,650 más que en 2026. Monroe es el único condado de Florida con un tope más alto, de $1,035,000, según la lista de la agencia.",
+          "Los impuestos también cambian. La Enmienda 3, aprobada por los votantes en noviembre, eleva la exención de homestead para los impuestos no escolares hasta $150,000 en 2027 y $250,000 en 2028, [informó el Departamento de Ingresos de Florida](https://floridarevenue.com/property/Documents/PTO_BUL_26-21.pdf). La fecha que decide es el 31 de diciembre de 2026: quien no era residente del estado ese día recibe hasta $50,000 y pasa a la exención mayor a partir del quinto año. En todos los casos [hay que pedirla](/noticias/homestead-como-pedirlo-miami-dade-monroe).",
+          "Queda el seguro. Citizens no vende cobertura de inundación, pero desde el 1 de enero de 2027 se la exige a todas sus pólizas con viento, valga lo que valga la casa: [así se cumple el requisito](/noticias/citizens-seguro-inundacion-2027)."
+        ]
+      },
+      "en": {
+        "etiqueta": "CASA & COAST",
+        "titulo": "Buying a home in 2027: the 4 numbers to know",
+        "bajada": "Mortgage rates rose again, the conforming loan limit reaches $855,400 and the homestead exemption triples for those who already lived in Florida.",
+        "toca": [
+          "Mortgage: a 7.21% average on the 30-year loan. A year ago it was 6.18%.",
+          "Conforming loan: up to $855,400 in Miami-Dade and $1,035,000 in the Keys.",
+          "Homestead: an exemption of up to $150,000 on non-school taxes for anyone who was a permanent Florida resident on Dec. 31, 2026.",
+          "Citizens: every policy with wind coverage that starts or renews in 2027 needs separate flood insurance."
+        ],
+        "cuerpo": [
+          "The 30-year fixed rate ended the year on the rise: it averaged 7.21% in the week of Dec. 24, up from 7.15% the week before, according to [Freddie Mac's weekly survey](https://www.freddiemac.com/pmms).",
+          "Applied to a house, the number carries weight. With the $700,000 median price that [MIAMI REALTORS reported](https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html) for Miami-Dade single-family homes in November and 20% down, the loan would be $560,000. At 7.21%, the principal-and-interest payment comes to about $3,805 a month; at last year's rate it would be about $3,423. The math leaves out taxes and insurance.",
+          "That loan fits under the new conforming limit, the cap on mortgages Fannie Mae and Freddie Mac can buy; above that amount a loan becomes a jumbo. The Federal Housing Finance Agency [set it at $855,400](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027) for 2027 in most of the country, $22,650 more than in 2026. Monroe is the only Florida county with a higher cap, $1,035,000, according to the agency's list.",
+          "Taxes change too. Amendment 3, approved by voters in November, raises the homestead exemption on non-school taxes to as much as $150,000 in 2027 and $250,000 in 2028, [the Florida Department of Revenue reported](https://floridarevenue.com/property/Documents/PTO_BUL_26-21.pdf). The date that decides is Dec. 31, 2026: anyone who was not a state resident that day gets up to $50,000 and moves to the larger exemption starting in the fifth year. In every case [it has to be requested](/news/homestead-como-pedirlo-miami-dade-monroe).",
+          "Then there is insurance. Citizens does not sell flood coverage, but since Jan. 1, 2027 it requires it on every one of its policies with wind, whatever the home is worth: [here is how to meet the requirement](/news/citizens-seguro-inundacion-2027)."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-28",
+      "autor": "Yolaxys Alvarez",
+      "scope": "miami",
+      "tema": "casa",
+      "publicada": "2026-12-28T01:13:00-05:00",
+      "id": "lujo-record-249-ventas-10-millones-miami-dade-2026",
+      "foto": "mm-brickell-skyline-rickenbacker.jpg",
+      "foto_mm": true,
+      "foto_alt": "Las torres de Brickell vistas desde el otro lado de la bahía, al caer la tarde",
+      "foto_pie": "Las torres de Brickell, desde el otro lado de la bahía. Foto: Miami Magic.",
+      "foto_pie_en": "The Brickell towers, from across the bay. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "MIAMI REALTORS · Ventas de noviembre y récords del segmento de ultralujo",
+          "u": "https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html"
+        },
+        {
+          "n": "Freddie Mac · Encuesta semanal de tasas hipotecarias",
+          "u": "https://www.freddiemac.com/pmms"
+        }
+      ],
+      "es": {
+        "etiqueta": "MERCADO",
+        "titulo": "Récord en Miami-Dade: 249 viviendas vendidas por $10 millones o más",
+        "bajada": "El conteo de 2026 llega al 15 de diciembre y deja atrás las 230 de 2021. En el otro extremo, la casa mediana cuesta $700,000.",
+        "toca": [
+          "249 ventas de $10 millones o más en Miami-Dade hasta el 15 de diciembre. El récord anterior, de 2021, era de 230.",
+          "27 ventas de $30 millones o más. El récord era de 21, de 2025.",
+          "El 46.8% de los condominios vendidos en noviembre se pagó al contado."
+        ],
+        "cuerpo": [
+          "Miami-Dade nunca había vendido tantas viviendas de ocho cifras en un año. Las 249 operaciones de $10 millones o más y las 27 de $30 millones o más constan en [el informe de noviembre de MIAMI REALTORS](https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html), la asociación de agentes del condado, que cerró el conteo el 15 de diciembre.",
+          "El fenómeno cruza la línea del condado. Palm Beach sumó 223 ventas de ese rango en el mismo período, también una marca propia, y el sur de Florida promedia más de una venta de $10 millones al día, sostiene la asociación.",
+          "Es un mercado que compra sin banco. El 37.3% de todas las ventas de noviembre en Miami-Dade se cerró al contado, y en las casas unifamiliares fue el 25.9%. Para el resto manda la hipoteca, que promedió 7.21% a 30 años en la semana del 24 de diciembre, [de acuerdo con Freddie Mac](https://www.freddiemac.com/pmms).",
+          "Ahí está la otra velocidad del mismo mercado. El precio mediano de una casa unifamiliar fue de $700,000 en noviembre, un 4.3% más que un año antes, y el de un condominio, de $397,490. La economista jefe de la asociación, Gay Cororaton, prevé que el segmento de más de un millón de dólares siga por encima del resto del mercado en 2027."
+        ]
+      },
+      "en": {
+        "etiqueta": "MARKET",
+        "titulo": "A record in Miami-Dade: 249 homes sold for $10 million or more",
+        "bajada": "The 2026 count runs through Dec. 15 and passes the 230 of 2021. At the other end, the median house costs $700,000.",
+        "toca": [
+          "249 sales of $10 million or more in Miami-Dade through Dec. 15. The previous record, from 2021, was 230.",
+          "27 sales of $30 million or more. The record was 21, set in 2025.",
+          "46.8% of the condos sold in November were paid for in cash."
+        ],
+        "cuerpo": [
+          "Miami-Dade had never sold so many eight-figure homes in a year. The 249 deals of $10 million or more and the 27 of $30 million or more appear in [the November report from MIAMI REALTORS](https://www.prnewswire.com/news-releases/miami-condo-sales-rise-as-ultra-luxury-market-breaks-annual-records-302968829.html), the county's agents association, which closed the count on Dec. 15.",
+          "The trend crosses the county line. Palm Beach logged 223 sales in that range over the same period, also a record of its own, and South Florida averages more than one $10 million sale a day, the association says.",
+          "It is a market that buys without a bank. Cash accounted for 37.3% of all November sales in Miami-Dade, and 25.9% of single-family homes. For everyone else the mortgage rules, and it averaged 7.21% on a 30-year loan in the week of Dec. 24, [according to Freddie Mac](https://www.freddiemac.com/pmms).",
+          "That is the other speed of the same market. The median price of a single-family home was $700,000 in November, up 4.3% from a year earlier, and a condo's was $397,490. The association's chief economist, Gay Cororaton, expects the segment above one million dollars to keep outperforming the rest of the market in 2027."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-28",
+      "autor": "Yolaxys Alvarez",
+      "scope": "miami",
+      "tema": "casa",
+      "publicada": "2026-12-28T01:14:00-05:00",
+      "id": "the-mark-coral-gables-1115-estudiantes-universidad-de-miami",
+      "foto": "mm-metrorail-brickell.jpg",
+      "foto_mm": true,
+      "foto_alt": "Un tren del Metrorail sobre su vía elevada, con edificios al fondo",
+      "foto_pie": "El Metrorail, en Brickell. El proyecto queda junto a la estación University de la misma línea. Foto: Miami Magic.",
+      "foto_pie_en": "Metrorail in Brickell. The project sits next to University station on the same line. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Landmark Properties · Comunicado sobre The Mark Coral Gables, 21 de diciembre de 2026",
+          "u": "https://www.landmarkproperties.com/landmark-properties-announces-plans-to-develop-the-mark-coral-gables-adjacent-to-the-university-of-miami/"
+        }
+      ],
+      "es": {
+        "etiqueta": "CORAL GABLES",
+        "titulo": "Viviendas para 1,115 estudiantes donde hubo un centro comercial, frente a la Universidad de Miami",
+        "bajada": "The Mark Coral Gables quedará unido por un puente peatonal al campus y a la estación University del Metrorail. La obra empieza en enero de 2027, anunció la promotora.",
+        "toca": [
+          "Dónde: 1250 S Dixie Highway, en Coral Gables, frente al campus.",
+          "Qué: 393 apartamentos con 1,115 camas y locales en la planta baja.",
+          "Cuándo: la entrega se estima para el verano de 2029."
+        ],
+        "cuerpo": [
+          "El anuncio es de [Landmark Properties](https://www.landmarkproperties.com/landmark-properties-announces-plans-to-develop-the-mark-coral-gables-adjacent-to-the-university-of-miami/), una promotora de Athens, Georgia, que construirá con su propia empresa en un terreno de 3 acres al sur del núcleo académico de la universidad. Allí funcionó un centro comercial, hoy cerrado.",
+          "Los apartamentos irán amueblados, desde estudios hasta unidades de 5 habitaciones, cada una con su baño. El edificio tendrá dos piscinas, una terraza en la azotea, salas de estudio y gimnasio, además de 12,885 pies cuadrados de locales a nivel de calle y estacionamiento techado.",
+          "«Estamos entusiasmados de empezar la construcción», dijo en el comunicado Jason Doornbos, director de desarrollo de la compañía, que espera recibir a los primeros residentes en el verano de 2029."
+        ]
+      },
+      "en": {
+        "etiqueta": "CORAL GABLES",
+        "titulo": "Housing for 1,115 students where a shopping center stood, across from the University of Miami",
+        "bajada": "The Mark Coral Gables will connect by pedestrian bridge to campus and to Metrorail's University station. Construction starts in January 2027, the developer announced.",
+        "toca": [
+          "Where: 1250 S Dixie Highway, in Coral Gables, across from campus.",
+          "What: 393 apartments with 1,115 beds and ground-floor retail.",
+          "When: delivery is estimated for summer 2029."
+        ],
+        "cuerpo": [
+          "The announcement comes from [Landmark Properties](https://www.landmarkproperties.com/landmark-properties-announces-plans-to-develop-the-mark-coral-gables-adjacent-to-the-university-of-miami/), a developer from Athens, Georgia, which will build with its own construction arm on a 3-acre site at the south end of the university's academic core. A shopping center, now closed, once operated there.",
+          "The apartments will come furnished, from studios to 5-bedroom units, each bedroom with its own bathroom. The building will have two pools, a rooftop deck, study rooms and a fitness center, plus 12,885 square feet of street-level retail and covered parking.",
+          "\"We're excited to begin construction,\" Jason Doornbos, the company's chief development officer, said in the release, adding that it looks forward to welcoming residents in summer 2029."
+        ]
+      }
+    },
     {
       "id": "heat-celtics-navidad-2026-derrota-131-85-td-garden",
       "scope": "miami",
