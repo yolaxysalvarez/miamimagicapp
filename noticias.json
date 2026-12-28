@@ -1,6 +1,6 @@
 {
   "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo.",
-  "updated": "2026-12-28T01:14:00-05:00",
+  "updated": "2026-12-28T06:58:00-05:00",
   "ultima_hora": {
     "activa": false,
     "nota": "",
@@ -68,6 +68,86 @@
   ],
   "videos": [],
   "notas": [
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-28",
+      "publicada": "2026-12-28T06:58:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre",
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "us-habana-calle-bandera.jpg",
+      "foto_mm": false,
+      "foto_alt": "Una calle de La Habana con una bandera cubana en un balcón",
+      "foto_pie": "Una calle de La Habana. Foto de archivo: JF Martin / Unsplash.",
+      "foto_pie_en": "A street in Havana. File photo: JF Martin / Unsplash.",
+      "fuentes": [
+        {
+          "n": "UPI · El anuncio de Trump en Truth Social (28 de diciembre)",
+          "u": "https://www.upi.com/Top_News/World-News/2026/12/28/Trump-attack-Cuba/7481798443466"
+        },
+        {
+          "n": "CBS News Miami · La operación y la reacción en el sur de Florida",
+          "u": "https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/"
+        },
+        {
+          "n": "EFE vía elDiario.es · La respuesta de La Habana",
+          "u": "https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html"
+        },
+        {
+          "n": "Infodefensa · Declaración de la cancillería cubana",
+          "u": "https://www.infodefensa.com/texto-diario/mostrar/6146821/cuba-tacha-agresion-injustificada-ataque-estados-unidos-contra-puerto-habana"
+        },
+        {
+          "n": "La Estrella de Panamá · Un herido, según La Habana",
+          "u": "https://www.laestrella.com.pa/mundo/america/diaz-canel-advierte-que-cuba-respondera-con-fuerza-a-cualquier-nueva-agresion-de-estados-unidos-PJ28210870"
+        },
+        {
+          "n": "Diario Las Américas · Trump: «la oportunidad de liberar Cuba» (27 de diciembre)",
+          "u": "https://www.diariolasamericas.com/eeuu/donald-trump-eeuu-tiene-la-oportunidad-liberar-cuba-n5407379"
+        },
+        {
+          "n": "WLRN · La oferta de mediación de CARICOM",
+          "u": "https://www.wlrn.org/americas/2026-12-27/a-group-of-caribbean-countries-offers-to-mediate-as-tensions-escalate-between-the-us-and-cuba"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "Estados Unidos ataca instalaciones militares en el puerto de La Habana",
+        "corto": "Estados Unidos ataca el puerto de La Habana",
+        "bajada": "Trump anunció en la madrugada del 28 de diciembre un «ataque de precisión» contra el programa de drones y misiles del régimen. La Habana reporta un herido y Miami salió a la calle.",
+        "toca": [
+          "Vuelos: American Airlines canceló sus 24 vuelos del lunes 28 hacia y desde Cuba tras el cierre del espacio aéreo de la isla. Antes de salir al aeropuerto, confirma con tu aerolínea.",
+          "Lo que falta por confirmar: no hay verificación independiente de los daños. Lo que se sabe viene de Washington y de La Habana."
+        ],
+        "cuerpo": [
+          "Estados Unidos atacó en la madrugada del lunes 28 de diciembre una instalación militar y un astillero naval en el puerto de La Habana. Lo anunció el presidente Donald Trump en su red Truth Social: dijo que ordenó un «ataque de precisión» para eliminar el programa de drones y misiles ofensivos de Cuba, que la operación fue un éxito y que, si la isla responde, enfrentará un golpe mucho más fuerte, [recoge UPI](https://www.upi.com/Top_News/World-News/2026/12/28/Trump-attack-Cuba/7481798443466).",
+          "La operación empezó hacia las 2 a.m. Aviones F-35 dispararon desde fuera del espacio aéreo cubano contra 4 naves de almacenamiento donde, según Washington, se guardaban drones de ataque aéreos y anfibios, [informó CBS News Miami](https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/). Dos funcionarios estadounidenses la describieron a esa cadena como una acción limitada, sin más ataques previstos. Trump la siguió desde Mar-a-Lago con el secretario de Estado, Marco Rubio, y el secretario de Guerra, Pete Hegseth, quien escribió que su país no tolerará esas armas al alcance de sus costas.",
+          "La Habana confirmó el ataque. La cancillería lo llamó «un acto de agresión injustificado» y una violación de la Carta de las Naciones Unidas, [según su declaración](https://www.infodefensa.com/texto-diario/mostrar/6146821/cuba-tacha-agresion-injustificada-ataque-estados-unidos-contra-puerto-habana), y las autoridades cubanas reportaron un herido y un incendio limitado, [de acuerdo con el parte oficial](https://www.laestrella.com.pa/mundo/america/diaz-canel-advierte-que-cuba-respondera-con-fuerza-a-cualquier-nueva-agresion-de-estados-unidos-PJ28210870). Miguel Díaz-Canel sostuvo que Cuba no dará pretextos para una escalada militar, pero que responderá con firmeza a cualquier agresión, [reportó la agencia EFE](https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html).",
+          "En Miami la noticia sacó a la gente de la cama. Cientos de personas se reunieron antes del amanecer frente al Versailles, en La Pequeña Habana, y en Bird Road y la avenida 87, en Westchester, con banderas, bocinas y cazuelas. El congresista Carlos Giménez agradeció la acción al presidente en un mensaje público.",
+          "El ataque llega después de una semana de maniobras militares junto a Guantánamo, que [esta nota siguió día a día](/noticias/cnn-planificacion-militar-posible-operacion-cuba). El domingo 27, Trump había dicho a Fox News que su país tiene «la oportunidad de liberar Cuba», [recogió Diario Las Américas](https://www.diariolasamericas.com/eeuu/donald-trump-eeuu-tiene-la-oportunidad-liberar-cuba-n5407379), mientras legisladores de los dos partidos le advertían que no atacara sin el Congreso y la Comunidad del Caribe [se ofrecía a mediar](https://www.wlrn.org/americas/2026-12-27/a-group-of-caribbean-countries-offers-to-mediate-as-tensions-escalate-between-the-us-and-cuba)."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "The United States strikes military facilities in the Port of Havana",
+        "corto": "The United States strikes the Port of Havana",
+        "bajada": "Trump announced a \"precision strike\" before dawn on Dec. 28 against the regime's drone and missile program. Havana reports one person injured, and Miami took to the streets.",
+        "toca": [
+          "Flights: American Airlines canceled its 24 flights to and from Cuba on Monday the 28th after the island's airspace was closed. Check with your airline before heading to the airport.",
+          "Still unconfirmed: there is no independent verification of the damage. What is known comes from Washington and from Havana."
+        ],
+        "cuerpo": [
+          "The United States struck a military facility and a naval shipyard in the Port of Havana before dawn on Monday, Dec. 28. President Donald Trump announced it on his Truth Social network: he said he ordered a \"precision strike\" to eliminate Cuba's offensive drone and missile program, that the operation was a success and that, if the island responds, it will face a much more powerful blow, [UPI reports](https://www.upi.com/Top_News/World-News/2026/12/28/Trump-attack-Cuba/7481798443466).",
+          "The operation began around 2 a.m. F-35 jets fired from outside Cuban airspace at 4 warehouse units where, according to Washington, aerial and amphibious attack drones were stored, [CBS News Miami reported](https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/). Two U.S. officials described it to that network as a limited action, with no further strikes planned. Trump followed it from Mar-a-Lago with Secretary of State Marco Rubio and Secretary of War Pete Hegseth, who wrote that his country will not tolerate such weapons within reach of its shores.",
+          "Havana confirmed the strike. The foreign ministry called it \"an unjustified act of aggression\" and a violation of the United Nations Charter, [according to its statement](https://www.infodefensa.com/texto-diario/mostrar/6146821/cuba-tacha-agresion-injustificada-ataque-estados-unidos-contra-puerto-habana), and Cuban authorities reported one person injured and a limited fire, [per the official account](https://www.laestrella.com.pa/mundo/america/diaz-canel-advierte-que-cuba-respondera-con-fuerza-a-cualquier-nueva-agresion-de-estados-unidos-PJ28210870). Miguel Díaz-Canel said Cuba will give no pretexts for a military escalation but will respond firmly to any aggression, [the EFE news agency reported](https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html).",
+          "In Miami the news got people out of bed. Hundreds gathered before sunrise outside Versailles, in Little Havana, and at Bird Road and 87th Avenue, in Westchester, with flags, car horns and pots and pans. U.S. Rep. Carlos Giménez thanked the president for the action in a public message.",
+          "The strike follows a week of military drills near Guantánamo, which [this story tracked day by day](/news/cnn-planificacion-militar-posible-operacion-cuba). On Sunday the 27th, Trump had told Fox News that his country has \"a chance to free Cuba,\" [Diario Las Américas reported](https://www.diariolasamericas.com/eeuu/donald-trump-eeuu-tiene-la-oportunidad-liberar-cuba-n5407379), while lawmakers from both parties warned him not to strike without Congress and the Caribbean Community [offered to mediate](https://www.wlrn.org/americas/2026-12-27/a-group-of-caribbean-countries-offers-to-mediate-as-tensions-escalate-between-the-us-and-cuba)."
+        ]
+      }
+    },
     {
       "hamaca": false,
       "muelle": false,
@@ -2982,6 +3062,7 @@
           "En Miami, el Movimiento Democracia reclama la libertad de los presos políticos y le pide a Estados Unidos que no invada la isla."
         ],
         "cuerpo": [
+          "Actualización del 28 de diciembre: Estados Unidos atacó instalaciones militares en el puerto de La Habana. [Lo que se sabe está en esta nota](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre).",
           "El Comando Sur de Estados Unidos confirmó el 22 de diciembre que realiza «una serie de eventos de entrenamiento marítimos y anfibios en el Caribe», también cerca de la base naval de Guantánamo, con interdicción marítima, rescate de personal y evacuación de heridos, dijo un portavoz al [Miami Herald](https://www.yahoo.com/news/politics/articles/u-military-holds-drills-near-173607201.html). El mando no precisó cuántos militares participan ni por cuánto tiempo. Una acción contra Cuba no es inminente, advirtieron al diario funcionarios estadounidenses.",
           "Ese mismo día, [The New York Times](https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html) informó que Washington acelera la planificación de posibles ataques militares o encubiertos en Cuba, entre ellos contra su flota de drones. Trump no ha tomado una decisión final, según los funcionarios consultados por el periódico. Una persona al tanto del asunto añadió que las agencias del gobierno recibieron la instrucción de no hablar en público del ejercicio, para aumentar la ansiedad.",
           "## En Miami, el exilio se mueve por varias vías",
@@ -3003,6 +3084,7 @@
           "In Miami, Movimiento Democracia demands freedom for political prisoners and asks the United States not to invade the island."
         ],
         "cuerpo": [
+          "Update, Dec. 28: The United States struck military facilities in the Port of Havana. [What is known is in this story](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre).",
           "U.S. Southern Command confirmed on Dec. 22 that it is conducting \"a series of maritime and amphibious training events in the Caribbean,\" including near the Guantánamo naval base, with maritime interdiction, personnel recovery and casualty evacuation, a spokesperson told the [Miami Herald](https://www.yahoo.com/news/politics/articles/u-military-holds-drills-near-173607201.html). The command did not say how many troops are involved or for how long. Action against Cuba is not imminent, U.S. officials cautioned the newspaper.",
           "The same day, [The New York Times](https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html) reported that Washington is ramping up planning for possible military or covert strikes in Cuba, including against its drone fleet. Trump has made no final decision, according to the officials the newspaper consulted. A person briefed on the matter added that government agencies were told not to speak publicly about the exercise, to raise anxiety.",
           "## In Miami, the exile community moves on several fronts",
@@ -3018,7 +3100,7 @@
       "foto_alt": "Una calle de La Habana con una bandera cubana en un balcón",
       "foto_pie": "Foto: JF Martin / Unsplash.",
       "foto_pie_en": "Photo: JF Martin / Unsplash.",
-      "actualizada": "2026-12-22T20:35:00-05:00",
+      "actualizada": "2026-12-28T06:58:00-05:00",
       "ultima": 4
     },
     {
@@ -21392,6 +21474,9 @@
       "fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west": {
         "destacada": true
       },
+      "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre": {
+        "ultima": 0.4
+      },
       "fin-de-ano-2026-que-abre-que-cierra-31-diciembre-1-enero": {
         "ultima": 1
       },
@@ -21403,9 +21488,6 @@
       },
       "leyes-florida-1-enero-2027-homestead-voto-cripto": {
         "ultima": 4
-      },
-      "cnn-planificacion-militar-posible-operacion-cuba": {
-        "ultima": 6
       },
       "miami-beach-puente-five-park-calle-5-exige-construir": {
         "ultima": 7
