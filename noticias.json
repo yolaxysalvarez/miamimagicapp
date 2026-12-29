@@ -70,6 +70,64 @@
   "notas": [
     {
       "hamaca": false,
+      "muelle": true,
+      "destacada": false,
+      "fecha": "2026-12-28",
+      "publicada": "2026-12-28T20:54:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "viajar-cuba-por-mar-sin-permiso-diez-anos-carcel-aviso-cayos-28-diciembre",
+      "scope": "cayos",
+      "tema": "cuba",
+      "foto": "mm-keys-botes-saliendo-mar-abierto.jpg",
+      "foto_mm": true,
+      "foto_alt": "Lanchas de pesca navegan hacia mar abierto frente a los Cayos de Florida, bajo un cielo despejado",
+      "foto_pie": "Embarcaciones rumbo a mar abierto frente a los Cayos de Florida. Foto: Miami Magic.",
+      "foto_pie_en": "Boats heading out to open water off the Florida Keys. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Martí Noticias · El aviso del Departamento de Seguridad Nacional",
+          "u": "https://www.martinoticias.com/a/eeuu-advierte-sobre-sanciones-por-viajar-a-cuba-por-mar-sin-autorizaci%C3%B3n/488671.html"
+        },
+        {
+          "n": "Above the Fold · El alguacil de Monroe difunde el aviso",
+          "u": "https://www.atfkw.com/p/sheriffs-office-shares-warning-on"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "Ir a Cuba en lancha sin permiso puede costar hasta diez años de cárcel, advierte Estados Unidos",
+        "corto": "Ir a Cuba en lancha sin permiso puede costar diez años de cárcel",
+        "bajada": "El aviso federal llegó a los navegantes de Los Cayos tras el ataque en La Habana. El permiso de la Guardia Costera se pide antes de zarpar, sea cual sea el motivo del viaje.",
+        "toca": [
+          "El permiso: lo otorga la Guardia Costera y debe estar aprobado antes de salir.",
+          "A quién aplica: embarcaciones de menos de 100 metros de eslora que zarpen de Estados Unidos rumbo a aguas cubanas.",
+          "Las marinas: siguen abiertas; la restricción es sobre el destino, no sobre navegar."
+        ],
+        "cuerpo": [
+          "Salir de Estados Unidos en una embarcación con rumbo a aguas cubanas sin permiso de la Guardia Costera es ilegal, y quien lo haga se expone a multas, a perder la embarcación y a penas de hasta diez años de prisión. El Departamento de Seguridad Nacional lo advirtió el 28 de diciembre, horas después de que Estados Unidos [atacó instalaciones militares](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) en el puerto de La Habana.",
+          "En Los Cayos, a 90 millas de la isla, la oficina del alguacil del condado de Monroe difundió el aviso en sus redes. El motivo del viaje no cambia la regla: buscar a un familiar, llevar alimentos o ir y volver el mismo día exigen el mismo permiso, que debe estar concedido antes de zarpar.",
+          "La exigencia no es nueva: estaba vigente antes del ataque. La pena máxima tampoco se aplica por el solo hecho de no tener el permiso; la norma federal la reserva para quien incumple deliberadamente las disposiciones o interfiere a sabiendas con su aplicación."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "Boating to Cuba without a permit can bring up to ten years in prison, the United States warns",
+        "corto": "Boating to Cuba without a permit can bring ten years in prison",
+        "bajada": "The federal advisory reached boaters in the Florida Keys after the strike in Havana. The Coast Guard permit must be obtained before departure, whatever the purpose of the trip.",
+        "toca": [
+          "The permit: it is issued by the Coast Guard and must be approved before leaving.",
+          "Who it applies to: vessels under 100 meters in length leaving the United States for Cuban waters.",
+          "Marinas: they remain open; the restriction is on the destination, not on boating."
+        ],
+        "cuerpo": [
+          "Leaving the United States by boat for Cuban waters without a Coast Guard permit is illegal, and anyone who does so faces fines, the loss of the vessel and up to ten years in prison. The Department of Homeland Security issued the warning on December 28, hours after the United States [struck military installations](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) at the Port of Havana.",
+          "In the Florida Keys, 90 miles from the island, the Monroe County Sheriff's Office shared the advisory on its social media. The purpose of the trip does not change the rule: picking up a relative, taking food or going and returning the same day all require the same permit, which must be granted before departure.",
+          "The requirement is not new: it was in force before the strike. Nor does the maximum sentence apply simply for lacking the permit; the federal rule reserves it for those who willfully violate the provisions or knowingly interfere with their enforcement."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
       "muelle": false,
       "destacada": false,
       "fecha": "2026-12-28",
@@ -21915,7 +21973,7 @@
     "hasta": "2027-01-02T05:00:00-05:00",
     "orden": {
       "trump-preparado-llegar-hasta-el-final-regimen-cubano-mar-a-lago-28-diciembre": {"destacada": true}, "regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre": {"ultima": 0.2},
-      "sin-vuelos-miami-cuba-hasta-29-diciembre-maletas-aeropuerto-miami": {"ultima": 0.02}, "democratas-se-movilizan-frenar-trump-no-regimen-cubano-28-diciembre": {"ultima": 0.03}, "ermita-caridad-rosario-por-cuba-28-diciembre": {"ultima": 0.05}, "alguaciles-monroe-miami-dade-sin-amenaza-cayos-miami-ataque-cuba-28-diciembre": {"ultima": 0.1}, "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre": {
+      "viajar-cuba-por-mar-sin-permiso-diez-anos-carcel-aviso-cayos-28-diciembre": {"ultima": 0.01}, "sin-vuelos-miami-cuba-hasta-29-diciembre-maletas-aeropuerto-miami": {"ultima": 0.02}, "democratas-se-movilizan-frenar-trump-no-regimen-cubano-28-diciembre": {"ultima": 0.03}, "ermita-caridad-rosario-por-cuba-28-diciembre": {"ultima": 0.05}, "alguaciles-monroe-miami-dade-sin-amenaza-cayos-miami-ataque-cuba-28-diciembre": {"ultima": 0.1}, "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre": {
         "ultima": 0.3
       },
       "fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west": {
