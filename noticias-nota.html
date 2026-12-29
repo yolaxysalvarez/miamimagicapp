@@ -340,7 +340,7 @@ function render(){
    +'<h1>'+esc(ti)+'</h1>'+(ba?'<p class="bajada">'+esc(ba)+'</p>':'')+vencio()
    +'<p class="mt">'+fd(N.fecha)+hp()+' <i>·</i> '+mn+' '+t('min')+(L==='en'?' read':' de lectura')+'</p>'+crono(1)+'</div>';
   /* la firma va al final de la nota; arriba quedan solo fecha, hora y tiempo de lectura */
-  var FIRMA='<div class="by fin">'+(!N.autor||N.autor==='Yolaxys Alvarez'?'<img class="av" src="/fotos/mm-yoly-autora.jpg" alt="Yolaxys Alvarez" width="48" height="48">':'<span class="av">'+esc(N.autor.charAt(0))+'</span>')+'<div><b>'+esc(N.autor||'Yolaxys Alvarez')+'</b>'+(N.autor&&N.autor!=='Yolaxys Alvarez'?'':'<span>'+t('ed')+'</span>')+'</div></div>';
+  var FIRMA='<div class="by fin">'+(!N.autor||N.autor==='Yolaxys Alvarez'?'<img class="av" src="/fotos/mm-agent-yoly-2.jpg" alt="Yolaxys Alvarez" width="48" height="48">':'<span class="av">'+esc(N.autor.charAt(0))+'</span>')+'<div><b>'+esc(N.autor||'Yolaxys Alvarez')+'</b>'+(N.autor&&N.autor!=='Yolaxys Alvarez'?'':'<span>'+t('ed')+'</span>')+'</div></div>';
   var HV=vok(N.video)?N.video:'';if(img()||HV)h+='<figure><div class="hero'+(N.foto_ratio?' tall" style="aspect-ratio:'+esc(N.foto_ratio):'')+'">'+(HV?vbtn(HV,ti,img(),N.foto_pos):'<img src="'+esc(img())+'" alt="'+esc(N.foto_alt||'')+'"'+(N.foto_pos?' style="object-position:'+esc(N.foto_pos)+'"':'')+'>')+(N.foto_mm!==false&&!HV?'<span class="wm">MIAMI MAGIC</span>':'')+'</div>'+(N.foto_credito||N.foto_pie?'<figcaption class="cap">'+esc((L==='en'&&N.foto_pie_en)||N.foto_pie||'')+(N.foto_credito?' · '+t('foto')+': '+esc(N.foto_credito):'')+'</figcaption>':'<div style="height:24px"></div>')+'</figure>';
   h+='<div class="col"><div class="body b1">';
   var at=Math.min(2,cu.length);if(at>1&&cu[at-1].slice(0,3)==='## ')at--;
