@@ -67,7 +67,72 @@
     }
   ],
   "videos": [],
+  "cobertura": {"tema": "cuba", "desde": "2026-12-28"},
   "notas": [
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": true,
+      "fecha": "2026-12-29",
+      "publicada": "2026-12-29T11:52:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre",
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "mia-pantalla-demoras-cancelados-cuba-28-dic-2026.jpg",
+      "foto_mm": true,
+      "foto_alt": "Pantalla de vuelos del aeropuerto de Miami con los vuelos de Cuba cancelados en rojo y otros destinos con demoras en amarillo",
+      "foto_pie": "La pantalla de vuelos del Aeropuerto Internacional de Miami el 28 de diciembre, con los vuelos de Cuba cancelados. Foto: Miami Magic.",
+      "foto_pie_en": "The flight board at Miami International Airport on December 28, with the Cuba flights cancelled. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "CBS News Miami · La suspensión de American y las cifras del aeropuerto",
+          "u": "https://www.cbsnews.com/miami/news/cuba-flights-airspace-restrictions-mia-december-2026/"
+        },
+        {
+          "n": "Reuters · La prórroga de la FAA y el aviso europeo",
+          "u": "https://www.huffpost.com/entry/faa-extends-cuba-airspace-ban-for-us-airlines-after-trumps-military-strikes_n_6b33cc48e4b03dba02aade3f"
+        },
+        {
+          "n": "Reuters · El aviso del aeropuerto de Miami",
+          "u": "https://www.usnews.com/news/top-news/articles/2026-12-29/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "Los vuelos a Cuba siguen cerrados: American los suspende hasta el 1 de enero",
+        "corto": "American suspende sus vuelos a Cuba hasta el 1 de enero",
+        "bajada": "La prohibición de volar sobre la isla se prorrogó de nuevo. En el aeropuerto de Miami, 18 de las 79 cancelaciones de la mañana eran vuelos con Cuba.",
+        "toca": [
+          "Si volabas con American: sus vuelos con Cuba están suspendidos al menos hasta el 1 de enero; la aerolínea permite cambiar el pasaje sin penalidad.",
+          "Con otra aerolínea: confirma el estado de tu vuelo antes de salir hacia el aeropuerto.",
+          "Si viajas al Caribe: el aeropuerto de Miami advierte de demoras y cancelaciones en esas rutas."
+        ],
+        "cuerpo": [
+          "American Airlines suspendió sus vuelos hacia y desde Cuba al menos hasta el 1 de enero. Es la aerolínea con más peso en esa ruta: opera normalmente entre 22 y 24 vuelos diarios entre Miami y la isla.",
+          "La prohibición que impide a las aerolíneas estadounidenses volar sobre Cuba sigue en vigor. La Administración Federal de Aviación la impuso cuando Estados Unidos [atacó instalaciones militares](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) en el puerto de La Habana y la ha prorrogado dos veces; la más reciente la mantiene hasta las 2:00 p.m. del 29 de diciembre. La agencia europea de seguridad aérea aconseja a sus aerolíneas evitar el espacio aéreo cubano hasta el 4 de enero.",
+          "En el Aeropuerto Internacional de Miami se contaban 79 cancelaciones y 18 demoras a las 8:00 a.m. del 29 de diciembre, informó el aeropuerto. De esas cancelaciones, 18 correspondían a vuelos con Cuba.",
+          "El cierre lleva dos días. El primero dejó el equipaje de los vuelos cancelados [apilado en la terminal](/noticias/sin-vuelos-miami-cuba-hasta-29-diciembre-maletas-aeropuerto-miami), bajo un cartel escrito a mano."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "Cuba flights remain shut down as American suspends them through January 1",
+        "corto": "American suspends its Cuba flights through January 1",
+        "bajada": "The ban on flying over the island was extended again. At Miami's airport, 18 of the morning's 79 cancellations were Cuba flights.",
+        "toca": [
+          "If you were flying American: its Cuba flights are suspended through at least January 1; the airline is waiving change fees.",
+          "With another airline: check your flight status before heading to the airport.",
+          "If you are traveling to the Caribbean: Miami's airport warns of delays and cancellations on those routes."
+        ],
+        "cuerpo": [
+          "American Airlines has suspended its flights to and from Cuba through at least January 1. It is the biggest carrier on the route, normally operating 22 to 24 daily flights between Miami and the island.",
+          "The ban keeping U.S. airlines out of Cuban airspace remains in force. The Federal Aviation Administration imposed it when the United States [struck military installations](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) at the Port of Havana and has extended it twice; the latest extension keeps it in place until 2:00 p.m. on December 29. Europe's aviation safety agency is advising its airlines to avoid Cuban airspace until January 4.",
+          "Miami International Airport counted 79 cancellations and 18 delays as of 8:00 a.m. on December 29, the airport said. Of those cancellations, 18 were Cuba flights.",
+          "The shutdown is in its second day. The first left the luggage from the cancelled flights [piled up in the terminal](/news/sin-vuelos-miami-cuba-hasta-29-diciembre-maletas-aeropuerto-miami) under a handwritten sign."
+        ]
+      }
+    },
     {
       "hamaca": false,
       "muelle": true,
@@ -170,6 +235,7 @@
           "Tu equipaje: si tu vuelo fue cancelado, el aeropuerto pide seguir las indicaciones de la aerolínea para recuperarlo."
         ],
         "cuerpo": [
+          "Actualización del 29 de diciembre: la prohibición se prorrogó de nuevo y American [suspendió sus vuelos con Cuba](/noticias/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre) hasta el 1 de enero.",
           "No hay vuelos entre Miami y Cuba hasta la mañana del 29 de diciembre. La Administración Federal de Aviación extendió hasta las 9:00 a.m. la prohibición que impide a las aerolíneas estadounidenses volar sobre la isla, impuesta cuando Estados Unidos [atacó instalaciones militares](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) en el puerto de La Habana.",
           "En el Aeropuerto Internacional de Miami, el equipaje de esos vuelos quedó apilado en la terminal el 28 de diciembre, detrás de una cinta y bajo un cartel escrito a mano: «Cuba cancelled flights». El aeropuerto reconoció que las restricciones han demorado la entrega de maletas y alargado la espera de quienes cambian su pasaje.",
           "Las pantallas mostraban cancelados, uno tras otro, los vuelos de La Habana de American, World Atlantic y Eastern Air Express, y también los de Santa Clara y Santiago de Cuba. Uno solo, el American 838 de La Habana, seguía figurando a tiempo en la tarde, aunque la aerolínea ya había dado por cancelados todos sus vuelos con la isla.",
@@ -189,6 +255,7 @@
           "Your luggage: if your flight was cancelled, the airport asks travelers to follow their airline's guidance to get it back."
         ],
         "cuerpo": [
+          "Update, December 29: the ban was extended again and American [suspended its Cuba flights](/news/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre) through January 1.",
           "There are no flights between Miami and Cuba until the morning of December 29. The Federal Aviation Administration extended until 9:00 a.m. the ban that keeps U.S. airlines out of the island's airspace, imposed when the United States [struck military installations](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) at the Port of Havana.",
           "At Miami International Airport, the luggage from those flights sat piled up in the terminal on December 28, behind a barrier tape and under a handwritten sign: \"Cuba cancelled flights.\" The airport acknowledged that the restrictions have delayed baggage delivery and lengthened the wait for travelers rebooking their trips.",
           "The boards showed, one after another, the cancelled Havana flights of American, World Atlantic and Eastern Air Express, along with those from Santa Clara and Santiago de Cuba. Only one, American 838 from Havana, was still listed as on time in the afternoon, even though the airline had already cancelled all of its flights to the island.",
@@ -21972,7 +22039,7 @@
     "desde": "2026-12-25T22:30:00-05:00",
     "hasta": "2027-01-02T05:00:00-05:00",
     "orden": {
-      "trump-preparado-llegar-hasta-el-final-regimen-cubano-mar-a-lago-28-diciembre": {"destacada": true}, "regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre": {"ultima": 0.2},
+      "american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre": {"destacada": true}, "trump-preparado-llegar-hasta-el-final-regimen-cubano-mar-a-lago-28-diciembre": {"ultima": 0.15}, "regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre": {"ultima": 0.2},
       "viajar-cuba-por-mar-sin-permiso-diez-anos-carcel-aviso-cayos-28-diciembre": {"ultima": 0.01}, "sin-vuelos-miami-cuba-hasta-29-diciembre-maletas-aeropuerto-miami": {"ultima": 0.02}, "democratas-se-movilizan-frenar-trump-no-regimen-cubano-28-diciembre": {"ultima": 0.03}, "ermita-caridad-rosario-por-cuba-28-diciembre": {"ultima": 0.05}, "alguaciles-monroe-miami-dade-sin-amenaza-cayos-miami-ataque-cuba-28-diciembre": {"ultima": 0.1}, "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre": {
         "ultima": 0.3
       },
