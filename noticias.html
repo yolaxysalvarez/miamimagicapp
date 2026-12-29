@@ -2113,8 +2113,8 @@ function vvOk(n){return !!(n&&img(n)&&VIG(n))}
 function vvImg(n,cls){return '<img'+(cls?' class="'+cls+'"':'')+' src="'+esc(img(n))+'" alt="'+esc(n.foto_alt||'')+'"'+(n.foto_pos?' style="object-position:'+esc(n.foto_pos)+'"':'')+'>'}
 function vvLoc(u){u=String(u||'').replace(/^https?:\/\/(www\.)?miamimagicapp\.com/i,'');return (!u||/^(https?:|\/)/i.test(u))?u:'/'+u}
 function vvWords(s){return String(s||'').split(/\s+/).map(function(w,i){return '<span style="animation-delay:'+(i*45)+'ms">'+esc(w)+'</span>'}).join(' ')}
-function vvTxt(el){if(!el)return '';var c=el.cloneNode(true);[].forEach.call(c.querySelectorAll('.dv'),function(x){x.remove()});[].forEach.call(c.querySelectorAll('[role=img][aria-label]'),function(x){if(x.parentNode)x.parentNode.replaceChild(document.createTextNode(x.getAttribute('aria-label')),x)});return (c.textContent||'').replace(/\s+/g,' ').trim()}
-function vvLab(n){var d=document.createElement('div');d.innerHTML=eb0(n);return vvTxt(d)}
+function vvTxt(el){if(!el)return '';var c=el.cloneNode(true);[].forEach.call(c.querySelectorAll('.dv'),function(x){x.remove()});[].forEach.call(c.querySelectorAll('.dkw [aria-hidden="true"]'),function(x){x.remove()});[].forEach.call(c.querySelectorAll('[role=img][aria-label]'),function(x){if(x.parentNode)x.parentNode.replaceChild(document.createTextNode(x.getAttribute('aria-label')),x)});return (c.textContent||'').replace(/\s+/g,' ').trim()}
+function vvLab(n){var en=L==='en';/* las marcas dibujadas (pilotes, sol, techo) no se pueden leer como texto: salía «El MuelleEl Muee» */if(n.muelle)return en?'The Dock':'El Muelle';if(n.hamaca)return en?'Hammock Mood':'Hamaca Mood';if(isCC(n))return 'Casa & Coast';var d=document.createElement('div');d.innerHTML=eb0(n);return vvTxt(d)}
 function vvStories(lead){
   var en=L==='en',seen={},inVs={};if(lead)seen[lead.id]=1;
   [].forEach.call(document.querySelectorAll('#vs a[href]'),function(a){inVs[a.getAttribute('href')]=1});
@@ -2957,6 +2957,8 @@ body.vivo .ms-f .adv.vv-ad{display:flex}
 .vvi-l button:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#FF6B52;margin:0 8px 3px 0;vertical-align:middle}
 .vvi-l button.ky:before{background:#4FC48F}
 @media (prefers-reduced-motion:reduce){.vvi-bg img,.vvi-r{transition:none}}
+/* la banda clara del pilote parecía el punto de una i («Mueiie»): pilotes lisos y un poco más altos, para que se lean como ll */
+.pil{height:.8em;width:.12em;margin:0 .035em;background:linear-gradient(90deg,#5E3F25 0%,#B58C59 42%,#C79F6C 52%,#6E4C2B 100%)}
 </style>
 </body>
 </html>
