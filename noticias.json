@@ -72,6 +72,126 @@
     {
       "hamaca": false,
       "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-29",
+      "publicada": "2026-12-29T12:41:00-05:00",
+      "hecho": "2026-12-28T21:30:00-05:00",
+      "hecho_txt": {
+        "es": "Noche",
+        "en": "Evening"
+      },
+      "autor": "Yolaxys Alvarez",
+      "id": "estados-unidos-negocia-regimen-salida-personal-embajada-la-habana",
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "embajada-eeuu-la-habana-departamento-de-estado.jpg",
+      "foto_mm": false,
+      "foto_alt": "El edificio de la embajada de Estados Unidos en La Habana, con la bandera estadounidense izada frente a la entrada",
+      "foto_pie": "La embajada de Estados Unidos en La Habana, en una imagen de archivo de 2016. Foto: Departamento de Estado de EE.UU.",
+      "foto_pie_en": "The U.S. Embassy in Havana, in a 2016 file photo. Photo: U.S. Department of State.",
+      "fuentes": [
+        {
+          "n": "NBC News · La declaración del Departamento de Estado y el plazo",
+          "u": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+        },
+        {
+          "n": "Fox News · Las conversaciones sobre la salida del personal",
+          "u": "https://foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "Estados Unidos negocia con el régimen la salida de su personal de la embajada en La Habana",
+        "corto": "EE.UU. negocia con el régimen la salida de su personal de la embajada",
+        "bajada": "El Departamento de Estado asegura que sus diplomáticos están a salvo. El régimen todavía no ha fijado un plazo para que abandonen la isla.",
+        "toca": [
+          "El personal: está a salvo, según el Departamento de Estado.",
+          "El plazo: no existe todavía; el régimen anunció que lo fijaría.",
+          "Lo que no se sabe: qué pasará con los trámites consulares y las visas en La Habana."
+        ],
+        "cuerpo": [
+          "Washington y el régimen cubano negocian cómo saldría de la isla el personal de la embajada de Estados Unidos. El subsecretario de Estado Dylan Johnson confirmó que hay comunicación con el régimen para asegurar una salida ordenada, si llega a ser necesaria, y que el equipo en La Habana está a salvo.",
+          "El plazo no ha llegado. Un funcionario del Departamento de Estado indicó que Washington no ha recibido ninguna fecha límite, pese a que el canciller del régimen, Bruno Rodríguez, anunció que fijaría una al [romper relaciones diplomáticas](/noticias/regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre). La embajada no había reducido su personal antes del ataque."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "The United States is negotiating with the regime over the departure of its embassy staff in Havana",
+        "corto": "U.S. negotiates with the regime over its embassy staff's departure",
+        "bajada": "The State Department says its diplomats are safe. The regime has not yet set a deadline for them to leave the island.",
+        "toca": [
+          "The staff: safe, according to the State Department.",
+          "The deadline: none yet; the regime announced it would set one.",
+          "What is not known: what will happen with consular services and visas in Havana."
+        ],
+        "cuerpo": [
+          "Washington and the Cuban regime are negotiating how U.S. Embassy staff would leave the island. Assistant Secretary of State Dylan Johnson confirmed there is communication with the regime to ensure an orderly departure, should it become necessary, and that the team in Havana is safe.",
+          "The deadline has not arrived. A State Department official said Washington has received no cutoff date, even though the regime's foreign minister, Bruno Rodríguez, announced he would set one when he [broke off diplomatic relations](/news/regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre). The embassy had not drawn down its staff before the strike."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-29",
+      "publicada": "2026-12-29T12:40:00-05:00",
+      "hecho": "2026-12-28T17:00:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "democratas-quieren-frenar-trump-no-tienen-como-obligarlo-28-diciembre",
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "capitolio-cupula-bandera-luna-aoc.jpg",
+      "foto_mm": false,
+      "foto_alt": "La cúpula del Capitolio de Estados Unidos con la bandera y la luna llena al fondo",
+      "foto_pie": "La cúpula del Capitolio, en Washington. Foto: Architect of the Capitol.",
+      "foto_pie_en": "The U.S. Capitol dome in Washington. Photo: Architect of the Capitol.",
+      "fuentes": [
+        {
+          "n": "Axios · La llamada privada de los demócratas de la Cámara",
+          "u": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries"
+        },
+        {
+          "n": "CBS News · La resolución de poderes de guerra",
+          "u": "https://www.yahoo.com/news/politics/articles/democrats-call-cuba-strikes-reckless-000757528.html"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "Los demócratas quieren frenar a Trump, pero no tienen cómo obligarlo",
+        "corto": "Los demócratas quieren frenar a Trump, pero no pueden obligarlo",
+        "bajada": "En una llamada privada, Jeffries pidió usar «todas las herramientas». Congresistas de Florida advirtieron a su partido que no muestre empatía con el régimen.",
+        "toca": [
+          "Cuándo: el nuevo Congreso, con mayoría demócrata, jura el domingo 3 de enero.",
+          "Qué votarán: poner fin a las hostilidades contra Cuba y cortar los fondos para operaciones militares en la región.",
+          "El límite: una resolución con fuerza de ley puede ser vetada por Trump; la que no puede vetar tampoco obliga."
+        ],
+        "cuerpo": [
+          "Los demócratas de la Cámara ya tienen plan. En una llamada privada al final de la tarde del 28 de diciembre, su líder, Hakeem Jeffries, les pidió usar todas las herramientas a su alcance para responder al ataque, según contaron varios de los participantes a Axios. Votarán la semana próxima, en coordinación con el Senado, y sondean si reúnen asistencia suficiente para hacerlo el mismo domingo en que jura el nuevo Congreso.",
+          "El debate interno es de forma. Una resolución conjunta tendría fuerza de ley, pero Trump podría vetarla; una concurrente no admite veto, aunque tampoco obliga. Los tres legisladores que presidirán los comités de Exteriores, Inteligencia y Fuerzas Armadas coincidieron en que no se les mostró evidencia suficiente para justificar el ataque.",
+          "La advertencia llegó desde Florida. Congresistas del estado pidieron que el partido se mantenga opuesto al gobierno cubano y no muestre empatía con sus funcionarios, aun cuando condene el ataque. Ninguna de las medidas acordadas, sin embargo, [se dirige al régimen](/noticias/democratas-se-movilizan-frenar-trump-no-regimen-cubano-28-diciembre): todas apuntan a la Casa Blanca."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "Democrats want to stop Trump, but have no way to force him",
+        "corto": "Democrats want to stop Trump, but can't force him",
+        "bajada": "On a private call, Jeffries urged using \"every single tool.\" Florida members warned their party not to show sympathy for the regime.",
+        "toca": [
+          "When: the new Congress, with a Democratic majority, is sworn in on Sunday, January 3.",
+          "What they will vote on: ending hostilities against Cuba and cutting off funding for military operations in the region.",
+          "The limit: a resolution with the force of law can be vetoed by Trump; the one he cannot veto is not binding either."
+        ],
+        "cuerpo": [
+          "House Democrats now have a plan. On a private call late in the afternoon of December 28, their leader, Hakeem Jeffries, urged them to use every tool available to respond to the strike, several participants told Axios. They will vote next week, in coordination with the Senate, and are checking whether enough members can attend to do it on the very Sunday the new Congress is sworn in.",
+          "The internal debate is about form. A joint resolution would carry the force of law, but Trump could veto it; a concurrent one cannot be vetoed, though it is not binding either. The three lawmakers who will chair the Foreign Affairs, Intelligence and Armed Services committees agreed they were not shown enough evidence to justify the strike.",
+          "The warning came from Florida. Members from the state asked the party to stay opposed to the Cuban government and to show no sympathy for its officials, even while condemning the strike. None of the measures agreed on, however, [is aimed at the regime](/news/democratas-se-movilizan-frenar-trump-no-regimen-cubano-28-diciembre): they all target the White House."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
       "destacada": true,
       "fecha": "2026-12-29",
       "publicada": "2026-12-29T11:52:00-05:00",
@@ -22039,7 +22159,7 @@
     "desde": "2026-12-25T22:30:00-05:00",
     "hasta": "2027-01-02T05:00:00-05:00",
     "orden": {
-      "american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre": {"destacada": true}, "trump-preparado-llegar-hasta-el-final-regimen-cubano-mar-a-lago-28-diciembre": {"ultima": 0.15}, "regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre": {"ultima": 0.2},
+      "american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre": {"destacada": true}, "estados-unidos-negocia-regimen-salida-personal-embajada-la-habana": {"ultima": 0.005}, "democratas-quieren-frenar-trump-no-tienen-como-obligarlo-28-diciembre": {"ultima": 0.006}, "trump-preparado-llegar-hasta-el-final-regimen-cubano-mar-a-lago-28-diciembre": {"ultima": 0.15}, "regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre": {"ultima": 0.2},
       "viajar-cuba-por-mar-sin-permiso-diez-anos-carcel-aviso-cayos-28-diciembre": {"ultima": 0.01}, "sin-vuelos-miami-cuba-hasta-29-diciembre-maletas-aeropuerto-miami": {"ultima": 0.02}, "democratas-se-movilizan-frenar-trump-no-regimen-cubano-28-diciembre": {"ultima": 0.03}, "ermita-caridad-rosario-por-cuba-28-diciembre": {"ultima": 0.05}, "alguaciles-monroe-miami-dade-sin-amenaza-cayos-miami-ataque-cuba-28-diciembre": {"ultima": 0.1}, "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre": {
         "ultima": 0.3
       },
