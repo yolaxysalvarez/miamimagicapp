@@ -1,5 +1,5 @@
 {
-  "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo. 'cobertura' enciende la cronología de una noticia en desarrollo (portada, franja dentro de la nota y lista completa al pie): tema = el 'tema' de sus notas; desde = primer día; hasta (opcional) = día de cierre, tras el cual sale de la portada y queda de archivo al pie de sus notas; nombre {es,en} = título; ritmo: hora | dia; color: miami (coral) | cayos (verde). Puede ser una lista para conservar coberturas cerradas. Cada nota entra sola por su tema y fecha; 'hecho' (ISO) es la hora en que pasó y manda en el orden; 'hecho_txt' {es,en} sustituye la hora por un texto. El diseño vive en /mm-crono.js.",
+  "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo. 'cobertura' enciende la cronología de una noticia en desarrollo (portada, franja dentro de la nota y lista completa al pie): tema = el 'tema' de sus notas; desde = primer día; hasta (opcional) = día de cierre, tras el cual sale de la portada y queda de archivo al pie de sus notas; nombre {es,en} = título; ritmo: hora | dia; color: miami (coral) | cayos (verde). Puede ser una lista para conservar coberturas cerradas. Cada nota entra sola por su tema y fecha; 'hecho' (ISO) es la hora en que pasó y manda en el orden; 'hecho_txt' {es,en} sustituye la hora por un texto. 'hecho_aprox': true marca la hora como aproximada («aprox.»). 'hecho_sin_hora': true cuando se sabe el día pero no la hora: se enseña la fecha y 'hecho' solo ordena. El diseño vive en /mm-crono.js.",
   "updated": "2026-12-28T09:36:00-05:00",
   "ultima_hora": {
     "activa": true,
@@ -69,6 +69,129 @@
   "videos": [],
   "cobertura": {"tema": "cuba", "desde": "2026-12-28", "nombre": {"es": "Cuba", "en": "Cuba"}, "ritmo": "hora", "color": "miami"},
   "notas": [
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-29",
+      "publicada": "2026-12-29T22:15:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "embajada-eeuu-la-habana-alerta-seguridad-estadounidenses-resguardarse-29-diciembre",
+      "hecho": "2026-12-29T21:50:00-05:00",
+      "hecho_aprox": true,
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "alerta-seguridad-cuba-departamento-de-estado-29-dic-2026.jpg",
+      "foto_mm": false,
+      "foto_ratio": "1/1",
+      "foto_alt": "Cartel rojo del Departamento de Estado con el texto Security Alert y la palabra Cuba",
+      "foto_pie": "La alerta de seguridad para Cuba difundida por el Departamento de Estado el 29 de diciembre de 2026. Imagen: Departamento de Estado de EE.UU.",
+      "foto_pie_en": "The security alert for Cuba issued by the State Department on December 29, 2026. Image: U.S. Department of State.",
+      "fuentes": [
+        {
+          "n": "Embajada de Estados Unidos en Cuba · Alerta de seguridad del 29 de diciembre de 2026",
+          "u": "https://cu.usembassy.gov/security-alert-u-s-embassy-havana-cuba-december-29-2026/"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "La embajada de EE.UU. en La Habana pide a los estadounidenses en Cuba resguardarse donde estén",
+        "corto": "La embajada de EE.UU. pide a los estadounidenses en Cuba resguardarse",
+        "bajada": "La alerta de seguridad del 29 de diciembre suspende además los trámites consulares de rutina hasta el 1 de enero. El aeropuerto de La Habana sigue operando.",
+        "toca": [
+          "Emergencias de ciudadanos estadounidenses, las 24 horas: +1-202-501-4444 desde el exterior; 888-407-4747 desde Estados Unidos o Canadá.",
+          "Correo de la sección consular: acshavana@state.gov.",
+          "Para recibir las alertas: [el programa STEP](https://mytravel.state.gov/s/step) del Departamento de Estado."
+        ],
+        "cuerpo": [
+          "Todos los estadounidenses que están en Cuba deben resguardarse donde se encuentren y limitar su presencia en lugares públicos. Lo pide la embajada de Estados Unidos en La Habana en [una alerta de seguridad](https://cu.usembassy.gov/security-alert-u-s-embassy-havana-cuba-december-29-2026/) fechada el 29 de diciembre, que describe la situación en la isla como compleja y capaz de cambiar con rapidez.",
+          "La sede no atenderá trámites consulares de rutina del 29 de diciembre al 1 de enero, una pausa que la alerta atribuye a los feriados. Mantiene los servicios de emergencia y reprogramará las citas de esos días, entre ellas las de pasaporte y las notariales.",
+          "Salir de la isla sigue siendo posible. El aeropuerto José Martí opera, aunque continúa [la prohibición de sobrevolar Cuba](/noticias/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre) para las aeronaves estadounidenses. A quien tenga documentos de viaje válidos, la embajada le recomienda considerar todas las opciones comerciales, incluidos los vuelos con escala en un tercer país seguro, y confirmar cada vuelo con su aerolínea.",
+          "El aviso aconseja evitar multitudes y manifestaciones, no llamar la atención, tener los documentos a mano y avisar a la familia de que se está bien. No menciona el cierre de la embajada ni una evacuación: Washington y el régimen [negocian todavía](/noticias/estados-unidos-negocia-regimen-salida-personal-embajada-la-habana) cómo saldría su personal."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "U.S. Embassy in Havana tells Americans in Cuba to shelter in place",
+        "corto": "U.S. Embassy tells Americans in Cuba to shelter in place",
+        "bajada": "The December 29 security alert also suspends routine consular services through January 1. Havana's airport remains open.",
+        "toca": [
+          "Emergencies for U.S. citizens, 24 hours a day: +1-202-501-4444 from abroad; 888-407-4747 from the United States or Canada.",
+          "Consular section email: acshavana@state.gov.",
+          "To receive the alerts: the State Department's [STEP program](https://mytravel.state.gov/s/step)."
+        ],
+        "cuerpo": [
+          "All Americans in Cuba should shelter in place and limit their visibility in public spaces. The U.S. Embassy in Havana says so in [a security alert](https://cu.usembassy.gov/security-alert-u-s-embassy-havana-cuba-december-29-2026/) dated December 29, which describes the situation on the island as complex and able to change quickly.",
+          "The embassy will not offer routine consular services from December 29 through January 1, a pause the alert attributes to the holidays. Emergency services remain available, and appointments set for those days, including passport and notarial ones, will be rescheduled.",
+          "Leaving the island is still possible. José Martí airport is operating, although [the ban on flying over Cuba](/news/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre) remains in place for U.S. aircraft. The embassy advises anyone with valid travel documents to consider all commercial options, including flights connecting through a safe third country, and to confirm each flight with the airline.",
+          "The notice recommends avoiding crowds and demonstrations, keeping a low profile, keeping documents within reach and letting family know you are safe. It does not mention closing the embassy or an evacuation: Washington and the regime are [still negotiating](/news/estados-unidos-negocia-regimen-salida-personal-embajada-la-habana) how its staff would leave."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-29",
+      "publicada": "2026-12-29T22:15:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "trump-promete-cuba-libre-presion-regimen-continua-escudo-americas-29-diciembre",
+      "hecho": "2026-12-29T19:25:00-05:00",
+      "hecho_aprox": true,
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "cuba-trump-conferencia-mar-a-lago-28-dic-2026.jpg",
+      "foto_mm": false,
+      "foto_alt": "Donald Trump habla ante un atril con el sello presidencial, entre dos hombres de traje, con banderas y candelabros al fondo",
+      "foto_pie": "Donald Trump en Mar-a-Lago, durante la conferencia de prensa del 28 de diciembre de 2026. Imagen: Casa Blanca.",
+      "foto_pie_en": "Donald Trump at Mar-a-Lago during the December 28, 2026 news conference. Image: The White House.",
+      "fuentes": [
+        {
+          "n": "Casa Blanca · El mensaje con la declaración de Trump",
+          "u": "https://x.com/RapidResponse47/status/2138069267585106069"
+        },
+        {
+          "n": "Europa Press · Las conversaciones de Rubio y la reunión del Escudo de las Américas",
+          "u": "https://es-us.noticias.yahoo.com/trump-promete-cuba-libre-l%C3%ADderes-022236342.html"
+        },
+        {
+          "n": "Colombia One · Los drones y el calificativo al régimen",
+          "u": "https://colombiaone.com/2026/12/29/trump-vows-to-press-on-against-cuba-were-going-to-have-a-free-cuba/"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "Trump promete \"una Cuba libre\" y avisa que la presión sobre el régimen continúa",
+        "corto": "Trump promete \"una Cuba libre\" y avisa que la presión continúa",
+        "bajada": "Lo dijo en Mar-a-Lago ante los líderes del Escudo de las Américas. No anunció nuevos ataques ni puso fecha.",
+        "toca": [
+          "Dónde: en Mar-a-Lago, en la cena del Escudo de las Américas, la noche del 29 de diciembre.",
+          "Lo que no dijo: no habló de nuevos ataques, de fechas ni de plazos.",
+          "El antecedente: Bahía de Cochinos fue la invasión fallida de abril de 1961, bajo el gobierno de Kennedy."
+        ],
+        "cuerpo": [
+          "Donald Trump aseguró la noche del 29 de diciembre que habrá una Cuba libre y que Washington no se detiene con [el ataque al puerto de La Habana](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre). «Vamos a tener una Cuba libre», afirmó ante líderes latinoamericanos del Escudo de las Américas, según [el mensaje difundido por la Casa Blanca](https://x.com/RapidResponse47/status/2138069267585106069).",
+          "Recurrió a la historia para medirse: recordó el intento fallido de Kennedy en Cuba y lo contrastó con su operación, que calificó de muy exitosa. Sobre el régimen, advirtió que no dejará que haya drones al alcance de su país y lo llamó comunista y corrupto, [recogió Colombia One](https://colombiaone.com/2026/12/29/trump-vows-to-press-on-against-cuba-were-going-to-have-a-free-cuba/).",
+          "Sostuvo además que Marco Rubio conversa a diario con representantes del régimen para trasladarle las condiciones de Washington, y dejó la fecha abierta: «Si no es rápido, no importa. Va a suceder», [citó Europa Press](https://es-us.noticias.yahoo.com/trump-promete-cuba-libre-l%C3%ADderes-022236342.html). El régimen [negó el 28 de diciembre](/noticias/regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre) que existieran esos contactos."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "Trump promises \"a free Cuba\" and warns the pressure on the regime will continue",
+        "corto": "Trump promises \"a free Cuba\" and says the pressure continues",
+        "bajada": "He said it at Mar-a-Lago before the Shield of the Americas leaders. He announced no new strikes and set no date.",
+        "toca": [
+          "Where: at Mar-a-Lago, at the Shield of the Americas dinner, on the night of December 29.",
+          "What he did not say: nothing about new strikes, dates or deadlines.",
+          "The precedent: the Bay of Pigs was the failed invasion of April 1961, under the Kennedy administration."
+        ],
+        "cuerpo": [
+          "Donald Trump said on the night of December 29 that there will be a free Cuba and that Washington is not stopping with [the strike on the Port of Havana](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre). \"We're going to have a free Cuba,\" he told Latin American leaders of the Shield of the Americas, according to [the message released by the White House](https://x.com/RapidResponse47/status/2138069267585106069).",
+          "He turned to history to measure himself: he recalled Kennedy's failed attempt in Cuba and contrasted it with his own operation, which he called very successful. On the regime, he warned he will not allow drones within reach of his country and called it communist and corrupt, [Colombia One reported](https://colombiaone.com/2026/12/29/trump-vows-to-press-on-against-cuba-were-going-to-have-a-free-cuba/).",
+          "He also said Marco Rubio is talking daily with representatives of the regime to convey Washington's conditions, and he left the date open: it does not matter if it is not fast, it will happen, [Europa Press quoted him as saying](https://es-us.noticias.yahoo.com/trump-promete-cuba-libre-l%C3%ADderes-022236342.html). The regime [denied on December 28](/news/regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre) that such contacts existed."
+        ]
+      }
+    },
     {
       "hamaca": false,
       "muelle": false,
@@ -370,13 +493,10 @@
       "destacada": false,
       "fecha": "2026-12-29",
       "publicada": "2026-12-29T12:41:00-05:00",
-      "hecho": "2026-12-28T21:30:00-05:00",
-      "hecho_txt": {
-        "es": "Noche",
-        "en": "Evening"
-      },
       "autor": "Yolaxys Alvarez",
       "id": "estados-unidos-negocia-regimen-salida-personal-embajada-la-habana",
+      "hecho": "2026-12-28T21:30:00-05:00",
+      "hecho_sin_hora": true,
       "scope": "miami",
       "tema": "cuba",
       "foto": "embajada-eeuu-la-habana-departamento-de-estado.jpg",
@@ -493,7 +613,7 @@
       "autor": "Yolaxys Alvarez",
       "id": "american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre",
       "hecho": "2026-12-29T09:00:00-05:00",
-      "hecho_txt": {"es": "Mañana", "en": "Morning"},
+      "hecho_sin_hora": true,
       "scope": "miami",
       "tema": "cuba",
       "foto": "mia-pantalla-demoras-cancelados-cuba-28-dic-2026.jpg",
@@ -559,7 +679,7 @@
       "autor": "Yolaxys Alvarez",
       "id": "viajar-cuba-por-mar-sin-permiso-diez-anos-carcel-aviso-cayos-28-diciembre",
       "hecho": "2026-12-28T13:00:00-05:00",
-      "hecho_txt": {"es": "Tarde", "en": "Afternoon"},
+      "hecho_sin_hora": true,
       "scope": "cayos",
       "tema": "cuba",
       "foto": "mm-keys-botes-saliendo-mar-abierto.jpg",
@@ -618,8 +738,8 @@
       "publicada": "2026-12-28T16:25:00-05:00",
       "autor": "Yolaxys Alvarez",
       "id": "sin-vuelos-miami-cuba-hasta-29-diciembre-maletas-aeropuerto-miami",
-      "hecho": "2026-12-28T13:47:00-05:00",
-      "hecho_txt": {"es": "Tarde", "en": "Afternoon"},
+      "hecho": "2026-12-28T13:45:00-05:00",
+      "hecho_aprox": true,
       "scope": "miami",
       "tema": "cuba",
       "foto": "mia-maletas-cuba-cancelled-flights-28-dic-2026.jpg",
@@ -695,7 +815,7 @@
       "autor": "Yolaxys Alvarez",
       "id": "democratas-se-movilizan-frenar-trump-no-regimen-cubano-28-diciembre",
       "hecho": "2026-12-28T14:45:00-05:00",
-      "hecho_txt": {"es": "Tarde", "en": "Afternoon"},
+      "hecho_aprox": true,
       "scope": "miami",
       "tema": "cuba",
       "foto": "mm-calle-ocho-arboles.jpg",
@@ -829,7 +949,7 @@
       "autor": "Yolaxys Alvarez",
       "id": "alguaciles-monroe-miami-dade-sin-amenaza-cayos-miami-ataque-cuba-28-diciembre",
       "hecho": "2026-12-28T11:40:00-05:00",
-      "hecho_txt": {"es": "Mañana", "en": "Morning"},
+      "hecho_aprox": true,
       "scope": "miami",
       "tema": "cuba",
       "foto": "alguacil-monroe-ramsay-mensaje-cuba-28-dic-2026.jpg",
@@ -978,7 +1098,7 @@
       "autor": "Yolaxys Alvarez",
       "id": "regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre",
       "hecho": "2026-12-28T09:30:00-05:00",
-      "hecho_txt": {"es": "Mañana", "en": "Morning"},
+      "hecho_aprox": true,
       "scope": "miami",
       "tema": "cuba",
       "foto": "mm-cuba-libertad-calle.jpg",

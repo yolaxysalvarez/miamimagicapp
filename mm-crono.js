@@ -48,6 +48,7 @@ var CSS=''
 +'.mmcr .mmcr-l a.mmcr-r,.mmcr .mmcr-l div.mmcr-r{display:grid!important;grid-template-columns:var(--crt,70px) minmax(0,1fr);gap:0 25px;align-items:baseline;position:relative;padding:9px 0!important;background:none!important;border:0;text-decoration:none;color:inherit}'
 +'.mmcr-r:before{content:"";position:absolute;left:calc(var(--crx,82px) - 3px);top:17px;width:7px;height:7px;border-radius:50%;background:var(--bg,#FFFDF9);box-shadow:inset 0 0 0 1.5px var(--gold,#C9963C);transition:background .18s,box-shadow .18s}'
 +'.mmcr-r time{font-family:var(--dm,"DM Sans",sans-serif);font-weight:700;font-size:14.5px;line-height:1.5;letter-spacing:0;font-variant-numeric:tabular-nums;color:var(--crg);text-align:right;white-space:nowrap}'
++'.mmcr-r time small{display:block;margin-top:-2px;font-family:var(--dm,"DM Sans",sans-serif);font-weight:400;font-style:italic;font-size:12.5px;letter-spacing:0;line-height:1.2;color:var(--crg);opacity:.7}'
 +'.mmcr-r time.tx{font-family:var(--bb,"Bebas Neue",sans-serif);font-weight:400;font-size:15px;letter-spacing:.14em}'
 +'.mmcr-r .mmcr-x{display:block;font-family:var(--pf,"Playfair Display",Georgia,serif);font-weight:700;font-size:16.5px;line-height:1.3;color:var(--ink,#0E1B30);transition:color .18s}'
 +'.mmcr a:hover{text-decoration:none}'
@@ -123,10 +124,15 @@ function serie(o){var c=o.cob,T=o.T;var xs=(o.notas||[]).filter(function(n){
     var t=T(n);return !!(t&&t.titulo)});
   xs.sort(function(a,b){return Date.parse(hT(b))-Date.parse(hT(a))});return xs}
 
-function hora(n,L){try{if(n.hecho_txt)return{t:n.hecho_txt[L]||n.hecho_txt.es||'',tx:1};
+/* la hora que se enseña es la del hecho. 'hecho_aprox': hora aproximada (se marca «aprox.»);
+   'hecho_sin_hora': se sabe el día pero no la hora (se enseña la fecha); 'hecho_txt': texto libre */
+function hora(n,L){try{if(n.hecho_sin_hora)return{t:'',sin:1};if(n.hecho_txt)return{t:n.hecho_txt[L]||n.hecho_txt.es||'',tx:1};
   var p=new Date(hT(n)).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}).split(' ');
-  return{t:p[0]+(L==='en'?' '+p[1]:(p[1]==='AM'?' a.m.':' p.m.'))}}catch(e){return{t:''}}}
-function horaH(n,L){var h=hora(n,L);return '<time'+(h.tx?' class="tx"':'')+'>'+esc(h.t)+'</time>'}
+  return{t:p[0]+(L==='en'?' '+p[1]:(p[1]==='AM'?' a.m.':' p.m.')),ap:!!(n.hecho&&n.hecho_aprox)}}catch(e){return{t:''}}}
+function apx(L){return L==='en'?'approx.':'aprox.'}
+function horaH(n,L){var h=hora(n,L);if(h.sin)return '<time class="tx">'+esc(diaC(n,L))+'</time>';return '<time'+(h.tx?' class="tx"':'')+'>'+esc(h.t)+(h.ap?'<small>'+apx(L)+'</small>':'')+'</time>'}
+/* fecha y hora en una línea (franja y «Actualizado») */
+function horaL(n,L,conDia){var h=hora(n,L),d=diaC(n,L);return h.sin?d:((conDia?d+' · ':'')+h.t+(h.ap?' '+apx(L):''))}
 var DS={es:['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']},
     MS={es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
 function dia(n,L){var d=new Date(hF(n)+'T12:00:00'),k=L==='en'?'en':'es';return L==='en'?esc(DS[k][d.getDay()])+', '+esc(MS[k][d.getMonth()])+' <strong>'+d.getDate()+'</strong>':esc(DS[k][d.getDay()])+' <strong>'+d.getDate()+'</strong> de '+esc(MS[k][d.getMonth()])}
@@ -164,8 +170,8 @@ var FL='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width=
 function portada(o){var p=prep(o);if(!p)return '';var L=p.L,max=o.max||5,n0=p.xs[0],h0=hora(n0,L),
     xs=p.xs.filter(function(n){return n.id!==o.omit}),q={L:L,multi:p.multi},ix=0,
     fh=function(n){try{return o.fotoH?o.fotoH(n):''}catch(e){return ''}},v=xs[0]&&fh(xs[0])?xs[0]:null,rest=v?xs.slice(1):xs,vis=rest.slice(0,max-(v?1:0)),mas=rest.slice(vis.length);
-  var h='<section class="'+cls(p,'por an')+'" aria-label="'+esc(p.nom)+'">'+cab(p,'h3','<p class="mmcr-a">'+(L==='en'?'UPDATED':'ACTUALIZADO')+' <time>'+(p.multi?esc(diaC(n0,L))+' · ':'')+esc(h0.t)+'</time></p>');
-  if(v){var hv=hora(v,L);h+='<a class="mmcr-v" style="--i:'+(ix++)+'" href="'+o.href(v)+'"><span class="mmcr-p">'+fh(v)+'</span><span class="mmcr-w"><time>'+(p.multi?esc(diaC(v,L))+' · ':'')+esc(hv.t)+'</time></span><span class="mmcr-x">'+esc(o.T(v).titulo)+'</span></a>'}
+  var h='<section class="'+cls(p,'por an')+'" aria-label="'+esc(p.nom)+'">'+cab(p,'h3','<p class="mmcr-a">'+(L==='en'?'UPDATED':'ACTUALIZADO')+' <time>'+esc(horaL(n0,L,p.multi))+'</time></p>');
+  if(v){var hv=hora(v,L);h+='<a class="mmcr-v" style="--i:'+(ix++)+'" href="'+o.href(v)+'"><span class="mmcr-p">'+fh(v)+'</span><span class="mmcr-w"><time>'+esc(horaL(v,L,p.multi))+'</time></span><span class="mmcr-x">'+esc(o.T(v).titulo)+'</span></a>'}
   h+=filas(q,vis,o,null,false,null,ix,o.movil||4);
   if(mas.length||vis.length>(o.movil||4)){h+=(mas.length?'<div class="mmcr-g"><div>'+filas(q,mas,o,null,false,vis[vis.length-1]||null,0)+'</div></div>':'')
     +'<button class="mmcr-m'+(mas.length?'':' sm')+'" type="button" aria-expanded="false"><span class="a">'+(L==='en'?'Full timeline · '+p.nt:'Toda la cronología · '+p.nt)+'</span><span class="c">'+(L==='en'?'Show less':'Ver menos')+'</span>'+FL+'</button>'}
@@ -178,7 +184,7 @@ function pie(o){var p=prep(o);if(!p)return '';
 /* FRANJA: una línea fina dentro de la nota; lleva a la cronología del pie */
 function franja(o){var p=prep(o);if(!p)return '';var L=p.L;
   return '<nav class="crt'+(p.ky?' ky':'')+'" aria-label="'+esc(p.nom)+'"><a class="crt-h" href="#crn"><i></i>'+esc(p.nom)+', '+p.rit+' <small>'+p.nt+'</small></a><div class="crt-r">'
-    +p.xs.map(function(n){var t=o.T(n),ti=t.corto||t.titulo,on=n.id===o.actual,inn='<time>'+(p.multi?'<s>'+esc(diaC(n,L))+'</s>':'')+esc(hora(n,L).t)+'</time><span>'+esc(ti)+'</span>';
+    +p.xs.map(function(n){var t=o.T(n),ti=t.corto||t.titulo,on=n.id===o.actual,hh=hora(n,L),inn='<time>'+((p.multi||hh.sin)?'<s'+(hh.sin?' style="border:0;padding:0"':'')+'>'+esc(diaC(n,L))+'</s>':'')+esc(hh.t+(hh.ap?' '+apx(L):''))+'</time><span>'+esc(ti)+'</span>';
       return on?'<div class="crt-i on">'+inn+'</div>':'<a class="crt-i" href="'+o.href(n)+'">'+inn+'</a>'}).join('')+'</div></nav>'}
 
 window.MMCrono={portada:portada,pie:pie,franja:franja,vivo:vivo,serie:serie,enPortada:enPortada,deNota:deNota};
