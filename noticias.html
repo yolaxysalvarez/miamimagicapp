@@ -49,6 +49,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 /* ── última hora (entre los alcances y los temas) ── */
 .brk{display:none;margin-top:18px;border-radius:10px;overflow:hidden;background:linear-gradient(90deg,#E23F29,#FF4D35 55%,#FF6A4D);color:#fff;box-shadow:0 10px 22px -16px rgba(201,58,37,.9),inset 0 1px 0 rgba(255,255,255,.25);align-items:center;gap:16px;padding:9px 12px 9px 18px}
 .brk.on{display:flex}
+.brk.al{background:linear-gradient(90deg,#0A5F85,#0E7FA8 55%,#1794BE);box-shadow:0 10px 22px -16px rgba(10,95,133,.9),inset 0 1px 0 rgba(255,255,255,.22),inset 0 -2px 0 rgba(255,255,255,.35)}
+.brk.al .brk-l{color:#fff}.brk.al .brk-l i{display:none}.brk-fl{display:none;flex:none}.brk.al .brk-fl{display:inline-block}
+.brk.al .brk-sep{background:rgba(255,255,255,.5)}
 .brk-l{display:inline-flex;align-items:center;gap:10px;flex:none;font-size:20px}
 .brk-l i{width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.22);animation:mmpulse 1.4s ease-in-out infinite}
 .brk-sep{width:1px;height:20px;background:rgba(255,255,255,.5);flex:none}
@@ -1324,7 +1327,7 @@ body{background:#fff;text-rendering:optimizeLegibility}
 
 <main class="wrap">
   <div class="brk" id="brk" role="alert">
-    <span class="brk-l bb"><i></i><span data-t="ultima">ÚLTIMA HORA</span></span>
+    <span class="brk-l bb"><i></i><svg class="brk-fl" width="20" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V3.5" stroke="#fff"/><path d="M6 4.5c4-2 6 2 10 0v8c-4 2-6-2-10 0z" style="fill:var(--brkfl,#E5262A);stroke:var(--brkfl,#E5262A)"/></svg><span id="brkL" data-t="ultima">ÚLTIMA HORA</span></span>
     <span class="brk-sep"></span>
     <a class="brk-t" id="brkT" href="#"><span class="mv"></span></a>
     <span class="brk-ago" id="brkAgo"></span>
@@ -1682,6 +1685,8 @@ function renderBreaking(){
   document.querySelector('#brkT span').innerHTML='<b>'+txt+'</b><b>'+txt+'</b>';
   document.getElementById('brkT').href=link;document.getElementById('brkGo').href=link;
   if(u.desde){var m=Math.max(1,Math.round((Date.now()-new Date(u.desde))/60000));document.getElementById('brkAgo').textContent=m<60?(L==='en'?m+' min ago':'Hace '+m+' min'):(L==='en'?Math.round(m/60)+' h ago':'Hace '+Math.round(m/60)+' h')}
+  /* variante «alerta»: 'tipo':'alerta' cambia el rótulo (rotulo {es,en}), el color y pone la banderita; en vez de «Hace…» enseña la vigencia ('vig' {es,en}) */
+  var al=u.tipo==='alerta',bl=document.getElementById('brkL');el.classList.toggle('al',al);if(bl)bl.textContent=al?((u.rotulo&&(u.rotulo[L]||u.rotulo.es))||(L==='en'?'ALERT':'ALERTA')):t('ultima');if(al)document.getElementById('brkAgo').textContent=(u.vig&&(u.vig[L]||u.vig.es))||'';/* la banderita va del color del aviso: 'bandera': roja (riesgo alto) | amarilla (riesgo medio) | morada (fauna marina peligrosa) | verde (riesgo bajo) */if(al)el.style.setProperty('--brkfl',({roja:'#E5262A',amarilla:'#FFD21F',morada:'#8E44C9',verde:'#2FAE5F'})[u.bandera]||'#E5262A');
   el.classList.add('on');
   var bt=document.getElementById('brkT'),b1=bt.querySelector('b');bt.classList.remove('fit');if(b1&&b1.offsetWidth-80<=bt.clientWidth)bt.classList.add('fit');
   try{var sp=bt.querySelector('span');if(sp&&b1)sp.style.animationDuration=Math.max(22,Math.round(b1.offsetWidth/(window.innerWidth<=700?40:70)))+'s'}catch(e){}
