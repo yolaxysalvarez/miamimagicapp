@@ -77,7 +77,8 @@
       "publicada": "2026-12-30T08:20:00-05:00",
       "autor": "Yolaxys Alvarez",
       "id": "vuelven-vuelos-miami-la-habana-aerolineas-charter-29-diciembre",
-      "hecho": "2026-12-29T15:55:00-05:00",
+      "hecho": "2026-12-30T06:10:00-05:00",
+      "hecho_sin_hora": true,
       "scope": "miami",
       "tema": "cuba",
       "foto": "mm-doral-avion-poste.jpg",
@@ -22899,15 +22900,14 @@
     "desde": "2026-12-25T22:30:00-05:00",
     "hasta": "2027-01-02T05:00:00-05:00",
     "orden": {
-      "american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre": {"destacada": true}, "estados-unidos-negocia-regimen-salida-personal-embajada-la-habana": {"ultima": 0.005}, "democratas-quieren-frenar-trump-no-tienen-como-obligarlo-28-diciembre": {"ultima": 0.006}, "trump-preparado-llegar-hasta-el-final-regimen-cubano-mar-a-lago-28-diciembre": {"ultima": 0.15}, "regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre": {"ultima": 0.2},
+      "estados-unidos-negocia-regimen-salida-personal-embajada-la-habana": {"ultima": 0.005}, "democratas-quieren-frenar-trump-no-tienen-como-obligarlo-28-diciembre": {"ultima": 0.006}, "trump-preparado-llegar-hasta-el-final-regimen-cubano-mar-a-lago-28-diciembre": {"ultima": 0.15}, "regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre": {"ultima": 0.2},
       "viajar-cuba-por-mar-sin-permiso-diez-anos-carcel-aviso-cayos-28-diciembre": {"ultima": 0.01}, "sin-vuelos-miami-cuba-hasta-29-diciembre-maletas-aeropuerto-miami": {"ultima": 0.02}, "democratas-se-movilizan-frenar-trump-no-regimen-cubano-28-diciembre": {"ultima": 0.03}, "ermita-caridad-rosario-por-cuba-28-diciembre": {"ultima": 0.05}, "alguaciles-monroe-miami-dade-sin-amenaza-cayos-miami-ataque-cuba-28-diciembre": {"ultima": 0.1}, "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre": {
         "ultima": 0.3
       },
       "fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west": {
         "ultima": 0.4
       },
-      "tiempo-fin-de-ano-2026-miami-cayos-noche-despejada-corrientes-de-resaca": {
-        "ultima": 0.5
+      "tiempo-fin-de-ano-2026-miami-cayos-noche-despejada-corrientes-de-resaca": { "destacada": true
       },
       "fin-de-ano-2026-que-abre-que-cierra-31-diciembre-1-enero": {
         "ultima": 1
