@@ -74,6 +74,125 @@
       "muelle": false,
       "destacada": false,
       "fecha": "2026-12-30",
+      "publicada": "2026-12-30T08:20:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "vuelven-vuelos-miami-la-habana-aerolineas-charter-29-diciembre",
+      "hecho": "2026-12-29T15:55:00-05:00",
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "mm-doral-avion-poste.jpg",
+      "foto_mm": true,
+      "foto_alt": "Un avión de pasajeros en aproximación sobre una hilera de palmas, con el cielo nublado",
+      "foto_pie": "Un avión en aproximación al Aeropuerto Internacional de Miami, en una foto de archivo. Foto: Miami Magic.",
+      "foto_pie_en": "A plane on approach to Miami International Airport, in a file photo. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "FlightAware · Vuelos de Miami a La Habana",
+          "u": "https://www.flightaware.com/live/findflight?origin=KMIA&destination=MUHA"
+        },
+        {
+          "n": "FlightAware · Vuelos de La Habana a Miami",
+          "u": "https://www.flightaware.com/live/findflight?origin=MUHA&destination=KMIA"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "Vuelven los vuelos entre Miami y La Habana, solo con aerolíneas chárter",
+        "corto": "Vuelven los vuelos entre Miami y La Habana, solo con chárter",
+        "bajada": "El primero salió de Miami la tarde del 29 de diciembre y regresó esa noche. American y Delta siguen sin volar a la isla.",
+        "toca": [
+          "Si vuelas con una chárter: confirma con la agencia o la aerolínea antes de salir hacia el aeropuerto; la reanudación es parcial.",
+          "Si tu pasaje es de American o de Delta: sus vuelos con La Habana siguen cancelados, incluidos los del 31 de diciembre.",
+          "Si esperas a alguien: revisa el estado del vuelo por su número, no por el horario habitual."
+        ],
+        "cuerpo": [
+          "Los vuelos entre Miami y La Habana se reanudaron el 29 de diciembre, un día después de [el ataque al puerto de La Habana](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre), según [el registro de FlightAware](https://www.flightaware.com/live/findflight?origin=KMIA&destination=MUHA). A las 3:55 p.m. despegó de Miami el vuelo SHH3913 de Sky High Aviation Services; el mismo avión, un Boeing 737-300, [aterrizó de vuelta en Miami](https://www.flightaware.com/live/findflight?origin=MUHA&destination=KMIA) a las 8:09 p.m.",
+          "Ocurrió horas después de que la autoridad de aviación sacara a La Habana de la zona vedada. Esa noche salió otro vuelo, de World Atlantic, que regresó a Miami a las 3:26 a.m. del 30 de diciembre.",
+          "La reanudación es parcial y viene de las aerolíneas chárter. La mañana del 30 de diciembre despegaron hacia La Habana tres aviones de Eastern Air Express y uno de World Atlantic. Los vuelos de American y de Delta siguen cancelados, incluidos los del 31; [American prevé volver el 2 de enero](/noticias/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre)."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "Miami–Havana flights resume, on charter airlines only",
+        "corto": "Miami–Havana flights resume, charter only",
+        "bajada": "The first left Miami on the afternoon of December 29 and returned that night. American and Delta are still not flying to the island.",
+        "toca": [
+          "If you're flying charter: confirm with the agency or airline before heading to the airport; the restart is partial.",
+          "If your ticket is with American or Delta: their Havana flights remain canceled, including those on December 31.",
+          "If you're picking someone up: check the flight status by its number, not by the usual schedule."
+        ],
+        "cuerpo": [
+          "Flights between Miami and Havana resumed on December 29, a day after [the strike on the Port of Havana](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre), according to [FlightAware's log](https://www.flightaware.com/live/findflight?origin=KMIA&destination=MUHA). Sky High Aviation Services flight SHH3913 took off from Miami at 3:55 p.m.; the same aircraft, a Boeing 737-300, [landed back in Miami](https://www.flightaware.com/live/findflight?origin=MUHA&destination=KMIA) at 8:09 p.m.",
+          "It happened hours after the aviation authority removed Havana from the restricted zone. Another flight, by World Atlantic, left that night and returned to Miami at 3:26 a.m. on December 30.",
+          "The restart is partial and comes from charter airlines. On the morning of December 30, three Eastern Air Express planes and one from World Atlantic took off for Havana. American and Delta flights remain canceled, including those on the 31st; [American expects to return on January 2](/news/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre)."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-30",
+      "publicada": "2026-12-30T08:20:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "key-west-centro-emergencias-nivel-2-sin-amenaza-conocida-29-diciembre",
+      "hecho": "2026-12-29T12:00:00-05:00",
+      "hecho_sin_hora": true,
+      "scope": "cayos",
+      "tema": "cuba",
+      "foto": "mm-keys-kw-faro-atardecer.jpg",
+      "foto_mm": true,
+      "foto_alt": "El faro de Key West al atardecer visto desde el aire, entre árboles y casas de madera del barrio antiguo",
+      "foto_pie": "El barrio antiguo de Key West, con su faro, visto desde el aire. Foto: Miami Magic.",
+      "foto_pie_en": "Key West's Old Town and its lighthouse, seen from the air. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Key West Citizen · El comunicado de la ciudad",
+          "u": "https://www.keysnews.com/news/government/city-officials-say-no-known-threats-to-key-west/article_027fb2db-6314-4375-8d5d-6c4ea0092822.html"
+        },
+        {
+          "n": "Above the Fold Key West · La activación del 28 de diciembre",
+          "u": "https://www.atfkw.com/p/city-emergency-operations-center"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "Key West mantiene activo su centro de emergencias, sin amenaza conocida",
+        "corto": "Key West mantiene activo su centro de emergencias, sin amenaza",
+        "bajada": "La ciudad sigue en nivel 2, una medida preventiva tras el ataque en Cuba. No es un estado de emergencia.",
+        "toca": [
+          "Para residentes y visitantes: no hay amenaza conocida ni se recomiendan precauciones adicionales.",
+          "El aeropuerto de Key West: opera sin cambios confirmados.",
+          "Lo que significa el nivel 2: más coordinación y vigilancia entre agencias; no es un estado de emergencia."
+        ],
+        "cuerpo": [
+          "Key West sigue con su centro de operaciones de emergencia en nivel 2, de activación parcial, informó la ciudad el 29 de diciembre. Lo subió la mañana del 28, horas después de [el ataque de Estados Unidos al puerto de La Habana](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre), por su cercanía con la isla.",
+          "No hay amenazas conocidas para la ciudad ni para los residentes y visitantes del condado, según su jefe de emergencias, Gregory Barroso, [citado por el Key West Citizen](https://www.keysnews.com/news/government/city-officials-say-no-known-threats-to-key-west/article_027fb2db-6314-4375-8d5d-6c4ea0092822.html). Barroso describe la medida como preventiva, y la ciudad aclara que no equivale a un estado de emergencia. El 28 de diciembre, [los alguaciles de Monroe y Miami-Dade](/noticias/alguaciles-monroe-miami-dade-sin-amenaza-cayos-miami-ataque-cuba-28-diciembre) habían dicho lo mismo.",
+          "El informe del condado añade dos datos: está confirmada la presencia en Los Cayos de buques militares vinculados a operaciones especiales, sin explicación oficial de su propósito, y el aeropuerto de Key West opera sin cambios."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "Key West keeps its emergency center active, with no known threat",
+        "corto": "Key West keeps its emergency center active, no known threat",
+        "bajada": "The city remains at Level 2, a precautionary measure after the strike in Cuba. It is not a state of emergency.",
+        "toca": [
+          "For residents and visitors: there is no known threat and no added precautions are recommended.",
+          "Key West's airport: operating with no confirmed changes.",
+          "What Level 2 means: more coordination and monitoring among agencies; it is not a state of emergency."
+        ],
+        "cuerpo": [
+          "Key West is keeping its Emergency Operations Center at Level 2, partial activation, the city said on December 29. It raised the level on the morning of the 28th, hours after [the U.S. strike on the Port of Havana](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre), because of its proximity to the island.",
+          "There are no known threats to the city or to the county's residents and visitors, according to its emergency manager, Gregory Barroso, [quoted by the Key West Citizen](https://www.keysnews.com/news/government/city-officials-say-no-known-threats-to-key-west/article_027fb2db-6314-4375-8d5d-6c4ea0092822.html). Barroso describes the step as precautionary, and the city says it does not amount to a state of emergency. On December 28, [the Monroe and Miami-Dade sheriffs](/news/alguaciles-monroe-miami-dade-sin-amenaza-cayos-miami-ataque-cuba-28-diciembre) had said the same.",
+          "The county briefing adds two facts: the presence in the Keys of military vessels tied to special operations is confirmed, with no official explanation of their purpose, and Key West's airport is operating without changes."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-30",
       "publicada": "2026-12-30T08:05:00-05:00",
       "autor": "Yolaxys Alvarez",
       "id": "escudo-americas-declaracion-cuba-mar-a-lago-represion-cubalex-29-diciembre",
@@ -830,7 +949,7 @@
         "etiqueta": "CUBA",
         "titulo": "Los vuelos a Cuba siguen cerrados: American los suspende hasta el 1 de enero",
         "corto": "American suspende sus vuelos a Cuba hasta el 1 de enero",
-        "bajada": "La autoridad de aviación ya permite volar sobre La Habana, pero los vuelos comerciales entre Miami y la isla siguen cancelados hasta el 1 de enero.",
+        "bajada": "La autoridad de aviación ya permite volar sobre La Habana y las chárter han vuelto, pero American mantiene sus vuelos con la isla suspendidos hasta el 1 de enero.",
         "toca": [
           "Si volabas con American: sus vuelos con Cuba están suspendidos al menos hasta el 1 de enero; la aerolínea permite cambiar el pasaje sin penalidad.",
           "Con otra aerolínea: confirma el estado de tu vuelo antes de salir hacia el aeropuerto.",
@@ -838,7 +957,7 @@
         ],
         "cuerpo": [
           "American Airlines suspendió sus vuelos hacia y desde Cuba al menos hasta el 1 de enero. Es la aerolínea con más peso en esa ruta: opera normalmente entre 22 y 24 vuelos diarios entre Miami y la isla.",
-          "La Administración Federal de Aviación prohibió a las aerolíneas estadounidenses volar sobre Cuba tras [el ataque a instalaciones militares](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) en el puerto de La Habana. El 29 de diciembre redujo la restricción: La Habana y su aeropuerto quedaron fuera de la zona vedada, que se mantiene sobre el oriente de la isla, incluidos Santiago de Cuba y Guantánamo, con vencimiento previsto para las 2:00 p.m. del 30 de diciembre, [reportó la agencia AP](https://www.ky3.com/2026/12/29/us-eases-some-restrictions-flights-over-cuba-flight-disruptions-persist/). Aun así, el aeropuerto de Miami da por cancelados todos los vuelos comerciales con Cuba hasta el 1 de enero y American prevé retomar los suyos el 2. La agencia europea de seguridad aérea aconseja a sus aerolíneas evitar el espacio aéreo cubano hasta el 4 de enero.",
+          "La Administración Federal de Aviación prohibió a las aerolíneas estadounidenses volar sobre Cuba tras [el ataque a instalaciones militares](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) en el puerto de La Habana. El 29 de diciembre redujo la restricción: La Habana y su aeropuerto quedaron fuera de la zona vedada, que se mantiene sobre el oriente de la isla, incluidos Santiago de Cuba y Guantánamo, con vencimiento previsto para las 2:00 p.m. del 30 de diciembre, [reportó la agencia AP](https://www.ky3.com/2026/12/29/us-eases-some-restrictions-flights-over-cuba-flight-disruptions-persist/). Aun así, American prevé retomar los suyos el 2 de enero. Las aerolíneas chárter [volvieron a volar entre Miami y La Habana](/noticias/vuelven-vuelos-miami-la-habana-aerolineas-charter-29-diciembre) desde la tarde del 29 de diciembre. La agencia europea de seguridad aérea aconseja a sus aerolíneas evitar el espacio aéreo cubano hasta el 4 de enero.",
           "En el Aeropuerto Internacional de Miami se contaban 79 cancelaciones y 18 demoras a las 8:00 a.m. del 29 de diciembre, informó el aeropuerto. De esas cancelaciones, 18 correspondían a vuelos con Cuba.",
           "El cierre lleva dos días. El primero dejó el equipaje de los vuelos cancelados [apilado en la terminal](/noticias/sin-vuelos-miami-cuba-hasta-29-diciembre-maletas-aeropuerto-miami), bajo un cartel escrito a mano."
         ]
@@ -847,7 +966,7 @@
         "etiqueta": "CUBA",
         "titulo": "Cuba flights remain shut down as American suspends them through January 1",
         "corto": "American suspends its Cuba flights through January 1",
-        "bajada": "The aviation authority now allows flights over Havana, but commercial flights between Miami and the island remain canceled through January 1.",
+        "bajada": "The aviation authority now allows flights over Havana and charters are back, but American is keeping its flights to the island suspended through January 1.",
         "toca": [
           "If you were flying American: its Cuba flights are suspended through at least January 1; the airline is waiving change fees.",
           "With another airline: check your flight status before heading to the airport.",
@@ -855,7 +974,7 @@
         ],
         "cuerpo": [
           "American Airlines has suspended its flights to and from Cuba through at least January 1. It is the biggest carrier on the route, normally operating 22 to 24 daily flights between Miami and the island.",
-          "The Federal Aviation Administration barred U.S. airlines from flying over Cuba after [the strike on military installations](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) at the Port of Havana. On December 29 it narrowed the restriction: Havana and its airport were removed from the restricted zone, which still covers eastern Cuba, including Santiago de Cuba and Guantánamo, and is set to expire at 2:00 p.m. on December 30, [the AP reported](https://www.ky3.com/2026/12/29/us-eases-some-restrictions-flights-over-cuba-flight-disruptions-persist/). Even so, Miami's airport lists all commercial Cuba flights as canceled through January 1, and American expects to resume its own on January 2. Europe's aviation safety agency is advising its airlines to avoid Cuban airspace until January 4.",
+          "The Federal Aviation Administration barred U.S. airlines from flying over Cuba after [the strike on military installations](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) at the Port of Havana. On December 29 it narrowed the restriction: Havana and its airport were removed from the restricted zone, which still covers eastern Cuba, including Santiago de Cuba and Guantánamo, and is set to expire at 2:00 p.m. on December 30, [the AP reported](https://www.ky3.com/2026/12/29/us-eases-some-restrictions-flights-over-cuba-flight-disruptions-persist/). Even so, American expects to resume its own on January 2. Charter airlines [have been flying between Miami and Havana again](/news/vuelven-vuelos-miami-la-habana-aerolineas-charter-29-diciembre) since the afternoon of December 29. Europe's aviation safety agency is advising its airlines to avoid Cuban airspace until January 4.",
           "Miami International Airport counted 79 cancellations and 18 delays as of 8:00 a.m. on December 29, the airport said. Of those cancellations, 18 were Cuba flights.",
           "The shutdown is in its second day. The first left the luggage from the cancelled flights [piled up in the terminal](/news/sin-vuelos-miami-cuba-hasta-29-diciembre-maletas-aeropuerto-miami) under a handwritten sign."
         ]
