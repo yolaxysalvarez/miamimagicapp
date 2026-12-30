@@ -9,7 +9,7 @@
     "desde": "2026-12-29T14:50:00-05:00",
     "hasta": "2026-12-30T23:59:00-05:00"
   },
-  "cifras": [{"k": "noche", "es": "Noche de Fin de Año en Miami", "en": "New Year's Eve night in Miami", "v": "mínima de 61° · mayormente despejado", "v_en": "low near 61° · mostly clear", "fuente": "Servicio Nacional de Meteorología (NWS Miami)", "fecha": "2026-12-30", "u": "https://forecast.weather.gov/MapClick.php?lat=25.7748&lon=-80.1977", "hasta": "2026-12-31", "primero": true}, {"k": "noche", "es": "Noche de Fin de Año en Key West", "en": "New Year's Eve night in Key West", "v": "mínima de 63° · mayormente despejado", "v_en": "low near 63° · mostly clear", "fuente": "Servicio Nacional de Meteorología (NWS Key West)", "fecha": "2026-12-30", "u": "https://forecast.weather.gov/MapClick.php?textField1=24.56&textField2=-81.78", "hasta": "2026-12-31", "primero": true}, 
+  "cifras": [{"k": "resaca", "es": "Playas de Miami-Dade: riesgo alto de corrientes de resaca", "en": "Miami-Dade beaches: high rip current risk", "v": "hasta la mañana del 1 de enero", "v_en": "through the morning of January 1", "fuente": "Servicio Nacional de Meteorología (NWS Miami)", "fecha": "2026-12-30", "u": "https://forecast.weather.gov/showsigwx.php?warnzone=FLZ173&warncounty=FLC086&firewxzone=FLZ173&local_place1=Miami%20FL&product1=Rip+Current+Statement&lat=25.7748&lon=-80.1977", "hasta": "2027-01-01", "primero": true}, {"k": "noche", "es": "Noche de Fin de Año en Miami", "en": "New Year's Eve night in Miami", "v": "mínima de 61° · mayormente despejado", "v_en": "low near 61° · mostly clear", "fuente": "Servicio Nacional de Meteorología (NWS Miami)", "fecha": "2026-12-30", "u": "https://forecast.weather.gov/MapClick.php?lat=25.7748&lon=-80.1977", "hasta": "2026-12-31", "primero": true}, {"k": "noche", "es": "Noche de Fin de Año en Key West", "en": "New Year's Eve night in Key West", "v": "mínima de 63° · mayormente despejado", "v_en": "low near 63° · mostly clear", "fuente": "Servicio Nacional de Meteorología (NWS Key West)", "fecha": "2026-12-30", "u": "https://forecast.weather.gov/MapClick.php?textField1=24.56&textField2=-81.78", "hasta": "2026-12-31", "primero": true}, 
     {
       "k": "cumbre",
       "es": "Cumbre del G20 en Doral",
@@ -69,6 +69,141 @@
   "videos": [],
   "cobertura": {"tema": "cuba", "desde": "2026-12-28", "nombre": {"es": "Cuba", "en": "Cuba"}, "ritmo": "hora", "color": "miami", "recogida": true},
   "notas": [
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-30",
+      "publicada": "2026-12-30T08:05:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "escudo-americas-declaracion-cuba-mar-a-lago-represion-cubalex-29-diciembre",
+      "hecho": "2026-12-29T23:00:00-05:00",
+      "hecho_sin_hora": true,
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "cuba-trump-firma-declaracion-escudo-americas-mar-a-lago-29-dic-2026.jpg",
+      "foto_mm": false,
+      "foto_alt": "Donald Trump firma un documento sobre una mesa, sentado junto a otro mandatario",
+      "foto_pie": "Trump firma la declaración sobre Cuba junto a Javier Milei, en Mar-a-Lago, la noche del 29 de diciembre. Foto: Casa Blanca (captura de video).",
+      "foto_pie_en": "Trump signs the declaration on Cuba beside Javier Milei at Mar-a-Lago on the night of December 29. Photo: The White House (video frame).",
+      "fuentes": [
+        {
+          "n": "Casa Blanca · El texto de la declaración y el video de la firma",
+          "u": "https://x.com/WhiteHouse/status/2138141595257946189"
+        },
+        {
+          "n": "Cubalex · El informe sobre la represión del 28 de diciembre",
+          "u": "https://cubalex.org/2026/12/29/represion-cuba-militarizacion-ataque-eeuu/"
+        },
+        {
+          "n": "Libertad Digital · Las posiciones de cada país en la reunión",
+          "u": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-30/14-paises-del-escudo-de-las-americas-arropan-a-trump-contra-el-regimen-cubano-tras-el-ataque-a-la-habana-7511070/"
+        },
+        {
+          "n": "El Español · La versión de The New York Times sobre la llamada de Rubio",
+          "u": "https://www.elespanol.com/mundo/20261228/ultima-hora-cuba-directo-trump-asegura-eeuu-lanzado-ataque-precision-habana-amenaza-ofensiva-mayor/1003744508438_10.html"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "Los aliados de Trump firman en Mar-a-Lago una declaración sobre Cuba",
+        "corto": "Los aliados de Trump firman una declaración sobre Cuba",
+        "bajada": "Pide al régimen no aumentar la violencia. El día del ataque, Cubalex contó 38 incidentes represivos en la isla.",
+        "toca": [
+          "Lo que dice: respalda las preocupaciones de seguridad de Estados Unidos y pide al régimen no aumentar la violencia.",
+          "Lo que no dice: no habla de transición, de elecciones ni de presos políticos, y no anuncia nuevas acciones militares.",
+          "Lo que falta por aclarar: con quién habla Washington en La Habana."
+        ],
+        "cuerpo": [
+          "Donald Trump y los países del Escudo de las Américas firmaron una declaración conjunta sobre Cuba al cierre de su reunión en Mar-a-Lago, la noche del 29 de diciembre. El texto, [difundido por la Casa Blanca](https://x.com/WhiteHouse/status/2138141595257946189), reconoce las preocupaciones de seguridad de Estados Unidos por el desarrollo de drones y misiles que se atribuye a la isla, y pide al régimen que se abstenga de aumentar la violencia contra su propio pueblo.",
+          "En la mesa hubo matices. Argentina, El Salvador y Trinidad y Tobago respaldaron sin reservas la operación; Panamá, Honduras y Costa Rica pidieron una transición pacífica, [según la crónica de Libertad Digital](https://www.libertaddigital.com/internacional/latinoamerica/2026-12-30/14-paises-del-escudo-de-las-americas-arropan-a-trump-contra-el-regimen-cubano-tras-el-ataque-a-la-habana-7511070/). Horas antes, en esa misma cena, [Trump había prometido una Cuba libre](/noticias/trump-promete-cuba-libre-presion-regimen-continua-escudo-americas-29-diciembre).",
+          "La violencia que la declaración pide evitar ya estaba documentada. [Cubalex registró](https://cubalex.org/2026/12/29/represion-cuba-militarizacion-ataque-eeuu/) 38 incidentes represivos el 28 de diciembre, el día de [el ataque al puerto de La Habana](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre): 16 detenciones y cercos domiciliarios contra 18 personas, y traslados de presos a destinos desconocidos. Diciembre suma 453, la cifra mensual más alta desde que la organización empezó a medir en 2022.",
+          "Queda sin aclarar con quién habla Washington. Trump aseguró en la cena que Marco Rubio conversa con el régimen a diario. The New York Times, que cita a personas al tanto, describe una sola llamada, breve, el 28 de diciembre, con un nieto de Raúl Castro, [recogió El Español](https://www.elespanol.com/mundo/20261228/ultima-hora-cuba-directo-trump-asegura-eeuu-lanzado-ataque-precision-habana-amenaza-ofensiva-mayor/1003744508438_10.html). Ni el Departamento de Estado ni el régimen la han confirmado."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "Trump's allies sign a declaration on Cuba at Mar-a-Lago",
+        "corto": "Trump's allies sign a declaration on Cuba",
+        "bajada": "It calls on the regime not to escalate violence. On the day of the strike, Cubalex counted 38 repressive incidents on the island.",
+        "toca": [
+          "What it says: it backs U.S. security concerns and calls on the regime not to escalate violence.",
+          "What it leaves out: no mention of a transition, elections or political prisoners, and no new military action.",
+          "What remains unclear: who Washington is talking to in Havana."
+        ],
+        "cuerpo": [
+          "Donald Trump and the Shield of the Americas countries signed a joint declaration on Cuba at the close of their meeting at Mar-a-Lago on the night of December 29. The text, [released by the White House](https://x.com/WhiteHouse/status/2138141595257946189), recognizes U.S. security concerns over the drone and missile development attributed to the island, and calls on the regime to refrain from escalating violence against its own people.",
+          "There were differences at the table. Argentina, El Salvador and Trinidad and Tobago backed the operation without reservation; Panama, Honduras and Costa Rica called for a peaceful transition, [according to Libertad Digital's account](https://www.libertaddigital.com/internacional/latinoamerica/2026-12-30/14-paises-del-escudo-de-las-americas-arropan-a-trump-contra-el-regimen-cubano-tras-el-ataque-a-la-habana-7511070/). Hours earlier, at the same dinner, [Trump had promised a free Cuba](/news/trump-promete-cuba-libre-presion-regimen-continua-escudo-americas-29-diciembre).",
+          "The violence the declaration asks to avoid was already on record. [Cubalex logged](https://cubalex.org/2026/12/29/represion-cuba-militarizacion-ataque-eeuu/) 38 repressive incidents on December 28, the day of [the strike on the Port of Havana](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre): 16 detentions and house sieges against 18 people, and prisoner transfers to unknown destinations. December stands at 453, the highest monthly figure since the organization began tracking in 2022.",
+          "Who Washington is talking to remains unclear. Trump said at the dinner that Marco Rubio speaks with the regime daily. The New York Times, citing people familiar with the matter, describes a single brief call on December 28 with a grandson of Raúl Castro, [El Español reported](https://www.elespanol.com/mundo/20261228/ultima-hora-cuba-directo-trump-asegura-eeuu-lanzado-ataque-precision-habana-amenaza-ofensiva-mayor/1003744508438_10.html). Neither the State Department nor the regime has confirmed it."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-30",
+      "publicada": "2026-12-30T08:05:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "tiempo-fin-de-ano-2026-miami-cayos-noche-despejada-corrientes-de-resaca",
+      "scope": "miami",
+      "tema": "ciudad",
+      "vence": "2027-01-01",
+      "foto": "mm-mb-salvavidas-17st.jpg",
+      "foto_mm": true,
+      "foto_alt": "Caseta de salvavidas lila y naranja en la arena de Miami Beach, con una bandera y carteles de aviso",
+      "foto_pie": "La caseta de salvavidas de la calle 17 de Miami Beach, en una foto de archivo. Foto: Miami Magic.",
+      "foto_pie_en": "The 17th Street lifeguard tower in Miami Beach, in a file photo. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Servicio Nacional de Meteorología · Pronóstico de Miami",
+          "u": "https://forecast.weather.gov/MapClick.php?lat=25.7748&lon=-80.1977"
+        },
+        {
+          "n": "Servicio Nacional de Meteorología · Pronóstico de Key West",
+          "u": "https://forecast.weather.gov/MapClick.php?textField1=24.56&textField2=-81.78"
+        },
+        {
+          "n": "Servicio Nacional de Meteorología · Aviso de corrientes de resaca",
+          "u": "https://forecast.weather.gov/showsigwx.php?warnzone=FLZ173&warncounty=FLC086&firewxzone=FLZ173&local_place1=Miami%20FL&product1=Rip+Current+Statement&lat=25.7748&lon=-80.1977"
+        }
+      ],
+      "es": {
+        "etiqueta": "EL TIEMPO",
+        "titulo": "Noche de Fin de Año despejada y fresca en Miami y Los Cayos",
+        "corto": "Fin de Año despejado y fresco en Miami y Los Cayos",
+        "bajada": "Mínimas de 61° en Miami y 63° en Key West, con viento del norte. En las playas hay riesgo alto de corrientes de resaca hasta la mañana del 1 de enero.",
+        "toca": [
+          "Corrientes de resaca: riesgo alto en las playas de Miami-Dade, Broward y Palm Beach desde la noche del 30 de diciembre hasta la mañana del 1 de enero. Báñate cerca de un salvavidas.",
+          "Si te arrastra una corriente: flota y no nades contra ella; avanza paralelo a la orilla y, si no puedes salir, mira hacia la playa y pide ayuda con la mano.",
+          "Para la medianoche: lleva un abrigo ligero si vas a ver los fuegos junto al agua."
+        ],
+        "cuerpo": [
+          "La noche del 31 de diciembre llega con cielo mayormente despejado y sin lluvia prevista en Miami y en Key West, según los pronósticos del Servicio Nacional de Meteorología emitidos el 30 de diciembre para [Miami](https://forecast.weather.gov/MapClick.php?lat=25.7748&lon=-80.1977) y [Key West](https://forecast.weather.gov/MapClick.php?textField1=24.56&textField2=-81.78). Las mínimas rondarán los 61° en Miami y los 63° en Key West.",
+          "El viento se va a sentir. En Miami soplará del norte, de 13 a 15 millas por hora y con rachas de hasta 21; en Key West, del noreste, a unas 15. Quien vaya a ver [los fuegos de Fin de Año](/noticias/fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west) junto al agua lo notará más.",
+          "El mar es lo que pide cuidado. El servicio meteorológico emitió un [aviso de riesgo alto de corrientes de resaca](https://forecast.weather.gov/showsigwx.php?warnzone=FLZ173&warncounty=FLC086&firewxzone=FLZ173&local_place1=Miami%20FL&product1=Rip+Current+Statement&lat=25.7748&lon=-80.1977) para las costas de Miami-Dade, Broward y Palm Beach, vigente desde la noche del 30 de diciembre hasta la mañana del 1 de enero, y advierte que esas corrientes pueden arrastrar mar adentro incluso a buenos nadadores.",
+          "Antes de la fiesta puede caer algo de agua. Miami tiene chubascos probables la tarde del 30 de diciembre y 30% de probabilidad en la mañana del 31, con una máxima de 72°; Key West se queda en 69°, parcialmente soleado. El 1 de enero amanece soleado en los dos lados: 73° en Miami y 70° en Key West."
+        ]
+      },
+      "en": {
+        "etiqueta": "WEATHER",
+        "titulo": "A clear, cool New Year's Eve night in Miami and the Keys",
+        "corto": "A clear, cool New Year's Eve in Miami and the Keys",
+        "bajada": "Lows near 61° in Miami and 63° in Key West, with a north wind. Beaches face a high rip current risk through the morning of January 1.",
+        "toca": [
+          "Rip currents: high risk at Miami-Dade, Broward and Palm Beach beaches from the evening of December 30 through the morning of January 1. Swim near a lifeguard.",
+          "If a current pulls you out: float and don't swim against it; move parallel to shore and, if you can't get out, face the beach and wave for help.",
+          "For midnight: bring a light jacket if you're watching the fireworks by the water."
+        ],
+        "cuerpo": [
+          "The night of December 31 arrives mostly clear with no rain expected in Miami or Key West, according to the National Weather Service forecasts issued December 30 for [Miami](https://forecast.weather.gov/MapClick.php?lat=25.7748&lon=-80.1977) and [Key West](https://forecast.weather.gov/MapClick.php?textField1=24.56&textField2=-81.78). Lows will be near 61° in Miami and 63° in Key West.",
+          "The wind will be noticeable. In Miami it will blow from the north at 13 to 15 mph with gusts up to 21; in Key West, from the northeast at about 15. Anyone watching [the New Year's Eve fireworks](/news/fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west) by the water will feel it more.",
+          "The ocean is what calls for care. The weather service issued a [high rip current risk statement](https://forecast.weather.gov/showsigwx.php?warnzone=FLZ173&warncounty=FLC086&firewxzone=FLZ173&local_place1=Miami%20FL&product1=Rip+Current+Statement&lat=25.7748&lon=-80.1977) for the Miami-Dade, Broward and Palm Beach coasts, in effect from the evening of December 30 through the morning of January 1, warning that those currents can sweep even strong swimmers out to deeper water.",
+          "Some rain may fall before the party. Miami has showers likely on the afternoon of December 30 and a 30% chance on the morning of the 31st, with a high of 72°; Key West stays at 69°, partly sunny. January 1 dawns sunny on both sides: 73° in Miami and 70° in Key West."
+        ]
+      }
+    },
     {
       "hamaca": false,
       "muelle": false,
@@ -22651,6 +22786,9 @@
       },
       "fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west": {
         "ultima": 0.4
+      },
+      "tiempo-fin-de-ano-2026-miami-cayos-noche-despejada-corrientes-de-resaca": {
+        "ultima": 0.5
       },
       "fin-de-ano-2026-que-abre-que-cierra-31-diciembre-1-enero": {
         "ultima": 1
