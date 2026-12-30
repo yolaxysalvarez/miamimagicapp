@@ -1039,8 +1039,8 @@ html body .mmtour-zn{position:absolute;left:8px;bottom:8px;padding:4px 9px;borde
   html body #navSignin svg{width:17px;height:17px}
   /* la cuenta en coral: ancla la barra, que era todo vidrio */
   html body #navSignin{background:linear-gradient(135deg,#E4472B,#C93A25)!important;border:1px solid rgba(255,255,255,.3)!important;color:#fff!important;box-shadow:0 6px 14px -8px rgba(201,58,37,.9)}
-  /* fuera la frase bajo el lema: decía lo mismo, y el titular ya muestra lo de hoy */
-  html body .hero-greet #hgSt{display:none!important}
+  /* dic 2026 (2): vuelve el renglón bajo el lema, ahora útil: Miami y Los Cayos se turnan, con la bandera si hay aviso de playa */
+  html body .hero-greet #hgSt{margin-top:16px;padding-top:15px;max-width:calc(100vw - 44px)}
 }
 /* símbolo de la tarjeta (familia, mascotas): baja para no pisar el rótulo de la foto */
 .rcardh:has(.mm-area-cap) .bperk,.bcard:has(.mm-area-cap) .bperk{top:54px!important}
@@ -2983,6 +2983,19 @@ body.hm-open .mm-fsearch{opacity:0;pointer-events:none;}
   font:600 clamp(.98rem,4.2vw,1.1rem)/1.4 'DM Sans',sans-serif;color:#fff;letter-spacing:.01em;text-shadow:0 1px 3px rgba(0,0,0,.55),0 2px 14px rgba(0,0,0,.5);text-align:center;max-width:92vw;}
 .hero-greet .hg-st b{font-weight:800;font-style:normal;color:#FFD166;}
 .hero-greet .hg-st .mm-now-sep{display:inline-block;width:4px;height:4px;margin:0 9px 3px;transform:rotate(45deg);background:#FFD166;opacity:.8;font-size:0;vertical-align:middle;}
+/* dic 2026 · dos renglones que se turnan (Miami en coral, Los Cayos en verde): el lugar y los grados arriba, el momento debajo */
+html body .hero-greet .hg-st{display:grid;justify-items:center}
+html body .hg-st .hg-ln{grid-area:1/1;display:flex;flex-direction:column;align-items:center;gap:5px;opacity:0;transform:translateY(6px);transition:opacity .7s ease,transform .7s ease;pointer-events:none}
+html body .hg-st .hg-ln.on{opacity:1;transform:none}
+html body .hg-st .hg-r1{display:flex;align-items:center;gap:10px;line-height:1}
+html body .hg-st .hg-z{font:800 .74rem/1 'DM Sans',sans-serif;font-style:normal;letter-spacing:.24em;text-transform:uppercase;padding-top:2px}
+html body .hg-st .hg-z.mi{color:#FF7A5C}
+html body .hg-st .hg-z.ky{color:#5FE3A6}
+html body .hg-st .hg-r1 b{font:900 1.55rem/1 'Playfair Display',Georgia,serif;color:#FFD166;letter-spacing:0}
+html body .hg-st .hg-r2{font-size:.98rem;line-height:1.35;font-weight:600;white-space:nowrap}
+@media(max-width:899px){html body .hg-st .hg-r2{font-size:.86rem}html body .hero-greet .hg-st .mm-now-sep{margin:0 8px 2px}}
+html body .hg-st .mm-flag{width:16px;height:18px;vertical-align:-3px;margin-right:6px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}
+@media(prefers-reduced-motion:reduce){html body .hg-st .hg-ln{transition:none;transform:none}}
 /* la línea dorada: filo que se desvanece a los lados, con brillo y un rombo al centro */
 .hero-greet .hg-st::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(280px,86vw);height:1.5px;border-radius:2px;
   background:linear-gradient(90deg,rgba(255,209,102,0) 0%,rgba(255,209,102,.85) 22%,#FFE7A3 50%,rgba(255,209,102,.85) 78%,rgba(255,209,102,0) 100%);
@@ -12199,7 +12212,43 @@ function mmSeaTVStart(){
     }
   }catch(e){}
 })();
+/* Aviso oficial de playa (Servicio Nacional de Meteorología). Solo avisos de playa: corrientes de resaca,
+   oleaje alto y peligros de playa. Bandera roja = riesgo alto; amarilla = precaución. Nadie lo enciende a mano:
+   sale mientras el aviso oficial esté vigente y se va cuando lo retiran. */
+function mmBeachAlertPick(j){
+  var out=null;
+  try{ (j&&j.features||[]).forEach(function(f){ var ev=String((f.properties||{}).event||'');
+    if(/rip current/i.test(ev)) out={color:'#E5262A',txt:{es:'Bandera roja: resaca',en:'Red flag: rip currents'}};
+    else if(!out && /high surf/i.test(ev)) out={color:'#E5262A',txt:{es:'Bandera roja: oleaje alto',en:'Red flag: high surf'}};
+    else if(!out && /beach hazard/i.test(ev)) out={color:'#FFD21F',txt:{es:'Bandera amarilla en la playa',en:'Yellow flag: beach hazards'}};
+  }); }catch(e){}
+  return out;
+}
+function mmBeachAlertLoad(){
+  try{
+    if(window._mmBAt && (Date.now()-window._mmBAt)<30*60000) return; window._mmBAt=Date.now();
+    var j=function(u){ return fetch(u).then(function(r){ return r.ok?r.json():null; })['catch'](function(){ return null; }); };
+    var rr=function(){ if(typeof mmNowRender==='function'){ try{ mmNowRender(); }catch(e){} } };
+    /* Miami: costa de Miami-Dade (zona FLZ173) */
+    j('https://api.weather.gov/alerts/active?zone=FLZ173').then(function(d){ if(!d) return; window.mmBeachAlert=mmBeachAlertPick(d); rr(); });
+    /* Los Cayos: temperatura, sol y mar de Key West + avisos de playa de los tres tramos (FLZ076, FLZ077, FLZ078) */
+    var hm=function(iso){ try{ var d=new Date(iso), h=d.getHours(), m=d.getMinutes(), h12=h%12; if(h12===0)h12=12; return h12+':'+(m<10?'0':'')+m+' '+(h>=12?'PM':'AM'); }catch(e){ return ''; } };
+    Promise.all([
+      j('https://api.open-meteo.com/v1/forecast?latitude=24.555&longitude=-81.78&current=temperature_2m&daily=sunrise,sunset,precipitation_probability_max&temperature_unit=fahrenheit&timezone=America%2FNew_York&forecast_days=2'),
+      j('https://marine-api.open-meteo.com/v1/marine?latitude=24.55&longitude=-81.80&current=wave_height&length_unit=imperial'),
+      j('https://api.weather.gov/alerts/active?zone=FLZ076,FLZ077,FLZ078')
+    ]).then(function(r){
+      var K={}, w=r[0];
+      try{ if(w&&w.current) K.temp=w.current.temperature_2m; }catch(e){}
+      try{ if(w&&w.daily){ K.sunriseRaw=w.daily.sunrise[0]; K.sunsetRaw=w.daily.sunset[0]; K.sunrise=hm(w.daily.sunrise[0]); K.sunset=hm(w.daily.sunset[0]); K.sunriseNext=hm(w.daily.sunrise[1]); K.rain=w.daily.precipitation_probability_max[0]; } }catch(e){}
+      try{ if(r[1]&&r[1].current&&r[1].current.wave_height!=null) K.waveFt=r[1].current.wave_height; }catch(e){}
+      K.alert=mmBeachAlertPick(r[2]);
+      if(K.temp!=null){ window.mmKeysNow=K; rr(); }
+    });
+  }catch(e){}
+}
 function seaLoad(){
+  mmBeachAlertLoad();
   var el=document.getElementById('seaStrip')||document.createElement('div');
   var ES=(typeof lang!=='undefined'&&lang==='es');
   var marine='https://marine-api.open-meteo.com/v1/marine?latitude=25.77&longitude=-80.13'
@@ -13088,29 +13137,68 @@ function mmHeroTop(){
   }catch(e){}
 }
 /* v1.4 · debajo de la línea dorada: el momento del día + amanecer o atardecer */
+function mmFlagSvg(c){ return '<svg class="mm-flag" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V3.5" stroke="#fff"/><path d="M6 4.5c4-2 6 2 10 0v8c-4 2-6-2-10 0z" fill="'+c+'" stroke="'+c+'"/></svg>'; }
+/* dic 2026 · la frase del momento, igual para Miami y para Los Cayos:
+   1) un aviso oficial de playa manda sobre todo, con la banderita del color del aviso;
+   2) lluvia; 3) noche; 4) mar picado o moderado; 5) frío (menos de 70°): «Día fresco»;
+   6) «Buen día de playa» solo con mar tranquilo, sin aviso y calor de playa (75° o más). */
+function mmMomentTxt(ES,o){
+  var BA=o.alert, cold=(o.temp!=null && o.temp<70), warm=(o.temp!=null && o.temp>=75), f=o.waveFt;
+  if(BA && BA.txt) return mmFlagSvg(BA.color)+(ES?BA.txt.es:BA.txt.en);
+  if(o.rain!=null && o.rain>=60) return ES?'Día de lluvia':'Rainy day';
+  if(o.rain!=null && o.rain>=40) return ES?'Posible lluvia':'Rain likely';
+  if(o.night){ var mp=mmMoonPhase(o.now,ES); return ES?'Noche de '+mp:(/^[aeiou]/i.test(mp)?'An ':'A ')+mp+' night'; }
+  if(f!=null && f>=3.5) return ES?'Mar picado hoy':'Rough seas today';
+  if(f!=null && f>=2) return ES?'Mar moderado':'Moderate seas';
+  if(cold) return ES?'Día fresco':'Cool day';
+  if(f==null) return '';
+  if(f<1) return o.bay ? (ES?'Bahía en calma':'Calm bay') : (ES?'Mar en calma':'Flat seas');
+  return warm ? (ES?'Buen día de playa':'Great beach day') : (ES?'Mar tranquilo':'Calm seas');
+}
+function mmSunTxt(ES,tNow,up,dn,S){
+  if(up && tNow<up && S.sunrise) return (ES?'amanecer ':'sunrise ')+'<b>'+S.sunrise+'</b>';
+  if(dn && tNow<dn && S.sunset) return (ES?'atardecer ':'sunset ')+'<b>'+S.sunset+'</b>';
+  if(dn && tNow>=dn && S.sunriseNext) return (ES?'amanecer mañana ':'sunrise tomorrow ')+'<b>'+S.sunriseNext+'</b>';
+  if(S.sunrise) return (ES?'amanecer ':'sunrise ')+'<b>'+S.sunrise+'</b>';
+  if(S.sunset) return (ES?'atardecer ':'sunset ')+'<b>'+S.sunset+'</b>';
+  return '';
+}
+function mmHeroLn(cls,name,temp,mom,sun){
+  var r2=[]; if(mom) r2.push('<span class="hg-mo">'+mom+'</span>'); if(sun) r2.push('<span class="hg-su">'+sun+'</span>');
+  if(temp==null && !r2.length) return '';
+  return '<span class="hg-ln"><span class="hg-r1"><i class="hg-z '+cls+'">'+name+'</i>'+(temp!=null?'<b>'+Math.round(temp)+'°</b>':'')+'</span>'
+       +(r2.length?'<span class="hg-r2">'+r2.join('<span class="mm-now-sep">·</span>')+'</span>':'')+'</span>';
+}
+/* v1.4 · debajo de la línea dorada: el momento del día + amanecer o atardecer.
+   dic 2026 · son dos renglones que se turnan: Miami (coral) y Los Cayos (verde, con datos de Key West). */
 function mmHeroMoment(ES,now,h,S,W){
-  var part=[], tNow=now.getTime(), up=null, dn=null;
+  var tNow=now.getTime(), up=null, dn=null, out='';
   try{ if(S.sunriseRaw) up=new Date(S.sunriseRaw).getTime(); }catch(e){}
   try{ if(S.sunsetRaw)  dn=new Date(S.sunsetRaw).getTime(); }catch(e){}
   var night = (dn && tNow>=dn) || h>=21 || h<5 || (up && tNow<up && h<7);
-  if(W.temp!=null) part.push('<b>'+Math.round(W.temp)+'°</b>');
-  var mom='';
-  if(S.rain!=null && S.rain>=60) mom=ES?'Día de lluvia':'Rainy day';
-  else if(S.rain!=null && S.rain>=40) mom=ES?'Posible lluvia':'Rain likely';
-  else if(night){ var mp=mmMoonPhase(now,ES); mom=ES?'Noche de '+mp:(/^[aeiou]/i.test(mp)?'An ':'A ')+mp+' night'; }
-  else if(S.waveFt!=null){
-    var f=S.waveFt;
-    mom = f<1 ? (ES?'Bahía en calma':'Calm bay') : f<2 ? (ES?'Buen día de playa':'Great beach day')
-        : f<3.5 ? (ES?'Mar moderado':'Moderate seas') : (ES?'Mar picado hoy':'Rough seas today');
+  out+=mmHeroLn('mi','Miami',W.temp,mmMomentTxt(ES,{temp:W.temp,waveFt:S.waveFt,rain:S.rain,night:night,alert:window.mmBeachAlert,now:now,bay:true}),mmSunTxt(ES,tNow,up,dn,S));
+  var K=window.mmKeysNow;
+  if(K && K.temp!=null){
+    var ku=null, kd=null;
+    try{ if(K.sunriseRaw) ku=new Date(K.sunriseRaw).getTime(); }catch(e){}
+    try{ if(K.sunsetRaw)  kd=new Date(K.sunsetRaw).getTime(); }catch(e){}
+    var kn = (kd && tNow>=kd) || h>=21 || h<5 || (ku && tNow<ku && h<7);
+    out+=mmHeroLn('ky',ES?'Los Cayos':'The Keys',K.temp,mmMomentTxt(ES,{temp:K.temp,waveFt:K.waveFt,rain:K.rain,night:kn,alert:K.alert,now:now,bay:false}),mmSunTxt(ES,tNow,ku,kd,K));
   }
-  if(mom) part.push(mom);
-  if(up && tNow<up && S.sunrise) part.push((ES?'amanecer ':'sunrise ')+'<b>'+S.sunrise+'</b>');
-  else if(dn && tNow<dn && S.sunset) part.push((ES?'atardecer ':'sunset ')+'<b>'+S.sunset+'</b>');
-  else if(dn && tNow>=dn && S.sunriseNext) part.push((ES?'amanecer mañana ':'sunrise tomorrow ')+'<b>'+S.sunriseNext+'</b>');
-  else if(S.sunrise) part.push((ES?'amanecer ':'sunrise ')+'<b>'+S.sunrise+'</b>');
-  else if(S.sunset) part.push((ES?'atardecer ':'sunset ')+'<b>'+S.sunset+'</b>');
-  return part.length ? part.join(' <span class="mm-now-sep">·</span> ') : (ES?'Qué hacer, dónde comer y qué pasa hoy':'What to do, where to eat and what’s on today');
+  return out || (ES?'Qué hacer, dónde comer y qué pasa hoy':'What to do, where to eat and what’s on today');
 }
+/* enciende el renglón que toca; se turnan cada 6 segundos */
+function mmHgPaint(){
+  try{
+    var hs=document.getElementById('hgSt'); if(!hs) return;
+    var ln=hs.querySelectorAll('.hg-ln'); if(!ln.length) return;
+    var i=(window._mmHgIdx||0)%ln.length;
+    /* si el renglón no cabe en una línea del teléfono, se queda con lo que importa (el aviso o el momento) y suelta la hora del sol */
+    for(var q=0;q<ln.length;q++){ var r2=ln[q].querySelector('.hg-r2'); if(r2 && r2.scrollWidth>hs.clientWidth+1 && r2.querySelector('.hg-mo')){ var su=r2.querySelector('.hg-su'), sp=r2.querySelector('.mm-now-sep'); if(su) r2.removeChild(su); if(sp) r2.removeChild(sp); } }
+    for(var k=0;k<ln.length;k++){ ln[k].classList.toggle('on',k===i); ln[k].setAttribute('aria-hidden',k===i?'false':'true'); }
+  }catch(e){}
+}
+setInterval(function(){ if(document.hidden) return; window._mmHgIdx=(window._mmHgIdx||0)+1; mmHgPaint(); },6000);
 function mmGreetFit(){
   /* v1.4 (2ª vuelta): sin saludo. La palma acompaña a la fecha y mide
      lo que la línea de la fecha, para que se lean como una sola pieza. */
@@ -13193,7 +13281,7 @@ function mmNowRender(){
     var hd=document.getElementById('hgDate'), hh=document.getElementById('hgHi'), hs=document.getElementById('hgSt');
     mmHeroTop();
     if(hh){ var cut=greet.lastIndexOf(', '); hh.innerHTML=greet.slice(0,cut+1)+' <em>'+greet.slice(cut+2)+'</em>'; }
-    if(hs) hs.innerHTML=mmHeroMoment(ES,now,h,S,W);
+    if(hs){ hs.innerHTML=mmHeroMoment(ES,now,h,S,W); mmHgPaint(); }
     mmGreetFit();
   }catch(e){}
   box.innerHTML='<div class="mm-now-card">'
