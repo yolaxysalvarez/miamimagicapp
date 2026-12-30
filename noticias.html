@@ -1818,7 +1818,8 @@ function colB(tt,cls,arr,go){if(!arr.length)return '';var n=arr[0],f=F(n);
    +arr.slice(1,4).map(rowS).join('')+'</div>'}
 function renderHome(lead,rest){
   var hm=HOME();document.body.classList.toggle('home',hm);if(!hm)return;
-  var pk=ALLN().filter(function(n){return n.ultima&&n!==lead&&VIG(n)}).sort(function(a,b){return a.ultima-b.ultima}).slice(0,12),inU={};pk.forEach(function(n){inU[n.id]=1});
+  var cb0=(window.MMCrono?MMCrono.enPortada(DATA.cobertura,HOYNY()):null),rec=!!(cb0&&cb0.recogida),enC=function(n){return !!(cb0&&n.tema===cb0.tema&&n.fecha>=cb0.desde)};/* cobertura «recogida»: la cronología enseña solo su última nota y debajo va Lo último, con el orden editorial ('ultima') */
+  var pk=ALLN().filter(function(n){return n.ultima&&n!==lead&&VIG(n)}).sort(function(a,b){return a.ultima-b.ultima}).slice(0,rec?99:12),inU={};pk.forEach(function(n){inU[n.id]=1});
   var tb=[];/* 'También hoy' retirado (27 nov 2026) */
   var ot=document.getElementById('tmb');if(ot)ot.remove();
   if(false&&tb.length===3)document.getElementById('leadBox').insertAdjacentHTML('beforeend','<div id="tmb"><span>'+(L==='en'?'ALSO TODAY':'TAMBIÉN HOY')+'</span>'+tb.map(function(n){return '<a href="'+href(n)+'"><span class="eb">'+eb(n)+'</span><b>'+esc(F(n).titulo)+'</b></a>'}).join('')+'</div>');
@@ -1833,7 +1834,7 @@ function renderHome(lead,rest){
   var d=document.getElementById('duo');d.className='duo'+(mi.length&&ky.length?'':' one');
   d.innerHTML=colB('MIAMI','mi',mi,'all')+colB(L==='en'?'THE KEYS':'LOS CAYOS','ky',ky,'cayos');
   var all=(DATA.notas||[]).filter(function(n){return !used[n.id]}),pl=function(n){return !n.muelle&&!n.hamaca&&!isCC(n)};
-  var bk=[all.filter(function(n){return n.muelle}),all.filter(isCC),all.filter(function(n){return pl(n)&&n.scope!=='cayos'}),all.filter(function(n){return n.hamaca}),all.filter(function(n){return pl(n)&&n.scope==='cayos'})],ul=pk.slice();
+  var bk=[all.filter(function(n){return n.muelle}),all.filter(isCC),all.filter(function(n){return pl(n)&&n.scope!=='cayos'}),all.filter(function(n){return n.hamaca}),all.filter(function(n){return pl(n)&&n.scope==='cayos'})],ul=(rec?pk.filter(function(n){return !enC(n)}):pk).slice(0,12);if(rec)bk=bk.map(function(b){return b.filter(function(n){return !enC(n)})});
   for(var i=0;ul.length<12&&i<12;i++)bk.forEach(function(b){if(b[i]&&ul.length<12)ul.push(b[i])});
   var vsL=function(f){return '/noticias?s='+f+(L==='en'?'&lang=en':'')},vsU={};ul.forEach(function(n){vsU[n.id]=1});vsU[lead&&lead.id]=1;
   var byD=function(x,y){return String(y.publicada||y.fecha||'').localeCompare(String(x.publicada||x.fecha||''))},opn=SECN.filter(isOp).sort(byD)[0],dpn=SECN.filter(function(n){return isDp(n)&&PDOK(n)}).sort(byD)[0];
@@ -1857,11 +1858,12 @@ function renderHome(lead,rest){
   var ob=document.getElementById('opB');if(ob){if(opn){var of=F(opn);ob.style.display='';ob.innerHTML='<div class="sh"><h3>'+(L==='en'?'OPINION':'OPINIÓN')+'</h3><button class="vt" type="button" id="opAll">'+(L==='en'?'SEE ALL →':'VER TODO →')+'</button></div><a class="op-c" href="'+href(opn)+'">'+ph(opn)+'<span><b class="hl">'+esc(of.titulo)+'</b><em>'+esc(of.bajada||'')+'</em>'+(opn.autor?'<i>'+(L==='en'?'By ':'Por ')+esc(opn.autor)+'</i>':'')+'</span></a>';document.getElementById('opAll').onclick=function(){goSec('op')}}else{ob.style.display='none';ob.innerHTML=''}}
   var hhM=sr.some(function(n){return hF(n)!==hy}),hhD=function(n){var d=new Date(hF(n)+'T12:00:00');try{return d.toLocaleDateString(L==='en'?'en-US':'es-US',{weekday:'long',day:'numeric',month:'long'}).toUpperCase()}catch(e){return n.fecha}},hhMax=7,hhAll=sr.length,hhS=sr.slice(0,hhMax);
   /* la cronología (portada, franja y pie de nota) vive en /mm-crono.js y se enciende con «cobertura» en noticias.json */
-  document.getElementById('pzU').innerHTML=ul.length?(sr.length?MMCrono.portada({notas:DATA.notas||[],cob:cb,tema:t0,dia:hy,hoy:hy,L:L,max:6,omit:lead?lead.id:'',T:function(n){return F(n)},href:href})+(ot.length?'<div class="sh hh-o"><h3>'+(L==='en'?'ALSO TODAY':'TAMBIÉN HOY')+'</h3></div>':''):'<div class="sh"><h3>'+(L==='en'?'LATEST':'LO ÚLTIMO')+'</h3></div>')+ot.map(rw).join(''):'';
+  if(rec&&sr.length)ot=ul.filter(function(n){return sr.indexOf(n)<0&&th.indexOf(n)<0&&!(lead&&lead.id===n.id)});
+  document.getElementById('pzU').innerHTML=ul.length?(sr.length?MMCrono.portada({notas:DATA.notas||[],cob:cb,tema:t0,dia:hy,hoy:hy,L:L,max:rec?1:6,movil:rec?1:4,omit:lead?lead.id:'',T:function(n){return F(n)},href:href})+(ot.length?'<div class="sh hh-o"><h3>'+(rec?(L==='en'?'LATEST':'LO ÚLTIMO'):(L==='en'?'ALSO TODAY':'TAMBIÉN HOY'))+'</h3></div>':''):'<div class="sh"><h3>'+(L==='en'?'LATEST':'LO ÚLTIMO')+'</h3></div>')+ot.map(rw).join(''):'';
   fitU();
 }
 /* Lo último: muestra de 6 a 12 notas, las que quepan junto a la columna principal, para que no quede hueco */
-function fitU(){try{var u=document.getElementById('pzU'),lc=document.querySelector('#top .lc');if(!u||!lc)return;var as=u.querySelectorAll('a'),i;for(i=0;i<as.length;i++)as[i].classList.toggle('xh',i>=6);if(window.innerWidth<=1020)return;for(i=6;i<as.length;i++){as[i].classList.remove('xh');if(u.offsetHeight>lc.offsetHeight){as[i].classList.add('xh');break}}}catch(e){}}
+function fitU(){try{var u=document.getElementById('pzU'),lc=document.querySelector('#top .lc');if(!u||!lc)return;var as=u.querySelectorAll('a:not(.mmcr-r):not(.mmcr-v)'),i,mn=u.querySelector('.mmcr')?3:6,mv=u.querySelector('.mmcr')?5:6;/* con la cronología recogida encima, Lo último enseña las que quepan (mínimo 3) */for(i=0;i<as.length;i++)as[i].classList.toggle('xh',i>=(window.innerWidth<=1020?mv:mn));if(window.innerWidth<=1020)return;for(i=mn;i<as.length;i++){as[i].classList.remove('xh');if(u.offsetHeight>lc.offsetHeight){as[i].classList.add('xh');break}}}catch(e){}}
 window.addEventListener('resize',fitU);window.addEventListener('load',function(){setTimeout(fitU,400)});
 function ytT(id,q){return 'https://i.ytimg.com/vi/'+encodeURIComponent(id)+'/'+(q||'hq720')+'.jpg'}
 function ytImg(id){return '<img src="'+ytT(id)+'" alt="" loading="lazy" onerror="this.onerror=null;this.src=\''+ytT(id,'mqdefault')+'\'">'}

@@ -8,7 +8,8 @@
      "hasta":  "2027-01-05",                 // (opcional) día de cierre: sale de la portada y queda de archivo al pie de sus notas
      "nombre": {"es":"Cuba","en":"Cuba"},    // (opcional) si falta, usa la etiqueta de la nota más reciente
      "ritmo":  "hora",                       // (opcional) "hora" = hora a hora · "dia" = día a día
-     "color":  "miami"                       // (opcional) "miami" = coral · "cayos" = verde
+     "color":  "miami",                      // (opcional) "miami" = coral · "cayos" = verde
+     "recogida": true                        // (opcional) portada recogida: solo la nota más reciente; debajo va Lo último
    }
 
    Para guardar coberturas anteriores, 'cobertura' puede ser una lista: [ {la actual}, {una cerrada, con "hasta"} ].
