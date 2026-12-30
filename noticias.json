@@ -1,11 +1,11 @@
 {
-  "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo.",
+  "_como_usar": "Archivo de Miami Magic News. Cada nota va en 'notas' con su id (sin espacios, minúsculas). scope: miami | cayos | florida | usa | internacional. tema: casa | bolsillo | calle | barrio | ciudad | curioso | deporte. hamaca: true para Hamaca Mood. destacada: true para la nota principal de la portada. Todo texto va en es y en. 'ultima_hora' solo se muestra si activa es true y la hora 'hasta' no ha pasado. 'cifras' se muestran en la cinta solo si tienen valor v; fuente y fecha son obligatorias. foto_pie_en: pie de foto en inglés. foto_pos: encuadre de la foto (ej. \"50% 22%\" sube el foco). foto_ratio: proporción de la foto principal en la nota (ej. \"3/4\" para mostrarla vertical y completa). Enlaces en el texto: [texto](https://...). muelle: true para El Muelle / The Dock (pescadores y dueños de botes); etiqueta = tipo (LAS REGLAS, CONSEJOS, LUGARES, EVENTOS, VIAJES). vence: fecha del evento (AAAA-MM-DD); pasada esa fecha la nota baja detrás de lo vigente en portada y secciones, y sigue en el archivo. Pasada la fecha de 'vence', el pedacito del evento se reescribe en pasado en la misma nota (preferencia de Yoly). El aviso automático «Este evento ya pasó» solo sale si la nota lleva aviso_vence: true. publicada: fecha y hora ISO con zona horaria (ej. 2026-11-17T09:30:00-05:00) en que salió la nota; no cambia con las actualizaciones (eso va en 'actualizada'). Google la usa como hora de publicación. Imagen vertical dentro de una nota: '::img archivo|pie|v' la muestra entera, centrada y más estrecha, sin recortarla ni ponerle bandas. Notas semanales de Eventos (serie 'cartelera'), Deportes y Cultura: cubren de lunes a domingo; se preparan en la primera hora del domingo con 'portada_desde' = el lunes (AAAA-MM-DD), y hasta ese lunes el bloque correspondiente del home sigue con la nota de la semana en curso (en la cartelera, 'vence' = el domingo). 'corto' (opcional, dentro de es/en): versión breve del titular para la portada del Home de la app; si falta, se usa el titular completo. 'cobertura' enciende la cronología de una noticia en desarrollo (portada, franja dentro de la nota y lista completa al pie): tema = el 'tema' de sus notas; desde = primer día; hasta (opcional) = día de cierre, tras el cual sale de la portada y queda de archivo al pie de sus notas; nombre {es,en} = título; ritmo: hora | dia; color: miami (coral) | cayos (verde). Puede ser una lista para conservar coberturas cerradas. Cada nota entra sola por su tema y fecha; 'hecho' (ISO) es la hora en que pasó y manda en el orden; 'hecho_txt' {es,en} sustituye la hora por un texto. El diseño vive en /mm-crono.js.",
   "updated": "2026-12-28T09:36:00-05:00",
   "ultima_hora": {
     "activa": true,
     "nota": "american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre",
-    "es": "Los vuelos a Cuba siguen cerrados: American Airlines renovó la suspensión hasta el 1 de enero · Estados Unidos negocia con el régimen la salida de su personal de la embajada en La Habana; el régimen todavía no fija un plazo · Los demócratas quieren frenar a Trump con un voto en el nuevo Congreso, pero no tienen cómo obligarlo · Ir a Cuba por mar sin permiso puede costar hasta diez años de cárcel, advierte Estados Unidos · Trump dice que está preparado para \"llegar hasta el final\" con el régimen cubano · El régimen cubano rompió relaciones diplomáticas con Estados Unidos · Estados Unidos atacó el 28 de diciembre instalaciones militares en el puerto de La Habana · Los alguaciles de Monroe y Miami-Dade aseguran que Los Cayos y Miami no enfrentan una amenaza",
-    "en": "Flights to Cuba remain shut down: American Airlines extended its suspension until January 1 · The United States is negotiating with the regime over the departure of its embassy staff in Havana; the regime has not yet set a deadline · Democrats want to stop Trump with a vote in the new Congress, but have no way to force him · Going to Cuba by sea without a permit can bring up to ten years in prison, the United States warns · Trump says he is prepared to \"go all the way\" with the Cuban regime · The Cuban regime broke diplomatic relations with the United States · The U.S. struck military facilities at the Port of Havana on December 28 · The Monroe and Miami-Dade sheriffs say the Keys and Miami face no threat",
+    "es": "Los vuelos a Cuba siguen cerrados: American Airlines renovó la suspensión hasta el 1 de enero",
+    "en": "Flights to Cuba remain shut down: American Airlines extended its suspension until January 1",
     "desde": "2026-12-29T14:50:00-05:00",
     "hasta": "2026-12-30T23:59:00-05:00"
   },
@@ -67,7 +67,7 @@
     }
   ],
   "videos": [],
-  "cobertura": {"tema": "cuba", "desde": "2026-12-28"},
+  "cobertura": {"tema": "cuba", "desde": "2026-12-28", "nombre": {"es": "Cuba", "en": "Cuba"}, "ritmo": "hora", "color": "miami"},
   "notas": [
     {
       "hamaca": false,
@@ -2001,11 +2001,11 @@
       "scope": "cayos",
       "tema": "eventos",
       "vence": "2027-01-01",
-      "foto": "mm-keys-kw-faro-atardecer.jpg",
-      "foto_mm": true,
-      "foto_alt": "El faro de Key West al atardecer visto desde el aire, entre árboles y casas de madera del barrio antiguo",
-      "foto_pie": "El barrio antiguo de Key West, al atardecer. Foto: Miami Magic.",
-      "foto_pie_en": "Key West's Old Town at sunset. Photo: Miami Magic.",
+      "foto": "mm-keys-kw-marina-atardecer.jpg",
+      "foto_mm": false,
+      "foto_alt": "Botes de pesca amarrados en una marina de Key West al atardecer",
+      "foto_pie": "Botes en una marina de Key West, al caer la tarde. Foto: Miami Magic.",
+      "foto_pie_en": "Boats at a Key West marina at dusk. Photo: Miami Magic.",
       "fuentes": [
         {
           "n": "Florida Keys & Key West · Fin de Año en Los Cayos",

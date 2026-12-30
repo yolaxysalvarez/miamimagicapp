@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <script src="/mm-img.js"></script>
+<script src="/mm-crono.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Miami Magic News · Lo que mueve a Miami y Los Cayos</title>
 <meta name="description" content="Las noticias de Miami y Los Cayos contadas desde cómo te tocan: tu casa, tu bolsillo, tu calle, tu barrio y tu ciudad. En español y en inglés.">
@@ -1203,18 +1204,6 @@ html.in-app.app21 .bk{display:inline-flex}
 .crt-i.on span{color:#fff}.crt-i.on time{color:#FFC24D}.crt-i.on time b{background:rgba(255,255,255,.16)}
 a.crt-i:hover span{color:var(--coral-d)}
 @media(min-width:1100px){.crt-r{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}.crt-i{flex:none}}
-.ul .hh-h{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 12px}
-.ul .hh-h h3{display:flex;align-items:center;gap:10px}
-.ul .hh-h u{flex:none;width:10px;height:10px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 4px rgba(255,77,53,.18);text-decoration:none}
-.ul .hh-h em{font-style:normal;font-family:var(--bb);font-size:16px;letter-spacing:.14em;color:#8A6420}
-.ul .hh-l{position:relative}
-.ul .hh-l:before{content:"";position:absolute;left:67px;top:22px;bottom:22px;width:2px;background:linear-gradient(180deg,var(--coral),rgba(255,77,53,.15))}
-.ul a.hh{grid-template-columns:57px minmax(0,1fr);gap:26px;position:relative}
-.ul a.hh:after{content:"";position:absolute;left:62px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--coral);box-sizing:border-box}
-.ul a.hh:first-child:after{background:var(--coral)}
-.ul a.hh>i{font-family:var(--bb)!important;font-weight:400!important;font-size:22px;letter-spacing:.04em!important;line-height:1.1;color:#8A6420;text-align:right}
-.ul a.hh>i small{display:block;font-size:14px;letter-spacing:.1em}
-.ul .hh-n{display:inline-block;margin-bottom:4px;font-family:var(--bb);font-size:14px;letter-spacing:.14em;color:#fff;background:var(--coral-d);border-radius:999px;padding:2px 9px 1px}
 .ul .hh-o{margin-top:22px}
 </style>
 <script>
@@ -1855,7 +1844,7 @@ function renderHome(lead,rest){
   var okV=function(n){return !vsU[n.id]&&!(typeof used!=='undefined'&&used[n.id])&&img(n)&&!(n.vence&&n.vence<HOYNY())};
   var evn=(DATA.notas||[]).filter(function(n){return n.serie==='cartelera'&&img(n)&&!(lead&&lead.id===n.id)&&!(n.vence&&n.vence<HOYNY())&&PDOK(n)}).sort(byD)[0];if(evn){vsU[evn.id]=1;ul=ul.filter(function(n){return n.id!==evn.id})}
   var cun=(DATA.notas||[]).filter(function(n){return n.tema==='cultura'&&n.serie!=='cartelera'&&!n.hamaca&&!n.muelle&&okV(n)&&PDOK(n)}).sort(byD)[0];
-  var hy=HOYNY(),hT=function(n){return n.hecho||n.publicada},hF=function(n){return n.hecho?n.hecho.slice(0,10):n.fecha},cb=DATA.cobertura||null,tm=function(n){return (cb&&n.tema===cb.tema?(n.fecha>=cb.desde&&n.fecha<=hy):n.fecha===hy)&&/T\d\d:\d\d/.test(n.publicada||'')},t0=cb?cb.tema:(ul[0]&&tm(ul[0])?ul[0].tema:''),sr=t0?(DATA.notas||[]).filter(function(n){return n.tema===t0&&tm(n)&&F(n).titulo}).sort(function(a,b){return Date.parse(hT(b))-Date.parse(hT(a))}):[];/* la línea se ordena por la hora del hecho («hecho»), no por la de publicación */if(sr.length<3)sr=[];var ot=sr.length?[]:ul, /* con la línea de horas, la columna es solo de ese tema: lo demás del día sale en sus secciones */hx=function(n){try{if(n.hecho_txt)return esc(n.hecho_txt[L]||n.hecho_txt.es||'');var p=new Date(hT(n)).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}).split(' ');return p[0]+'<small>'+(p[1]==='AM'?'a.m.':'p.m.')+'</small>'}catch(e){return ''}},rw=function(n,i){return '<a href="'+href(n)+'"><i>'+(i+1)+'</i><span><span class="eb">'+eb(n)+'</span><b class="hl">'+esc(F(n).titulo)+'</b></span></a>'};
+  var hy=HOYNY(),hT=function(n){return n.hecho||n.publicada},hF=function(n){return n.hecho?n.hecho.slice(0,10):n.fecha},cb=(window.MMCrono?MMCrono.enPortada(DATA.cobertura,hy):null),tm=function(n){return (cb&&n.tema===cb.tema?(n.fecha>=cb.desde&&n.fecha<=hy):n.fecha===hy)&&/T\d\d:\d\d/.test(n.publicada||'')},t0=cb?cb.tema:(ul[0]&&tm(ul[0])?ul[0].tema:''),sr=t0?(DATA.notas||[]).filter(function(n){return n.tema===t0&&tm(n)&&F(n).titulo}).sort(function(a,b){return Date.parse(hT(b))-Date.parse(hT(a))}):[];/* la línea se ordena por la hora del hecho («hecho»), no por la de publicación */if(sr.length<3||!window.MMCrono)sr=[];var ot=sr.length?[]:ul, /* con la línea de horas, la columna es solo de ese tema: lo demás del día sale en sus secciones */hx=function(n){try{if(n.hecho_txt)return esc(n.hecho_txt[L]||n.hecho_txt.es||'');var p=new Date(hT(n)).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}).split(' ');return p[0]+'<small>'+(p[1]==='AM'?'a.m.':'p.m.')+'</small>'}catch(e){return ''}},rw=function(n,i){return '<a href="'+href(n)+'"><i>'+(i+1)+'</i><span><span class="eb">'+eb(n)+'</span><b class="hl">'+esc(F(n).titulo)+'</b></span></a>'};
   /* con la línea de horas en la columna, bajo la portada va lo último del día fuera de ese tema (con foto); se completa con Cultura · Eventos · Deportes */
   var th=(typeof sr!=='undefined'&&sr.length)?(function(){var sn={};return ul.filter(function(n){var im=img(n);if(sr.indexOf(n)>=0||!im||(lead&&lead.id===n.id)||sn[im])return false;sn[im]=1;return true}).slice(0,3)})():[];
   /* Miami y Los Cayos a la par: si ninguna de las tres es de los Cayos, la tercera cede su lugar a la nota más reciente de los Cayos */
@@ -1864,7 +1853,8 @@ function renderHome(lead,rest){
   else document.getElementById('vs').innerHTML=vsC('c','c',L==='en'?'CULTURE':'CULTURA',cun,'cultura')+vsC('v','v',L==='en'?'EVENTS':'EVENTOS',evn,'eventos')+vsC('d','d',L==='en'?'SPORTS':'DEPORTES',dpn,'deportes');
   var ob=document.getElementById('opB');if(ob){if(opn){var of=F(opn);ob.style.display='';ob.innerHTML='<div class="sh"><h3>'+(L==='en'?'OPINION':'OPINIÓN')+'</h3><button class="vt" type="button" id="opAll">'+(L==='en'?'SEE ALL →':'VER TODO →')+'</button></div><a class="op-c" href="'+href(opn)+'">'+ph(opn)+'<span><b class="hl">'+esc(of.titulo)+'</b><em>'+esc(of.bajada||'')+'</em>'+(opn.autor?'<i>'+(L==='en'?'By ':'Por ')+esc(opn.autor)+'</i>':'')+'</span></a>';document.getElementById('opAll').onclick=function(){goSec('op')}}else{ob.style.display='none';ob.innerHTML=''}}
   var hhM=sr.some(function(n){return hF(n)!==hy}),hhD=function(n){var d=new Date(hF(n)+'T12:00:00');try{return d.toLocaleDateString(L==='en'?'en-US':'es-US',{weekday:'long',day:'numeric',month:'long'}).toUpperCase()}catch(e){return n.fecha}},hhMax=7,hhAll=sr.length,hhS=sr.slice(0,hhMax);
-  document.getElementById('pzU').innerHTML=ul.length?(sr.length?'<div class="sh hh-h"><h3><u></u>'+esc(F(sr[0],'etiqueta')||t0)+(L==='en'?', hour by hour':', hora a hora')+'</h3><em>'+hhAll+(hhM?(L==='en'?' stories':' notas'):(L==='en'?' stories today':' notas hoy'))+'</em></div><div class="hh-l">'+hhS.map(function(n,k){return (hhM&&(k===0||hF(hhS[k-1])!==hF(n))?'<div class="hh-d">'+esc(hhD(n))+'</div>':'')+'<a class="hh" href="'+href(n)+'"><i>'+hx(n)+'</i><span>'+(k===0?'<span class="hh-n">'+(L==='en'?'LATEST':'LO ÚLTIMO')+'</span>':'')+'<b class="hl">'+esc(F(n).titulo)+'</b></span></a>'}).join('')+'</div>'+(hhAll>hhMax?'<a class="hh-m" href="'+href(sr[0])+'#crn">'+(L==='en'?'FULL TIMELINE · '+hhAll+' STORIES →':'VER TODA LA CRONOLOGÍA · '+hhAll+' NOTAS →')+'</a>':'')+(ot.length?'<div class="sh hh-o"><h3>'+(L==='en'?'ALSO TODAY':'TAMBIÉN HOY')+'</h3></div>':''):'<div class="sh"><h3>'+(L==='en'?'LATEST':'LO ÚLTIMO')+'</h3></div>')+ot.map(rw).join(''):'';
+  /* la cronología (portada, franja y pie de nota) vive en /mm-crono.js y se enciende con «cobertura» en noticias.json */
+  document.getElementById('pzU').innerHTML=ul.length?(sr.length?MMCrono.portada({notas:DATA.notas||[],cob:cb,tema:t0,dia:hy,hoy:hy,L:L,max:6,omit:lead?lead.id:'',T:function(n){return F(n)},href:href})+(ot.length?'<div class="sh hh-o"><h3>'+(L==='en'?'ALSO TODAY':'TAMBIÉN HOY')+'</h3></div>':''):'<div class="sh"><h3>'+(L==='en'?'LATEST':'LO ÚLTIMO')+'</h3></div>')+ot.map(rw).join(''):'';
   fitU();
 }
 /* Lo último: muestra de 6 a 12 notas, las que quepan junto a la columna principal, para que no quede hueco */
@@ -2158,7 +2148,7 @@ function vvHist(i){var H=VV.H;if(!H.length)return;VV.hi=(i+H.length)%H.length;va
   [].forEach.call(bx.querySelectorAll('.vvi-l button'),function(b,k){b.setAttribute('aria-pressed',k===VV.hi?'true':'false')});
   bx.querySelector('p.x').textContent=en?(x.en||x.es):x.es;var ky=x.n.scope==='cayos';bx.classList.toggle('ky',ky);var r=bx.querySelector('.vvi-r');if(r)r.textContent=ky?(en?'THE KEYS':'LOS CAYOS'):'MIAMI';var cr=bx.querySelector('.vvi-cr');if(cr)cr.textContent=ky?(en?'Background: aerial view of Key West, circa 1980. Photo: State Archives of Florida, Florida Memory.':'Fondo: vista aérea de Key West, hacia 1980. Foto: State Archives of Florida, Florida Memory.'):(en?'Background: 12th Street looking east, Miami, on a period postcard. Photo: State Archives of Florida, Florida Memory.':'Fondo: la calle 12 de Miami mirando al este, en una postal de época. Foto: State Archives of Florida, Florida Memory.');bx.querySelector('.vv-go').setAttribute('href',href(x.n));bx.querySelector('.vvi-y').setAttribute('aria-label',a)}
 function vvBentoEv(){var o=VV.ev[VV.ei],en=L==='en',b=document.getElementById('vvtA');if(!o||!b)return;var d=vvEvDate(o,en),e=o.e;
-  b.querySelector('.vv-k').textContent=(o.k?(en?'THE KEYS':'LOS CAYOS'):'MIAMI')+' · '+(en?e.type:(e.type_es||e.type)||'');b.querySelector('.vv-k').className='vv-k '+(o.k?'zk':'g');
+  b.querySelector('.vv-k').textContent=(o.k?(en?'THE KEYS':'LOS CAYOS'):'MIAMI')+' · '+String((en?e.type:(e.type_es||e.type))||'').split(' · ')[0];b.querySelector('.vv-k').className='vv-k '+(o.k?'zk':'g');
   var bg=b.querySelector('.bg'),ph=vvGen(e,en).src;if(bg){bg.innerHTML=ph?'<img src="'+esc(ph)+'" alt="">':vvArt(e,VV.ei)}b.classList.toggle('ft',!!ph);b.querySelector('.dia b').textContent=d[1];b.querySelector('.dia span').textContent=d[0];b.querySelector('b.h').textContent=en?e.name:(e.name_es||e.name)}
 function VVgo(){
   var B=document.body;
@@ -2235,7 +2225,8 @@ function VVgo(){
     var inL={};[].forEach.call(document.querySelectorAll('#pzU a[href],#vs a[href],#vOr a[href],#vEd a[href]'),function(x){inL[x.getAttribute('href')]=1});(VV.st||[]).forEach(function(o){inL[href(o.n)]=1});/* En breve no repite lo que ya sale en Lo último, bajo la portada ni en Miami/Los Cayos */
     var tk=[].filter.call(document.querySelectorAll('#mas .card'),function(c){var l=c.querySelector('h4 a');return l&&!inL[l.getAttribute('href')]}).slice(0,8).map(function(c){var l=c.querySelector('h4 a'),e=c.querySelector('.eb');return l?'<a href="'+esc(l.getAttribute('href'))+'"><em>'+esc(vvTxt(e))+'</em>'+esc(l.textContent)+'</a>':''}).join('');
     /* si lo reciente ya está todo arriba, En breve sigue con las notas vigentes que aún no han salido en la portada */
-    if(!tk){var tkE=document.createElement('span');tk=(DATA.notas||[]).filter(function(n){return vvOk(n)&&PDOK(n)&&n!==lead&&!inL[href(n)]&&!n.hamaca&&!n.muelle&&n.serie!=='cartelera'&&n.tema!=='historia'&&!isOp(n)}).sort(byD).slice(0,8).map(function(n){tkE.innerHTML=eb(n);return '<a href="'+esc(href(n))+'"><em>'+esc(vvTxt(tkE))+'</em>'+esc(F(n).titulo)+'</a>'}).join('')}
+    var tkN=(tk.match(/<a /g)||[]).length;
+    if(tkN<5){var tkE=document.createElement('span');tk+=(DATA.notas||[]).filter(function(n){return vvOk(n)&&PDOK(n)&&n!==lead&&!inL[href(n)]&&tk.indexOf('href="'+esc(href(n))+'"')<0&&!n.hamaca&&!n.muelle&&n.serie!=='cartelera'&&n.tema!=='historia'&&!isOp(n)}).sort(byD).slice(0,8-tkN).map(function(n){tkE.innerHTML=eb(n);return '<a href="'+esc(href(n))+'"><em>'+esc(vvTxt(tkE))+'</em>'+esc(F(n).titulo)+'</a>'}).join('')}
     vvPut('vTk',tk?'<span class="vtg">'+(en?'IN BRIEF':'EN BREVE')+'</span><div class="tr">'+tk+'<span aria-hidden="true" style="display:contents">'+tk.replace(/<a /g,'<a tabindex="-1" ')+'</span></div>':'');
     document.getElementById('vTk').style.display=tk?'':'none';
     /* ── miami de antes ── */
@@ -2416,13 +2407,15 @@ function vvOpenFirst(){var r=document.getElementById('vvaR');if(!r)return;var f=
   document.addEventListener('mouseover',function(e){var c=e.target.closest&&e.target.closest('#vvaR .vva-c');if(c&&!c.classList.contains('op')&&!VV.drag)vvOpenCard(c,0)})})();
 
 /* foto para cada evento: la suya; si no tiene, una de Miami Magic del lugar o de la zona; si no, una ilustrativa por tipo; si no, su cartel */
+/* Key West: varias fotos de la zona, una distinta para cada evento, para no repetir la misma en toda la Agenda */
+var VVKW={m:{},n:0,f:['mm-keys-kw-old-town-aereo','mm-keys-kw-atardecer-catamaran','mm-keys-kw-atardecer-naranja']};
 var VVG=[[/en el agua|boat parade|desfile de botes/i,'mm-keys-bote-iluminado-noche','i'],
  [/kaseya/i,function(e){return /nba|heat/i.test((e.type||'')+e.name)?'mm-heat-kaseya-noche':'mm-kaseya-center-desde-pamm'},'l'],
  [/hard rock stadium/i,'mm-hard-rock-stadium-techo','l'],[/hard rock live|seminole hard rock|guitar hotel/i,'mm-oculus-hard-rock-azul','l'],
  [/arsht/i,'mm-kaseya-arsht-aereo-atardecer','z'],[/bayfront/i,'mm-pamm-bahia-noche','z'],[/pinecrest gardens/i,'mm-luces-pinecrest-esferas','l'],
  [/fairchild/i,'mm-luces-fairchild-rosa','l'],[/tropical park/i,'mm-tropical-park-wonderland-arbol-dron','l'],[/nu stadium|chase stadium/i,'mm-nu-stadium-panoramica-playoffs','l'],
  [/fillmore/i,'mm-mb-fillmore','l'],[/vizcaya/i,'mm-vizcaya-salon-musica-lampara','l'],[/lummus|ocean drive|soundscape|miami beach/i,'mm-mb-calle-03','z'],
- [/key west|duval|higgs/i,'mm-keys-kw-old-town-aereo','z'],[/islamorada|morada way/i,'mm-keys-cheeca-playa','z'],[/big pine|lower keys|marathon|key largo/i,'mm-keys-costa-marina-aereo','z']];
+ [/key west|duval|higgs/i,function(e){var k=e.id||e.name||'';if(!(k in VVKW.m))VVKW.m[k]=VVKW.n++;return VVKW.f[VVKW.m[k]%VVKW.f.length]},'z'],[/islamorada|morada way/i,'mm-keys-cheeca-playa','z'],[/big pine|lower keys|marathon|key largo/i,'mm-keys-costa-marina-aereo','z']];
 var VVGT=[[/luces|lights/i,'mm-luces-fairchild-sendero'],[/navidad|christmas|holiday/i,'mm-luces-pinecrest-esferas'],[/coral|choir|m[uú]sica cl|sinf/i,'mm-vizcaya-salon-musica-arpa'],
  [/arte|art\b|museo|museum|galer/i,'mm-wynwood-pared-murales-sol'],[/libro|book/i,'mm-artbasel-library-libros'],[/fin de a[ñn]o|new year/i,'mm-pamm-bahia-noche']];
 function vvGen(e,en){var p=vvLoc(e.photo);if(p)return {src:p};var v=(e.venue||'')+' '+(e.venue_es||''),t=(e.type||'')+' '+(e.type_es||'')+' '+(e.name||''),i,r,f;
@@ -2524,8 +2517,8 @@ body.vivo .ul a{transition:padding .3s,background .3s}
 .vvt.s3{grid-column:span 3}
 .vvt.t2{background:#FBF6EE;box-shadow:inset 0 0 0 1px #EADFCB;justify-content:space-between}
 .vvt.t2 .vv-k{padding-right:48px;line-height:1.25}
-.vvt.t2 .dia{display:flex;align-items:flex-end;gap:10px;margin-top:12px}
-.vvt.t2 .dia b{font-family:var(--bb);font-weight:400;font-size:86px;line-height:.82;color:var(--coral-d)}
+.vvt.t2 .dia{display:flex;align-items:flex-end;gap:10px;margin-top:8px}
+.vvt.t2 .dia b{font-family:var(--bb);font-weight:400;font-size:72px;line-height:.82;color:var(--coral-d)}
 .vvt.t2 .dia span{font-family:var(--bb);font-size:19px;line-height:1;letter-spacing:.16em;padding-bottom:5px}
 .vvt.t2 b.h{font-size:18.5px;font-weight:700}
 .vvt.t2 .sig{position:absolute;right:16px;top:16px;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font-size:18px;line-height:1;transition:background .25s,color .25s}
@@ -2960,9 +2953,6 @@ body.vivo .ms-f .adv.vv-ad{display:flex}
 @media (prefers-reduced-motion:reduce){.vvi-bg img,.vvi-r{transition:none}}
 /* la banda clara del pilote parecía el punto de una i («Mueiie»): pilotes lisos y un poco más altos, para que se lean como ll */
 .pil,.dk-vt .pil{height:.8em;width:.12em;margin:0 .035em;background:linear-gradient(90deg,#5E3F25 0%,#B58C59 42%,#C79F6C 52%,#6E4C2B 100%)}
-.ul .hh-d{position:relative;z-index:1;margin:6px 0 2px;padding:9px 0 7px 84px;font-family:var(--bb);font-size:16px;letter-spacing:.16em;color:var(--coral-d);background:var(--bg)}
-.ul .hh-d:first-child{margin-top:0}
-.ul a.hh-m{display:block;margin-top:14px;padding:13px 0 0;border-top:1px solid var(--line);font-family:var(--bb);font-size:17px;letter-spacing:.14em;color:var(--coral-d);text-decoration:none}
 </style>
 </body>
 </html>
