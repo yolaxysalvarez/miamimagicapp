@@ -67,6 +67,57 @@
       "muelle": false,
       "destacada": false,
       "fecha": "2026-12-30",
+      "publicada": "2026-12-30T20:40:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "trump-notifica-congreso-ataque-cuba-carta-poderes-de-guerra-29-diciembre",
+      "hecho": "2026-12-29T12:00:00-05:00",
+      "hecho_sin_hora": true,
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "capitolio-fachada-oeste-aoc.jpg",
+      "foto_mm": false,
+      "foto_ratio": "16/9",
+      "foto_alt": "La fachada oeste del Capitolio de Estados Unidos, con su cúpula blanca, vista desde el jardín",
+      "foto_pie": "El Capitolio de Estados Unidos, en Washington, en una imagen de archivo. Foto: Architect of the Capitol.",
+      "foto_pie_en": "The U.S. Capitol in Washington, in a file image. Photo: Architect of the Capitol.",
+      "fuentes": [
+        {
+          "n": "AP · La carta de Trump al Congreso",
+          "u": "https://www.huffpost.com/entry/cuba-us-trump-congress_n_6b35933be4b0871b5abf3612"
+        },
+        {
+          "n": "ABC News · La notificación bajo la Resolución de Poderes de Guerra",
+          "u": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "Trump notifica al Congreso el ataque a Cuba y lo describe como limitado",
+        "corto": "Trump notifica al Congreso el ataque a Cuba",
+        "bajada": "La carta advierte que las fuerzas siguen listas para defender Guantánamo y la embajada en La Habana.",
+        "cuerpo": [
+          "Las fuerzas armadas de Estados Unidos siguen en posición para defender la base naval de Guantánamo y la embajada en La Habana si el régimen escala la situación. Así lo escribió Donald Trump en la carta con la que notificó al Congreso [el ataque del 28 de diciembre](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre), [obtenida por la agencia AP](https://www.huffpost.com/entry/cuba-us-trump-congress_n_6b35933be4b0871b5abf3612).",
+          "El documento, fechado el 29 de diciembre y dirigido al senador Chuck Grassley, presidente pro tempore del Senado, describe los ataques como «limitados, mesurados, planificados» y ejecutados para reducir al mínimo las bajas civiles. Señala como blanco el astillero naval de La Habana, que la carta presenta como la principal instalación del régimen para desarrollar y almacenar armas no tripuladas, y precisa que no intervinieron fuerzas terrestres.",
+          "La notificación responde a la Resolución de Poderes de Guerra de 1973, que da al presidente 48 horas para informar al Congreso de una acción militar. Los demócratas [anunciaron una resolución de poderes de guerra](/noticias/democratas-se-movilizan-frenar-trump-no-regimen-cubano-28-diciembre) para prohibir nuevas acciones militares contra Cuba."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "Trump notifies Congress of the Cuba strike and calls it limited",
+        "corto": "Trump notifies Congress of the Cuba strike",
+        "bajada": "The letter warns that U.S. forces remain ready to defend Guantánamo and the embassy in Havana.",
+        "cuerpo": [
+          "U.S. armed forces remain in position to defend the Guantánamo naval base and the embassy in Havana if the regime escalates the situation. So wrote Donald Trump in the letter notifying Congress of [the December 28 strike](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre), [obtained by the AP](https://www.huffpost.com/entry/cuba-us-trump-congress_n_6b35933be4b0871b5abf3612).",
+          "The document, dated December 29 and addressed to Senator Chuck Grassley, the Senate's president pro tempore, describes the strikes as \"limited, measured, planned\" and carried out to keep civilian casualties to a minimum. It names as the target the Havana naval shipyard, which the letter presents as the regime's main facility for developing and storing unmanned weapons, and specifies that no ground forces took part.",
+          "The notification answers to the War Powers Resolution of 1973, which gives the president 48 hours to inform Congress of a military action. Democrats [have announced a war powers resolution](/news/democratas-se-movilizan-frenar-trump-no-regimen-cubano-28-diciembre) to bar further military action against Cuba."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-30",
       "publicada": "2026-12-30T19:52:00-05:00",
       "autor": "Yolaxys Alvarez",
       "id": "faa-reactiva-zona-advertencia-militar-key-west-cuba-30-diciembre",
@@ -149,7 +200,7 @@
         "cuerpo": [
           "Los estadounidenses que están en Cuba deben considerar salir de la isla. Es lo nuevo de [la alerta de seguridad](https://cu.usembassy.gov/security-alert-u-s-embassy-havana-cuba-december-30-2026/) que la embajada de Estados Unidos en La Habana emitió el 30 de diciembre y que el Departamento de Estado [difundió a las 7:30 p.m.](https://x.com/TravelGov/status/2138432648238223700) La [alerta del día anterior](/noticias/embajada-eeuu-la-habana-alerta-seguridad-estadounidenses-resguardarse-29-diciembre) pedía resguardarse y no hablaba de irse.",
           "El texto mantiene el llamado a limitar la presencia en lugares públicos, aunque ahora plantea el resguardo como algo a considerar. Describe la situación de seguridad como compleja y capaz de cambiar con rapidez.",
-          "Para quien decida irse, la embajada señala que el aeropuerto José Martí sigue operando y que algunos vuelos se reanudaron, de entrada y de salida. Recomienda consultar las opciones con la aerolínea o el agente de viajes, contar con cancelaciones y demoras, y considerar todas las rutas comerciales, incluidas las que hacen escala en un tercer país seguro. Las aerolíneas chárter [ya vuelan entre Miami y La Habana](/noticias/vuelven-vuelos-miami-la-habana-aerolineas-charter-29-diciembre); American [mantiene los suyos en pausa](/noticias/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre)."
+          "Para quien decida irse, la embajada señala que el aeropuerto José Martí sigue operando y que algunos vuelos se reanudaron, de entrada y de salida. Recomienda consultar las opciones con la aerolínea o el agente de viajes, revisar las salidas en la página web del aeropuerto, contar con cancelaciones y demoras, y considerar todas las rutas comerciales, incluidas las que hacen escala en un tercer país seguro. Las aerolíneas chárter [ya vuelan entre Miami y La Habana](/noticias/vuelven-vuelos-miami-la-habana-aerolineas-charter-29-diciembre); American [mantiene los suyos en pausa](/noticias/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre)."
         ]
       },
       "en": {
@@ -160,7 +211,7 @@
         "cuerpo": [
           "Americans in Cuba should consider leaving the island. That is what is new in [the security alert](https://cu.usembassy.gov/security-alert-u-s-embassy-havana-cuba-december-30-2026/) the U.S. Embassy in Havana issued on December 30, which the State Department [shared at 7:30 p.m.](https://x.com/TravelGov/status/2138432648238223700) The [previous day's alert](/news/embajada-eeuu-la-habana-alerta-seguridad-estadounidenses-resguardarse-29-diciembre) asked them to shelter in place and said nothing about leaving.",
           "The text keeps the call to limit visibility in public spaces, though it now frames sheltering in place as something to consider. It describes the security environment as complex and able to change quickly.",
-          "For those who decide to go, the embassy notes that José Martí airport remains operational and that some flights have resumed, both inbound and outbound. It recommends checking options with the airline or travel agent, expecting cancellations and delays, and considering all commercial routes, including those connecting through a safe third country. Charter airlines [are already flying between Miami and Havana](/news/vuelven-vuelos-miami-la-habana-aerolineas-charter-29-diciembre); American [is keeping its own on hold](/news/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre)."
+          "For those who decide to go, the embassy notes that José Martí airport remains operational and that some flights have resumed, both inbound and outbound. It recommends checking options with the airline or travel agent, looking up departures on the airport's website, expecting cancellations and delays, and considering all commercial routes, including those connecting through a safe third country. Charter airlines [are already flying between Miami and Havana](/news/vuelven-vuelos-miami-la-habana-aerolineas-charter-29-diciembre); American [is keeping its own on hold](/news/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre)."
         ]
       }
     },
