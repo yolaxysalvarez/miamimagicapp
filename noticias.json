@@ -66,6 +66,62 @@
       "hamaca": false,
       "muelle": false,
       "destacada": false,
+      "fecha": "2026-12-31",
+      "publicada": "2026-12-31T05:05:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "estadounidenses-varados-cuba-estimacion-5000-12000-charter-camaguey-santa-clara-30-diciembre",
+      "hecho": "2026-12-30T13:00:00-05:00",
+      "hecho_sin_hora": true,
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "mia-pantalla-vuelos-habana-cancelados-28-dic-2026.jpg",
+      "foto_mm": true,
+      "foto_alt": "Pantalla de salidas del aeropuerto de Miami con cinco vuelos a La Habana marcados como cancelados",
+      "foto_pie": "La pantalla de vuelos del Aeropuerto Internacional de Miami el 28 de diciembre, con los de La Habana cancelados. Foto: Miami Magic.",
+      "foto_pie_en": "The flight board at Miami International Airport on December 28, with the Havana flights canceled. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "CNN · La estimación de Project DYNAMO y la respuesta del Departamento de Estado",
+          "u": "https://sg.news.yahoo.com/whirlwind-thousands-americans-feared-stranded-072954403.html"
+        },
+        {
+          "n": "FlightAware · Vuelos de Miami a Camagüey",
+          "u": "https://www.flightaware.com/live/findflight?origin=KMIA&destination=MUCM"
+        },
+        {
+          "n": "WSVN · Los chárter confirmados por el aeropuerto de Miami",
+          "u": "https://wsvn.com/news/us-world/americans-stranded-cuba-airstrikes/"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "Una organización calcula entre 5,000 y 12,000 los estadounidenses varados en Cuba",
+        "corto": "Entre 5,000 y 12,000 estadounidenses varados en Cuba, según un cálculo",
+        "bajada": "El Departamento de Estado dice que no tiene forma de saber cuántos hay en la isla.",
+        "cuerpo": [
+          "Entre 5,000 y 12,000 estadounidenses podrían seguir en Cuba sin forma de salir, [según el cálculo de Project DYNAMO](https://sg.news.yahoo.com/whirlwind-thousands-americans-feared-stranded-072954403.html), una organización sin fines de lucro dirigida por veteranos que rescata a ciudadanos de Estados Unidos en desastres y zonas de conflicto. Es la única cifra disponible, y es una estimación.",
+          "El Departamento de Estado no da un número: afirma que no puede saber con precisión cuántos estadounidenses residen o están de visita en un país en un momento dado. Tampoco está claro cuántos de los que siguen en la isla tienen doble ciudadanía.",
+          "La embajada en La Habana les pidió el 30 de diciembre que [consideren salir](/noticias/embajada-eeuu-pide-estadounidenses-considerar-salir-cuba-30-diciembre), con el consulado cerrado hasta el 3 de enero. La vía de regreso, por ahora, son [las aerolíneas chárter](/noticias/vuelven-vuelos-miami-la-habana-aerolineas-charter-29-diciembre), que ya no vuelan solo a La Habana: ese día salieron también de Miami hacia Camagüey y Santa Clara, confirmó el aeropuerto al Miami Herald. El [registro de FlightAware](https://www.flightaware.com/live/findflight?origin=KMIA&destination=MUCM) muestra tres vuelos de Eastern Air Express a Camagüey el 30 de diciembre.",
+          "American y Delta siguen sin volar a la isla; [American prevé volver el 2 de enero](/noticias/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre)."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "A nonprofit estimates 5,000 to 12,000 Americans are stranded in Cuba",
+        "corto": "5,000 to 12,000 Americans stranded in Cuba, by one estimate",
+        "bajada": "The State Department says it has no way of knowing how many are on the island.",
+        "cuerpo": [
+          "Between 5,000 and 12,000 Americans may still be in Cuba with no way out, [according to an estimate by Project DYNAMO](https://sg.news.yahoo.com/whirlwind-thousands-americans-feared-stranded-072954403.html), a veteran-led nonprofit that rescues U.S. citizens from disasters and conflict zones. It is the only figure available, and it is an estimate.",
+          "The State Department gives no number: it says it cannot know precisely how many Americans live in or are visiting a country at any given time. Nor is it clear how many of those still on the island hold dual citizenship.",
+          "On December 30 the embassy in Havana asked them to [consider leaving](/news/embajada-eeuu-pide-estadounidenses-considerar-salir-cuba-30-diciembre), with the consulate closed through January 3. The way back, for now, is [the charter airlines](/news/vuelven-vuelos-miami-la-habana-aerolineas-charter-29-diciembre), which no longer fly only to Havana: that day they also left Miami for Camagüey and Santa Clara, the airport confirmed to the Miami Herald. The [FlightAware record](https://www.flightaware.com/live/findflight?origin=KMIA&destination=MUCM) shows three Eastern Air Express flights to Camagüey on December 30.",
+          "American and Delta are still not flying to the island; [American expects to return on January 2](/news/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre)."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
       "fecha": "2026-12-30",
       "publicada": "2026-12-30T22:55:00-05:00",
       "autor": "Yolaxys Alvarez",
