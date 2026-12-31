@@ -67,6 +67,60 @@
       "muelle": false,
       "destacada": false,
       "fecha": "2026-12-30",
+      "publicada": "2026-12-30T22:20:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "eeuu-extiende-caribe-alerta-seguridad-cuba-vuelos-30-diciembre",
+      "hecho": "2026-12-30T22:07:00-05:00",
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "alerta-seguridad-caribe-departamento-de-estado-30-dic-2026.jpg",
+      "foto_mm": false,
+      "foto_ratio": "1/1",
+      "foto_alt": "Cartel rojo del Departamento de Estado con el texto Security Alert, Caribbean",
+      "foto_pie": "El cartel de la alerta regional de seguridad para el Caribe. Imagen: Departamento de Estado de EE.UU.",
+      "foto_pie_en": "The graphic for the regional security alert for the Caribbean. Image: U.S. Department of State.",
+      "fuentes": [
+        {
+          "n": "Departamento de Estado · La alerta regional en X",
+          "u": "https://x.com/TravelGov/status/2138472125589598378"
+        },
+        {
+          "n": "Embajada de Estados Unidos en Cuba · Alerta regional de seguridad: Caribe",
+          "u": "https://cu.usembassy.gov/regional-security-alert-caribbean/"
+        },
+        {
+          "n": "Embajada de Estados Unidos en República Dominicana · Alerta regional",
+          "u": "https://do.usembassy.gov/regional-security-alert-from-step/"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "EE.UU. extiende al Caribe su alerta de seguridad por Cuba",
+        "corto": "EE.UU. extiende al Caribe su alerta por Cuba",
+        "bajada": "El aviso advierte de posibles efectos en la región, sobre todo en los vuelos.",
+        "cuerpo": [
+          "La alerta de seguridad por Cuba ya alcanza a todo el Caribe. El Departamento de Estado emitió la noche del 30 de diciembre [un aviso regional](https://x.com/TravelGov/status/2138472125589598378) en el que describe la situación en la isla como compleja e impredecible, con posibles efectos en la región, sobre todo en el transporte aéreo.",
+          "El texto, que también difundieron embajadas como [la de República Dominicana](https://do.usembassy.gov/regional-security-alert-from-step/), pide a los estadounidenses que viajen por la zona mantenerse en contacto con su aerolínea o con el aeropuerto, evitar aglomeraciones y manifestaciones, e inscribirse en el programa [STEP](https://step.state.gov) para recibir avisos. No recomienda resguardarse ni salir de ningún otro país.",
+          "Es la tercera alerta en dos días. Horas antes, la embajada en La Habana había pedido a los estadounidenses en Cuba que [consideraran salir de la isla](/noticias/embajada-eeuu-pide-estadounidenses-considerar-salir-cuba-30-diciembre). Para emergencias, la línea consular atiende las 24 horas en el 888-407-4747 desde Estados Unidos y en el +1-202-501-4444 desde el extranjero."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "U.S. extends its Cuba security alert to the Caribbean",
+        "corto": "U.S. extends its Cuba alert to the Caribbean",
+        "bajada": "The notice warns of possible effects across the region, especially on flights.",
+        "cuerpo": [
+          "The security alert over Cuba now reaches the whole Caribbean. On the night of December 30 the State Department issued [a regional notice](https://x.com/TravelGov/status/2138472125589598378) describing the situation on the island as complex and unpredictable, with possible effects across the region, especially on air transportation.",
+          "The text, also shared by embassies such as [the one in the Dominican Republic](https://do.usembassy.gov/regional-security-alert-from-step/), asks Americans traveling in the area to stay in touch with their airline or airport, avoid crowds and demonstrations, and enroll in the [STEP](https://step.state.gov) program to receive alerts. It does not recommend sheltering in place or leaving any other country.",
+          "It is the third alert in two days. Hours earlier, the embassy in Havana had asked Americans in Cuba to [consider leaving the island](/news/embajada-eeuu-pide-estadounidenses-considerar-salir-cuba-30-diciembre). For emergencies, the consular line answers around the clock at 888-407-4747 from the United States and +1-202-501-4444 from abroad."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-30",
       "publicada": "2026-12-30T20:40:00-05:00",
       "autor": "Yolaxys Alvarez",
       "id": "trump-notifica-congreso-ataque-cuba-carta-poderes-de-guerra-29-diciembre",
