@@ -67,6 +67,108 @@
       "muelle": false,
       "destacada": false,
       "fecha": "2026-12-30",
+      "publicada": "2026-12-30T19:52:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "faa-reactiva-zona-advertencia-militar-key-west-cuba-30-diciembre",
+      "hecho": "2026-12-30T19:40:00-05:00",
+      "hecho_sin_hora": true,
+      "scope": "cayos",
+      "tema": "cuba",
+      "foto": "mm-keys-southernmost-point.jpg",
+      "foto_mm": true,
+      "foto_ratio": "3/4",
+      "foto_pos": "50% 45%",
+      "foto_alt": "La boya pintada del Southernmost Point de Key West, con la leyenda 90 Miles to Cuba y el mar detrás",
+      "foto_pie": "El Southernmost Point de Key West, frente al estrecho de Florida. Foto: Miami Magic.",
+      "foto_pie_en": "The Southernmost Point in Key West, facing the Florida Straits. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Agencia Anadolu · Los avisos de la FAA sobre la zona W-174C",
+          "u": "https://anews.com.tr/world/2026/12/30/us-activates-military-warning-area-near-cuba-for-consecutive-nights"
+        },
+        {
+          "n": "Newsmax · La ubicación y el horario del aviso",
+          "u": "https://www.yahoo.com/news/us/articles/faa-issues-florida-airspace-alerts-194003495.html"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "La FAA reactiva la zona de advertencia militar entre Key West y Cuba",
+        "corto": "La FAA reactiva la zona militar entre Key West y Cuba",
+        "bajada": "Es la misma área que estuvo activa las tres noches anteriores al ataque.",
+        "cuerpo": [
+          "La zona de advertencia militar W-174C, sobre aguas internacionales entre Key West y Cuba, vuelve a estar activa de las 11:01 p.m. del 30 de diciembre a las 6:30 a.m. del 31. Es la segunda noche consecutiva: la anterior lo estuvo de las 11:01 p.m. a las 3:00 a.m., de acuerdo con los avisos de la Administración Federal de Aviación que [reportó la agencia Anadolu](https://anews.com.tr/world/2026/12/30/us-activates-military-warning-area-near-cuba-for-consecutive-nights).",
+          "Esa misma área, a unas 60 millas al norte de La Habana, estuvo activa las tres noches previas al [ataque del 28 de diciembre](/noticias/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) al puerto de la capital cubana. Los avisos cubren desde los 5,000 hasta unos 35,000 pies de altura.",
+          "Una zona de advertencia no cierra el espacio aéreo: avisa a los pilotos de que puede haber actividad militar peligrosa. La W-174C existe desde hace años y se activa de forma periódica. Ninguno de los avisos precisa qué operación se prevé."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "FAA reactivates the military warning area between Key West and Cuba",
+        "corto": "FAA reactivates military area between Key West and Cuba",
+        "bajada": "It is the same area that was active on the three nights before the strike.",
+        "cuerpo": [
+          "Military warning area W-174C, over international waters between Key West and Cuba, is active again from 11:01 p.m. on December 30 to 6:30 a.m. on December 31. It is the second night in a row: the night before, it was active from 11:01 p.m. to 3:00 a.m., according to the Federal Aviation Administration notices [reported by Anadolu Agency](https://anews.com.tr/world/2026/12/30/us-activates-military-warning-area-near-cuba-for-consecutive-nights).",
+          "That same area, about 60 miles north of Havana, was active on the three nights before the [December 28 strike](/news/estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre) on the Cuban capital's port. The notices cover from 5,000 to roughly 35,000 feet.",
+          "A warning area does not close the airspace: it alerts pilots that hazardous military activity may take place. W-174C has existed for years and is activated periodically. Neither notice specifies what operation is planned."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-30",
+      "publicada": "2026-12-30T19:50:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "embajada-eeuu-pide-estadounidenses-considerar-salir-cuba-30-diciembre",
+      "hecho": "2026-12-30T19:30:00-05:00",
+      "scope": "miami",
+      "tema": "cuba",
+      "foto": "alerta-seguridad-cuba-departamento-de-estado-29-dic-2026.jpg",
+      "foto_mm": false,
+      "foto_ratio": "1/1",
+      "foto_alt": "Cartel rojo del Departamento de Estado con el texto Security Alert y la palabra Cuba",
+      "foto_pie": "El cartel de las alertas de seguridad para Cuba del Departamento de Estado. Imagen: Departamento de Estado de EE.UU.",
+      "foto_pie_en": "The State Department's security alert graphic for Cuba. Image: U.S. Department of State.",
+      "fuentes": [
+        {
+          "n": "Embajada de Estados Unidos en Cuba · Alerta de seguridad del 30 de diciembre de 2026",
+          "u": "https://cu.usembassy.gov/security-alert-u-s-embassy-havana-cuba-december-30-2026/"
+        },
+        {
+          "n": "Departamento de Estado · La alerta en X",
+          "u": "https://x.com/TravelGov/status/2138432648238223700"
+        }
+      ],
+      "es": {
+        "etiqueta": "CUBA",
+        "titulo": "EE.UU. pide a los estadounidenses en Cuba que consideren salir de la isla",
+        "corto": "EE.UU. pide a los estadounidenses considerar salir de Cuba",
+        "bajada": "La nueva alerta de seguridad confirma que el aeropuerto de La Habana opera y que algunos vuelos se reanudaron.",
+        "cuerpo": [
+          "Los estadounidenses que están en Cuba deben considerar salir de la isla. Es lo nuevo de [la alerta de seguridad](https://cu.usembassy.gov/security-alert-u-s-embassy-havana-cuba-december-30-2026/) que la embajada de Estados Unidos en La Habana emitió el 30 de diciembre y que el Departamento de Estado [difundió a las 7:30 p.m.](https://x.com/TravelGov/status/2138432648238223700) La [alerta del día anterior](/noticias/embajada-eeuu-la-habana-alerta-seguridad-estadounidenses-resguardarse-29-diciembre) pedía resguardarse y no hablaba de irse.",
+          "El texto mantiene el llamado a limitar la presencia en lugares públicos, aunque ahora plantea el resguardo como algo a considerar. Describe la situación de seguridad como compleja y capaz de cambiar con rapidez.",
+          "Para quien decida irse, la embajada señala que el aeropuerto José Martí sigue operando y que algunos vuelos se reanudaron, de entrada y de salida. Recomienda consultar las opciones con la aerolínea o el agente de viajes, contar con cancelaciones y demoras, y considerar todas las rutas comerciales, incluidas las que hacen escala en un tercer país seguro. Las aerolíneas chárter [ya vuelan entre Miami y La Habana](/noticias/vuelven-vuelos-miami-la-habana-aerolineas-charter-29-diciembre); American [mantiene los suyos en pausa](/noticias/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre)."
+        ]
+      },
+      "en": {
+        "etiqueta": "CUBA",
+        "titulo": "U.S. urges Americans in Cuba to consider leaving the island",
+        "corto": "U.S. urges Americans to consider leaving Cuba",
+        "bajada": "The new security alert confirms that Havana's airport is operating and that some flights have resumed.",
+        "cuerpo": [
+          "Americans in Cuba should consider leaving the island. That is what is new in [the security alert](https://cu.usembassy.gov/security-alert-u-s-embassy-havana-cuba-december-30-2026/) the U.S. Embassy in Havana issued on December 30, which the State Department [shared at 7:30 p.m.](https://x.com/TravelGov/status/2138432648238223700) The [previous day's alert](/news/embajada-eeuu-la-habana-alerta-seguridad-estadounidenses-resguardarse-29-diciembre) asked them to shelter in place and said nothing about leaving.",
+          "The text keeps the call to limit visibility in public spaces, though it now frames sheltering in place as something to consider. It describes the security environment as complex and able to change quickly.",
+          "For those who decide to go, the embassy notes that José Martí airport remains operational and that some flights have resumed, both inbound and outbound. It recommends checking options with the airline or travel agent, expecting cancellations and delays, and considering all commercial routes, including those connecting through a safe third country. Charter airlines [are already flying between Miami and Havana](/news/vuelven-vuelos-miami-la-habana-aerolineas-charter-29-diciembre); American [is keeping its own on hold](/news/american-suspende-vuelos-cuba-hasta-1-enero-prohibicion-sigue-29-diciembre)."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
+      "fecha": "2026-12-30",
       "publicada": "2026-12-30T11:30:00-05:00",
       "autor": "Yolaxys Alvarez",
       "id": "papa-leon-xiv-pide-dialogo-washington-la-habana-30-diciembre",
