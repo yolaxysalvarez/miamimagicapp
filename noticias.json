@@ -66,6 +66,103 @@
       "hamaca": false,
       "muelle": false,
       "destacada": false,
+      "fecha": "2027-01-01",
+      "publicada": "2027-01-01T19:45:00-05:00",
+      "autor": "Yolaxys Alvarez",
+      "id": "primer-fin-de-semana-2027-supercar-ocean-drive-salute-vienna-king-mango-strut",
+      "scope": "miami",
+      "tema": "ciudad",
+      "vence": "2027-01-03",
+      "foto": "mm-mb-calle-03.jpg",
+      "foto_mm": true,
+      "foto_alt": "El letrero de Ocean Drive sobre una señal de pare, ante un edificio Art Deco verde y palmeras en Miami Beach",
+      "foto_pie": "Ocean Drive, en Miami Beach, en una foto de archivo. Foto: Miami Magic.",
+      "foto_pie_en": "Ocean Drive, in Miami Beach, in a file photo. Photo: Miami Magic.",
+      "fuentes": [
+        {
+          "n": "Servicio Nacional de Meteorología · Pronóstico de Miami",
+          "u": "https://forecast.weather.gov/MapClick.php?lat=25.7617&lon=-80.1918"
+        },
+        {
+          "n": "Servicio Nacional de Meteorología · Pronóstico de Key West",
+          "u": "https://forecast.weather.gov/MapClick.php?lat=24.5551&lon=-81.78"
+        },
+        {
+          "n": "Ciudad de Miami Beach · Programa de las fiestas",
+          "u": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/"
+        },
+        {
+          "n": "Arsht Center · Salute to Vienna",
+          "u": "https://www.arshtcenter.org/tickets/2026-2027/live-at-knight/salute-to-vienna-new-years-concert/"
+        },
+        {
+          "n": "King Mango Strut · Información del evento",
+          "u": "https://kingmangostrut.org/eventinfo"
+        },
+        {
+          "n": "NFL · Calendario de los Dolphins",
+          "u": "https://www.miamidolphins.com/schedule/"
+        },
+        {
+          "n": "NHL · Calendario de los Panthers",
+          "u": "https://www.nhl.com/panthers/schedule"
+        },
+        {
+          "n": "Florida Keys & Key West · Calendario de eventos",
+          "u": "https://visitfloridakeys.com/plan-your-trip/plan-book/event-calendar"
+        },
+        {
+          "n": "Songkick · Conciertos en Key West",
+          "u": "https://www.songkick.com/metro-areas/84661-us-key-west"
+        },
+        {
+          "n": "Casa Marina · Sands of the Season",
+          "u": "https://casamarinaresort.com/event-calendar/sands-of-the-season-holiday-village/"
+        }
+      ],
+      "es": {
+        "etiqueta": "FIN DE SEMANA",
+        "titulo": "El primer fin de semana de 2027: superautos en Ocean Drive, valses en el Arsht y un desfile que se ríe de todo",
+        "corto": "El primer fin de semana de 2027, día por día",
+        "bajada": "Sol y fresco el sábado y el domingo en Miami y Los Cayos. La lluvia llega el domingo de madrugada.",
+        "toca": [
+          "Sábado 2: Supercar Saturday en Ocean Drive, todo el día y gratis; Salute to Vienna a las 8:00 p.m. en el Arsht Center.",
+          "Domingo 3: King Mango Strut a las 2:00 p.m. en Coconut Grove, gratis; Dolphins contra Buffalo a la 1:00 p.m. en el Hard Rock Stadium.",
+          "El domingo es el último día de Christmas Wonderland, NightGarden y la Navidad de The Berry Farm."
+        ],
+        "cuerpo": [
+          "El año arranca con cielo despejado. [El Servicio Nacional de Meteorología](https://forecast.weather.gov/MapClick.php?lat=25.7617&lon=-80.1918) pronostica sol los dos días en Miami, con máximas cerca de 72 grados y mínimas de 57, y en Key West, con máximas de 67 a 69. Los aguaceros llegan a Miami el domingo después de la 1:00 a.m., ya de cara al lunes.",
+          "El sábado 2, más de 100 autos exóticos se alinean a lo largo de una milla de Ocean Drive en Supercar Saturday, según [el programa de fiestas de la ciudad de Miami Beach](https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/). En Sunrise, los Panthers reciben a Montreal a la 1:00 p.m. Por la noche, a las 8:00, la Strauss Symphony of America toca valses y polkas de Johann Strauss hijo en [Salute to Vienna](https://www.arshtcenter.org/tickets/2026-2027/live-at-knight/salute-to-vienna-new-years-concert/), en el Knight Concert Hall del Arsht Center, con entradas de $58.50 a $128.70.",
+          "El domingo 3 es de Coconut Grove. El King Mango Strut sale a las 2:00 p.m. de Commodore Plaza y Main Highway en su edición 43, con la sátira del Mundial como tema, y la fiesta sigue hasta las 6:00 p.m.; la historia de cómo nació está en [esta nota](/noticias/king-mango-strut-2027-weird-cup-coconut-grove-3-enero). A la 1:00 p.m., los Dolphins juegan contra Buffalo su último partido de la temporada en casa. Ese día se despiden también Christmas Wonderland, en Tropical Park; NightGarden, en Fairchild, y la Navidad de The Berry Farm, en Redland.",
+          "## En Los Cayos",
+          "El sábado hay mercado al aire libre en Boondocks, en Ramrod Key, de 9:00 a.m. a 2:00 p.m., y venta de libros de los Amigos de la Biblioteca de Key West, de 10:00 a.m. a 1:00 p.m., según [el calendario oficial de Los Cayos](https://visitfloridakeys.com/plan-your-trip/plan-book/event-calendar). Esa noche, el Keller Williams Trio toca en el Key West Theater. En Casa Marina, [las esculturas navideñas de arena](https://casamarinaresort.com/event-calendar/sands-of-the-season-holiday-village/) siguen hasta el 11 de enero, gratis.",
+          "Cada plan, su horario y enlace oficial, en la [Agenda](https://miamimagicapp.com/eventos)."
+        ]
+      },
+      "en": {
+        "etiqueta": "WEEKEND",
+        "titulo": "The first weekend of 2027: supercars on Ocean Drive, waltzes at the Arsht and a parade that laughs at everything",
+        "corto": "The first weekend of 2027, day by day",
+        "bajada": "Sunny and cool on Saturday and Sunday in Miami and the Keys. Rain arrives late Sunday night.",
+        "toca": [
+          "Saturday 2: Supercar Saturday on Ocean Drive, all day and free; Salute to Vienna at 8:00 p.m. at the Arsht Center.",
+          "Sunday 3: King Mango Strut at 2:00 p.m. in Coconut Grove, free; Dolphins vs. Buffalo at 1:00 p.m. at Hard Rock Stadium.",
+          "Sunday is the last day of Christmas Wonderland, NightGarden and the Winter Festival at The Berry Farm."
+        ],
+        "cuerpo": [
+          "The year opens under clear skies. [The National Weather Service](https://forecast.weather.gov/MapClick.php?lat=25.7617&lon=-80.1918) forecasts sun both days in Miami, with highs near 72 degrees and lows of 57, and in Key West, with highs of 67 to 69. Showers reach Miami after 1:00 a.m. Sunday night, heading into Monday.",
+          "On Saturday 2, more than 100 exotic cars line a mile of Ocean Drive for Supercar Saturday, according to [the City of Miami Beach holiday program](https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/). In Sunrise, the Panthers host Montreal at 1:00 p.m. That night at 8:00, the Strauss Symphony of America plays waltzes and polkas by Johann Strauss II in [Salute to Vienna](https://www.arshtcenter.org/tickets/2026-2027/live-at-knight/salute-to-vienna-new-years-concert/), at the Arsht Center's Knight Concert Hall, with tickets from $58.50 to $128.70.",
+          "Sunday 3 belongs to Coconut Grove. The King Mango Strut steps off at 2:00 p.m. from Commodore Plaza and Main Highway in its 43rd edition, with a World Cup satire as its theme, and the party runs until 6:00 p.m.; the story of how it began is in [this story](/news/king-mango-strut-2027-weird-cup-coconut-grove-3-enero). At 1:00 p.m., the Dolphins play Buffalo in their last home game of the season. The same day is the last for Christmas Wonderland, at Tropical Park; NightGarden, at Fairchild; and the Winter Festival at The Berry Farm, in Redland.",
+          "## In the Keys",
+          "Saturday brings the open-air market at Boondocks, on Ramrod Key, from 9:00 a.m. to 2:00 p.m., and the Friends of the Key West Library book sale, from 10:00 a.m. to 1:00 p.m., according to [the official Keys calendar](https://visitfloridakeys.com/plan-your-trip/plan-book/event-calendar). That night, the Keller Williams Trio plays the Key West Theater. At Casa Marina, [the holiday sand sculptures](https://casamarinaresort.com/event-calendar/sands-of-the-season-holiday-village/) stay up through January 11, free.",
+          "Every plan, with its schedule and official link, is in the [Agenda](https://miamimagicapp.com/eventos)."
+        ]
+      }
+    },
+    {
+      "hamaca": false,
+      "muelle": false,
+      "destacada": false,
       "fecha": "2026-12-31",
       "autor": "Yolaxys Alvarez",
       "vence": "2027-01-02",
@@ -1457,7 +1554,7 @@
     {
       "hamaca": false,
       "muelle": false,
-      "destacada": true,
+      "destacada": false,
       "fecha": "2026-12-29",
       "publicada": "2026-12-29T11:52:00-05:00",
       "autor": "Yolaxys Alvarez",
@@ -3167,8 +3264,8 @@
           "u": "https://www.wlrn.org/arts-culture/2026-12-11/43rd-annual-king-mango-strut-to-parody-world-cup-frenzy-next-month"
         },
         {
-          "n": "Miami & Beaches · King Mango Strut Parade",
-          "u": "https://www.miamiandbeaches.com/event/king-mango-strut-parade/79"
+          "n": "King Mango Strut · Información del evento",
+          "u": "https://kingmangostrut.org/eventinfo"
         },
         {
           "n": "Miami New Times · Los fundadores del Strut",
@@ -3190,12 +3287,12 @@
           "Las calles cierran desde las 10 a.m.; hay valet gratis para bicicletas de 12 a 5:30 p.m. en el patio de la iglesia St. Stephen's."
         ],
         "cuerpo": [
-          "A principios de los años 80, Glenn Terry y Bill Dobson tenían una banda de bajo presupuesto, la Merry Mango Marching Band, que tocaba con caracolas. Los organizadores del Orange Bowl Parade, el gran desfile de fin de año de Miami, la rechazaron, y ellos respondieron con un desfile propio, [cuenta el Miami New Times](https://www.miaminewtimes.com/?p=40355628). Fue en 1982, en Coconut Grove, y lo llamaron King Mango Strut, como parodia del King Orange Jamboree, [según Miami & Beaches](https://www.miamiandbeaches.com/event/king-mango-strut-parade/79).",
+          "A principios de los años 80, Glenn Terry y Bill Dobson tenían una banda de bajo presupuesto, la Merry Mango Marching Band, que tocaba con caracolas. Los organizadores del Orange Bowl Parade, el gran desfile de fin de año de Miami, la rechazaron, y ellos respondieron con un desfile propio, [cuenta el Miami New Times](https://www.miaminewtimes.com/?p=40355628). Fue en 1982, en Coconut Grove, y lo llamaron King Mango Strut, como parodia del King Orange Jamboree, [según la emisora WLRN](https://www.wlrn.org/arts-culture/2026-12-11/43rd-annual-king-mango-strut-to-parody-world-cup-frenzy-next-month).",
           "En 1984 la agencia UPI lo describía como «una burla desinhibida de desfile, antes del Orange Bowl», que hacía «su tambaleo de cuatro cuadras», [según su archivo](https://www.upi.com/Archives/1984/12/28/TRASHDANCING/4497473058000/). El desfile del que se burlaba, transmitido a todo el país durante décadas, acabó cancelado; [aquí está su historia](https://miamimagicapp.com/noticias/orange-bowl-parade-biscayne-nochevieja-junior-orange-bowl). El mango siguió en la calle.",
           "## La Copa más rara",
           "Cada año, disfraces y carrozas hechas en casa se ríen de los titulares del año. Para 2027, el tema es «The Weird Cup 2027: A Kick in the Balls», una sátira de la fiebre del Mundial que vivió Miami el verano pasado. «Es nuestra versión satírica de ese evento», dijo Carl Levin, presidente del King Mango Strut, a [WLRN](https://www.wlrn.org/arts-culture/2026-12-11/43rd-annual-king-mango-strut-to-parody-world-cup-frenzy-next-month). El cartel es del muralista del Grove David «DaveL» Lavernia, y los organizadores esperan a más de 10,000 personas.",
           "## El recorrido y la fiesta",
-          "El desfile sale a las 2 p.m. de Commodore Plaza y Main Highway, gira por Grand Avenue a la altura de CocoWalk y vuelve a Commodore Plaza, donde sigue la fiesta. Las calles cierran desde las 10 a.m., y Bike Coconut Grove ofrece valet gratis para bicicletas de 12 a 5:30 p.m. en el patio de la iglesia episcopal St. Stephen's, [según Miami & Beaches](https://www.miamiandbeaches.com/event/king-mango-strut-parade/79).",
+          "El desfile sale a las 2 p.m. de Commodore Plaza y Main Highway, gira por Grand Avenue a la altura de CocoWalk y vuelve a Commodore Plaza, donde sigue la fiesta. Las calles cierran desde las 10 a.m., y Bike Coconut Grove ofrece valet gratis para bicicletas de 12 a 5:30 p.m. en el patio de la iglesia episcopal St. Stephen's, [según la página del Strut](https://kingmangostrut.org/eventinfo).",
           "Después tocan School of Rock y Roadkill en Commodore Plaza, y Afrobeta y Miamibloco en Fuller Street. Quien quiera desfilar o ayudar puede inscribirse gratis en [la página del Strut](https://kingmangostrut.org/participate-2), recuerda WLRN.",
           "Cada plan, su horario y enlace oficial, en la [Agenda](https://miamimagicapp.com/eventos)."
         ]
@@ -3211,12 +3308,12 @@
           "Streets close from 10 a.m.; free bike valet runs noon to 5:30 p.m. in the courtyard of St. Stephen's church."
         ],
         "cuerpo": [
-          "In the early '80s, Glenn Terry and Bill Dobson had a low-budget band, the Merry Mango Marching Band, that played conch shells. Organizers of the Orange Bowl Parade, Miami's big year-end parade, turned it away, and the pair answered with a parade of their own, [Miami New Times recounts](https://www.miaminewtimes.com/?p=40355628). That was 1982, in Coconut Grove, and they called it the King Mango Strut, a spoof of the King Orange Jamboree, [according to Miami & Beaches](https://www.miamiandbeaches.com/event/king-mango-strut-parade/79).",
+          "In the early '80s, Glenn Terry and Bill Dobson had a low-budget band, the Merry Mango Marching Band, that played conch shells. Organizers of the Orange Bowl Parade, Miami's big year-end parade, turned it away, and the pair answered with a parade of their own, [Miami New Times recounts](https://www.miaminewtimes.com/?p=40355628). That was 1982, in Coconut Grove, and they called it the King Mango Strut, a spoof of the King Orange Jamboree, [according to WLRN](https://www.wlrn.org/arts-culture/2026-12-11/43rd-annual-king-mango-strut-to-parody-world-cup-frenzy-next-month).",
           "In 1984 UPI described it as \"an uninhibited pre-Orange Bowl mockery of a parade\" doing \"its four-block stumble,\" [according to its archive](https://www.upi.com/Archives/1984/12/28/TRASHDANCING/4497473058000/). The parade it mocked, broadcast nationwide for decades, was eventually canceled; [here is its story](https://miamimagicapp.com/news/orange-bowl-parade-biscayne-nochevieja-junior-orange-bowl). The mango stayed on the street.",
           "## The weirdest Cup",
           "Every year, costumes and homemade floats poke fun at the year's headlines. For 2027 the theme is \"The Weird Cup 2027: A Kick in the Balls,\" a satire of the World Cup frenzy Miami lived through last summer. \"It's our satirical take on that event,\" King Mango Strut president Carl Levin told [WLRN](https://www.wlrn.org/arts-culture/2026-12-11/43rd-annual-king-mango-strut-to-parody-world-cup-frenzy-next-month). The poster is by Grove muralist David \"DaveL\" Lavernia, and organizers expect more than 10,000 people.",
           "## The route and the party",
-          "The parade steps off at 2 p.m. from Commodore Plaza and Main Highway, turns onto Grand Avenue at CocoWalk and loops back to Commodore Plaza, where the party continues. Streets close from 10 a.m., and Bike Coconut Grove offers free bike valet from noon to 5:30 p.m. in the courtyard of St. Stephen's Episcopal Church, [according to Miami & Beaches](https://www.miamiandbeaches.com/event/king-mango-strut-parade/79).",
+          "The parade steps off at 2 p.m. from Commodore Plaza and Main Highway, turns onto Grand Avenue at CocoWalk and loops back to Commodore Plaza, where the party continues. Streets close from 10 a.m., and Bike Coconut Grove offers free bike valet from noon to 5:30 p.m. in the courtyard of St. Stephen's Episcopal Church, [according to the Strut's event page](https://kingmangostrut.org/eventinfo).",
           "Afterward, School of Rock and Roadkill play on Commodore Plaza, and Afrobeta and Miamibloco on Fuller Street. Anyone who wants to march or volunteer can sign up free on [the Strut's page](https://kingmangostrut.org/participate-2), WLRN notes.",
           "Every plan, with its time and official link, is in the [Agenda](https://miamimagicapp.com/events)."
         ]
@@ -3265,8 +3362,8 @@
           "u": "https://www.arshtcenter.org/tickets/2026-2027/live-at-knight/salute-to-vienna-new-years-concert/"
         },
         {
-          "n": "Miami & Beaches · King Mango Strut",
-          "u": "https://www.miamiandbeaches.com/event/king-mango-strut-parade/79"
+          "n": "King Mango Strut · Información del evento",
+          "u": "https://kingmangostrut.org/eventinfo"
         },
         {
           "n": "NFL · Calendario de los Dolphins",
@@ -3298,7 +3395,7 @@
           "Bayfront Park, Collins Park y Ocean Drive lanzan fuegos sin cobrar entrada; todo está en [la guía de Fin de Año](https://miamimagicapp.com/noticias/fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west). En Redland, Willy Chirino estrena Mainstreet Acres con concierto, cena, barra abierta y brindis, de 8 p.m. a 2 a.m.; información y reservaciones en el 305-222-2226.",
           "## El año nuevo",
           "El viernes 1, de 10 a 11:30 a.m., hay caminata guiada de Año Nuevo en [Bill Baggs Cape Florida State Park](https://www.floridastateparks.org/events/first-day-hike-2027-roots-and-routes), en Key Biscayne. Esa tarde, de 6 a 7:30, jóvenes del Miami Beach Classical Music Festival tocan en Lummus Park, en la calle 12 y Ocean Drive. El sábado 2 vuelve Supercar Saturday, con más de 100 autos exóticos a lo largo de Ocean Drive, entre las calles 5 y 13, y esa noche, a las 8, la Strauss Symphony of America toca valses y polkas de Johann Strauss hijo en [Salute to Vienna](https://www.arshtcenter.org/tickets/2026-2027/live-at-knight/salute-to-vienna-new-years-concert/), en el Arsht Center, con entradas de $58.50 a $128.70.",
-          "El domingo 3, a las 2 p.m., sale de Commodore Plaza el [King Mango Strut](https://www.miamiandbeaches.com/event/king-mango-strut-parade/79), el desfile satírico de Coconut Grove, que este año se burla de la fiebre del Mundial; es gratis y la historia de cómo nació está en [esta nota](https://miamimagicapp.com/noticias/king-mango-strut-2027-weird-cup-coconut-grove-3-enero). Ese domingo es también el último día de Christmas Wonderland, en Tropical Park, y de NightGarden, en Fairchild.",
+          "El domingo 3, a las 2 p.m., sale de Commodore Plaza el [King Mango Strut](https://kingmangostrut.org/eventinfo), el desfile satírico de Coconut Grove, que este año se burla de la fiebre del Mundial; es gratis y la historia de cómo nació está en [esta nota](https://miamimagicapp.com/noticias/king-mango-strut-2027-weird-cup-coconut-grove-3-enero). Ese domingo es también el último día de Christmas Wonderland, en Tropical Park, y de NightGarden, en Fairchild.",
           "## En los Cayos",
           "En Key West, el martes 29 y el miércoles 30 se abren por dentro las casas históricas del Key West Home Tours, de 1 a 4 p.m., por $55; el miércoles a las 5:30 p.m., [Hemingway in a Funny Way](https://visitfloridakeys.com/plan-your-trip/plan-book/events/hemingway-in-a-funny-way-at-comedy-key-west) cuenta en una hora de comedia el lado gracioso del escritor, en Comedy Key West, y a las 6 se enciende [la kinara de Bayview Park](https://miamimagicapp.com/noticias/kwanzaa-kinara-bayview-park-key-west-30-diciembre), con entrada libre.",
           "La medianoche del 31, Key West baja su concha, su zapato rojo y su pirata, como cuenta [esta nota](https://miamimagicapp.com/noticias/key-west-fin-de-ano-2026-concha-zapato-rojo-pirata), e Isla Bella, en Marathon, cierra el año con fuegos sobre el agua. El viernes 1, de 6 a 9 p.m., [First Fridays on Fleming](https://visitfloridakeys.com/plan-your-trip/plan-book/events/first-fridays-on-fleming) llena Fleming Street de galerías, artesanos y música. La villa navideña de arena de Casa Marina sigue hasta el 11 de enero.",
@@ -3324,7 +3421,7 @@
           "Bayfront Park, Collins Park and Ocean Drive launch fireworks with no admission; it's all in [the New Year's Eve guide](https://miamimagicapp.com/news/fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west). In Redland, Willy Chirino opens Mainstreet Acres with a concert, dinner, open bar and a toast, from 8 p.m. to 2 a.m.; information and reservations at 305-222-2226.",
           "## The new year",
           "On Friday the 1st, from 10 to 11:30 a.m., there is a guided New Year's hike at [Bill Baggs Cape Florida State Park](https://www.floridastateparks.org/events/first-day-hike-2027-roots-and-routes) on Key Biscayne. That evening, from 6 to 7:30, young musicians from the Miami Beach Classical Music Festival play in Lummus Park, at 12th Street and Ocean Drive. On Saturday the 2nd Supercar Saturday returns, with more than 100 exotic cars along Ocean Drive between 5th and 13th streets, and that night at 8 the Strauss Symphony of America plays Johann Strauss Jr. waltzes and polkas at [Salute to Vienna](https://www.arshtcenter.org/tickets/2026-2027/live-at-knight/salute-to-vienna-new-years-concert/), at the Arsht Center, with tickets from $58.50 to $128.70.",
-          "On Sunday the 3rd at 2 p.m., Coconut Grove's satirical parade, the [King Mango Strut](https://www.miamiandbeaches.com/event/king-mango-strut-parade/79), steps off from Commodore Plaza, this year mocking Miami's World Cup fever; it's free, and how it was born is in [this story](https://miamimagicapp.com/news/king-mango-strut-2027-weird-cup-coconut-grove-3-enero). That Sunday is also the last day of Christmas Wonderland at Tropical Park and NightGarden at Fairchild.",
+          "On Sunday the 3rd at 2 p.m., Coconut Grove's satirical parade, the [King Mango Strut](https://kingmangostrut.org/eventinfo), steps off from Commodore Plaza, this year mocking Miami's World Cup fever; it's free, and how it was born is in [this story](https://miamimagicapp.com/news/king-mango-strut-2027-weird-cup-coconut-grove-3-enero). That Sunday is also the last day of Christmas Wonderland at Tropical Park and NightGarden at Fairchild.",
           "## In the Keys",
           "In Key West, on Tuesday the 29th and Wednesday the 30th the Key West Home Tours open historic houses from 1 to 4 p.m. for $55; on Wednesday at 5:30 p.m., [Hemingway in a Funny Way](https://visitfloridakeys.com/plan-your-trip/plan-book/events/hemingway-in-a-funny-way-at-comedy-key-west) spends an hour on the funny side of the writer at Comedy Key West, and at 6 [the kinara at Bayview Park](https://miamimagicapp.com/news/kwanzaa-kinara-bayview-park-key-west-30-diciembre) is lit, free to attend.",
           "At midnight on the 31st, Key West lowers its conch shell, its red shoe and its pirate wench, as [this story](https://miamimagicapp.com/news/key-west-fin-de-ano-2026-concha-zapato-rojo-pirata) tells, and Isla Bella in Marathon ends the year with fireworks over the water. On Friday the 1st, from 6 to 9 p.m., [First Fridays on Fleming](https://visitfloridakeys.com/plan-your-trip/plan-book/events/first-fridays-on-fleming) fills Fleming Street with galleries, artisans and music. Casa Marina's holiday sand village stays until January 11.",
@@ -23441,118 +23538,5 @@
   "_arriba": "Orden editorial dentro de Miami y de los Cayos: 'arriba': 1, 2, 3… pone la nota justo después de la principal de su zona. Se revisa cada día; quitarlo devuelve la nota a su lugar por fecha. En la portada, las notas con 'arriba' abren la columna de su zona aunque estén en Lo último y sean de cualquier sección (Hamaca, El Muelle…). 'hm': 1 pone la nota como principal del bloque Hamaca Mood de la portada aunque no sea la más reciente.",
   "_versiones": "Notas con fecha que cambian solas: 'versiones': [{desde, hasta (opcional), es:{...}, en:{...}}]. A partir de 'desde' la página sustituye los campos que traiga (titulo, bajada, toca, cuerpo) y aplica 'reemplazos': [[texto viejo, texto nuevo], …] sobre todo el texto. Se aplican en orden de fecha. El texto base (es/en) va con fecha fija ('el viernes 20 de noviembre') porque es el que ve la app de iPhone hasta su próxima versión. La versión 'después' nunca afirma que algo ocurrió: 'estaba programado'. Los resultados se actualizan a mano.",
   "_relevo": "Relevo de portada con fecha: desde 'desde' y hasta 'hasta', la página borra ultima, arriba, destacada, hm y portada_cultura de todas las notas y aplica solo lo que diga 'orden' (id → campos). Sirve para dejar listo un cambio de portada (p. ej. el de después de Navidad). Mientras esté vigente manda sobre lo escrito en cada nota: para cambiar el orden a mano en esos días, edítalo aquí o borra 'relevo'. Pasado 'hasta', vuelve a mandar lo que diga cada nota.",
-  "relevo": {
-    "desde": "2026-12-25T22:30:00-05:00",
-    "hasta": "2027-01-02T05:00:00-05:00",
-    "orden": {
-      "estados-unidos-negocia-regimen-salida-personal-embajada-la-habana": {"ultima": 0.005}, "democratas-quieren-frenar-trump-no-tienen-como-obligarlo-28-diciembre": {"ultima": 0.006}, "trump-preparado-llegar-hasta-el-final-regimen-cubano-mar-a-lago-28-diciembre": {"ultima": 0.15}, "regimen-cubano-rompe-relaciones-diplomaticas-estados-unidos-28-diciembre": {"ultima": 0.2},
-      "viajar-cuba-por-mar-sin-permiso-diez-anos-carcel-aviso-cayos-28-diciembre": {"ultima": 0.01}, "sin-vuelos-miami-cuba-hasta-29-diciembre-maletas-aeropuerto-miami": {"ultima": 0.02}, "democratas-se-movilizan-frenar-trump-no-regimen-cubano-28-diciembre": {"ultima": 0.03}, "ermita-caridad-rosario-por-cuba-28-diciembre": {"ultima": 0.05}, "alguaciles-monroe-miami-dade-sin-amenaza-cayos-miami-ataque-cuba-28-diciembre": {"ultima": 0.1}, "estados-unidos-ataca-puerto-la-habana-drones-misiles-28-diciembre": {
-        "ultima": 0.3
-      },
-      "fin-de-ano-miami-2027-guia-bayfront-fuegos-bahia-1-enero": {
-        "ultima": 0.35
-      },
-      "fin-de-ano-cayos-2027-guia-islamorada-duval-bahia-honda": {
-        "ultima": 0.36
-      },
-      "fin-de-ano-2026-fuegos-gratis-miami-cayos-bayfront-key-west": {
-        "ultima": 0.4
-      },
-      "tiempo-fin-de-ano-2026-miami-cayos-noche-despejada-corrientes-de-resaca": { "destacada": true
-      },
-      "fin-de-ano-2026-que-abre-que-cierra-31-diciembre-1-enero": {
-        "ultima": 1
-      },
-      "mia-falla-red-maletas-filas-viajes-fin-de-ano": {
-        "ultima": 2
-      },
-      "cayos-us1-trafico-navidad-ano-nuevo-alguacil-ramsay": {
-        "ultima": 3
-      },
-      "leyes-florida-1-enero-2027-homestead-voto-cripto": {
-        "ultima": 4
-      },
-      "miami-beach-puente-five-park-calle-5-exige-construir": {
-        "ultima": 7
-      },
-      "ropa-vieja-coral-gables-restaurante-cubano-abre": {
-        "ultima": 8,
-        "arriba": 2
-      },
-      "fin-de-ano-2026-cenas-miami-cayos": {
-        "ultima": 9,
-        "arriba": 1
-      },
-      "raskin-pide-cuentas-g20-doral-trump-cacahuetes": {
-        "ultima": 10
-      },
-      "devoluciones-regalos-navidad-plazos-estafas": {
-        "ultima": 12
-      },
-      "key-west-fin-de-ano-2026-concha-zapato-rojo-pirata": {
-        "arriba": 1
-      },
-      "kwanzaa-kinara-bayview-park-key-west-30-diciembre": {
-        "arriba": 2
-      },
-      "key-west-gallinero-250000-taller-gallinas-iguanas": {
-        "arriba": 3
-      },
-      "seven-mile-bridge-run-2027-inscripciones": {
-        "arriba": 4
-      },
-      "miami-beach-fin-de-ano-2027-orquesta-fuegos-supercar": {
-        "portada_cultura": true
-      },
-      "orange-bowl-parade-biscayne-nochevieja-junior-orange-bowl": {
-        "hm": 1,
-        "hamaca": true
-      },
-      "wynwood-historia-de-fabrica-a-murales": {
-        "hm": 2
-      },
-      "mallory-square-atardecer-key-west": {
-        "hm": 3
-      },
-      "vizcaya-villa-que-miami-heredo": {
-        "hm": 4
-      },
-      "dade-collier-aeropuerto-vuelve-a-recibir-aviones-alligator-alcatraz": {
-        "ultima": 11
-      },
-      "receso-invierno-escuelas-miami-dade-vuelta-4-enero": {
-        "arriba": 3
-      },
-      "cuatro-torres-miami-techo-1049-pies-cipriani-waldorf-888-citadel": {
-        "arriba": 4
-      },
-      "miccosukee-festival-arte-indigena-26-27-diciembre-everglades": {
-        "ultima": 1.5
-      },
-      "key-west-estudio-jimmy-buffett-shrimp-boat-sound-regreso-museo": {
-        "ultima": 1.06
-      },
-      "key-west-rodaje-key-of-bones-black-caesar-4-27-enero-2027": {
-        "ultima": 1.3
-      },
-      "art-deco-weekend-edicion-50-ocean-drive-15-17-enero-2027": {
-        "ultima": 1.05
-      },
-      "ocean-drive-sin-autos-hasta-18-enero-2027-calle-5-14-place": {
-        "ultima": 1.2
-      },
-      "tren-miami-nueva-york-silver-meteor-diario-silver-star-2-marzo-2027": {
-        "ultima": 3.2
-      },
-      "mount-sinai-hospital-15-pisos-calle-ocho-silver-court-pequena-habana": {
-        "ultima": 4.5
-      },
-      "the-mark-coral-gables-1115-estudiantes-universidad-de-miami": {
-        "ultima": 1.1
-      },
-      "king-mango-strut-2027-weird-cup-coconut-grove-3-enero": {
-        "portada_cultura": true
-      }
-    }
-  }
+  "relevo": {"desde": "2027-01-01T19:00:00-05:00", "hasta": "2027-01-10T05:00:00-05:00", "orden": {"mia-falla-red-maletas-filas-viajes-fin-de-ano": {"ultima": 2}, "leyes-florida-1-enero-2027-homestead-voto-cripto": {"ultima": 4}, "miami-beach-puente-five-park-calle-5-exige-construir": {"ultima": 7}, "ropa-vieja-coral-gables-restaurante-cubano-abre": {"ultima": 8, "arriba": 2}, "raskin-pide-cuentas-g20-doral-trump-cacahuetes": {"ultima": 10}, "key-west-gallinero-250000-taller-gallinas-iguanas": {"arriba": 1}, "seven-mile-bridge-run-2027-inscripciones": {"arriba": 2}, "miami-beach-fin-de-ano-2027-orquesta-fuegos-supercar": {"portada_cultura": true}, "orange-bowl-parade-biscayne-nochevieja-junior-orange-bowl": {"hm": 1, "hamaca": true}, "wynwood-historia-de-fabrica-a-murales": {"hm": 2}, "mallory-square-atardecer-key-west": {"hm": 3}, "vizcaya-villa-que-miami-heredo": {"hm": 4}, "dade-collier-aeropuerto-vuelve-a-recibir-aviones-alligator-alcatraz": {"ultima": 11}, "receso-invierno-escuelas-miami-dade-vuelta-4-enero": {"arriba": 1}, "cuatro-torres-miami-techo-1049-pies-cipriani-waldorf-888-citadel": {"arriba": 4}, "key-west-estudio-jimmy-buffett-shrimp-boat-sound-regreso-museo": {"ultima": 1.06}, "key-west-rodaje-key-of-bones-black-caesar-4-27-enero-2027": {"ultima": 1.3}, "art-deco-weekend-edicion-50-ocean-drive-15-17-enero-2027": {"ultima": 1.05}, "ocean-drive-sin-autos-hasta-18-enero-2027-calle-5-14-place": {"ultima": 1.2}, "tren-miami-nueva-york-silver-meteor-diario-silver-star-2-marzo-2027": {"ultima": 3.2}, "mount-sinai-hospital-15-pisos-calle-ocho-silver-court-pequena-habana": {"ultima": 4.5}, "the-mark-coral-gables-1115-estudiantes-universidad-de-miami": {"ultima": 1.1}, "king-mango-strut-2027-weird-cup-coconut-grove-3-enero": {"ultima": 0.3, "portada_cultura": true}, "primer-fin-de-semana-2027-supercar-ocean-drive-salute-vienna-king-mango-strut": {"destacada": true}}}
 }
